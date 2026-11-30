@@ -340,3 +340,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Zero-shot embeddings under shift (from the PertEval-scFM note)
 
 (note, abstract-level) [perteval-scfm](../02-paper-notes/perteval-scfm.md): zero-shot scFM embeddings give limited gains over simple baselines for perturbation prediction, especially under distribution shift. **Why it matters for the virtual cell**: frozen embeddings are the weakest use of an FM; perturbation data must teach the model. Falsifiable: the FM–baseline gap is largest on unseen cell types.
+
+## LLM corpora for biology (from the TheBioCollection note)
+
+(note, abstract-level) [thebiocollection](../02-paper-notes/thebiocollection.md): a 52.6B-token corpus across molecules, proteins, genomes, cells and pathways more than doubles a base LLM's Eval score. **Why it matters for the virtual cell**: LLM priors scale with text-form biology data but cellular content is the hardest to text-ify. Falsifiable: gains on the cellular domain are smaller than on protein/molecule domains.
