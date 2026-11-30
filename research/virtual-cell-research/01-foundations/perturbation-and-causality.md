@@ -297,3 +297,7 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## Text embeddings as a gene prior (from the GenePT note)
 
 (note, abstract-level) [genept](../02-paper-notes/genept.md): LLM embeddings of NCBI gene summaries give gene embeddings that rival models pretrained on millions of cells. **Why it matters for the virtual cell**: an unseen knockout needs a representation without expression data; text provides one, but literature bias favors well-studied genes. Falsifiable: text-embedding generalization to unseen knockouts degrades for poorly annotated genes.
+
+## Combinatorial perturbations (from the Norman 2019 note)
+
+(note, abstract-level) [norman-2019-genetic-interactions](../02-paper-notes/norman-2019-genetic-interactions.md): CRISPRa Perturb-seq on strong interactions in K562 gives an interaction manifold; it is the standard combinatorial benchmark. **Why it matters for the virtual cell**: for most pairs an additive baseline already works, so only non-additive pairs test a model. Falsifiable: models beat additive only on interacting pairs.
