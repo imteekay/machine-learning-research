@@ -565,7 +565,7 @@ Books, foundational papers and code to study for this phase: [Study Guide → Ph
 
 Model lineage (read in order):
 
-- [ ] [scGen predicts single-cell perturbation responses](https://www.nature.com/articles/s41592-019-0494-8) (2019 Nature Methods): latent arithmetic, the simplest generative perturbation model
+- [ ] [scGen predicts single-cell perturbation responses](https://www.nature.com/articles/s41592-019-0494-8) (2019 Nature Methods): latent arithmetic, the simplest generative perturbation model ([Notes](../02-paper-notes/scgen.md))
 - [ ] [CPA: Predicting cellular responses to complex perturbations](https://www.embopress.org/doi/full/10.15252/msb.202211517) (2023 Molecular Systems Biology): compositional perturbation, dose and covariate latents ([Notes](../02-paper-notes/cpa.md))
 - [ ] [CINEMA-OT: Causal identification of single-cell experimental perturbation effects](https://www.nature.com/articles/s41592-023-02040-5) (2023 Nature Methods): causal separation of treatment vs confounders with OT. The causal-inference anchor of this phase ([Notes](../02-paper-notes/cinema-ot.md))
 - [ ] [GEARS: Predicting transcriptional outcomes of novel multigene perturbations](https://www.nature.com/articles/s41587-023-01905-6) (2024 Nature Biotechnology): GRN-informed GNN for unseen and combinatorial perturbations. The reference baseline for genetic perturbations ([Notes](../02-paper-notes/gears.md))
