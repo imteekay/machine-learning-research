@@ -141,6 +141,9 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - Frozen Geneformer V1-10M has only 3% less within-type assay leakage per unit of cell-type purity than PCA-50 (0.773 vs 0.800) and encodes sequencing depth more (R² 0.97 vs 0.83); a random-init network still carries assay structure (0.28). Report leakage per unit of purity, with random-init and shuffled controls. (E2.5, *new*; consistent with E2.2)
 - kNN purity orderings flipped between a 1,500-cell pilot and the full 6,000 cells. (E2.5, *new*)
 
+- A masked-spot GCN (SAGE-FM objective) equals neighbour-mean smoothing on random Visium holdouts (+0.003, CI [-0.001, 0.007]) and loses to tuned Gaussian smoothing by 0.030; its gain over a shuffled-graph control (+0.385) is entirely the graph. (E5.4, *confirms E5.3*)
+- Contiguous-block holdouts cut held-out gene-wise Pearson from 0.35 to 0.39 down to 0.07 to 0.10, so random-spot masking mostly measures local smoothness. (E5.4, *new*)
+
 ## Open domains (next wave)
 
 | Domain | Experiment |

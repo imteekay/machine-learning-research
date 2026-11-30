@@ -15,6 +15,13 @@ Entry format:
 
 ---
 
+## 2026-11-30: E5.4 masked-spot GCN vs smoothing
+
+- **Did**: [E5.4](./04-experiments/E5.4-masked-spot-gcn-vs-smoothing/README.md) on a 10x Visium mouse brain section.
+- **Learned**: the SAGE-FM-style GCN is a smoother: equal to neighbour mean, 0.03 below tuned kernel smoothing, 0 with a shuffled graph; block holdouts are much harder.
+- **Open questions**: does a larger pretrained spatial FM beat smoothing across sections?
+- **Next**: E6.5 active learning for perturbation selection (ITERPERT-style).
+
 ## 2026-11-30: E2.5 zero-shot batch leakage
 
 - **Did**: [E2.5](./04-experiments/E2.5-zero-shot-batch-leakage/README.md), frozen Geneformer vs PCA on kNN purity and within-type assay leakage.

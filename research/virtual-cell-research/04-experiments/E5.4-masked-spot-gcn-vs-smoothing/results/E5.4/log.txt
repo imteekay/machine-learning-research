@@ -1,0 +1,167 @@
+spots 3355 genes 2000
+random 0 global_mean 0.0
+random 0 neighbour_mean 0.355
+random 0 kernel_smooth 0.394
+random 0 gcn 0.372
+random 0 gcn_shuffled_graph 0.004
+block 0 global_mean 0.0
+block 0 neighbour_mean 0.209
+block 0 kernel_smooth 0.141
+block 0 gcn 0.231
+block 0 gcn_shuffled_graph 0.003
+random 1 global_mean -0.0
+random 1 neighbour_mean 0.341
+random 1 kernel_smooth 0.383
+random 1 gcn 0.361
+random 1 gcn_shuffled_graph -0.005
+block 1 global_mean -0.0
+block 1 neighbour_mean 0.031
+block 1 kernel_smooth 0.008
+block 1 gcn 0.007
+block 1 gcn_shuffled_graph 0.025
+random 2 global_mean -0.0
+random 2 neighbour_mean 0.36
+random 2 kernel_smooth 0.395
+random 2 gcn 0.368
+random 2 gcn_shuffled_graph 0.009
+block 2 global_mean 0.0
+block 2 neighbour_mean 0.108
+block 2 kernel_smooth 0.069
+block 2 gcn 0.117
+block 2 gcn_shuffled_graph -0.014
+random 3 global_mean -0.0
+random 3 neighbour_mean 0.35
+random 3 kernel_smooth 0.389
+random 3 gcn 0.361
+random 3 gcn_shuffled_graph -0.019
+block 3 global_mean -0.0
+block 3 neighbour_mean 0.028
+block 3 kernel_smooth 0.026
+block 3 gcn 0.023
+block 3 gcn_shuffled_graph 0.001
+random 4 global_mean 0.0
+random 4 neighbour_mean 0.339
+random 4 kernel_smooth 0.382
+random 4 gcn 0.361
+random 4 gcn_shuffled_graph -0.002
+block 4 global_mean 0.0
+block 4 neighbour_mean 0.127
+block 4 kernel_smooth 0.086
+block 4 gcn 0.13
+block 4 gcn_shuffled_graph -0.004
+{
+ "n_spots": 3355,
+ "n_genes": 2000,
+ "summary": [
+  {
+   "split": "block",
+   "method": "gcn",
+   "mean": 0.1017,
+   "std": 0.0907
+  },
+  {
+   "split": "block",
+   "method": "gcn_shuffled_graph",
+   "mean": 0.0022,
+   "std": 0.0142
+  },
+  {
+   "split": "block",
+   "method": "global_mean",
+   "mean": -0.0,
+   "std": 0.0
+  },
+  {
+   "split": "block",
+   "method": "kernel_smooth",
+   "mean": 0.0662,
+   "std": 0.0523
+  },
+  {
+   "split": "block",
+   "method": "neighbour_mean",
+   "mean": 0.1005,
+   "std": 0.0753
+  },
+  {
+   "split": "random",
+   "method": "gcn",
+   "mean": 0.3647,
+   "std": 0.0053
+  },
+  {
+   "split": "random",
+   "method": "gcn_shuffled_graph",
+   "mean": -0.0025,
+   "std": 0.0105
+  },
+  {
+   "split": "random",
+   "method": "global_mean",
+   "mean": 0.0,
+   "std": 0.0
+  },
+  {
+   "split": "random",
+   "method": "kernel_smooth",
+   "mean": 0.3887,
+   "std": 0.0063
+  },
+  {
+   "split": "random",
+   "method": "neighbour_mean",
+   "mean": 0.3488,
+   "std": 0.0091
+  }
+ ],
+ "paired_gene_level": {
+  "random:gcn_vs_neighbour_mean": {
+   "mean_diff": 0.0028022750720748755,
+   "ci95": [
+    -0.0011574444344873709,
+    0.006647953198758829
+   ],
+   "frac_genes_better": 0.6365
+  },
+  "random:gcn_vs_kernel_smooth": {
+   "mean_diff": -0.030479321256279945,
+   "ci95": [
+    -0.03407984972000122,
+    -0.027169782668352127
+   ],
+   "frac_genes_better": 0.4055
+  },
+  "random:gcn_vs_gcn_shuffled_graph": {
+   "mean_diff": 0.38482752442359924,
+   "ci95": [
+    0.3780266046524048,
+    0.39100217819213867
+   ],
+   "frac_genes_better": 1.0
+  },
+  "block:gcn_vs_neighbour_mean": {
+   "mean_diff": -0.012433921019787379,
+   "ci95": [
+    -0.015286274148599675,
+    -0.009557574459520771
+   ],
+   "frac_genes_better": 0.4915
+  },
+  "block:gcn_vs_kernel_smooth": {
+   "mean_diff": 0.024149741977453232,
+   "ci95": [
+    0.021460186690092087,
+    0.0268864668905735
+   ],
+   "frac_genes_better": 0.743
+  },
+  "block:gcn_vs_gcn_shuffled_graph": {
+   "mean_diff": 0.10706955194473267,
+   "ci95": [
+    0.1037900522351265,
+    0.11024356633424759
+   ],
+   "frac_genes_better": 0.947
+  }
+ }
+}

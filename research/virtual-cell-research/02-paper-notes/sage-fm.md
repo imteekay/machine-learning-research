@@ -66,3 +66,7 @@ Most FMs are non-spatial, and spatial ones are heavy and often evaluated only by
 - arXiv: https://arxiv.org/abs/2601.15504
 - Code: https://github.com/dayenai/SAGE-FM/tree/main
 - HEST1k: https://github.com/mahmoodlab/HEST
+
+## Tested in E5.4
+
+[E5.4](../04-experiments/E5.4-masked-spot-gcn-vs-smoothing/README.md): a masked-spot GCN with this objective equals neighbour-mean smoothing on Visium (+0.003) and is 0.030 below a tuned kernel smoother; the shuffled-graph control is at 0.

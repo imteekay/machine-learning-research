@@ -775,6 +775,11 @@ Pretrain or fine-tune a niche-aware model (Novae / Nicheformer / scGPT-spatial) 
 - **Metric & success criterion**: niche classification F1 and expression R² on held-out tissue vs in-tissue upper bound ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - **Progress signal**: a transfer matrix (train tissue × test tissue) that guides data collection ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+**E5.4: Does a masked-spot GCN beat spatial smoothing on Visium?** ([write-up](../04-experiments/E5.4-masked-spot-gcn-vs-smoothing/README.md))
+- **Hypothesis (H)**: a SAGE-FM-style masked-spot GCN beats the best non-learned smoother by ≥ 0.02 median gene-wise Pearson on random and block holdouts. *Null*: no gain.
+- **Why it moves the research forward**: spatial FMs ([SAGE-FM](../02-paper-notes/sage-fm.md), [SPATIA](../02-paper-notes/spatia.md)) report no smoothing baseline; this is the floor for the Phase 5 claim that spatial context must be learned.
+- **Result**: rejected. GCN ≈ neighbour mean (+0.003) and −0.030 vs tuned kernel smoothing on random holdouts; the shuffled-graph control is at 0.
+
 ### Exit Check ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - Explain how a localized perturbation physically spreads in a tissue, and how your model represents it ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))

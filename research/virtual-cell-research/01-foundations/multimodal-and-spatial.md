@@ -324,3 +324,9 @@ Perturb-map + Visium (GSE193460; 4 sections, 3 mice; Tgfbr2, Ifngr2, Jak2 and re
 ## Whole-slide context (from the Prov-GigaPath note)
 
 (note, abstract-level) [prov-gigapath](../02-paper-notes/prov-gigapath.md): LongNet-based slide model on 1.3B tiles from 171k slides; SOTA on 25/26 tasks. **Why it matters for the virtual cell**: long-range tile context is the histology analog of niche modeling, but single-health-system data risks site bias. Falsifiable: long-context aggregation beats mean-pooling mainly on spatially heterogeneous tumors.
+
+## Does masked-spot pretraining beat spatial smoothing? (E5.4)
+
+- On a 10x Visium mouse brain section (3,355 spots, 2,000 HVGs), a small GCN trained to predict a masked spot from its neighbours (the [SAGE-FM](../02-paper-notes/sage-fm.md) objective) matches inverse-distance neighbour mean on random held-out spots (+0.003 median gene-wise Pearson, CI [−0.001, 0.007]) and is 0.030 below a tuned Gaussian kernel smoother. With a shuffled graph it falls to 0: the graph is the whole signal, and the model learns to smooth. This extends E5.3 (niche encoder never beats neighbour smoothing) from clustering to imputation.
+- Contiguous-block holdouts are far harder (Pearson 0.07 to 0.10 vs 0.35 to 0.39) and the winner flips with the baseline's tuning protocol. Random-spot masking therefore mostly measures local smoothness and should not be the only spatial-FM evaluation ([SPATIA](../02-paper-notes/spatia.md) and SAGE-FM report no such baseline).
+- Limits: one section, one small GCN, SAGE-FM itself not run, expression targets only.

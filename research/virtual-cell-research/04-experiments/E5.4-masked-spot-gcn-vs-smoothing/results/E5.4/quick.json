@@ -1,0 +1,116 @@
+{
+ "n_spots": 3355,
+ "n_genes": 1000,
+ "summary": [
+  {
+   "split": "block",
+   "method": "gcn",
+   "mean": 0.0962,
+   "std": 0.1525
+  },
+  {
+   "split": "block",
+   "method": "gcn_shuffled_graph",
+   "mean": 0.0193,
+   "std": 0.0097
+  },
+  {
+   "split": "block",
+   "method": "global_mean",
+   "mean": -0.0,
+   "std": 0.0
+  },
+  {
+   "split": "block",
+   "method": "kernel_smooth",
+   "mean": 0.1096,
+   "std": 0.131
+  },
+  {
+   "split": "block",
+   "method": "neighbour_mean",
+   "mean": 0.1662,
+   "std": 0.1613
+  },
+  {
+   "split": "random",
+   "method": "gcn",
+   "mean": 0.2988,
+   "std": 0.0259
+  },
+  {
+   "split": "random",
+   "method": "gcn_shuffled_graph",
+   "mean": -0.0031,
+   "std": 0.0088
+  },
+  {
+   "split": "random",
+   "method": "global_mean",
+   "mean": 0.0,
+   "std": 0.0
+  },
+  {
+   "split": "random",
+   "method": "kernel_smooth",
+   "mean": 0.4866,
+   "std": 0.0046
+  },
+  {
+   "split": "random",
+   "method": "neighbour_mean",
+   "mean": 0.4543,
+   "std": 0.0032
+  }
+ ],
+ "paired_gene_level": {
+  "random:gcn_vs_neighbour_mean": {
+   "mean_diff": -0.21097164400056181,
+   "ci95": [
+    -0.22476493195632022,
+    -0.1981232166621577
+   ],
+   "frac_genes_better": 0.159
+  },
+  "random:gcn_vs_kernel_smooth": {
+   "mean_diff": -0.23640240728855133,
+   "ci95": [
+    -0.2495695799589157,
+    -0.22401610016822815
+   ],
+   "frac_genes_better": 0.058
+  },
+  "random:gcn_vs_gcn_shuffled_graph": {
+   "mean_diff": 0.269356369972229,
+   "ci95": [
+    0.25867772102355957,
+    0.27994370460510254
+   ],
+   "frac_genes_better": 0.922
+  },
+  "block:gcn_vs_neighbour_mean": {
+   "mean_diff": -0.09963070154135195,
+   "ci95": [
+    -0.10915365831573,
+    -0.09110548033452343
+   ],
+   "frac_genes_better": 0.271
+  },
+  "block:gcn_vs_kernel_smooth": {
+   "mean_diff": -0.04405094310641289,
+   "ci95": [
+    -0.052840571850538254,
+    -0.03607058525085449
+   ],
+   "frac_genes_better": 0.433
+  },
+  "block:gcn_vs_gcn_shuffled_graph": {
+   "mean_diff": 0.06753434240818024,
+   "ci95": [
+    0.06142287701368332,
+    0.07384166866540909
+   ],
+   "frac_genes_better": 0.78
+  }
+ }
+}
