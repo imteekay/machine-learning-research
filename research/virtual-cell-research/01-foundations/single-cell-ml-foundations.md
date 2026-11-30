@@ -365,3 +365,10 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 
 Tested on real Geneformer V1-10M embeddings of PBMC (12,000 train and 6,000 test cells). **Result: H1 rejected, H2 supported.** SAE units are not more enriched for MSigDB Hallmark sets than an SAE on expression, than PCA, or than random directions, and no representation recovers CollecTRI TF → target edges better than co-expression (AUPRC 0.046 vs prevalence 0.031). **Why it matters for the virtual cell**: "Explain" claims based on SAE features need a null: the plain enrichment test calls 99.6% of random directions biological. The backbone is not shown to know pathways beyond expression, and it does not know regulatory logic, so regulation has to come from explicit inputs (ATAC, GRN priors). **Known**: one 10M checkpoint, cell-level embeddings, PBMC. **Not known**: gene-token activations, larger models, other tissues. Source: [E2.3 write-up](../04-experiments/E2.3-scfm-sae-pathways-vs-regulation/README.md), [Glyph note](../02-paper-notes/glyph.md).
 
+
+## Do zero-shot scFM embeddings remove technical batch? (E2.5)
+
+- On 6,000 PBMC-type cells from CELLxGENE Census (10 assay labels), frozen Geneformer V1-10M has lower within-cell-type assay leakage than HVG-PCA-50 (0.50 vs 0.55 above chance) but also lower cell-type kNN purity (0.65 vs 0.69). Leakage per unit of purity is 0.773 vs 0.800: rank-value encoding gives no real batch robustness, in line with the [harmonised](../02-paper-notes/harmonised-benchmarking-fms-sc-spatial.md) and [unified](../02-paper-notes/unified-framework-benchmark-scfms.md) benchmarks.
+- The trained model predicts log total counts better than PCA does (R² 0.97 vs 0.83): depth and detected-gene count leak into the rank sequence length.
+- A random-init Geneformer still shows assay structure (0.28) and has the lowest leakage per purity only because it has almost no signal. Never report leakage without purity and a random-init control.
+- A 1,500-cell pilot reversed the purity ordering seen at 6,000 cells; small kNN benchmarks are unstable. Limits: assay is confounded with donor and dataset; one tissue; no batch-corrected PCA reference.

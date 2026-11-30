@@ -1,0 +1,67 @@
+{
+ "n_cells": 6000,
+ "n_assays": 10,
+ "table": [
+  {
+   "embedding": "pca50",
+   "bio_purity": 0.6905,
+   "leak_assay": 0.5527,
+   "leak_chem": 0.3369,
+   "leak_assay_shuffled": 0.0068,
+   "depth_r2": 0.8286,
+   "leak_per_bio": 0.8004
+  },
+  {
+   "embedding": "geneformer_frozen",
+   "bio_purity": 0.6489,
+   "leak_assay": 0.5016,
+   "leak_chem": 0.293,
+   "leak_assay_shuffled": -0.0021,
+   "depth_r2": 0.969,
+   "leak_per_bio": 0.773
+  },
+  {
+   "embedding": "geneformer_random_init",
+   "bio_purity": 0.4314,
+   "leak_assay": 0.2795,
+   "leak_chem": 0.1769,
+   "leak_assay_shuffled": -0.0029,
+   "depth_r2": 0.5456,
+   "leak_per_bio": 0.648
+  }
+ ],
+ "bootstrap_ci95": {
+  "pca50_bio": [
+   0.6532790728811597,
+   0.6802216217646534
+  ],
+  "pca50_leak": [
+   0.49756858049058444,
+   0.5214789561553383
+  ],
+  "geneformer_frozen_bio": [
+   0.624058089486931,
+   0.6486804605244775
+  ],
+  "geneformer_frozen_leak": [
+   0.44242877232843775,
+   0.47690837798081104
+  ],
+  "geneformer_random_init_bio": [
+   0.4103110018234511,
+   0.42476328398216856
+  ],
+  "geneformer_random_init_leak": [
+   0.2044523968349202,
+   0.2788394532311598
+  ]
+ },
+ "leak_diff_frozen_minus_pca": [
+  -0.06830323393952888,
+  -0.026672580314503095
+ ],
+ "bio_diff_frozen_minus_pca": [
+  -0.0393407939833193,
+  -0.019496554714820855
+ ]
+}

@@ -15,6 +15,13 @@ Entry format:
 
 ---
 
+## 2026-11-30: E2.5 zero-shot batch leakage
+
+- **Did**: [E2.5](./04-experiments/E2.5-zero-shot-batch-leakage/README.md), frozen Geneformer vs PCA on kNN purity and within-type assay leakage.
+- **Learned**: no batch robustness from rank encoding (0.773 vs 0.800 leakage per purity); more depth sensitivity.
+- **Open questions**: does a batch-corrected PCA reference or a bigger scFM change this?
+- **Next**: E5.4 spatial niche baseline.
+
 ## 2026-11-30: Literature expansion and E4.6 (delta gap on Norman)
 
 - **Did**: added 9 paper notes (benchmarks, spatial FMs, ITERPERT) and ran E4.6 on Norman 2019 doubles ([E4.6](./04-experiments/E4.6-delta-gap-norman/README.md)).

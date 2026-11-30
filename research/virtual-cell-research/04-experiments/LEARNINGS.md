@@ -138,6 +138,9 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - On Norman doubles the additive baseline (dA + dB) reaches top-20 delta Pearson 0.975 vs 0.79 for the mean of training doubles; a calibrated additive (+0.001, CI [-0.002, 0.004]) and kernel ridge (-0.039) did not beat it. This differs from Replogle, where the mean baseline wins: the best reference depends on whether single-perturbation information exists. (E4.6, *new*; contrasts E4.4)
 - An interaction-residual metric needs a systematic-shrinkage reference: a no-change control scores 0.415 because doubles are sub-additive; kernel ridge adds only +0.17 over it. (E4.6, *new*)
 
+- Frozen Geneformer V1-10M has only 3% less within-type assay leakage per unit of cell-type purity than PCA-50 (0.773 vs 0.800) and encodes sequencing depth more (R² 0.97 vs 0.83); a random-init network still carries assay structure (0.28). Report leakage per unit of purity, with random-init and shuffled controls. (E2.5, *new*; consistent with E2.2)
+- kNN purity orderings flipped between a 1,500-cell pilot and the full 6,000 cells. (E2.5, *new*)
+
 ## Open domains (next wave)
 
 | Domain | Experiment |

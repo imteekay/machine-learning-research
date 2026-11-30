@@ -446,6 +446,11 @@ Fine-tune scGPT (or Geneformer) and train an HVG + PCA + logistic regression bas
 - **Metric & success criterion**: human macro-F1 with paired bootstrap CI ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - **Progress signal**: you can name which cell types transfer and why (conservation of their marker programs) ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+**E2.5: Do zero-shot scFM embeddings leave the technical batch behind?** ([write-up](../04-experiments/E2.5-zero-shot-batch-leakage/README.md))
+- **Hypothesis (H)**: frozen Geneformer embeddings carry ≥ 10% less within-type assay leakage per unit of cell-type purity than PCA-50. *Null*: equal or higher.
+- **Why it moves the research forward**: rank encoding is claimed to be batch-robust; if not, cross-cohort claims (E1.1, E6.1) cannot assume scFM embeddings remove platform effects ([Harmonised benchmarking](../02-paper-notes/harmonised-benchmarking-fms-sc-spatial.md)).
+- **Result**: rejected. Leakage per purity 0.773 vs 0.800; depth R² 0.97 vs 0.83; random-init still leaks (0.28).
+
 ### Exit Check ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - Explain the tokenization and objective of scGPT, Geneformer and UCE, and predict one failure of each ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
