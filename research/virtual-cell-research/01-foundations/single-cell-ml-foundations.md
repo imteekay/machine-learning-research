@@ -312,3 +312,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Context as a prompt (from the Stack note)
 
 (note, abstract-level) [stack](../02-paper-notes/stack.md): tabular attention conditions each cell on other cells from the same donor or perturbation, trained on 149M human cells. **Why it matters for the virtual cell**: it is a route to patient-specific predictions without retraining. Risk: if the context holds the target condition, the model may copy the context population. Falsifiable: the gain over a fixed embedding shrinks when context comes from a different batch than the query.
+
+## Adapters for small cohorts (from the scPEFT note)
+
+(note, abstract-level) [scpeft](../02-paper-notes/scpeft.md): adapters on scBERT/Geneformer/scGPT cut tuned parameters by >96% and GPU memory by half, and beat zero-shot and full fine-tuning on out-of-context tasks. **Why it matters for the virtual cell**: clinical and perturbation adaptation happen at small label budgets, and small updates enable federation. Falsifiable: adapters beat PCA+logistic regression only above a label-budget threshold (E2.2).
