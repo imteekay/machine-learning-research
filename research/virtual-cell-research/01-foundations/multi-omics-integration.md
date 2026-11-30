@@ -326,3 +326,7 @@ Tested on Perturb-Multiome (GSE274113: primary human erythroid differentiation, 
 ## Multimodal taxonomy applied to omics (from the MIT Multimodal AI note)
 
 (note) [mit-multimodal-ai-course](../02-paper-notes/mit-multimodal-ai-course.md) splits multimodal work into alignment, fusion and translation. **Why it matters for the virtual cell**: choose by the inference-time constraint. If ATAC is available only for training (the clinical default is RNA-only), you need alignment or translation, not early fusion. Falsifiable check: alignment retrieval of true pairs should beat a within-batch shuffled null, with the margin reported on held-out donors, or the alignment learned the batch.
+
+## Cleaning vs integration (from the informed batch correction note)
+
+(note, abstract-level) [informed-batch-correction](../02-paper-notes/informed-batch-correction.md) separates *data cleaning* (known artifacts) from *data integration* (alignment), and argues for explicit models of technical vs biological variation. **Why it matters for the virtual cell**: correction strength is a choice that decides whether disease or perturbation signal survives. Falsifiable: plot batch variance vs held-out-study disease AUROC across correction strengths; the curve shows where over-correction starts.
