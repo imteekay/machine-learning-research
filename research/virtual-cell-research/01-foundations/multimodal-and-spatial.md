@@ -300,3 +300,7 @@ Perturb-map + Visium (GSE193460; 4 sections, 3 mice; Tgfbr2, Ifngr2, Jak2 and re
 ## Single-cell pretraining does not transfer free to space (from the reusability-report note)
 
 (note, abstract-level) [sc-to-spatial-ssl-reusability](../02-paper-notes/sc-to-spatial-ssl-reusability.md): spatially trained-from-scratch models beat fine-tuned single-cell SSL models at cell-type prediction (random-mask, gene-programme-mask, Barlow Twins pretrains). **Why it matters for the virtual cell**: a spatial virtual cell cannot assume a dissociated backbone. Falsifiable: restricting single-cell data to a targeted spatial gene panel recreates most of the gap.
+
+## Taxonomy of spatial FMs (from the spatial-FM perspective note)
+
+(note, abstract-level) [perspective-spatial-foundation-models](../02-paper-notes/perspective-spatial-foundation-models.md): sequence-based models (Nicheformer, CellPLM), knowledge-based adaptations of LLMs/multimodal models, and hybrids; ST lacks sequence-like structure, so objectives need redesign and no FM has yet yielded validated discoveries. **Why it matters for the virtual cell**: neighbor-set prediction may suit space better than masked-gene reconstruction. Falsifiable: a neighbor-set objective beats masked-gene reconstruction on niche tasks.
