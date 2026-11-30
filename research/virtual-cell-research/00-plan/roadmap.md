@@ -278,7 +278,7 @@ Books, foundational papers and code to study for this phase: [Study Guide → Ph
 
 - [ ] [Scanpy / AnnData: large-scale single-cell gene expression data analysis](https://doi.org/10.1186/s13059-017-1382-0) (2018 Genome Biology): the core data structures ([Notes](../02-paper-notes/scanpy-anndata.md))
 - [ ] [scvi-tools: a Python library for probabilistic analysis of single-cell omics data](https://doi.org/10.1038/s41587-021-01206-w) (2022 Nature Biotechnology): the probabilistic modeling toolkit you'll extend ([Notes](../02-paper-notes/scvi-tools.md))
-- [ ] [Pertpy: an end-to-end framework for perturbation analysis](https://www.nature.com/articles/s41592-025-02909-7) (2025 Nature Methods): loaders, metrics and baselines for perturbation data (Phase 4 workhorse)
+- [ ] [Pertpy: an end-to-end framework for perturbation analysis](https://www.nature.com/articles/s41592-025-02909-7) (2025 Nature Methods): loaders, metrics and baselines for perturbation data (Phase 4 workhorse) ([Notes](../02-paper-notes/pertpy.md))
 - [ ] [scPoli: Population-level integration of single-cell datasets enables multi-scale analysis across samples](https://www.nature.com/articles/s41592-023-02035-2) (2023 Nature Methods): integration at the patient/sample level, which is what clinical cohorts need ([Notes](../02-paper-notes/scpoli.md))
 - [ ] [Toward informed batch correction for single-cell transcriptome integration](https://www.nature.com/articles/s43588-025-00943-1) (2026 Nature Computational Science): when and how much to correct
 - [ ] [Shortcomings of silhouette in single-cell integration benchmarking](https://doi.org/10.1038/s41587-025-02743-4) (2025 Nature Biotechnology): why integration scores can mislead

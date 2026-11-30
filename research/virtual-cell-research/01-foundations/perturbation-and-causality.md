@@ -285,3 +285,7 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## Modularity as the reason unseen knockouts can be predicted (from the Elements of Causal Inference note)
 
 (note) [peters-janzing-scholkopf-elements-of-causal-inference](../02-paper-notes/peters-janzing-scholkopf-elements-of-causal-inference.md): the principle of independent causal mechanisms says an intervention changes one mechanism and leaves the others. A knockout replaces one gene's structural equation; CRISPRi is a *soft* intervention. **Why it matters for the virtual cell**: models with a shared decoder and a per-perturbation Δ are modular and should extrapolate, whereas models that predict the whole post-state entangle mechanisms. Combinations of unseen interventions are not identifiable without structure, which is the theory behind the difficulty of combinatorial prediction. Supporting data: E0.5 found co-expression (observational) barely ranks interventional targets (AUROC 0.53).
+
+## Escapers and metric implementation (from the Pertpy note)
+
+(note) [pertpy](../02-paper-notes/pertpy.md): Mixscape flags cells that carry a guide but show no effect (escapers), and one `Distance` API provides E-distance, MMD and Wasserstein with permutation tests. **Why it matters for the virtual cell**: escapers are label noise in every perturbation training set, and E-distance depends on the representation (number of PCs) and cell counts. Falsifiable: model rankings by E-distance change between 10 and 50 PCs; if so, report both and fix the implementation.
