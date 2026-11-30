@@ -178,3 +178,7 @@ $$\text{Drug } B \xrightarrow{\text{Latent Similarity}} \text{ Behaves like Drug
 ## Agents as model designers (from the CellForge note)
 
 (note, abstract-level) [cellforge](../02-paper-notes/cellforge.md): a multi-agent system designs, trains and evaluates perturbation predictors on six datasets, competitive with hand-crafted models. **Why it matters for the virtual cell**: the harness is what makes agentic design trustworthy; the agent needs verifiable scoring. Falsifiable: agent-designed models converge to mean shift on unseen perturbations under Systema-corrected metrics.
+
+## Soft vs hard evaluation of agents (from the CellVoyager note)
+
+(note, abstract-level) [cellvoyager](../02-paper-notes/cellvoyager.md): an agent generating scRNA-seq analyses; 80% of hypotheses rated interesting by the original authors. **Why it matters for the virtual cell**: author ratings are soft; verifiable scorecards are the stronger evidence. Falsifiable: hypotheses validated on held-out data are fewer than those rated interesting.
