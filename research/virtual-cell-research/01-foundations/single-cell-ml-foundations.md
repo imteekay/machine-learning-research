@@ -260,3 +260,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Data container conventions (from the Scanpy/AnnData note)
 
 (note) [scanpy-anndata](../02-paper-notes/scanpy-anndata.md): AnnData stores X plus obs/var/layers/obsm/obsp. **Why it matters for the virtual cell**: scFMs and generative decoders need raw counts, but normalized data often overwrites `X`. Rule for the pipeline: always keep `layers['counts']`, and record the normalization used for each metric. Falsifiable: Δ-metrics on log1p `X` and on counts disagree most for lowly expressed genes.
+
+## scVI as the reference probabilistic model (from the scvi-tools note)
+
+(note) [scvi-tools](../02-paper-notes/scvi-tools.md): scVI uses a latent z, an NB decoder with a latent library size, and batch as a covariate. **Why it matters for the virtual cell**: it is the strongest classical baseline and the template for conditional generative perturbation models (CPA, scGen-style). Batch conditioning removes technical variation but also removes disease signal when disease correlates with batch; this is what E1.1 measures. Falsifiable: NB beats Gaussian-on-log1p in held-out log-likelihood (E0.1).
