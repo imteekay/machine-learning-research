@@ -186,3 +186,7 @@ $$\text{Drug } B \xrightarrow{\text{Latent Similarity}} \text{ Behaves like Drug
 ## Agents and verifiers (from the Biomni note)
 
 (note, secondary-source) [biomni](../02-paper-notes/biomni.md): a general biomedical agent over ~150 tools and 59 databases mined from ~2,500 papers, benchmarked against experts on part of the domain. **Why it matters for the virtual cell**: agents help where a cheap verifier exists. Falsifiable: success falls sharply for tasks with no cheap verifier.
+
+## Use agents where a verifier exists (from the CompBioBench note)
+
+(note, secondary-source) [compbiobench-agentic-systems](../02-paper-notes/compbiobench-agentic-systems.md): agents solve well-scoped, verifiable computational-biology tasks (reported >80% for top agents, unverified). **Why it matters for the virtual cell**: delegate verifiable steps (QC, replication), not open-ended biology. Falsifiable: agent accuracy tracks whether a numeric checker exists.
