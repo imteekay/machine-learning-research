@@ -170,3 +170,7 @@ $$\text{Drug } B \xrightarrow{\text{Latent Similarity}} \text{ Behaves like Drug
 ## Closed-loop hit-rate gains (from the DrugReflector note)
 
 (note, abstract-level) [active-learning-drugreflector](../02-paper-notes/active-learning-drugreflector.md): an active-learning loop on transcriptomic signatures raised phenotypic hit rate 13–17× in two hematological campaigns. **Why it matters for the virtual cell**: it is the best-evidenced model-in-the-loop result. Falsifiable: active selection beats a one-shot predictor trained on the same initial data (E6.3).
+
+## Hit-oriented acquisition (from the Many Needles note)
+
+(note, abstract-level) [many-needles-active-hit-discovery](../02-paper-notes/many-needles-active-hit-discovery.md): Probability-of-Hit ranks candidates by posterior probability of exceeding a threshold; up to 6.4% gain on Schmidt IL-2. **Why it matters for the virtual cell**: the loop objective should be hits, not fit. Falsifiable: gains shrink as base hit rate rises (E6.3).
