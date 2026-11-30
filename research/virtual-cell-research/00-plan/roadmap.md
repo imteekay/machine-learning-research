@@ -500,7 +500,7 @@ Benchmarks and data:
 - [ ] [SCMBench: benchmarking domain-specific and foundation models for single-cell multi-omics integration](https://www.nature.com/articles/s41467-026-72570-x) (2026 Nature Communications): the integration bar to beat ([Notes](../02-paper-notes/scmbench.md))
 - [ ] [scTranslation: A Comprehensive Benchmark for Single-Cell Multi-Omics Modality Translation](https://dl.acm.org/doi/10.1145/3770855.3817464) (2026 KDD): translation tasks and metrics ([Notes](../02-paper-notes/sctranslation-benchmark.md))
 - [ ] [Multitask benchmarking of single-cell multimodal omics integration methods](https://www.nature.com/articles/s41592-025-02856-3) (2025 Nature Methods): task-dependent method rankings ([Notes](../02-paper-notes/multitask-multimodal-benchmark.md))
-- [ ] [Transcription factor networks disproportionately enrich for heritability of blood cell phenotypes (Perturb-multiome)](https://www.science.org/doi/10.1126/science.ads7951) (2025 Science): **perturbation + multiome data**, the most direct dataset for the Master's hypothesis. It also links TFs to human genetics
+- [ ] [Transcription factor networks disproportionately enrich for heritability of blood cell phenotypes (Perturb-multiome)](https://www.science.org/doi/10.1126/science.ads7951) (2025 Science): **perturbation + multiome data**, the most direct dataset for the Master's hypothesis. It also links TFs to human genetics ([Notes](../02-paper-notes/perturb-multiome.md))
 
 ### Hands-on Milestone
 
@@ -597,7 +597,7 @@ Data:
 - [ ] [Tahoe-100M: A Giga-Scale Single-Cell Perturbation Atlas](https://www.biorxiv.org/content/10.1101/2025.02.20.639398v1) (2025 bioRxiv): drugs × cancer cell lines, the pharmacology dataset
 - [ ] [A single-cell cytokine dictionary of human peripheral blood](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1) (2025 bioRxiv): immune signaling perturbations in primary human cells (clinically closer than cell lines)
 - [ ] [PerturBase](https://academic.oup.com/nar/article/53/D1/D1099/7815638) (2025 NAR): a catalog of perturbation datasets
-- [ ] Perturb-multiome (see Phase 3): perturbation + ATAC, the dataset that tests the Master's hypothesis most directly
+- [ ] Perturb-multiome (see Phase 3): perturbation + ATAC, the dataset that tests the Master's hypothesis most directly ([Notes](../02-paper-notes/perturb-multiome.md))
 
 Evaluation (first-class topic; read *before* claiming any result):
 

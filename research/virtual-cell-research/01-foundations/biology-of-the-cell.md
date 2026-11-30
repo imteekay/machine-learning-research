@@ -308,3 +308,7 @@ Each states a prediction and what would refute it. Concrete experiment numbering
 ## RNA reveals genotype (from the count-matrix leakage note)
 
 (note, via secondary sources) [sc-count-matrix-privacy-leakage](../02-paper-notes/sc-count-matrix-privacy-leakage.md): cell-type-specific eQTLs let an attacker predict genotype from a count matrix and link it to a person (tested on lupus and OneK1K). **Why it matters for the virtual cell**: genetic variation is visible in expression, so patient-derived single-cell data is identifiable. Falsifiable: donor re-identification rises with cells per donor and falls after removing sex/HLA/eQTL-linked genes (E1.3).
+
+## Regulatory vs merely accessible chromatin (from the Perturb-multiome note)
+
+(note, secondary-source) [perturb-multiome](../02-paper-notes/perturb-multiome.md): in primary HSPC erythropoiesis, accessible regions that respond to TF perturbation are <0.3% of the genome yet ~100-fold enriched for blood-trait heritability. **Why it matters for the virtual cell**: perturbation separates *functional* regulatory elements from the many accessible-but-inert ones, which is the signal "context" should carry. Falsifiable: RNA+ATAC predicts held-out-TF responses better than RNA-only specifically at TF-sensitive regions.
