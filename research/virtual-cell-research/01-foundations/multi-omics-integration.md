@@ -338,3 +338,7 @@ Tested on Perturb-Multiome (GSE274113: primary human erythroid differentiation, 
 ## Unpaired vs paired RNA+ATAC data (from the hECA v2.0 note)
 
 (note, abstract-level) [heca-v2](../02-paper-notes/heca-v2.md): ~10.8M RNA and ~1.4M ATAC cells across ~40 organs, harmonized and re-annotated, but largely from *different* experiments. **Why it matters for the virtual cell**: it enables unpaired alignment at scale, while paired multiome (the real test of regulatory context) is orders of magnitude smaller. Falsifiable: alignment trained on unpaired hECA recovers true pairs in held-out multiome above a donor-shuffled null.
+
+## Federated integration (from the FedscGen note)
+
+(note, excerpt-level) [fedscgen](../02-paper-notes/fedscgen.md): scGen with secure multiparty computation matches centralized correction on scIB-type metrics without pooling raw data. **Why it matters for the virtual cell**: hospital data cannot be pooled, so integration must work across sites. Caveat: SMPC protects inputs during computation, not leakage from outputs. Falsifiable: federated outputs are no more donor-identifiable than centralized ones.
