@@ -256,3 +256,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Preprocessing is part of the model (from the single-cell best-practices note)
 
 (note) [single-cell-best-practices](../02-paper-notes/single-cell-best-practices.md) recommends data-adaptive QC (MAD thresholds), ambient-RNA and doublet removal, shifted-log or Pearson-residual normalization, and benchmark-driven integration. **Why it matters for the virtual cell**: log1p shrinks fold changes of lowly expressed genes, so Δ-prediction metrics depend on normalization. Falsifiable check: re-rank perturbation models on the same data under log1p vs Pearson residuals; if the ranking flips, report both.
+
+## Data container conventions (from the Scanpy/AnnData note)
+
+(note) [scanpy-anndata](../02-paper-notes/scanpy-anndata.md): AnnData stores X plus obs/var/layers/obsm/obsp. **Why it matters for the virtual cell**: scFMs and generative decoders need raw counts, but normalized data often overwrites `X`. Rule for the pipeline: always keep `layers['counts']`, and record the normalization used for each metric. Falsifiable: Δ-metrics on log1p `X` and on counts disagree most for lowly expressed genes.

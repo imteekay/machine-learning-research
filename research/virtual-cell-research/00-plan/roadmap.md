@@ -276,7 +276,7 @@ Run a full Scanpy + scvi-tools workflow on a public 10x Multiome PBMC dataset (Q
 
 Books, foundational papers and code to study for this phase: [Study Guide → Phase 1](./study-guide.md#phase-1-single-cell-data-and-tooling).
 
-- [ ] [Scanpy / AnnData: large-scale single-cell gene expression data analysis](https://doi.org/10.1186/s13059-017-1382-0) (2018 Genome Biology): the core data structures
+- [ ] [Scanpy / AnnData: large-scale single-cell gene expression data analysis](https://doi.org/10.1186/s13059-017-1382-0) (2018 Genome Biology): the core data structures ([Notes](../02-paper-notes/scanpy-anndata.md))
 - [ ] [scvi-tools: a Python library for probabilistic analysis of single-cell omics data](https://doi.org/10.1038/s41587-021-01206-w) (2022 Nature Biotechnology): the probabilistic modeling toolkit you'll extend
 - [ ] [Pertpy: an end-to-end framework for perturbation analysis](https://www.nature.com/articles/s41592-025-02909-7) (2025 Nature Methods): loaders, metrics and baselines for perturbation data (Phase 4 workhorse)
 - [ ] [scPoli: Population-level integration of single-cell datasets enables multi-scale analysis across samples](https://www.nature.com/articles/s41592-023-02035-2) (2023 Nature Methods): integration at the patient/sample level, which is what clinical cohorts need ([Notes](../02-paper-notes/scpoli.md))
