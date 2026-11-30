@@ -237,18 +237,18 @@ General pitfalls: (1) train/test leakage through shared control cells, batches, 
 
 ## 14. Falsifiable experiments tied to the roadmap
 
-Existing write-ups: [E0.2](../04-experiments/E0.2-tf-knockout-targets/README.md), [E0.4](../04-experiments/E0.4-minimal-virtual-cell/README.md), [E4.5](../04-experiments/E4.5-scgen-unseen-cell-type/README.md). Items below marked "extension" are proposals that refine a roadmap experiment, not new E-IDs; the roadmap entries hold the full design.
+Existing write-ups: [E4.1/E4.2](../04-experiments/E4.1-context-conditioned-perturbation/README.md), [E0.2](../04-experiments/E0.2-tf-knockout-targets/README.md), [E0.4](../04-experiments/E0.4-minimal-virtual-cell/README.md), [E4.5](../04-experiments/E4.5-scgen-unseen-cell-type/README.md). Items below marked "extension" are proposals that refine a roadmap experiment, not new E-IDs; the roadmap entries hold the full design.
 
 | ID | Concept (section) | Falsifiable claim | What would refute it |
 |---|---|---|---|
 | E0.2 | Data (1) | TF knockouts shift their annotated targets more than expression-matched random gene sets | equal shifts: weak knockdown or poor priors |
 | E0.5 | Causal framing (11) | co-expression in control cells ranks knockout responders above matched fake TFs (AUROC > 0.6) but gives no sign | no better than fake TFs. **Observed: 0.53, rejected** |
-| E0.3 | Metrics (12), distributional (9) | at equal mean, E-distance separates a bimodal prediction from a mean-collapsed one while MSE on the mean does not | both metrics rank them the same |
+| E0.3 | Metrics (12), distributional (9) | at equal mean, E-distance separates a bimodal prediction from a mean-collapsed one while MSE on the mean does not | both metrics rank them the same. **Observed (run inside E4.3): supported in low dimension; in high dimension E-distance is dominated by the mean** |
 | E0.4 | Priors (5), systematic variation (10) | on a toy cell with a known GRN, a co-expression-embedding MLP beats a shuffled-embedding MLP and mean shift on unseen knockouts | no gain over shuffled embeddings (the model learned the shortcut) |
 | E4.5 | Latent arithmetic (3) | a mini scGen VAE beats gene-space shift and keeps skill after removing the shared response, on held-out cell types | residual skill matches a shuffled-δ control |
 | E4.4 | Systematic variation (10) | after residualizing the generic response, the model still beats the linear baseline | all apparent skill came from systematic variation. **Observed (K562 GWPS): mean beats models on raw Pearson (0.24 vs 0.16); centered skill exceeds shuffled by +0.054, mostly for genes with a close training relative** |
-| E4.1 | Split axes (2), priors (5) | RNA + ATAC conditioning lowers OOD error versus the same model RNA-only for unseen knockouts and unseen contexts | gain within CI or gone after Systema correction |
-| E4.2 | Priors (5), causal (11) | ATAC gain concentrates on chromatin regulators/TFs and on genes with many distal peaks | gain uniform across classes |
+| E4.1 | Split axes (2), priors (5) | RNA + ATAC conditioning lowers OOD error versus the same model RNA-only for unseen knockouts and unseen contexts | gain within CI or gone after Systema correction. **Observed (Perturb-Multiome, ridge, 19 TFs): rejected; RNA + ATAC is slightly worse than RNA only, and the context mean is already at the top-50 Pearson noise ceiling** |
+| E4.2 | Priors (5), causal (11) | ATAC gain concentrates on chromatin regulators/TFs and on genes with many distal peaks | gain uniform across classes. **Observed: not uniform, but opposite to the prediction (non-lineage TFs +0.01, lineage TFs negative); exploratory** |
 | E4.3 | Flow/diffusion (7, 8), sets (9) | flow-matching/OT models match observed responder fractions better than mean predictors at equal Δ accuracy | equal E-distance once the mean is matched |
 | E3.2 | OT (6) | labeled OT can attach ATAC context to RNA-only screens (matching perturbation labels) | no better than unlabeled matching |
 | E6.3 | Closed loop (13) | uncertainty-driven selection finds hit perturbations with fewer experiments than random | no reduction; poor calibration |

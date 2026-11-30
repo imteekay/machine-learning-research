@@ -52,6 +52,9 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 
 - In primary erythroid Perturb-Multiome (GATA1, GFI1B, RUNX1, TAL1, 19 TFs), a per-cell knockout response is measurable (Cohen d ≥ 0.3) for only 4 TFs. Baseline accessibility of a TF's dependent sites in matched control cells does not predict it beyond random frequency-matched peaks (0 of 4 significant, median partial R² 0.01 vs null 0.004), while the same cell's own post-perturbation accessibility does (R² 0.10–0.16 for GATA1, GFI1B, NFE2): chromatin follows the perturbation. (E3.3, *new*; consistent with E3.2: RNA state already carries most chromatin information)
 
+- In primary erythroid Perturb-Multiome, adding measured baseline ATAC context (6 PCs of NT pseudobulk per cell type × day) to an RNA-context ridge does not lower error for an unseen TF or an unseen cell state: it is slightly worse on MAE (+0.0006 to +0.0008, CI excludes 0) and on centered Pearson (-0.014 to -0.018). RNA state already encodes the chromatin state. (E4.1, *confirms E3.3*)
+- The small ATAC gain, where it exists, is on non-lineage TFs (SPI1, IRF1, IRF9, FOSL1, ATF4, SNAI2: +0.011 to +0.015 centered Pearson) and negative for lineage TFs (GATA1, KLF1, TAL1) and progenitor regulators, the opposite of the "chromatin regulators benefit" prediction. Exploratory, 16 contexts. (E4.2, *new*)
+
 ### Spatial niches (mouse brain)
 - Smoothing each cell's expression over its 15 nearest neighbours doubles niche recovery over the cell alone (NMI 0.31 vs 0.16); coarse cell-class composition does not (0.15), so niche identity lives in fine cell states. (E5.3, *new*)
 - Niche recovery is limited by the test tissue, not the training tissue: the transfer matrix is flat by row and varies 5× by column (cerebellum below 0.1, thalamus and hippocampus 0.33). Niches generalise to another animal and cutting plane. (E5.3, *new*)
@@ -116,6 +119,11 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 
 - A recursive one-step map trained on OT-matched pairs is a strong world-model baseline: energy distance 0.11 → 0.24 → 0.40 over 3 steps, 4× below generic-dynamics prediction at day 14, and better than it for 19 of 19 held-out knockouts. A small latent-prediction (JEPA-style) model without a reconstruction loss was worse at every horizon (0.83 → 2.8 → 8.3) and has a decode-encode floor (0.71) above the one-step map's entire error. (E6.4, *new*; limited to this untuned implementation)
 - When day and replicate are the same variable, a time model also learns batch; check whether the baseline (NT shift) already captures the batch displacement. (E6.4, *new*)
+
+- In Perturb-Multiome the mean Δ of the same cell-type × day context reaches top-50 Pearson 0.71, equal to the split-half noise ceiling after Spearman-Brown (0.70): the usual metric is saturated by the shared response. Only centered Pearson (≈ 0.10 to 0.12 for learned models) and MAE can separate models. (E4.1, *confirms E4.4*)
+- An ablation of "same model ± feature" needs a context-level base term and a fallback for unseen contexts; without them the learned model lost to the context mean (0.44 vs 0.71) for the wrong reason. (E4.1, *new*)
+- Per-pair relative E-distance is unstable when the no-change distance is tiny (values of 15 and negative); normalise by the median no-change distance. Adding the mean predicted shift to every NT cell is often worse than no change when many cells carry no effect (CRISPRi escape). (E4.1, *new*)
+- Split-half reliability halves the sample size and so understates the full-data ceiling; apply Spearman-Brown. (E4.1, *new*)
 
 ## Open domains (next wave)
 

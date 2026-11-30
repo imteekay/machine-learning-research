@@ -41,6 +41,10 @@ Not read in detail.
 
 [Deep learning vs linear](./deep-learning-vs-linear-baselines.md), [calibrated metrics](./calibrated-metrics-dl-outperform.md), [mode collapse](./diversity-by-design-mode-collapse.md).
 
+## Tested in this repo (E4.1)
+
+On Perturb-Multiome the same-context mean already reaches the split-half noise ceiling on top-50 Pearson (0.71 vs 0.70), so only centered scores separate models, as Systema argues. Learned models reach centered Pearson 0.10 to 0.12. See [E4.1](../04-experiments/E4.1-context-conditioned-perturbation/README.md).
+
 ## Resources
 
 - https://doi.org/10.1038/s41587-025-02777-8 · https://brbiclab.epfl.ch/projects/systema

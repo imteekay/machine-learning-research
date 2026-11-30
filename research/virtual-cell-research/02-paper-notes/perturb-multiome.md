@@ -53,6 +53,10 @@ Heritability enrichment (stratified analyses) rather than model benchmarking.
 
 [GET](./get-general-expression-transformer.md), [ChromBERT](./chrombert.md), [scCLIP](./scclip.md).
 
+## Tested in this repo (E3.3, E4.1)
+
+Measured baseline ATAC (per cell type × day) added to an RNA context did not lower OOD error for unseen TFs or unseen states (E4.1, H1 rejected at 16 contexts); non-lineage TFs gained a little, lineage TFs lost. See [E4.1](../04-experiments/E4.1-context-conditioned-perturbation/README.md).
+
 ## Resources
 
 - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12168499/

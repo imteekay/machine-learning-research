@@ -1,0 +1,126 @@
+{
+ "unseen_tf": {
+  "overall_gain_centered": -0.013503162705553046,
+  "overall_gain_mae": -0.0005611761195384332,
+  "tf_class": {
+   "erythroid_core": {
+    "gain_centered": -0.017932329400917275,
+    "gain_mae": -0.0005657625013927005,
+    "n": 110
+   },
+   "myeloid_stress_signaling": {
+    "gain_centered": 0.010769455447433691,
+    "gain_mae": -0.00010967451793674364,
+    "n": 94
+   },
+   "progenitor_regulator": {
+    "gain_centered": -0.03322203929775841,
+    "gain_mae": -0.0010220184112591962,
+    "n": 91
+   },
+   "kruskal_p": 0.00018304998095528994
+  },
+  "celltype": {
+   "BFU-E": {
+    "gain_centered": -0.02849865940597508,
+    "gain_mae": -0.0014577887109102471,
+    "n": 19
+   },
+   "Basophilic Erythroblast": {
+    "gain_centered": -0.028896619402546828,
+    "gain_mae": -0.001409073778632856,
+    "n": 57
+   },
+   "CFU-E": {
+    "gain_centered": -0.008234211291879122,
+    "gain_mae": 6.404822969548215e-05,
+    "n": 36
+   },
+   "EoBasoMast Precursor": {
+    "gain_centered": -0.008409651403773555,
+    "gain_mae": -0.0003194075444057829,
+    "n": 38
+   },
+   "Orthochromatic Erythroblast": {
+    "gain_centered": 0.004449940544350637,
+    "gain_mae": -0.00019791215286486395,
+    "n": 32
+   },
+   "Polychromatic Erythroblast": {
+    "gain_centered": -0.02345889334683576,
+    "gain_mae": -0.0007798031301759575,
+    "n": 57
+   },
+   "Pro-Erythroblast": {
+    "gain_centered": 0.0002840360664644447,
+    "gain_mae": 5.503488135030895e-05,
+    "n": 56
+   },
+   "kruskal_p": 0.17619513311496832
+  },
+  "mixed_LR_p_class_gain_centered": 0.007624052768853944,
+  "mixed_LR_p_class_gain_mae": 0.2469115684977004
+ },
+ "unseen_ctx": {
+  "overall_gain_centered": -0.01763920880051227,
+  "overall_gain_mae": -0.0008015752479370197,
+  "tf_class": {
+   "erythroid_core": {
+    "gain_centered": -0.0363257335180499,
+    "gain_mae": -0.001075122530912997,
+    "n": 110
+   },
+   "myeloid_stress_signaling": {
+    "gain_centered": 0.01473623462572158,
+    "gain_mae": 2.828578829102175e-05,
+    "n": 94
+   },
+   "progenitor_regulator": {
+    "gain_centered": -0.028493867736081965,
+    "gain_mae": -0.0013281327894543646,
+    "n": 91
+   },
+   "kruskal_p": 0.0002461180085552506
+  },
+  "celltype": {
+   "BFU-E": {
+    "gain_centered": -0.05213985788882999,
+    "gain_mae": -0.0011486384281006925,
+    "n": 19
+   },
+   "Basophilic Erythroblast": {
+    "gain_centered": -0.0439140008172244,
+    "gain_mae": -0.0004610240159413716,
+    "n": 57
+   },
+   "CFU-E": {
+    "gain_centered": -0.008824366236156393,
+    "gain_mae": 1.8306802062492957e-05,
+    "n": 36
+   },
+   "EoBasoMast Precursor": {
+    "gain_centered": -0.019387203868974478,
+    "gain_mae": -0.0007893958412709884,
+    "n": 38
+   },
+   "Orthochromatic Erythroblast": {
+    "gain_centered": -0.00794731241468298,
+    "gain_mae": -0.0007799752034309789,
+    "n": 32
+   },
+   "Polychromatic Erythroblast": {
+    "gain_centered": 0.0025539163014919623,
+    "gain_mae": -0.001614228742337467,
+    "n": 57
+   },
+   "Pro-Erythroblast": {
+    "gain_centered": -0.00976213482275152,
+    "gain_mae": -0.0007509635211031194,
+    "n": 56
+   },
+   "kruskal_p": 0.010970609700060825
+  },
+  "mixed_LR_p_class_gain_centered": 0.011514917230827645,
+  "mixed_LR_p_class_gain_mae": 0.01701088345923175
+ }
+}
