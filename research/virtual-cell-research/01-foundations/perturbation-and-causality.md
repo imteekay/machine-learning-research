@@ -309,3 +309,7 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## Dose from guide abundance (from the X-Atlas/Orion note)
 
 (note, abstract-level) [x-atlas-orion](../02-paper-notes/x-atlas-orion.md): in a ~8M-cell genome-wide FiCS Perturb-seq, sgRNA abundance acts as a proxy for knockdown efficacy and reveals dose-dependent effects. **Why it matters for the virtual cell**: perturbations are doses, not switches; escapers and partial knockdowns are signal, not only noise. Falsifiable: effect size rises monotonically with sgRNA-stratified knockdown and dose-blind models lose accuracy on high-dose bins.
+
+## Dataset-level OOD (from the PerturBase note)
+
+(note) [perturbase](../02-paper-notes/perturbase.md): 122 datasets, ~24k genetic and 230 chemical perturbations, ~5M cells, harmonized with Mixscape and five DE methods; limitations include arbitrary sgRNA thresholds and HVG filtering that can drop perturbation-specific DEGs. **Why it matters for the virtual cell**: held-out *dataset* splits test context shift more strictly than held-out perturbations. Falsifiable: cross-cell-type failure exceeds new-perturbation-same-cell-type failure.
