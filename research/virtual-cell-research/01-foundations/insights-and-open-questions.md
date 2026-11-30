@@ -397,3 +397,7 @@ Related material outside this folder: [`../00-plan/roadmap.md`](../00-plan/roadm
 ## Open: which generalization axis breaks first? (from the generalizable-perturbation-benchmark note, provisional)
 
 (note, unverified) [generalizable-perturbation-benchmark](../02-paper-notes/generalizable-perturbation-benchmark.md): the source article was not accessible; related benchmarks (13–27 methods, 25–29 datasets) test unseen perturbation, combination and cross-cell-type transfer. Open question: does performance fall faster along the perturbation axis or the cell-type axis? Falsifiable: method rankings differ by axis. Revisit when the full text is available.
+
+## Open: why do positive and negative FM papers disagree? (from the FM-improve note)
+
+(note, abstract-fragment) [foundation-models-improve-perturbation](../02-paper-notes/foundation-models-improve-perturbation.md): combining several FMs improved genetic and chemical perturbation prediction toward a performance limit, in contrast to [linear-baseline results](../02-paper-notes/deep-learning-vs-linear-baselines.md). Candidate explanations to test: metric calibration, baseline strength (perturbation-pretrained linear), data size, and FM ensembling. Falsifiable: the positive result vanishes against a perturbation-pretrained linear baseline.
