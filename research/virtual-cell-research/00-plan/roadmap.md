@@ -951,7 +951,7 @@ Moved from the [research proposal](./research-proposal.md). Each item is also pl
 - [ ] [The Virtual Tissues foundation model resolves spatial proteomics across scales](https://www.nature.com/articles/s41586-026-10884-y) (Phase 5) ([Notes](../02-paper-notes/virtual-tissues-virtues.md))
   - [Code](https://github.com/bunnelab/virtues)
   - [Notes](../02-paper-notes/virtual-tissues-virtues.md)
-- [ ] [scGPT: toward building a foundation model for single-cell multi-omics using generative AI](https://www.nature.com/articles/s41592-024-02201-0) (Phase 2)
+- [ ] [scGPT: toward building a foundation model for single-cell multi-omics using generative AI](https://www.nature.com/articles/s41592-024-02201-0) (Phase 2) ([Notes](../02-paper-notes/scgpt.md))
 - [ ] [Cross-modality Matching and Prediction of Perturbation Responses with Labeled Gromov-Wasserstein Optimal Transport](https://arxiv.org/pdf/2405.00838) (Phase 3)
 
 ### Courses
