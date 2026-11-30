@@ -308,3 +308,7 @@ Perturb-map + Visium (GSE193460; 4 sections, 3 mice; Tgfbr2, Ifngr2, Jak2 and re
 ## Is a GNN needed? (from the ML/DL spatial omics review note)
 
 (note, partly summary-level) [ml-dl-spatial-omics-review](../02-paper-notes/ml-dl-spatial-omics-review.md): a five-axis decision grid (modality, resolution, architecture, annotation, application); the claim that GNNs/ViTs beat classical ML on nonlinear spatial dependence is unsupported in the text. **Why it matters for the virtual cell**: a neighbor-mean linear baseline must be beaten before crediting a GNN. Falsifiable: kNN-graph GNN beats neighbor-mean-feature linear on niche-level response prediction.
+
+## Co-profiled vs serial-section pairs (from the multimodal spatial omics review note)
+
+(note, abstract-level) [multimodal-spatial-omics-review](../02-paper-notes/multimodal-spatial-omics-review.md): co-profiling gives exact spatial correspondence without co-registration; serial sections need registration. **Why it matters for the virtual cell**: serial-section pairs are noisy labels, worst at borders where registration errors matter most. Falsifiable: cross-modal alignment trained on serial sections degrades more at borders than in interiors.
