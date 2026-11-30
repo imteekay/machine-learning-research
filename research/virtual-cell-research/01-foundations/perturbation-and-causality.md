@@ -313,3 +313,7 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## Dataset-level OOD (from the PerturBase note)
 
 (note) [perturbase](../02-paper-notes/perturbase.md): 122 datasets, ~24k genetic and 230 chemical perturbations, ~5M cells, harmonized with Mixscape and five DE methods; limitations include arbitrary sgRNA thresholds and HVG filtering that can drop perturbation-specific DEGs. **Why it matters for the virtual cell**: held-out *dataset* splits test context shift more strictly than held-out perturbations. Falsifiable: cross-cell-type failure exceeds new-perturbation-same-cell-type failure.
+
+## The baseline stack (from the linear-baselines note)
+
+(note, abstract-level) [deep-learning-vs-linear-baselines](../02-paper-notes/deep-learning-vs-linear-baselines.md): five foundation models and two deep models did not beat an additive baseline (doubles) or the training mean (unseen singles); a linear model pretrained on another *perturbation* dataset did better than observational pretraining. **Why it matters for the virtual cell**: observational pretraining may not transfer to interventions (cf. E0.5 AUROC 0.53). Falsifiable: perturbation-pretrained linear beats scFM embeddings for unseen perturbations.
