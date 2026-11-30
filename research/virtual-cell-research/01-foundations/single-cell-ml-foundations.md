@@ -268,3 +268,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Metrics can lie (from the silhouette note)
 
 (note, abstract-level) [silhouette-shortcomings](../02-paper-notes/silhouette-shortcomings.md): silhouette was built for data-driven clusters, but integration benchmarks use external labels, and batch scores are unreliable under nested batch effects. **Why it matters for the virtual cell**: the data a model trains on is chosen by integration rankings, so a bad metric propagates. Rule: pair local-mixing batch metrics with a functional downstream check (held-out donor classification). Falsifiable: rankings by silhouette and by local mixing differ on nested-batch data.
+
+## Batch persists in pretrained embeddings (from the batch-barrier note)
+
+(note, abstract-level) [batch-effects-scfm-barrier](../02-paper-notes/batch-effects-scfm-barrier.md): scFM embeddings keep batch signal, and per-batch centering partly helps. **Why it matters for the virtual cell**: pretraining scale does not buy lab invariance, so the Master's model needs batch covariates or a correction step. Falsifiable: centering closes most of the batch gap to scVI on held-out studies.
