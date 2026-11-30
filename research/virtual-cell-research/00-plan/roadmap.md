@@ -199,7 +199,7 @@ Books, foundational papers and code to study for this phase: [Study Guide → Ph
 - [ ] [A mini-review on perturbation modelling across single-cell omic modalities](https://doi.org/10.1016/j.csbj.2024.04.058) (2024 CSBJ): short orientation to the perturbation landscape ([Notes](../02-paper-notes/perturbation-modelling-mini-review.md))
 - [ ] [Perturb-seq: dissecting molecular circuits with scalable single-cell RNA profiling of pooled genetic screens](https://doi.org/10.1016/j.cell.2016.11.038) (2016 Cell): the assay behind the training data. Read the methods carefully ([Notes](../02-paper-notes/perturb-seq-dixit-2016.md))
 - Books and courses:
-  - [ ] Alberts, *Molecular Biology of the Cell*: chapters on gene regulation, chromatin, signaling and cancer
+  - [ ] Alberts, *Molecular Biology of the Cell*: chapters on gene regulation, chromatin, signaling and cancer ([Notes](../02-paper-notes/alberts-molecular-biology-of-the-cell.md))
   - [ ] [Single-cell best practices](https://www.sc-best-practices.org): the practical reference for every preprocessing step in Phase 1
   - [ ] [Hernán & Robins, *Causal Inference: What If*](https://miguelhernan.org/whatifbook): potential outcomes, confounding, target trials (the clinical link)
   - [ ] Peters, Janzing & Schölkopf, *Elements of Causal Inference*: SCMs, interventions, identifiability

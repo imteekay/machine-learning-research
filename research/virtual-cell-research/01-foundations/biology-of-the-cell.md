@@ -294,3 +294,9 @@ Each states a prediction and what would refute it. Concrete experiment numbering
 2. Sections 2 and 3 before the multi-omics work in Phase 1-2.
 3. Sections 7 and 8 before the spatial work in the PhD phase.
 4. Skim the sources for each concept in the order the notes appear; when a note is abstract-only, treat its numbers as claims to verify.
+
+## Additions from resource notes (Phase 0 books and courses)
+
+- **Permissive vs instructive chromatin** (general; see [Alberts note](../02-paper-notes/alberts-molecular-biology-of-the-cell.md)): open chromatin lets a TF bind but does not make it act. Pioneer factors can open closed chromatin; most TFs cannot. **Why it matters for the virtual cell**: an ATAC peak should be read as "this response is possible", so RNA+ATAC conditioning is expected to help most for knockouts of regulators whose targets sit in accessible regions. A falsifiable consequence: pioneer-TF knockouts should show larger accessibility change than other TFs at equal knockdown.
+- **RNA is not protein** (general): translation rate and protein decay add a layer that RNA-seq cannot see, so RNA-level predictions bound what can be said about drug targets.
+- **Cell cycle as confounder** (general): proliferation state shifts thousands of genes and can masquerade as a perturbation effect.
