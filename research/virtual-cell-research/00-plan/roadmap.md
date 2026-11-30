@@ -720,7 +720,7 @@ Spatial perturbation (the PhD core):
 
 Evaluation:
 
-- [ ] [Evaluating the ability of spatial transcriptomics foundation models to learn multi-scale spatial variation](https://www.biorxiv.org/content/10.64898/2026.08.01.742217v1) (2026 bioRxiv): do spatial FMs actually use space?
+- [ ] [Evaluating the ability of spatial transcriptomics foundation models to learn multi-scale spatial variation](https://www.biorxiv.org/content/10.64898/2026.08.01.742217v1) (2026 bioRxiv): do spatial FMs actually use space? ([Notes](../02-paper-notes/spatial-fm-multiscale-evaluation.md))
 - [ ] [Reusability report: transferability of SSL models from single-cell to spatial transcriptomics](https://www.nature.com/articles/s42256-025-01097-5) (2025 Nature MI): does single-cell pretraining transfer to space?
 - [ ] [A perspective on developing foundation models for analyzing spatial transcriptomic data](https://onlinelibrary.wiley.com/doi/full/10.1002/qub2.70010) (2025 Quantitative Biology) and [Toward next-generation ML and DL for spatial omics](https://academic.oup.com/bib/article/27/2/bbag131/8553189) (2026 BiB): surveys of the space
 - [ ] [Multimodal spatial omics: From data acquisition to computational integration](https://www.sciencedirect.com/science/article/pii/S2666389926001017) (2026 Patterns): technologies and integration

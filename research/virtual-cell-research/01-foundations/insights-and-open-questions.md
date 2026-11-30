@@ -401,3 +401,7 @@ Related material outside this folder: [`../00-plan/roadmap.md`](../00-plan/roadm
 ## Open: why do positive and negative FM papers disagree? (from the FM-improve note)
 
 (note, abstract-fragment) [foundation-models-improve-perturbation](../02-paper-notes/foundation-models-improve-perturbation.md): combining several FMs improved genetic and chemical perturbation prediction toward a performance limit, in contrast to [linear-baseline results](../02-paper-notes/deep-learning-vs-linear-baselines.md). Candidate explanations to test: metric calibration, baseline strength (perturbation-pretrained linear), data size, and FM ensembling. Falsifiable: the positive result vanishes against a perturbation-pretrained linear baseline.
+
+## Open: do "spatial" models use space? (from the spatial-FM evaluation note, placeholder)
+
+(note, unread) [spatial-fm-multiscale-evaluation](../02-paper-notes/spatial-fm-multiscale-evaluation.md): the source was inaccessible. The control is cheap regardless: permute spatial coordinates within a tissue and compare. Falsifiable: a spatial model's score is unchanged under permutation, meaning it ignores space.
