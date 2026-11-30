@@ -348,3 +348,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Survey landscape (from the omics-FM survey note)
 
 (note, near-match) [survey-foundation-models-omics](../02-paper-notes/survey-foundation-models-omics.md): a broad omics FM survey; the exact paper was not verified. Use only as a map. Falsifiable: surveys' claims of FM benefits omit mean/PCA baselines.
+
+## Oracle vs agent LLMs (from the LLMs-meet-virtual-cell survey note)
+
+(note, abstract-level) [survey-llms-meet-virtual-cell](../02-paper-notes/survey-llms-meet-virtual-cell.md): LLMs split into oracles (direct cellular modeling) and agents (coordinating tasks). **Why it matters for the virtual cell**: it maps the roadmap's LLM-bridge and agent tracks. Falsifiable: oracle-type LLM predictors lose to linear baselines more often than agent-built ones.
