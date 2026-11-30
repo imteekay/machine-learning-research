@@ -162,3 +162,7 @@ $$\text{Drug } B \xrightarrow{\text{Latent Similarity}} \text{ Behaves like Drug
 ## Validation and regulation of preclinical virtual cells (from the reviews note)
 
 (note, secondary/unverified) [virtual-cell-pharmacology-reviews](../02-paper-notes/virtual-cell-pharmacology-reviews.md): reviews on virtual cells in pharmacology and preclinical research (technical paths, validation, regulation); a secondary summary says DL perturbation predictors often fail to beat linear baselines. **Why it matters for the virtual cell**: translation needs a validation and regulatory story. Open check: how many reviewed claims include a mean/linear baseline.
+
+## Closed-loop discovery (from the closed-loop review placeholder)
+
+(note, unread) [closed-loop-target-discovery-virtual-cell](../02-paper-notes/closed-loop-target-discovery-virtual-cell.md): source inaccessible; related work reports a ~3x PPV gain from closing the loop in T-cell activation. Falsifiable: an acquisition-driven loop finds more hits per round than random at equal budget (E6.3).
