@@ -1003,7 +1003,7 @@ Revisit these when changing phases. They give the broad map and are updated more
 - [ ] [Why machines don't speak biology: Toward native biological language models](https://www.cell.com/cell/abstract/S0092-8674(26)00801-9) (2026 Cell) ([Notes](../02-paper-notes/survey-native-biological-language-models.md))
 - [ ] [Multimodal artificial intelligence for predictive and programmable virtual cells](https://www.cell.com/trends-open/fulltext/S3117-3470(26)00081-7) (2026 Trends Open) ([Notes](../02-paper-notes/survey-multimodal-ai-virtual-cells.md))
 - [ ] [Large Language Models Meet Virtual Cell: A Survey](https://arxiv.org/abs/2510.07706) (2025 arXiv) ([Notes](../02-paper-notes/survey-llms-meet-virtual-cell.md))
-- [ ] [Multimodal foundation transformer models for multiscale genomics](https://www.nature.com/articles/s41592-025-02918-6) (2025 Nature Methods)
+- [ ] [Multimodal foundation transformer models for multiscale genomics](https://www.nature.com/articles/s41592-025-02918-6) (2025 Nature Methods) ([Notes](../02-paper-notes/survey-multimodal-transformers-genomics.md))
 - [ ] [Transformers and genome language models](https://www.nature.com/articles/s42256-025-01007-9) (2025 Nature MI)
 - [ ] [Tokenization and deep learning architectures in genomics: A comprehensive review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12356405/) (2025 CSBJ)
 - [ ] [Computational strategies for cross-species knowledge transfer](https://www.nature.com/articles/s41592-025-02931-9) (2025 Nature Methods): mouse → human translation

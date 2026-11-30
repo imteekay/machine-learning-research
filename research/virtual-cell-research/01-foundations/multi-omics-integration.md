@@ -362,3 +362,7 @@ Tested on Perturb-Multiome (GSE274113: primary human erythroid differentiation, 
 ## Does fusion add information? (from the compositional FM survey placeholder)
 
 (note, unread/related) [survey-compositional-fm-cell-biology](../02-paper-notes/survey-compositional-fm-cell-biology.md): related work proposes a Synergistic Information Score to test whether fusion adds beyond the best single modality. Falsifiable: RNA+ATAC fusion gain over the best single modality is near zero on held-out donors (E3.1).
+
+## Cross-attention fusion (from the multiscale transformer perspective note)
+
+(note, abstract-level) [survey-multimodal-transformers-genomics](../02-paper-notes/survey-multimodal-transformers-genomics.md): proposes a modular Super Transformer with cross-attention across data types. Falsifiable: cross-attention fusion of sequence and accessibility beats late fusion on held-out TF knockouts (E3.x).
