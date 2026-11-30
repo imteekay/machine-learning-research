@@ -54,3 +54,7 @@ Why it matters: cancer lines and tumours are the dominant source of perturbation
 ## Domain-matched pretraining (from the CancerFoundation note)
 
 (note, abstract-level) [cancerfoundation](../02-paper-notes/cancerfoundation.md): malignant-only pretraining (~1M cells) with domain-invariant training and oversampling, reported to beat other scFMs on drug response. **Why it matters for the virtual cell**: tests whether disease-matched data beats scale. Falsifiable: gains vanish against PCA/linear on a held-out-drug, held-out-cell-line split.
+
+## Immune-focused multimodal FMs (from the EVA note)
+
+(note, secondary-source) [eva-immuno-inflammation](../02-paper-notes/eva-immuno-inflammation.md): immune-domain RNA (+histology) foundation model with a 39-task translational benchmark; treatment-outcome AUROC 0.650. **Why it matters for the virtual cell**: immunology is the likely first clinical use. Falsifiable: the AUROC does not exceed a pseudobulk logistic baseline.
