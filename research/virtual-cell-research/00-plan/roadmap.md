@@ -942,7 +942,7 @@ Moved from the [research proposal](./research-proposal.md). Each item is also pl
 - [ ] [Harnessing AI to Build Virtual Cells](https://www.biorxiv.org/content/10.64898/2026.04.11.717183v2) ([Video](https://www.youtube.com/watch?v=pwLfujLYwhA)) (Phase 6) ([Notes](../02-paper-notes/harnessing-ai-to-build-virtual-cells.md))
 - [ ] [Virtual Cells Need Context, Not Just Scale](https://www.biorxiv.org/content/10.64898/2026.02.04.703804v1) (Phase 6) ([Notes](../02-paper-notes/virtual-cells-need-context.md))
 - [ ] [PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling](https://arxiv.org/abs/2602.19685) (Phase 4) ([Notes](../02-paper-notes/perturbdiff.md))
-- [ ] [Reasoning Across Space: Tiny Recursive Models for Spatial Omics](https://openreview.net/pdf?id=vtTox3sHaS) (Phase 5)
+- [ ] [Reasoning Across Space: Tiny Recursive Models for Spatial Omics](https://openreview.net/pdf?id=vtTox3sHaS) (Phase 5) ([Notes](../02-paper-notes/tiny-recursive-spatial-omics.md))
 - [ ] [TheBioCollection: Unified Pre-Training Scale LLM Corpus for Biology](https://arxiv.org/abs/2607.08803) (Phase 2, LLM bridges)
 - [ ] [scVIVA: a probabilistic framework for representation of cells and their environments in spatial transcriptomics](https://www.biorxiv.org/content/10.1101/2025.06.01.657182v1.full.pdf) ([Video](https://www.youtube.com/watch?v=ykVoYVyCVd0)) (Phase 5)
 - [ ] [Virtual Cells: Predict, Explain, Discover](https://arxiv.org/abs/2505.14613) ([Video](https://www.youtube.com/watch?v=QSfVjsa1i4g)) (Phase 0)
