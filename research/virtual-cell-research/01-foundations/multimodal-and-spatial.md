@@ -320,3 +320,7 @@ Perturb-map + Visium (GSE193460; 4 sections, 3 mice; Tgfbr2, Ifngr2, Jak2 and re
 ## Contrastive vision-language for histology (from the CONCH note)
 
 (note, abstract-level) [conch-pathology-vlm](../02-paper-notes/conch-pathology-vlm.md): CoCa-style model on >1.17M image–caption pairs; vision-only Virchow2 matches it on some weakly supervised tasks. **Why it matters for the virtual cell**: the image↔text recipe is the template for image↔omics alignment. Falsifiable: CONCH vs UNI embeddings differ in H&E→expression transfer.
+
+## Whole-slide context (from the Prov-GigaPath note)
+
+(note, abstract-level) [prov-gigapath](../02-paper-notes/prov-gigapath.md): LongNet-based slide model on 1.3B tiles from 171k slides; SOTA on 25/26 tasks. **Why it matters for the virtual cell**: long-range tile context is the histology analog of niche modeling, but single-health-system data risks site bias. Falsifiable: long-context aggregation beats mean-pooling mainly on spatially heterogeneous tumors.
