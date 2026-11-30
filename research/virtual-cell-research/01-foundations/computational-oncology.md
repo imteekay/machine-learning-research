@@ -58,3 +58,7 @@ Why it matters: cancer lines and tumours are the dominant source of perturbation
 ## Immune-focused multimodal FMs (from the EVA note)
 
 (note, secondary-source) [eva-immuno-inflammation](../02-paper-notes/eva-immuno-inflammation.md): immune-domain RNA (+histology) foundation model with a 39-task translational benchmark; treatment-outcome AUROC 0.650. **Why it matters for the virtual cell**: immunology is the likely first clinical use. Falsifiable: the AUROC does not exceed a pseudobulk logistic baseline.
+
+## Pooled vs cross-data scores (from the scDrugMap note)
+
+(note, abstract-level) [scdrugmap](../02-paper-notes/scdrugmap.md): pooled F1 reached 0.971 (scFoundation) but cross-data fell to 0.774 (UCE fine-tuned); scGPT led zero-shot at 0.858. **Why it matters for the virtual cell**: split design drives conclusions. Falsifiable: pooled F1 drops to cross-data levels under sample-level splits.
