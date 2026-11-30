@@ -284,3 +284,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Corpus composition shapes the model (from the CELLxGENE note)
 
 (note) [cellxgene-discover](../02-paper-notes/cellxgene-discover.md): a versioned schema with raw counts and ontology labels powers Census, but coverage is skewed (human/mouse RNA, mostly adult donors of European or unknown ethnicity) and no batch correction is applied. **Why it matters for the virtual cell**: a "universal" model inherits submission bias, and label quality depends on contributors. Falsifiable: annotation transfer to unseen donors varies with the labeling style of the contributing study.
+
+## Curation by agents (from the scBaseCount note)
+
+(note, abstract-level) [scbasecount](../02-paper-notes/scbasecount.md): an AI agent extracts SRA metadata and reads are uniformly reprocessed (>502M cells). **Why it matters for the virtual cell**: uniform alignment removes one batch source, but agent-extracted metadata can be silently wrong and donor/protocol effects remain. Falsifiable: a manual audit finds metadata error rates that matter for annotation transfer; compare with E1.2 where diversity beat uniformity across chemistries.
