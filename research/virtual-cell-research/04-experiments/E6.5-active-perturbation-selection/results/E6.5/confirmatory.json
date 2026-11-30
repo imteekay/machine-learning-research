@@ -1,0 +1,364 @@
+{
+ "n_perturbations": 1374,
+ "n_genes": 2000,
+ "random_final_centered_pearson": 0.5329707645130962,
+ "max_budget": 600,
+ "labels_needed_to_match_random_final": {
+  "random": 550,
+  "variance": 200,
+  "kcenter": 200,
+  "variance_shuffled_prior": 500
+ },
+ "curves": [
+  {
+   "strategy": "kcenter",
+   "n_labelled": 50,
+   "mean": 0.3886,
+   "std": 0.0525
+  },
+  {
+   "strategy": "kcenter",
+   "n_labelled": 100,
+   "mean": 0.4779,
+   "std": 0.0177
+  },
+  {
+   "strategy": "kcenter",
+   "n_labelled": 150,
+   "mean": 0.5167,
+   "std": 0.0171
+  },
+  {
+   "strategy": "kcenter",
+   "n_labelled": 200,
+   "mean": 0.5382,
+   "std": 0.0157
+  },
+  {
+   "strategy": "kcenter",
+   "n_labelled": 250,
+   "mean": 0.5447,
+   "std": 0.0093
+  },
+  {
+   "strategy": "kcenter",
+   "n_labelled": 300,
+   "mean": 0.555,
+   "std": 0.0117
+  },
+  {
+   "strategy": "kcenter",
+   "n_labelled": 350,
+   "mean": 0.5633,
+   "std": 0.0122
+  },
+  {
+   "strategy": "kcenter",
+   "n_labelled": 400,
+   "mean": 0.5735,
+   "std": 0.0097
+  },
+  {
+   "strategy": "kcenter",
+   "n_labelled": 450,
+   "mean": 0.5742,
+   "std": 0.0091
+  },
+  {
+   "strategy": "kcenter",
+   "n_labelled": 500,
+   "mean": 0.5803,
+   "std": 0.0094
+  },
+  {
+   "strategy": "kcenter",
+   "n_labelled": 550,
+   "mean": 0.5833,
+   "std": 0.0047
+  },
+  {
+   "strategy": "kcenter",
+   "n_labelled": 600,
+   "mean": 0.5824,
+   "std": 0.0031
+  },
+  {
+   "strategy": "random",
+   "n_labelled": 50,
+   "mean": 0.3886,
+   "std": 0.0525
+  },
+  {
+   "strategy": "random",
+   "n_labelled": 100,
+   "mean": 0.4391,
+   "std": 0.0353
+  },
+  {
+   "strategy": "random",
+   "n_labelled": 150,
+   "mean": 0.4638,
+   "std": 0.0266
+  },
+  {
+   "strategy": "random",
+   "n_labelled": 200,
+   "mean": 0.4864,
+   "std": 0.034
+  },
+  {
+   "strategy": "random",
+   "n_labelled": 250,
+   "mean": 0.4979,
+   "std": 0.0201
+  },
+  {
+   "strategy": "random",
+   "n_labelled": 300,
+   "mean": 0.5034,
+   "std": 0.0184
+  },
+  {
+   "strategy": "random",
+   "n_labelled": 350,
+   "mean": 0.5079,
+   "std": 0.0217
+  },
+  {
+   "strategy": "random",
+   "n_labelled": 400,
+   "mean": 0.5118,
+   "std": 0.0213
+  },
+  {
+   "strategy": "random",
+   "n_labelled": 450,
+   "mean": 0.5224,
+   "std": 0.0203
+  },
+  {
+   "strategy": "random",
+   "n_labelled": 500,
+   "mean": 0.5236,
+   "std": 0.0156
+  },
+  {
+   "strategy": "random",
+   "n_labelled": 550,
+   "mean": 0.5338,
+   "std": 0.0137
+  },
+  {
+   "strategy": "random",
+   "n_labelled": 600,
+   "mean": 0.533,
+   "std": 0.0202
+  },
+  {
+   "strategy": "variance",
+   "n_labelled": 50,
+   "mean": 0.3886,
+   "std": 0.0525
+  },
+  {
+   "strategy": "variance",
+   "n_labelled": 100,
+   "mean": 0.4922,
+   "std": 0.0253
+  },
+  {
+   "strategy": "variance",
+   "n_labelled": 150,
+   "mean": 0.5296,
+   "std": 0.0209
+  },
+  {
+   "strategy": "variance",
+   "n_labelled": 200,
+   "mean": 0.5357,
+   "std": 0.0166
+  },
+  {
+   "strategy": "variance",
+   "n_labelled": 250,
+   "mean": 0.5466,
+   "std": 0.01
+  },
+  {
+   "strategy": "variance",
+   "n_labelled": 300,
+   "mean": 0.5582,
+   "std": 0.0059
+  },
+  {
+   "strategy": "variance",
+   "n_labelled": 350,
+   "mean": 0.5668,
+   "std": 0.0113
+  },
+  {
+   "strategy": "variance",
+   "n_labelled": 400,
+   "mean": 0.5681,
+   "std": 0.0108
+  },
+  {
+   "strategy": "variance",
+   "n_labelled": 450,
+   "mean": 0.5728,
+   "std": 0.0091
+  },
+  {
+   "strategy": "variance",
+   "n_labelled": 500,
+   "mean": 0.5788,
+   "std": 0.0022
+  },
+  {
+   "strategy": "variance",
+   "n_labelled": 550,
+   "mean": 0.5804,
+   "std": 0.0035
+  },
+  {
+   "strategy": "variance",
+   "n_labelled": 600,
+   "mean": 0.5911,
+   "std": 0.0045
+  },
+  {
+   "strategy": "variance_shuffled_prior",
+   "n_labelled": 50,
+   "mean": 0.3886,
+   "std": 0.0525
+  },
+  {
+   "strategy": "variance_shuffled_prior",
+   "n_labelled": 100,
+   "mean": 0.4153,
+   "std": 0.0289
+  },
+  {
+   "strategy": "variance_shuffled_prior",
+   "n_labelled": 150,
+   "mean": 0.4542,
+   "std": 0.012
+  },
+  {
+   "strategy": "variance_shuffled_prior",
+   "n_labelled": 200,
+   "mean": 0.4786,
+   "std": 0.0116
+  },
+  {
+   "strategy": "variance_shuffled_prior",
+   "n_labelled": 250,
+   "mean": 0.4924,
+   "std": 0.0163
+  },
+  {
+   "strategy": "variance_shuffled_prior",
+   "n_labelled": 300,
+   "mean": 0.5041,
+   "std": 0.0152
+  },
+  {
+   "strategy": "variance_shuffled_prior",
+   "n_labelled": 350,
+   "mean": 0.5212,
+   "std": 0.0052
+  },
+  {
+   "strategy": "variance_shuffled_prior",
+   "n_labelled": 400,
+   "mean": 0.5251,
+   "std": 0.0085
+  },
+  {
+   "strategy": "variance_shuffled_prior",
+   "n_labelled": 450,
+   "mean": 0.5315,
+   "std": 0.0106
+  },
+  {
+   "strategy": "variance_shuffled_prior",
+   "n_labelled": 500,
+   "mean": 0.5389,
+   "std": 0.0074
+  },
+  {
+   "strategy": "variance_shuffled_prior",
+   "n_labelled": 550,
+   "mean": 0.5396,
+   "std": 0.0132
+  },
+  {
+   "strategy": "variance_shuffled_prior",
+   "n_labelled": 600,
+   "mean": 0.5465,
+   "std": 0.0159
+  }
+ ],
+ "paired_vs_random": {
+  "variance_minus_random@150": {
+   "mean_diff": 0.06580315084889674,
+   "per_seed": [
+    0.09507864368995989,
+    0.030125249410736132,
+    0.07800225919827147,
+    0.020343835722160752,
+    0.1054657662233554
+   ]
+  },
+  "variance_minus_random@300": {
+   "mean_diff": 0.05479500826477923,
+   "per_seed": [
+    0.060252844982445375,
+    0.039622108821992796,
+    0.0841012281282037,
+    0.0405358636627543,
+    0.04946299572849999
+   ]
+  },
+  "kcenter_minus_random@150": {
+   "mean_diff": 0.05293272791264707,
+   "per_seed": [
+    0.07705492149203397,
+    0.0015487774836835388,
+    0.06537064678524512,
+    0.02620714714665806,
+    0.09448214665561466
+   ]
+  },
+  "kcenter_minus_random@300": {
+   "mean_diff": 0.05166558203650724,
+   "per_seed": [
+    0.04283298594576418,
+    0.04082639279180633,
+    0.08299990119848782,
+    0.039649292279103854,
+    0.05201933796737401
+   ]
+  },
+  "variance_shuffled_prior_minus_random@150": {
+   "mean_diff": -0.009631910326871152,
+   "per_seed": [
+    0.02240234127494123,
+    -0.037041917803667335,
+    0.0012588966769925825,
+    -0.04167032679739857,
+    0.006891455014776338
+   ]
+  },
+  "variance_shuffled_prior_minus_random@300": {
+   "mean_diff": 0.0007375299824197934,
+   "per_seed": [
+    0.01747498844639722,
+    -0.019646540998030315,
+    0.014947657983994334,
+    -0.02617591461794133,
+    0.01708745909767906
+   ]
+  }
+ }
+}

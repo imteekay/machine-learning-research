@@ -901,6 +901,11 @@ Pick one clinical question (e.g., immunotherapy or CAR-T response, or drug resis
 - **Progress signal**: rollouts that recover known temporal programs ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - **Result (Perturb-Multiome days 7–14, 19 held-out TFs)**: H rejected. Recursive one-step OT map: E-distance 0.11 → 0.24 → 0.40, beats generic dynamics in 19/19 TFs at day 14; the small JEPA-style latent rollout is worse (0.83 → 2.8 → 8.3) and has a decode floor of 0.71 ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+**E6.5: Can a cross-line prior choose which perturbations to run next?** ([write-up](../04-experiments/E6.5-active-perturbation-selection/README.md))
+- **Hypothesis (H)**: posterior-variance selection with the RPE1 profile as prior reaches random's final K562 accuracy with ≤ 50% of the labels, and not with a shuffled prior. *Null*: no saving.
+- **Why it moves the research forward**: a closed-loop virtual cell must choose experiments before any model exists ([ITERPERT](../02-paper-notes/iterpert-active-learning-perturb-seq.md), [PertAdapt](../02-paper-notes/pertadapt-closing-the-loop.md)).
+- **Result**: supported. 200 vs 550 labels; shuffled prior 500; k-center equals variance (coverage, not uncertainty).
+
 ### Exit Check ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - A clinically framed result (positive or negative) with external validation and a model card ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))

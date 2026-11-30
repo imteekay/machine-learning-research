@@ -144,6 +144,8 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - A masked-spot GCN (SAGE-FM objective) equals neighbour-mean smoothing on random Visium holdouts (+0.003, CI [-0.001, 0.007]) and loses to tuned Gaussian smoothing by 0.030; its gain over a shuffled-graph control (+0.385) is entirely the graph. (E5.4, *confirms E5.3*)
 - Contiguous-block holdouts cut held-out gene-wise Pearson from 0.35 to 0.39 down to 0.07 to 0.10, so random-spot masking mostly measures local smoothness. (E5.4, *new*)
 
+- Posterior-variance selection with a cross-cell-line prior (the RPE1 profile of the same perturbation) reaches random selection's K562 accuracy (centered Pearson 0.53) with 200 labels instead of 550; a shuffled prior gives no gain. K-center diversity does equally well, so coverage of redundant response clusters (essential complexes) drives the saving, not uncertainty calibration. (E6.5, *new*; directionally matches ITERPERT)
+
 ## Open domains (next wave)
 
 | Domain | Experiment |

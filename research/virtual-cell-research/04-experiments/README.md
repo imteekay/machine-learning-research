@@ -33,6 +33,7 @@ One folder per experiment. Each holds the pre-registered write-up (`README.md`),
 | [E4.4](./E4.4-target-or-shortcut/) | Are we learning the target or the shortcut? | done (H supported, small effect) | `shortcut_mini` |
 | [E5.2](./E5.2-bystander-effects/) | Do knockout lesions change unperturbed neighbours (Perturb-map)? | done (not supported; exploratory pathway hint) | `bystander_mini` |
 | [E6.4](./E6.4-multistep-rollouts/) | Is the world model stable over multi-step rollouts (JEPA vs recursive)? | done (H rejected) | `rollout_mini` |
+| [E6.5](./E6.5-active-perturbation-selection/) | Can a cross-line prior choose which perturbations to run next? | done (H supported) | `activepert_mini` |
 
 Cross-experiment learnings: [`LEARNINGS.md`](./LEARNINGS.md).
 

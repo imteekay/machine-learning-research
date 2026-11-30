@@ -15,6 +15,13 @@ Entry format:
 
 ---
 
+## 2026-11-30: E6.5 active perturbation selection
+
+- **Did**: [E6.5](./04-experiments/E6.5-active-perturbation-selection/README.md), ITERPERT-style selection with a cross-line prior on K562/RPE1.
+- **Learned**: 200 labels instead of 550 for the same accuracy; the shuffled-prior control removes it; k-center does as well as variance.
+- **Open questions**: does coverage still help on a function-held-out test set?
+- **Next**: E3.4 ATAC-to-RNA prediction (EpiAgent/ChromBERT-style) on OpenProblems multiome.
+
 ## 2026-11-30: E5.4 masked-spot GCN vs smoothing
 
 - **Did**: [E5.4](./04-experiments/E5.4-masked-spot-gcn-vs-smoothing/README.md) on a 10x Visium mouse brain section.

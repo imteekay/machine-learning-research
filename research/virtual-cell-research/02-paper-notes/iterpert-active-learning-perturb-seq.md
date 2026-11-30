@@ -63,3 +63,7 @@ K562 CRISPRi Perturb-seq, 2,058 essential-gene perturbations; random 205-perturb
 
 - bioRxiv: https://www.biorxiv.org/content/10.1101/2023.12.12.571389v1
 - Code: https://github.com/Genentech/iterative-perturb-seq
+
+## Tested in E6.5
+
+[E6.5](../04-experiments/E6.5-active-perturbation-selection/README.md): with a cross-cell-line prior kernel, variance selection needs 200 labels vs 550 for random (shuffled prior: 500); k-center matches it, so coverage drives the saving.
