@@ -194,3 +194,7 @@ $$\text{Drug } B \xrightarrow{\text{Latent Similarity}} \text{ Behaves like Drug
 ## Ingredients beyond scale (from the multimodal AI virtual cells review note)
 
 (note, secondary-source) [survey-multimodal-ai-virtual-cells](../02-paper-notes/survey-multimodal-ai-virtual-cells.md): progress needs multimodal data, causal perturbation information, biological understanding and continuous validation, not only larger models. Falsifiable: each ingredient adds measurable held-out gain in an ablation (E4/E5).
+
+## A tractable whole-cell testbed (from the virtual yeast note)
+
+(note, secondary-source) [survey-virtual-yeast](../02-paper-notes/survey-virtual-yeast.md): a perspective on data, modelling and experiments for a virtual yeast (press: eight LLM-coordinated modules). **Why it matters for the virtual cell**: yeast deletion libraries are a high-coverage ground truth. Falsifiable: a model trained on part of the yeast knockout library generalizes to unseen deletions above a mean baseline.
