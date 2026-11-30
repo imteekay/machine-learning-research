@@ -316,3 +316,7 @@ Perturb-map + Visium (GSE193460; 4 sections, 3 mice; Tgfbr2, Ifngr2, Jak2 and re
 ## H&E encoders (from the UNI note)
 
 (note, abstract-level) [uni-pathology-fm](../02-paper-notes/uni-pathology-fm.md): a self-supervised H&E encoder (>100M images, >100k slides, 20 tissues, 34 tasks) with academic-only weights. **Why it matters for the virtual cell**: histology is the cheapest patient-level readout; license limits company use. Falsifiable: UNI embeddings predict marker expression as well as OmiCLIP embeddings.
+
+## Contrastive vision-language for histology (from the CONCH note)
+
+(note, abstract-level) [conch-pathology-vlm](../02-paper-notes/conch-pathology-vlm.md): CoCa-style model on >1.17M image–caption pairs; vision-only Virchow2 matches it on some weakly supervised tasks. **Why it matters for the virtual cell**: the image↔text recipe is the template for image↔omics alignment. Falsifiable: CONCH vs UNI embeddings differ in H&E→expression transfer.
