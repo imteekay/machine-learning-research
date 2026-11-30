@@ -333,3 +333,7 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## Shared evaluation implementation (from the principled-evaluation note)
 
 (note, abstract-level) [principled-evaluation-perturbation](../02-paper-notes/principled-evaluation-perturbation.md): scPertEval compares evaluation protocols on seven public datasets because there is no consensus on which capabilities to prioritize. **Why it matters for the virtual cell**: one metric implementation prevents drift between papers. Falsifiable: protocol choice alone reorders model rankings on at least one dataset.
+
+## Failure modes of distribution distances (from the "far from straightforward" note)
+
+(note, abstract-level) [evaluating-perturbation-far-from-straightforward](../02-paper-notes/evaluating-perturbation-far-from-straightforward.md): Wasserstein fails in high dimension under variance scaling; energy distance can miss disrupted gene–gene dependencies. **Why it matters for the virtual cell**: E-distance (the proposal's metric) can miss broken correlation structure. Falsifiable: E-distance cannot separate a correlation-destroying predictor from the truth at 50 PCs and ~1,000 cells.
