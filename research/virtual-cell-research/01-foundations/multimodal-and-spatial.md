@@ -288,3 +288,7 @@ Perturb-map + Visium (GSE193460; 4 sections, 3 mice; Tgfbr2, Ifngr2, Jak2 and re
 ## Partial protein panels (from the Spatium note)
 
 (note, abstract-level) [spatium](../02-paper-notes/spatium.md): a protein-language model over >51M cells learns co-expression hierarchies and handles partial panels and scale shifts, including reconstruction of missing proteins. **Why it matters for the virtual cell**: protein panels differ across studies. Falsifiable: held-out-protein reconstruction beats ridge on remaining markers only for proteins with weak correlates.
+
+## Generated modalities add no new information (from the SpaTranslator note)
+
+(note, abstract-level) [spatranslator](../02-paper-notes/spatranslator.md): a GNN + adversarial VAE translates single spatial omics into other modalities. **Why it matters for the virtual cell**: translated ATAC is a function of the source RNA, so it cannot add information about RNA; it can only re-express it. Falsifiable: translated ATAC adds no predictive power for RNA response beyond the source RNA (relevant to E3.1).

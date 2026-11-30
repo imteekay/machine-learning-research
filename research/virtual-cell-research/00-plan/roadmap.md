@@ -709,7 +709,7 @@ Spatial proteomics and multi-omics:
 - [ ] [The Virtual Tissues foundation model resolves spatial proteomics across scales](https://www.nature.com/articles/s41586-026-10884-y) ([Code](https://github.com/bunnelab/virtues), [Notes](../02-paper-notes/virtual-tissues-virtues.md), [PDF](../papers/the-virtual-tissues-foundation-model.pdf)) (2026 Nature): VirTues, a tissue-scale FM. Proteins are the drug targets
 - [ ] [KRONOS: A Foundation Model for Spatial Proteomics](https://arxiv.org/abs/2506.03373) (2025 arXiv): spatial proteomics FM ([Notes](../02-paper-notes/kronos.md))
 - [ ] [Spatium: A Protein Language Foundation Model for Spatial Proteomics](https://www.biorxiv.org/content/10.64898/2026.07.23.740264v1) (2026 bioRxiv): protein-language priors for spatial panels ([Notes](../02-paper-notes/spatium.md))
-- [ ] [SWITCH: Integrative deep learning of spatial multi-omics](https://www.nature.com/articles/s43588-025-00891-w) (2025 Nature Computational Science) and [SpaTranslator](https://www.biorxiv.org/content/10.1101/2025.11.15.688644v1) (2025 bioRxiv): spatial RNA + ATAC/protein, the Master's multi-omics in space ([Notes: SWITCH](../02-paper-notes/switch-spatial-multiomics.md))
+- [ ] [SWITCH: Integrative deep learning of spatial multi-omics](https://www.nature.com/articles/s43588-025-00891-w) (2025 Nature Computational Science) and [SpaTranslator](https://www.biorxiv.org/content/10.1101/2025.11.15.688644v1) (2025 bioRxiv): spatial RNA + ATAC/protein, the Master's multi-omics in space ([Notes: SWITCH](../02-paper-notes/switch-spatial-multiomics.md)) ([Notes: SpaTranslator](../02-paper-notes/spatranslator.md))
 
 Spatial perturbation (the PhD core):
 
