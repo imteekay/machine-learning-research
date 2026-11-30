@@ -50,3 +50,7 @@ Why it matters: cancer lines and tumours are the dominant source of perturbation
 ## Do scFMs add clinical value? (from the cancer-outcomes evaluation note)
 
 (note, abstract-level) [scfm-cancer-outcomes-evaluation](../02-paper-notes/scfm-cancer-outcomes-evaluation.md): scFMs annotate TME cells well but add little for patient-level outcomes over simpler baselines. **Why it matters for the virtual cell**: the Phase 6 hypothesis (clinical value beyond baselines) is currently unsupported. Falsifiable: scFM embeddings are within noise of pseudobulk + clinical covariates.
+
+## Domain-matched pretraining (from the CancerFoundation note)
+
+(note, abstract-level) [cancerfoundation](../02-paper-notes/cancerfoundation.md): malignant-only pretraining (~1M cells) with domain-invariant training and oversampling, reported to beat other scFMs on drug response. **Why it matters for the virtual cell**: tests whether disease-matched data beats scale. Falsifiable: gains vanish against PCA/linear on a held-out-drug, held-out-cell-line split.
