@@ -940,7 +940,7 @@ Moved from the [research proposal](./research-proposal.md). Each item is also pl
 
 - [X] [How to build the virtual cell with artificial intelligence: Priorities and opportunities](../papers/how-to-build-the-virtual-cell-with-ai.pdf) (Phase 0)
 - [ ] [Harnessing AI to Build Virtual Cells](https://www.biorxiv.org/content/10.64898/2026.04.11.717183v2) ([Video](https://www.youtube.com/watch?v=pwLfujLYwhA)) (Phase 6) ([Notes](../02-paper-notes/harnessing-ai-to-build-virtual-cells.md))
-- [ ] [Virtual Cells Need Context, Not Just Scale](https://www.biorxiv.org/content/10.64898/2026.02.04.703804v1) (Phase 6)
+- [ ] [Virtual Cells Need Context, Not Just Scale](https://www.biorxiv.org/content/10.64898/2026.02.04.703804v1) (Phase 6) ([Notes](../02-paper-notes/virtual-cells-need-context.md))
 - [ ] [PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling](https://arxiv.org/abs/2602.19685) (Phase 4)
 - [ ] [Reasoning Across Space: Tiny Recursive Models for Spatial Omics](https://openreview.net/pdf?id=vtTox3sHaS) (Phase 5)
 - [ ] [TheBioCollection: Unified Pre-Training Scale LLM Corpus for Biology](https://arxiv.org/abs/2607.08803) (Phase 2, LLM bridges)
