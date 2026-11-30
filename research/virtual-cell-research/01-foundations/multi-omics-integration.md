@@ -350,3 +350,7 @@ Tested on Perturb-Multiome (GSE274113: primary human erythroid differentiation, 
 ## Evaluating modality translation (from the scTranslation note)
 
 (note, abstract-level) [sctranslation-benchmark](../02-paper-notes/sctranslation-benchmark.md): six translation methods compared on RNA–ATAC and RNA–protein; the authors argue MSE alone hides cell-type and batch failures. **Why it matters for the virtual cell**: predicting a missing modality from RNA is the clinical default. Always include a cell-type-mean baseline. Falsifiable: RNA→ATAC translation does not beat the cell-type mean at single-cell resolution.
+
+## Task-dependent method rankings (from the multitask benchmarking note)
+
+(note, abstract-level) [multitask-multimodal-benchmark](../02-paper-notes/multitask-multimodal-benchmark.md): 40 methods across vertical, diagonal, mosaic and cross integration on seven tasks and 86 datasets; rankings depend on the task, deep-learning methods are competitive but costlier, and few offer feature selection. **Why it matters for the virtual cell**: "Explain" needs feature-level outputs, "context" needs embeddings; choose per task. Falsifiable: rankings change between within-donor and held-out-donor splits.

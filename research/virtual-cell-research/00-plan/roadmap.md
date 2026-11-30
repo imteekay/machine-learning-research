@@ -499,7 +499,7 @@ Benchmarks and data:
 
 - [ ] [SCMBench: benchmarking domain-specific and foundation models for single-cell multi-omics integration](https://www.nature.com/articles/s41467-026-72570-x) (2026 Nature Communications): the integration bar to beat ([Notes](../02-paper-notes/scmbench.md))
 - [ ] [scTranslation: A Comprehensive Benchmark for Single-Cell Multi-Omics Modality Translation](https://dl.acm.org/doi/10.1145/3770855.3817464) (2026 KDD): translation tasks and metrics ([Notes](../02-paper-notes/sctranslation-benchmark.md))
-- [ ] [Multitask benchmarking of single-cell multimodal omics integration methods](https://www.nature.com/articles/s41592-025-02856-3) (2025 Nature Methods): task-dependent method rankings
+- [ ] [Multitask benchmarking of single-cell multimodal omics integration methods](https://www.nature.com/articles/s41592-025-02856-3) (2025 Nature Methods): task-dependent method rankings ([Notes](../02-paper-notes/multitask-multimodal-benchmark.md))
 - [ ] [Transcription factor networks disproportionately enrich for heritability of blood cell phenotypes (Perturb-multiome)](https://www.science.org/doi/10.1126/science.ads7951) (2025 Science): **perturbation + multiome data**, the most direct dataset for the Master's hypothesis. It also links TFs to human genetics
 
 ### Hands-on Milestone
