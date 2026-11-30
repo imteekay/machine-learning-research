@@ -324,3 +324,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Cells as text (from the Cell2Sentence note)
 
 (note, abstract-level) [cell2sentence](../02-paper-notes/cell2sentence.md): order gene names by expression and fine-tune an off-the-shelf LLM. **Why it matters for the virtual cell**: it imports LLM priors and a language interface at the price of discarding magnitudes (rank only). Falsifiable: rank-only sentences lose delta signal on lowly expressed genes versus value-binned tokens.
+
+## LLM reality check (from the CellVerse note)
+
+(note) [cellverse](../02-paper-notes/cellverse.md): across 14 LLMs, best cell-type annotation accuracy from text was 42% (scRNA-seq), drug response ~55% (near random), perturbation direction 63%; specialist cell-sentence models hallucinate and few-shot rarely helps. **Why it matters for the virtual cell**: LLM bridges supply priors and interfaces, not predictions; claims need a classical baseline arm. Falsifiable: an LLM-prior-only perturbation predictor does not beat mean shift under Systema correction.
