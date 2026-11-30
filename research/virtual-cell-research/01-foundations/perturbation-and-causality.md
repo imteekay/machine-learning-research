@@ -317,3 +317,7 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## The baseline stack (from the linear-baselines note)
 
 (note, abstract-level) [deep-learning-vs-linear-baselines](../02-paper-notes/deep-learning-vs-linear-baselines.md): five foundation models and two deep models did not beat an additive baseline (doubles) or the training mean (unseen singles); a linear model pretrained on another *perturbation* dataset did better than observational pretraining. **Why it matters for the virtual cell**: observational pretraining may not transfer to interventions (cf. E0.5 AUROC 0.53). Falsifiable: perturbation-pretrained linear beats scFM embeddings for unseen perturbations.
+
+## Systematic variation (from the Systema note)
+
+(note, abstract-level) [systema](../02-paper-notes/systema.md): across ten datasets, systematic variation (consistent perturbed-vs-control shifts from selection bias or confounders) correlates strongly with existing methods' scores; simple baselines match them. **Why it matters for the virtual cell**: a high score may be the generic response. Report raw and Systema-corrected scores; centering also removes real shared biology. Falsifiable: in a toy cell with a tunable shared stress program, model score tracks the systematic share.
