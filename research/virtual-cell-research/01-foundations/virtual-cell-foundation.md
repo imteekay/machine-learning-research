@@ -158,3 +158,7 @@ $$\text{Drug } B \xrightarrow{\text{Latent Similarity}} \text{ Behaves like Drug
 ## Cross-scale simulators (from the digital-organism note)
 
 (note, secondary-source) [ai-digital-organism](../02-paper-notes/ai-digital-organism.md): a perspective on linking DNA, protein, cell, tissue and health-outcome models into one simulator, framed as an architecture problem (authors have a financial interest in GenBio AI). **Why it matters for the virtual cell**: names the ladder and its evaluation/causality risks. Falsifiable: a cell-level model adds value to patient-level prediction only for mechanistically coupled diseases.
+
+## Validation and regulation of preclinical virtual cells (from the reviews note)
+
+(note, secondary/unverified) [virtual-cell-pharmacology-reviews](../02-paper-notes/virtual-cell-pharmacology-reviews.md): reviews on virtual cells in pharmacology and preclinical research (technical paths, validation, regulation); a secondary summary says DL perturbation predictors often fail to beat linear baselines. **Why it matters for the virtual cell**: translation needs a validation and regulatory story. Open check: how many reviewed claims include a mean/linear baseline.
