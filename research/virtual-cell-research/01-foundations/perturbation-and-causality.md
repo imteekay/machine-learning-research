@@ -293,3 +293,7 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## LLM-based virtual screening and its validation (from the C2S-Scale note)
 
 (note) [c2s-scale](../02-paper-notes/c2s-scale.md): a Gemma-3 4B "delta sentence" model screened 4,266 drugs; 5 of 6 tested hits raised HLA-A/B/C in a melanoma organoid, including silmitasertib. **Why it matters for the virtual cell**: it is a closed predict→screen→wet-lab example, but validation is a single flow-cytometry readout and the authors call the model "predictive correlations". Falsifiable: gains over mean-shift on unseen drugs vanish under Systema-style systematic-variation correction.
+
+## Text embeddings as a gene prior (from the GenePT note)
+
+(note, abstract-level) [genept](../02-paper-notes/genept.md): LLM embeddings of NCBI gene summaries give gene embeddings that rival models pretrained on millions of cells. **Why it matters for the virtual cell**: an unseen knockout needs a representation without expression data; text provides one, but literature bias favors well-studied genes. Falsifiable: text-embedding generalization to unseen knockouts degrades for poorly annotated genes.

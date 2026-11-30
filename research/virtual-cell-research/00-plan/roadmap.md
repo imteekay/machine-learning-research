@@ -400,7 +400,7 @@ Critical evaluation (read *alongside* the models):
 LLM bridges (short track):
 
 - [ ] [Cell2Sentence](https://proceedings.mlr.press/v235/levine24a.html) (2024 ICML) and [C2S-Scale](https://www.biorxiv.org/content/10.1101/2025.04.14.648850) (2025 bioRxiv): cells as text for LLMs ([Notes: Cell2Sentence](../02-paper-notes/cell2sentence.md)) ([Notes: C2S-Scale](../02-paper-notes/c2s-scale.md))
-- [ ] [GenePT: Simple and effective embedding model for single-cell biology built from ChatGPT](https://www.nature.com/articles/s41551-024-01284-6) (2025 Nature BME): text-derived gene embeddings, a strong prior for unseen genes
+- [ ] [GenePT: Simple and effective embedding model for single-cell biology built from ChatGPT](https://www.nature.com/articles/s41551-024-01284-6) (2025 Nature BME): text-derived gene embeddings, a strong prior for unseen genes ([Notes](../02-paper-notes/genept.md))
 - [ ] [CellWhisperer: chat-based exploration of single-cell data](https://www.nature.com/articles/s41587-025-02857-9) (2025 Nature Biotechnology): a natural-language interface that clinicians could use
 - [ ] [CellVerse: Do Large Language Models Really Understand Cell Biology?](https://arxiv.org/abs/2505.07865) (2025 NeurIPS): the reality check for LLMs
 
