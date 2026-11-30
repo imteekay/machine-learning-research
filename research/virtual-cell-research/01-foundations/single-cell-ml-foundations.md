@@ -300,3 +300,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## JEPA vs reconstruction (from the Cell-JEPA note)
 
 (note) [cell-jepa](../02-paper-notes/cell-jepa.md): replacing/augmenting scGPT's masked-value loss with a latent JEPA loss raised zero-shot AvgBIO from 0.53 to 0.72 and absolute perturbation Pearson, but *worsened* every delta metric (Norman Δpearson 0.059 vs 0.103). **Why it matters for the virtual cell**: latent objectives can improve cell-state geometry without improving the quantity a perturbation model needs. Always report delta metrics and a PCA baseline. Falsifiable: the zero-shot gain vanishes against PCA on held-out donors.
+
+## Fourier value encoding and latent "knockouts" (from the GeneJepa note)
+
+(note) [genejepa](../02-paper-notes/genejepa.md): a JEPA with Fourier-feature value encoding (no binning) and a Perceiver encoder, trained on Tahoe-100M, gives much stronger frozen-probe PBMC3k Macro-F1 than scGPT (0.69 vs 0.23) and claims in-silico knockouts by latent arithmetic. **Why it matters for the virtual cell**: a latent move is not a validated knockout; the direction depends on proxy gene sets. Falsifiable: latent knockouts correlate with measured Perturb-seq Δ above a shuffled-gene control.
