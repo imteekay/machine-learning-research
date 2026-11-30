@@ -57,6 +57,7 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - Niche recovery is limited by the test tissue, not the training tissue: the transfer matrix is flat by row and varies 5× by column (cerebellum below 0.1, thalamus and hippocampus 0.33). Niches generalise to another animal and cutting plane. (E5.3, *new*)
 
 ### Tissue and tumor microenvironment (TME)
+- In Perturb-map Visium (mouse lung tumors), knockout lesions are tumor nodules, so only 2–10 non-tumor spots sit within 100 µm of a Tgfbr2 or Ifngr2 lesion. Neighbour effects at the transcriptome level are not transferable across sections (ring-1 Pearson 0.04 vs permutation null −0.001; worse than a no-effect model), while a TGF-β/stroma gene set rises around Tgfbr2 lesions (+0.29 at ring 1 to +0.12 at ring 4, uncorrected p = 0.04, absent in one of three sections). (E5.2, *new*; exploratory)
 - IFN signalling is paracrine and short-range, and immune-excluded tumors produce border effects. Segmentation spillover is a real confound. (E5.1, *new*, synthetic)
 - A Visium spot is a mixture of cells, and most variance sits within patients. H&E recovers composition-type biomarkers, not hidden cell-state programs. (E6.2, *new*, synthetic)
 
@@ -107,6 +108,8 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - Silent dtype overflow (int16 counts → negative counts) corrupted expression until a NaN surfaced in one seed: assert count ranges after loading. (E3.3, *new*)
 
 - Raw Δ-Pearson rewards the mean: report centered (Systema) Pearson, a shuffled-label control and a cross-context reference together. The same gene's knockout in another cell line (RPE1) is a useful headroom check: centered 0.18, top-50 0.49 vs 0.05 / 0.13 for a co-response prior. (E4.4, *new*)
+
+- Spatial transfer of an average effect can be worse than the isolated (no-effect) model when the effect varies by section; counterfactual spatial evaluation needs a null from permuting perturbation labels within sections, a difference in differences against reference lesions, and enough bystander cells per ring (count them before modelling). (E5.2, *new*)
 
 ## Open domains (next wave)
 

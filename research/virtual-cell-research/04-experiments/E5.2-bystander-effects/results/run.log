@@ -1,0 +1,116 @@
+KP_1 1903 spots; lesions: {'Jak2_1': 21, 'KP_1-1': 110, 'KP_1-2': 75, 'KP_1-3': 48, 'Tgfbr2_1': 75}
+KP_2 1872 spots; lesions: {'Ifngr2_2': 41, 'KP_2-1': 148, 'KP_2-2': 97, 'KP_2-3': 35, 'Tgfbr2_2': 62}
+KP_3 1233 spots; lesions: {'Ifngr2_3': 64, 'KP_3-1': 133, 'KP_3-2': 98, 'KP_3-3': 55}
+KP_4 1355 spots; lesions: {'KP_4-1': 115, 'KP_4-2': 74, 'KP_4-3': 38, 'KP_4-4': 35, 'Tgfbr2_4-1': 50, 'Tgfbr2_4-2': 37}
+normal Tgfbr2 
+      label  held  ring  pearson  skill  obs_tgf_mean  pred_tgf_mean bystander_class
+0   Tgfbr2  KP_1     1    0.022 -0.841         0.237          0.311          normal
+1   Tgfbr2  KP_1     2    0.089 -0.883         0.116          0.282          normal
+2   Tgfbr2  KP_1     3   -0.049 -0.698         0.214          0.148          normal
+3   Tgfbr2  KP_1     4    0.082 -0.105         0.162          0.097          normal
+4   Tgfbr2  KP_2     1    0.023 -0.570         0.004          0.428          normal
+5   Tgfbr2  KP_2     2   -0.009 -0.607         0.058          0.311          normal
+6   Tgfbr2  KP_2     3    0.043 -0.838         0.008          0.251          normal
+7   Tgfbr2  KP_2     4    0.080 -1.049         0.011          0.172          normal
+8   Tgfbr2  KP_4     1    0.066 -0.219         0.619          0.121          normal
+9   Tgfbr2  KP_4     2    0.050 -0.160         0.507          0.087          normal
+10  Tgfbr2  KP_4     3   -0.009 -0.335         0.289          0.111          normal
+11  Tgfbr2  KP_4     4    0.079 -0.736         0.182          0.087          normal
+normal Ifngr2 
+     label  held  ring  pearson  skill  obs_tgf_mean  pred_tgf_mean bystander_class
+0  Ifngr2  KP_2     1      NaN  1.000           NaN          0.263          normal
+1  Ifngr2  KP_2     2   -0.034 -1.475         0.042          0.143          normal
+2  Ifngr2  KP_2     3      NaN  1.000           NaN          0.113          normal
+3  Ifngr2  KP_2     4      NaN  1.000           NaN         -0.064          normal
+4  Ifngr2  KP_3     1      NaN  1.000         0.263            NaN          normal
+5  Ifngr2  KP_3     2   -0.034 -0.765         0.143          0.042          normal
+6  Ifngr2  KP_3     3      NaN  1.000         0.113            NaN          normal
+7  Ifngr2  KP_3     4      NaN  1.000        -0.064            NaN          normal
+tumor Tgfbr2 
+     label  held  ring  pearson  skill  obs_tgf_mean  pred_tgf_mean bystander_class
+0  Tgfbr2  KP_2     1    0.105 -3.208         0.086          0.859           tumor
+1  Tgfbr2  KP_2     2      NaN  1.000        -0.006            NaN           tumor
+2  Tgfbr2  KP_2     3      NaN  1.000           NaN            NaN           tumor
+3  Tgfbr2  KP_2     4      NaN  1.000           NaN            NaN           tumor
+4  Tgfbr2  KP_4     1    0.105 -0.194         0.859          0.086           tumor
+5  Tgfbr2  KP_4     2      NaN  1.000           NaN         -0.006           tumor
+6  Tgfbr2  KP_4     3      NaN  1.000           NaN            NaN           tumor
+7  Tgfbr2  KP_4     4      NaN  1.000           NaN            NaN           tumor
+tumor Ifngr2 
+ Empty DataFrame
+Columns: [bystander_class]
+Index: []
+{
+ "Tgfbr2": {
+  "ring1_pearson": 0.03705706041722629,
+  "ring1_skill": -0.5430454015731812,
+  "ring3_pearson": -0.004921065798291991,
+  "perm_p_ring1": 0.2887112887112887,
+  "null_mean": -0.0005478318930357351,
+  "n_valid_perms": 1000,
+  "decay_ring1_minus_ring3": 0.04197812621551828,
+  "perm_p_decay": 0.3386613386613387,
+  "tgf_set_mean_effect_ring12": 0.25673627853393555,
+  "tgf_perm_p_one_sided": 0.03896103896103896,
+  "tgf_null_mean": 0.002955667593399994,
+  "tgf_ring_profile": [
+   0.2866407632827759,
+   0.22683179378509521,
+   0.17033611238002777,
+   0.11859410256147385
+  ],
+  "tgf_by_section_rings": {
+   "KP_1": [
+    0.237,
+    0.116,
+    0.214,
+    0.162
+   ],
+   "KP_2": [
+    0.004,
+    0.058,
+    0.008,
+    0.011
+   ],
+   "KP_4": [
+    0.619,
+    0.507,
+    0.289,
+    0.182
+   ]
+  }
+ },
+ "Ifngr2": {
+  "ring1_pearson": NaN,
+  "ring1_skill": null,
+  "ring3_pearson": NaN,
+  "perm_p_ring1": null,
+  "null_mean": -0.003143330298280763,
+  "n_valid_perms": 580,
+  "decay_ring1_minus_ring3": NaN,
+  "perm_p_decay": null,
+  "tgf_set_mean_effect_ring12": 0.12256152927875519,
+  "tgf_perm_p_one_sided": 0.03796203796203796,
+  "tgf_null_mean": -0.011423053252510727,
+  "tgf_ring_profile": [
+   0.263356477022171,
+   0.09246409684419632,
+   0.11269114911556244,
+   -0.06449450552463531
+  ],
+  "tgf_by_section_rings": {
+   "KP_2": [
+    NaN,
+    0.042,
+    NaN,
+    NaN
+   ],
+   "KP_3": [
+    0.263,
+    0.143,
+    0.113,
+    -0.064
+   ]
+  }
+ }
+}

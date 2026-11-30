@@ -740,13 +740,14 @@ Pretrain or fine-tune a niche-aware model (Novae / Nicheformer / scGPT-spatial) 
 - **Metric & success criterion**: per-gene R² gain stratified by distance to border. Control for segmentation spillover by using neighbor-expression-shuffled controls
 - **Progress signal**: a list of genes and programs that are *niche-dependent*, with a biological explanation (e.g., interferon response near T-cell clusters)
 
-**E5.2 (PhD core): Do spatial models predict bystander effects?**
+**E5.2 (PhD core): Do spatial models predict bystander effects?** ([write-up](../04-experiments/E5.2-bystander-effects/README.md))
 - **Hypothesis (H)**: in spatial perturbation data (Perturb-map or in-situ screens), a spatially aware model predicts the responses of *unperturbed neighboring cells* better than an isolated-cell virtual cell, and the advantage grows near tissue boundaries. *Null*: no improvement on neighbors
 - **Why it moves the research forward**: this is the PhD thesis. It turns the virtual cell into a tissue world model. A negative result constrains the effect's spatial range and points to what is missing (signaling kernels, time)
 - **Knowledge tested**: *domain*: paracrine signaling, cytokine diffusion range, immune recruitment. *Technical*: counterfactual evaluation in space, held-out patches ("in-painting"), directional kernels
 - **Design**: Perturb-map lesions. Hold out whole perturbed patches. Compare isolated Master's model vs GNN vs 3-module model. Evaluate separately on perturbed cells, first-ring neighbors and distant cells
 - **Metric & success criterion**: E-distance and Δ-Pearson per ring. The proposal's "patch & border" tasks. H holds if the neighbor ring improves significantly
 - **Progress signal**: predicted effect range (in µm) matches known biology for the perturbed pathway (e.g., cytokine signaling reach)
+- **Result (Perturb-map GSE193460, Visium)**: not supported transcriptome-wide (ring-1 Pearson 0.04, skill −0.54 vs the isolated model, p = 0.29); exploratory TGF-β/stroma signal around Tgfbr2 lesions decays from +0.29 to +0.12 over ~400 µm. Limited by 2–10 non-tumor spots per lesion ring
 
 **E5.3: Does the model generalize to unseen niches and tissues?** ([write-up](../04-experiments/E5.3-cross-tissue-niches/README.md))
 - **Hypothesis (H)**: a model pretrained on many tissues predicts expression and perturbation responses in a *held-out niche type or organ* better than a model trained only on the target tissue. *Null*: no transfer

@@ -1,0 +1,74 @@
+{
+ "Tgfbr2": {
+  "ring1_pearson": 0.03705706041722629,
+  "ring1_skill": -0.5430454015731812,
+  "ring3_pearson": -0.004921065798291991,
+  "perm_p_ring1": 0.2887112887112887,
+  "null_mean": -0.0005478318930357351,
+  "n_valid_perms": 1000,
+  "decay_ring1_minus_ring3": 0.04197812621551828,
+  "perm_p_decay": 0.3386613386613387,
+  "tgf_set_mean_effect_ring12": 0.25673627853393555,
+  "tgf_perm_p_one_sided": 0.03896103896103896,
+  "tgf_null_mean": 0.002955667593399994,
+  "tgf_ring_profile": [
+   0.2866407632827759,
+   0.22683179378509521,
+   0.17033611238002777,
+   0.11859410256147385
+  ],
+  "tgf_by_section_rings": {
+   "KP_1": [
+    0.237,
+    0.116,
+    0.214,
+    0.162
+   ],
+   "KP_2": [
+    0.004,
+    0.058,
+    0.008,
+    0.011
+   ],
+   "KP_4": [
+    0.619,
+    0.507,
+    0.289,
+    0.182
+   ]
+  }
+ },
+ "Ifngr2": {
+  "ring1_pearson": NaN,
+  "ring1_skill": null,
+  "ring3_pearson": NaN,
+  "perm_p_ring1": null,
+  "null_mean": -0.003143330298280763,
+  "n_valid_perms": 580,
+  "decay_ring1_minus_ring3": NaN,
+  "perm_p_decay": null,
+  "tgf_set_mean_effect_ring12": 0.12256152927875519,
+  "tgf_perm_p_one_sided": 0.03796203796203796,
+  "tgf_null_mean": -0.011423053252510727,
+  "tgf_ring_profile": [
+   0.263356477022171,
+   0.09246409684419632,
+   0.11269114911556244,
+   -0.06449450552463531
+  ],
+  "tgf_by_section_rings": {
+   "KP_2": [
+    NaN,
+    0.042,
+    NaN,
+    NaN
+   ],
+   "KP_3": [
+    0.263,
+    0.143,
+    0.113,
+    -0.064
+   ]
+  }
+ }
+}
