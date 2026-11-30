@@ -146,3 +146,7 @@ $$\text{Drug } B \xrightarrow{\text{Latent Similarity}} \text{ Behaves like Drug
 ## Resources
 
 - [1] [How to build the virtual cell with artificial intelligence](../papers/how-to-build-the-virtual-cell-with-ai.pdf)
+
+## Observational + perturbational corpora (from the Arc Virtual Cell Atlas note)
+
+(note) [arc-virtual-cell-atlas](../02-paper-notes/arc-virtual-cell-atlas.md): ~600M cells mixing scBaseCount (observational, >500M), Tahoe-100M (drug perturbations) and Challenge screens, versioned by release tag (counts and organism totals changed between releases). **Why it matters for the virtual cell**: the corpus is mostly observational, so whether observational pretraining helps perturbation prediction is an empirical question, and results are only reproducible with a pinned tag. Falsifiable: adding scBaseCount pretraining does not improve unseen-drug prediction beyond Tahoe fine-tuning.
