@@ -298,7 +298,7 @@ Books, foundational papers and code to study for this phase: [Study Guide → Ph
   - [ ] [Private information leakage from single-cell count matrices](https://www.cell.com/cell/fulltext/S0092-8674(24)01030-4) (2024 Cell): why patient single-cell data is sensitive ([Notes](../02-paper-notes/sc-count-matrix-privacy-leakage.md))
   - [ ] [FedscGen: privacy-preserving federated batch effect correction](https://doi.org/10.1186/s13059-025-03684-6) (2025 Genome Biology) and [CLIFTI-GPT: federated fine-tuning on clinical single-cell data](https://www.researchsquare.com/article/rs-7917089/v1) (2025): training across hospitals without moving data ([Notes: FedscGen](../02-paper-notes/fedscgen.md)) ([Notes: CLIFTI-GPT](../02-paper-notes/clifti-gpt.md))
 - Articles:
-  - [ ] [Machine Learning in the Life Sciences Has a Data Problem](https://www.aidancooper.co.uk/ml-in-the-life-sciences): why data, not architecture, is the bottleneck
+  - [ ] [Machine Learning in the Life Sciences Has a Data Problem](https://www.aidancooper.co.uk/ml-in-the-life-sciences): why data, not architecture, is the bottleneck ([Notes](../02-paper-notes/ml-life-sciences-data-problem.md))
 
 ### Hands-on Milestone
 
