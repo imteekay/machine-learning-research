@@ -289,3 +289,7 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## Escapers and metric implementation (from the Pertpy note)
 
 (note) [pertpy](../02-paper-notes/pertpy.md): Mixscape flags cells that carry a guide but show no effect (escapers), and one `Distance` API provides E-distance, MMD and Wasserstein with permutation tests. **Why it matters for the virtual cell**: escapers are label noise in every perturbation training set, and E-distance depends on the representation (number of PCs) and cell counts. Falsifiable: model rankings by E-distance change between 10 and 50 PCs; if so, report both and fix the implementation.
+
+## LLM-based virtual screening and its validation (from the C2S-Scale note)
+
+(note) [c2s-scale](../02-paper-notes/c2s-scale.md): a Gemma-3 4B "delta sentence" model screened 4,266 drugs; 5 of 6 tested hits raised HLA-A/B/C in a melanoma organoid, including silmitasertib. **Why it matters for the virtual cell**: it is a closed predict→screen→wet-lab example, but validation is a single flow-cytometry readout and the authors call the model "predictive correlations". Falsifiable: gains over mean-shift on unseen drugs vanish under Systema-style systematic-variation correction.
