@@ -65,3 +65,7 @@ Abstract-only. The tasks are zero-shot annotation, cCRE in-silico KO, and pertur
 - Nature Methods: https://www.nature.com/articles/s41592-025-02822-z
 - Preprint: https://www.biorxiv.org/content/10.1101/2024.12.19.629312
 - PyPI: https://pypi.org/project/epiagent/
+
+## Tested in E3.4
+
+[E3.4](../04-experiments/E3.4-atac-to-rna-within-type/README.md): the linear floor for ATAC to RNA within a cell type on unseen sites is r = 0.034 (shuffled −0.002). A peak-level or sequence-aware model must beat it.

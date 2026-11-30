@@ -62,3 +62,7 @@ Abstract-only. The tasks are cistrome imputation, regulatory effect prediction, 
 
 - Preprint: https://www.biorxiv.org/content/10.1101/2025.03.29.646077
 - Docs: https://chrombert.readthedocs.io
+
+## Tested in E3.4
+
+[E3.4](../04-experiments/E3.4-atac-to-rna-within-type/README.md): the linear floor for ATAC to RNA within a cell type on unseen sites is r = 0.034 (shuffled −0.002). A peak-level or sequence-aware model must beat it.

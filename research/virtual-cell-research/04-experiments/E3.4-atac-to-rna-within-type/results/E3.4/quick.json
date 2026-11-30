@@ -1,0 +1,275 @@
+{
+ "n_cells": 19521,
+ "n_common_genes": 11461,
+ "summary": [
+  {
+   "method": "ga_direct_total",
+   "mean": 0.0524,
+   "min": 0.0463,
+   "max": 0.0595
+  },
+  {
+   "method": "ga_direct_within",
+   "mean": 0.024,
+   "min": 0.02,
+   "max": 0.0309
+  },
+  {
+   "method": "ridge_lsi_sitecentered_within",
+   "mean": 0.0365,
+   "min": 0.0325,
+   "max": 0.0397
+  },
+  {
+   "method": "ridge_lsi_total",
+   "mean": 0.2221,
+   "min": 0.1768,
+   "max": 0.2866
+  },
+  {
+   "method": "ridge_lsi_within",
+   "mean": 0.0285,
+   "min": 0.0222,
+   "max": 0.0336
+  },
+  {
+   "method": "shuffled_lsi_within",
+   "mean": -0.0008,
+   "min": -0.0053,
+   "max": 0.0069
+  },
+  {
+   "method": "type_mean",
+   "mean": 0.2174,
+   "min": 0.1741,
+   "max": 0.2833
+  }
+ ],
+ "paired": {
+  "ridge_lsi_within_minus_shuffled_lsi_within": {
+   "mean_diff": 0.029318622393110984,
+   "per_fold": [
+    0.01850556238768594,
+    0.03254527217031992,
+    0.038985436575193884,
+    0.027238218439244212
+   ]
+  },
+  "ridge_lsi_within_minus_ga_direct_within": {
+   "mean_diff": 0.004485112712064383,
+   "per_fold": [
+    -0.005547934988210351,
+    0.012723295277019958,
+    0.011091697327956188,
+    -0.0003266067685082641
+   ]
+  },
+  "ridge_lsi_sitecentered_within_minus_ridge_lsi_within": {
+   "mean_diff": 0.008005706764348195,
+   "per_fold": [
+    0.007169928811737003,
+    0.00702099562602837,
+    0.005968797067275523,
+    0.011863105552351885
+   ]
+  }
+ },
+ "per_fold": [
+  {
+   "held_site": "site1",
+   "method": "type_mean",
+   "median_gene_corr": 0.17847195267677307,
+   "frac_genes_positive": 0.947,
+   "n_test": 1492
+  },
+  {
+   "held_site": "site1",
+   "method": "ga_direct_total",
+   "median_gene_corr": 0.04873937368392944,
+   "frac_genes_positive": 0.496,
+   "n_test": 1492
+  },
+  {
+   "held_site": "site1",
+   "method": "ga_direct_within",
+   "median_gene_corr": 0.030920829623937607,
+   "frac_genes_positive": 0.318,
+   "n_test": 1492
+  },
+  {
+   "held_site": "site1",
+   "method": "ridge_lsi_within",
+   "median_gene_corr": 0.025372894635727256,
+   "frac_genes_positive": 0.332,
+   "n_test": 1492
+  },
+  {
+   "held_site": "site1",
+   "method": "ridge_lsi_sitecentered_within",
+   "median_gene_corr": 0.03254282344746426,
+   "frac_genes_positive": 0.391,
+   "n_test": 1492
+  },
+  {
+   "held_site": "site1",
+   "method": "shuffled_lsi_within",
+   "median_gene_corr": 0.006867332248041318,
+   "frac_genes_positive": 0.133,
+   "n_test": 1492
+  },
+  {
+   "held_site": "site1",
+   "method": "ridge_lsi_total",
+   "median_gene_corr": 0.18286023875512797,
+   "frac_genes_positive": 0.952,
+   "n_test": 1492
+  },
+  {
+   "held_site": "site2",
+   "method": "type_mean",
+   "median_gene_corr": 0.2832997441291809,
+   "frac_genes_positive": 0.993,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site2",
+   "method": "ga_direct_total",
+   "median_gene_corr": 0.05487654358148575,
+   "frac_genes_positive": 0.53,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site2",
+   "method": "ga_direct_within",
+   "median_gene_corr": 0.01995049975812435,
+   "frac_genes_positive": 0.191,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site2",
+   "method": "ridge_lsi_within",
+   "median_gene_corr": 0.03267379503514431,
+   "frac_genes_positive": 0.333,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site2",
+   "method": "ridge_lsi_sitecentered_within",
+   "median_gene_corr": 0.03969479066117268,
+   "frac_genes_positive": 0.398,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site2",
+   "method": "shuffled_lsi_within",
+   "median_gene_corr": 0.0001285228648243908,
+   "frac_genes_positive": 0.079,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site2",
+   "method": "ridge_lsi_total",
+   "median_gene_corr": 0.2865537393446811,
+   "frac_genes_positive": 0.994,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site3",
+   "method": "type_mean",
+   "median_gene_corr": 0.23390673100948334,
+   "frac_genes_positive": 0.969,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site3",
+   "method": "ga_direct_total",
+   "median_gene_corr": 0.05950004979968071,
+   "frac_genes_positive": 0.559,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site3",
+   "method": "ga_direct_within",
+   "median_gene_corr": 0.02255263552069664,
+   "frac_genes_positive": 0.29,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site3",
+   "method": "ridge_lsi_within",
+   "median_gene_corr": 0.03364433284865283,
+   "frac_genes_positive": 0.391,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site3",
+   "method": "ridge_lsi_sitecentered_within",
+   "median_gene_corr": 0.03961312991592835,
+   "frac_genes_positive": 0.446,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site3",
+   "method": "shuffled_lsi_within",
+   "median_gene_corr": -0.005341103726541054,
+   "frac_genes_positive": 0.124,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site3",
+   "method": "ridge_lsi_total",
+   "median_gene_corr": 0.2423722024142005,
+   "frac_genes_positive": 0.974,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site4",
+   "method": "type_mean",
+   "median_gene_corr": 0.17410233616828918,
+   "frac_genes_positive": 0.927,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site4",
+   "method": "ga_direct_total",
+   "median_gene_corr": 0.04633218050003052,
+   "frac_genes_positive": 0.48,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site4",
+   "method": "ga_direct_within",
+   "median_gene_corr": 0.02255338430404663,
+   "frac_genes_positive": 0.202,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site4",
+   "method": "ridge_lsi_within",
+   "median_gene_corr": 0.022226777535538367,
+   "frac_genes_positive": 0.291,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site4",
+   "method": "ridge_lsi_sitecentered_within",
+   "median_gene_corr": 0.03408988308789025,
+   "frac_genes_positive": 0.388,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site4",
+   "method": "shuffled_lsi_within",
+   "median_gene_corr": -0.005011440903705845,
+   "frac_genes_positive": 0.104,
+   "n_test": 1500
+  },
+  {
+   "held_site": "site4",
+   "method": "ridge_lsi_total",
+   "median_gene_corr": 0.1767801921298462,
+   "frac_genes_positive": 0.935,
+   "n_test": 1500
+  }
+ ]
+}

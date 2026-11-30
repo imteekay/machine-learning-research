@@ -17,7 +17,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | [`01-foundations/`](./01-foundations/) | Background primers on biology, multi-omics and the virtual-cell concept |
 | [`02-paper-notes/`](./02-paper-notes/) | One note per paper. Start from [`_template.md`](./02-paper-notes/_template.md) |
 | [`03-data/`](./03-data/) | Dataset catalogue and notes on data access and preprocessing |
-| [`04-experiments/`](./04-experiments/) | One file per experiment (`EX.Y-slug.md`). Start from [`_template.md`](./04-experiments/_template.md) |
+| [`04-experiments/`](./04-experiments/) | One file per experiment (`E<id>-<slug>/`). Start from [`_template.md`](./04-experiments/_template.md) |
 | [`papers/`](./papers/) | Source PDFs. Each one should have a matching note in `02-paper-notes/` |
 | [`glyph-mini/`](./04-experiments/E2.3a-glyph-mini-sae-concept-discovery/) | Minimal PoC of [Glyph](./02-paper-notes/glyph.md) (SAE concepts → association → replication → DML), with tests. Python package (uv) |
 | [`research-log.md`](./research-log.md) | Dated log of progress, findings and next steps, newest first |
@@ -83,7 +83,7 @@ PDFs without a note yet:
 ## Conventions
 
 - **New paper**: put the PDF in `papers/` (kebab-case title), copy `02-paper-notes/_template.md`, link the note from the roadmap phase it serves, and add a row to the index above.
-- **New experiment**: copy `04-experiments/_template.md` to `EX.Y-slug.md` using the roadmap's experiment ID. Write the hypothesis, null and success criterion **before** running.
+- **New experiment**: copy `04-experiments/_template.md` to `E<id>-<slug>/` using the roadmap's experiment ID. Write the hypothesis, null and success criterion **before** running.
 - **Claims**: tag statements as **(paper)**, **(code)** or **(my take)**.
 - **Every session**: add an entry to [research-log.md](./research-log.md) covering what I did, what I learned and what comes next.
 - **Links**: use relative links (`../00-plan/roadmap.md#...`) so they keep working in previews and on GitHub.

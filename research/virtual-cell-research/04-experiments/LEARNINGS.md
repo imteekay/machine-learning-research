@@ -146,6 +146,8 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 
 - Posterior-variance selection with a cross-cell-line prior (the RPE1 profile of the same perturbation) reaches random selection's K562 accuracy (centered Pearson 0.53) with 200 labels instead of 550; a shuffled prior gives no gain. K-center diversity does equally well, so coverage of redundant response clusters (essential complexes) drives the saving, not uncertainty calibration. (E6.5, *new*; directionally matches ITERPERT)
 
+- Across unseen sites and donors, ATAC gene-activity PCA-50 predicts within-cell-type RNA residuals with median per-gene Pearson 0.034 (shuffled -0.002, direct gene activity 0.023); adding it to the cell-type mean raises total correlation only from 0.219 to 0.226, and per-site centering adds just +0.009. ATAC's value for RNA is mostly cell identity. (E3.4, *new*; consistent with E4.1 and E3.3)
+
 ## Open domains (next wave)
 
 | Domain | Experiment |

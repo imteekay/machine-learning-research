@@ -15,6 +15,13 @@ Entry format:
 
 ---
 
+## 2026-11-30: E3.4 ATAC to RNA within a cell type
+
+- **Did**: [E3.4](./04-experiments/E3.4-atac-to-rna-within-type/README.md) on BMMC Multiome, leave-one-site-out, within-type residual scoring.
+- **Learned**: ATAC adds a real but small amount (r = 0.034) beyond cell type; total correlation 0.226 vs 0.219.
+- **Open questions**: noise ceiling; do peak-level or sequence models do better?
+- **Next**: first wave of new experiments (E4.6, E2.5, E5.4, E6.5, E3.4) is complete; pick the next wave from the unreferenced notes (scimilarity, nichecompass, tahoe-100m).
+
 ## 2026-11-30: E6.5 active perturbation selection
 
 - **Did**: [E6.5](./04-experiments/E6.5-active-perturbation-selection/README.md), ITERPERT-style selection with a cross-line prior on K562/RPE1.

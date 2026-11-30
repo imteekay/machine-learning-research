@@ -540,6 +540,11 @@ Train a joint RNA + ATAC model (start from scGPT or CLM-X, or a MultiVI baseline
 - **Progress signal**: a figure that would sit in the thesis motivation chapter ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - **Result (GSE274113, 4 replicates)**: not supported. 0 of 4 responsive TFs show baseline chromatin beating a matched random-peak null; the same cell's post-perturbation chromatin does track the response (R² 0.10–0.16) ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+**E3.4: Does ATAC predict RNA within a cell type on an unseen site?** ([write-up](../04-experiments/E3.4-atac-to-rna-within-type/README.md))
+- **Hypothesis (H)**: ridge from ATAC gene-activity PCA predicts within-type RNA residuals with median per-gene r ≥ 0.05 across held-out sites and donors, ≥ 0.05 above shuffled features. *Null*: ATAC predicts cell type only.
+- **Why it moves the research forward**: bounds what any chromatin-conditioned model ([EpiAgent](../02-paper-notes/epiagent.md), [ChromBERT](../02-paper-notes/chrombert.md)) can add beyond cell identity; complements E4.1 and E3.3.
+- **Result**: rejected at the threshold, real but small signal: r = 0.034 vs −0.002 shuffled; total correlation 0.226 vs 0.219 for the type mean.
+
 ### Exit Check ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - Explain what an ATAC peak is, how it links to genes, and why it might change a knockout's effect, with one of your own examples ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))

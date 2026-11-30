@@ -1,0 +1,43 @@
+cells 44977 common genes 11461
+site1 {'type_mean': 0.184, 'ga_direct_total': 0.047, 'ga_direct_within': 0.028, 'ridge_lsi_within': 0.032, 'ridge_lsi_sitecentered_within': 0.041, 'shuffled_lsi_within': -0.003, 'ridge_lsi_total': 0.192}
+site2 {'type_mean': 0.283, 'ga_direct_total': 0.05, 'ga_direct_within': 0.021, 'ridge_lsi_within': 0.034, 'ridge_lsi_sitecentered_within': 0.039, 'shuffled_lsi_within': -0.004, 'ridge_lsi_total': 0.287}
+site3 {'type_mean': 0.238, 'ga_direct_total': 0.057, 'ga_direct_within': 0.023, 'ridge_lsi_within': 0.037, 'ridge_lsi_sitecentered_within': 0.048, 'shuffled_lsi_within': 0.004, 'ridge_lsi_total': 0.248}
+site4 {'type_mean': 0.171, 'ga_direct_total': 0.045, 'ga_direct_within': 0.021, 'ridge_lsi_within': 0.032, 'ridge_lsi_sitecentered_within': 0.043, 'shuffled_lsi_within': -0.003, 'ridge_lsi_total': 0.176}
+                                 mean     min     max
+method                                               
+ga_direct_total                0.0497  0.0451  0.0565
+ga_direct_within               0.0234  0.0212  0.0285
+ridge_lsi_sitecentered_within  0.0428  0.0393  0.0475
+ridge_lsi_total                0.2257  0.1762  0.2868
+ridge_lsi_within               0.0340  0.0321  0.0375
+shuffled_lsi_within           -0.0016 -0.0042  0.0044
+type_mean                      0.2191  0.1707  0.2833
+{
+ "ridge_lsi_within_minus_shuffled_lsi_within": {
+  "mean_diff": 0.03555128189001491,
+  "per_fold": [
+   0.0358203265216336,
+   0.03827165472056352,
+   0.03312122751303193,
+   0.03499191880483061
+  ]
+ },
+ "ridge_lsi_within_minus_ga_direct_within": {
+  "mean_diff": 0.010619022726365458,
+  "per_fold": [
+   0.003855674284538514,
+   0.012722976698167729,
+   0.014968247019093758,
+   0.01092919290366183
+  ]
+ },
+ "ridge_lsi_sitecentered_within_minus_ridge_lsi_within": {
+  "mean_diff": 0.008833390894006202,
+  "per_fold": [
+   0.009116275770489533,
+   0.005298234098829069,
+   0.010037936648991184,
+   0.010881117057715023
+  ]
+ }
+}

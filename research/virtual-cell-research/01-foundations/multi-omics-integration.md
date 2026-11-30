@@ -374,3 +374,9 @@ Tested on the same Perturb-Multiome data as E3.3 (19 TFs, 16 cell-type × day co
 ## Sequence models for regulation (from the genome LM review note)
 
 (note, abstract-level) [survey-transformers-genome-language-models](../02-paper-notes/survey-transformers-genome-language-models.md): reviews transformer genome LMs and open problems. **Why it matters for the virtual cell**: sequence models carry cis-regulatory knowledge that expression-only models lack. Falsifiable: sequence-model features add information to RNA+ATAC for held-out TFs.
+
+## How much RNA state does ATAC add beyond cell type? (E3.4)
+
+- On BMMC Multiome (leave-one-site-out, unseen donors), a ridge model from ATAC gene-activity PCA-50 predicts the within-cell-type RNA residual with median per-gene Pearson 0.034 (36% of genes above 0.05), against −0.002 for shuffled features and 0.023 for direct gene-activity calibration. Adding ATAC to the cell-type mean lifts total correlation only from 0.219 to 0.226: ATAC's value for RNA is overwhelmingly cell identity, matching E4.1 and E3.3 for perturbation.
+- Aligning the site offset (per-site centering) adds +0.009, so the site shift of E3.2 is not the main limit.
+- Limits: no RNA noise ceiling (sparse 10x data), coarse gene-activity features, linear model, 1,000 HVGs. A peak-level or sequence-aware model ([EpiAgent](../02-paper-notes/epiagent.md), [ChromBERT](../02-paper-notes/chrombert.md)) may reach higher; this sets the linear floor.
