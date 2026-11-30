@@ -296,3 +296,7 @@ Perturb-map + Visium (GSE193460; 4 sections, 3 mice; Tgfbr2, Ifngr2, Jak2 and re
 ## Niche gain as a model of context (from the CONCERT note)
 
 (note, README-level) [concert](../02-paper-notes/concert.md): a GP-VAE learns spatial kernels; each perturbation has a spatial effect field and a gain controlling how much the local microenvironment reshapes the response. **Why it matters for the virtual cell**: it makes "context changes response" a parameter. Falsifiable: the gain is larger at tissue borders than in interiors (the PhD hypothesis, E5.1/E5.2).
+
+## Single-cell pretraining does not transfer free to space (from the reusability-report note)
+
+(note, abstract-level) [sc-to-spatial-ssl-reusability](../02-paper-notes/sc-to-spatial-ssl-reusability.md): spatially trained-from-scratch models beat fine-tuned single-cell SSL models at cell-type prediction (random-mask, gene-programme-mask, Barlow Twins pretrains). **Why it matters for the virtual cell**: a spatial virtual cell cannot assume a dissociated backbone. Falsifiable: restricting single-cell data to a targeted spatial gene panel recreates most of the gap.
