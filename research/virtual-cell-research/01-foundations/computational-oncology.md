@@ -70,3 +70,7 @@ Why it matters: cancer lines and tumours are the dominant source of perturbation
 ## Bulk FMs as clinical baselines (from the BulkFormer note)
 
 (note, abstract-level) [bulkformer](../02-paper-notes/bulkformer.md): ~150M-parameter GNN+Performer model pretrained on >500k bulk profiles; reported wins over single-cell FMs on imputation, prognosis, drug response, perturbation and essentiality. **Why it matters for the virtual cell**: clinical cohorts are mostly bulk. Falsifiable: gains vanish against bulk PCA+ridge.
+
+## The patient-level baseline (from the RisQ note)
+
+(note, abstract-level) [risq](../02-paper-notes/risq.md): a shared-structure patient model on 488k UK Biobank participants, validated on 257k All of Us, beating disease-specific and tabular FMs. **Why it matters for the virtual cell**: it defines the baseline a cell-derived feature must add value over. Falsifiable: virtual-cell features add predictive value on top of patient embeddings for treatment response.
