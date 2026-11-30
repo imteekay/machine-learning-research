@@ -344,3 +344,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## LLM corpora for biology (from the TheBioCollection note)
 
 (note, abstract-level) [thebiocollection](../02-paper-notes/thebiocollection.md): a 52.6B-token corpus across molecules, proteins, genomes, cells and pathways more than doubles a base LLM's Eval score. **Why it matters for the virtual cell**: LLM priors scale with text-form biology data but cellular content is the hardest to text-ify. Falsifiable: gains on the cellular domain are smaller than on protein/molecule domains.
+
+## Survey landscape (from the omics-FM survey note)
+
+(note, near-match) [survey-foundation-models-omics](../02-paper-notes/survey-foundation-models-omics.md): a broad omics FM survey; the exact paper was not verified. Use only as a map. Falsifiable: surveys' claims of FM benefits omit mean/PCA baselines.
