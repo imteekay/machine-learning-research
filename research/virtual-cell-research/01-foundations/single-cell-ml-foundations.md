@@ -280,3 +280,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Compute backends for preprocessing (from the rapids-singlecell and annbatch notes)
 
 (note, abstract-level) [rapids-singlecell](../02-paper-notes/rapids-singlecell.md) and [annbatch](../02-paper-notes/annbatch.md): GPU preprocessing (hundreds-fold) and AnnData-native out-of-core loaders (~10x) remove the engineering barrier to 100M-cell corpora. **Why it matters for the virtual cell**: data engineering gates pretraining, but backend choice (float precision, approximate neighbors) can shift embeddings; keep one backend per comparison. Falsifiable: model rankings are identical across CPU and GPU preprocessing.
+
+## Corpus composition shapes the model (from the CELLxGENE note)
+
+(note) [cellxgene-discover](../02-paper-notes/cellxgene-discover.md): a versioned schema with raw counts and ontology labels powers Census, but coverage is skewed (human/mouse RNA, mostly adult donors of European or unknown ethnicity) and no batch correction is applied. **Why it matters for the virtual cell**: a "universal" model inherits submission bias, and label quality depends on contributors. Falsifiable: annotation transfer to unseen donors varies with the labeling style of the contributing study.

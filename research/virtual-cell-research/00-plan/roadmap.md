@@ -287,7 +287,7 @@ Books, foundational papers and code to study for this phase: [Study Guide → Ph
 - [ ] [GPU-accelerated single-cell analysis at scale with rapids-singlecell](https://arxiv.org/abs/2603.02402) (2026 arXiv): makes atlas-scale preprocessing feasible on one GPU ([Notes](../02-paper-notes/rapids-singlecell.md))
 - [ ] [Single-cell metadata as language](https://www.nxn.se/valent/2024/2/4/single-cell-metadata-as-language) (2024 blog): metadata as a modeling signal ([Notes](../02-paper-notes/single-cell-metadata-as-language.md))
 - Atlases and repositories:
-  - [ ] [CZ CELLxGENE Discover](https://academic.oup.com/nar/article/53/D1/D886/7912032) ([portal](https://cellxgene.cziscience.com/)) (2025 NAR): main pretraining source (Census)
+  - [ ] [CZ CELLxGENE Discover](https://academic.oup.com/nar/article/53/D1/D886/7912032) ([portal](https://cellxgene.cziscience.com/)) (2025 NAR): main pretraining source (Census) ([Notes](../02-paper-notes/cellxgene-discover.md))
   - [ ] [Tabula Sapiens](https://doi.org/10.1126/science.abl4896) (2022 Science) and [Tabula Sapiens 2.0](https://www.cell.com/cell/fulltext/S0092-8674(26)00937-2) (2026 Cell): multi-organ, same-donor reference for healthy human cells
   - [ ] [Arc Virtual Cell Atlas](https://arcinstitute.org/tools/virtualcellatlas) and [Simpler queries for its 2.5B profiles](https://blog.lamin.ai/arc-virtual-cell-atlas) (2026 Lamin): unified observational + perturbational corpus
   - [ ] [scBaseCount: an AI agent-curated, uniformly processed single-cell data repository](https://www.biorxiv.org/content/10.1101/2025.02.27.640494v3) (2025 bioRxiv): uniform reprocessing from raw reads, which removes one source of batch effects
