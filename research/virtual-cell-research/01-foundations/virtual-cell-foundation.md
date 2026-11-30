@@ -190,3 +190,7 @@ $$\text{Drug } B \xrightarrow{\text{Latent Similarity}} \text{ Behaves like Drug
 ## Use agents where a verifier exists (from the CompBioBench note)
 
 (note, secondary-source) [compbiobench-agentic-systems](../02-paper-notes/compbiobench-agentic-systems.md): agents solve well-scoped, verifiable computational-biology tasks (reported >80% for top agents, unverified). **Why it matters for the virtual cell**: delegate verifiable steps (QC, replication), not open-ended biology. Falsifiable: agent accuracy tracks whether a numeric checker exists.
+
+## Ingredients beyond scale (from the multimodal AI virtual cells review note)
+
+(note, secondary-source) [survey-multimodal-ai-virtual-cells](../02-paper-notes/survey-multimodal-ai-virtual-cells.md): progress needs multimodal data, causal perturbation information, biological understanding and continuous validation, not only larger models. Falsifiable: each ingredient adds measurable held-out gain in an ablation (E4/E5).
