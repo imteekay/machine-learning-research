@@ -300,3 +300,7 @@ Each states a prediction and what would refute it. Concrete experiment numbering
 - **Permissive vs instructive chromatin** (general; see [Alberts note](../02-paper-notes/alberts-molecular-biology-of-the-cell.md)): open chromatin lets a TF bind but does not make it act. Pioneer factors can open closed chromatin; most TFs cannot. **Why it matters for the virtual cell**: an ATAC peak should be read as "this response is possible", so RNA+ATAC conditioning is expected to help most for knockouts of regulators whose targets sit in accessible regions. A falsifiable consequence: pioneer-TF knockouts should show larger accessibility change than other TFs at equal knockdown.
 - **RNA is not protein** (general): translation rate and protein decay add a layer that RNA-seq cannot see, so RNA-level predictions bound what can be said about drug targets.
 - **Cell cycle as confounder** (general): proliferation state shifts thousands of genes and can masquerade as a perturbation effect.
+
+## Same donor, many tissues (from the Tabula Sapiens note)
+
+(note, abstract-level) [tabula-sapiens](../02-paper-notes/tabula-sapiens.md): sampling many organs from the same donors (24 donors, 28 tissues, >1.1M cells in v2) allows tissue effects to be separated from donor effects, and reveals shared T-cell clones and tissue-specific splicing in one person. **Why it matters for the virtual cell**: cell state is tissue-contextual. Falsifiable: a cell-type embedding predicts a held-out tissue's state better from the same donor than from another donor.
