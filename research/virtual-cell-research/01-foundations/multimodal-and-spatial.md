@@ -284,3 +284,7 @@ Perturb-map + Visium (GSE193460; 4 sections, 3 mice; Tgfbr2, Ifngr2, Jak2 and re
 ## Segmentation-free, multi-scale protein encoders (from the KRONOS note)
 
 (note, abstract-level) [kronos](../02-paper-notes/kronos.md): self-supervised patch-level encoder over 175 markers, 16 tissues, 8 platforms (>47M patches), reported SOTA on phenotyping, treatment response and retrieval over 11 cohorts. **Why it matters for the virtual cell**: protein is the functional layer and patches avoid segmentation error. Falsifiable: patch embeddings predict treatment response above cell-type-composition features.
+
+## Partial protein panels (from the Spatium note)
+
+(note, abstract-level) [spatium](../02-paper-notes/spatium.md): a protein-language model over >51M cells learns co-expression hierarchies and handles partial panels and scale shifts, including reconstruction of missing proteins. **Why it matters for the virtual cell**: protein panels differ across studies. Falsifiable: held-out-protein reconstruction beats ridge on remaining markers only for proteins with weak correlates.
