@@ -86,3 +86,7 @@ Why it matters: cancer lines and tumours are the dominant source of perturbation
 ## Clinical translation partners (from the Einstein–Siemens news note)
 
 (note, news-level) [einstein-siemens-cci](../02-paper-notes/einstein-siemens-cci.md): Einstein and Siemens Healthineers are co-developing precision-medicine solutions in a five-year innovation center with a clinical-validation focus. **Why it matters for the virtual cell**: hospital–industry partnerships are the realistic path for Phase 6 validation; patient data is governed by LGPD. No hypothesis; an access question: what data-use terms would permit research use.
+
+## LLMs in the drug pipeline (from the LLM drug-discovery review note)
+
+(note, abstract-level) [survey-llms-drug-discovery](../02-paper-notes/survey-llms-drug-discovery.md): specialized (SMILES/FASTA) vs general LLMs across the discovery pipeline. **Why it matters for the virtual cell**: target nomination by LLMs must beat genetics-based baselines. Falsifiable: LLM nominations enrich for human-genetics-supported targets only at chance level.
