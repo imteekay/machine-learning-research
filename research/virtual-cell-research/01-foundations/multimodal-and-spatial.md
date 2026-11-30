@@ -292,3 +292,7 @@ Perturb-map + Visium (GSE193460; 4 sections, 3 mice; Tgfbr2, Ifngr2, Jak2 and re
 ## Generated modalities add no new information (from the SpaTranslator note)
 
 (note, abstract-level) [spatranslator](../02-paper-notes/spatranslator.md): a GNN + adversarial VAE translates single spatial omics into other modalities. **Why it matters for the virtual cell**: translated ATAC is a function of the source RNA, so it cannot add information about RNA; it can only re-express it. Falsifiable: translated ATAC adds no predictive power for RNA response beyond the source RNA (relevant to E3.1).
+
+## Niche gain as a model of context (from the CONCERT note)
+
+(note, README-level) [concert](../02-paper-notes/concert.md): a GP-VAE learns spatial kernels; each perturbation has a spatial effect field and a gain controlling how much the local microenvironment reshapes the response. **Why it matters for the virtual cell**: it makes "context changes response" a parameter. Falsifiable: the gain is larger at tissue borders than in interiors (the PhD hypothesis, E5.1/E5.2).

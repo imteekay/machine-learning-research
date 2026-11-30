@@ -714,7 +714,7 @@ Spatial proteomics and multi-omics:
 Spatial perturbation (the PhD core):
 
 - [ ] [SpatialProp: tissue perturbation modeling with spatially resolved single-cell transcriptomics](https://www.biorxiv.org/content/10.64898/2025.11.30.691355v1) (2025 bioRxiv): propagates perturbations through tissue. Cited in the proposal ([Notes](../02-paper-notes/spatialprop.md))
-- [ ] CONCERT: niche-aware perturbation responses in spatial transcriptomics (2025, Zitnik Lab) ([Code](https://github.com/mims-harvard/CONCERT)): cited in the proposal as the closest prior model
+- [ ] CONCERT: niche-aware perturbation responses in spatial transcriptomics (2025, Zitnik Lab) ([Code](https://github.com/mims-harvard/CONCERT)): cited in the proposal as the closest prior model ([Notes](../02-paper-notes/concert.md))
 - [ ] [A Generative Virtual Tissue Model Enables Computational Design of Therapeutic Perturbation Strategies](https://www.biorxiv.org/content/10.64898/2026.08.12.743536v1) (2026 bioRxiv): from tissue simulation to therapy design. The PhD's end goal in miniature ([Notes](../02-paper-notes/cifm-generative-virtual-tissue.md))
 - [ ] [Dhainaut et al., Spatial CRISPR genomics identifies regulators of the tumor microenvironment (Perturb-map)](https://doi.org/10.1016/j.cell.2022.02.015) (2022 Cell): the spatial perturbation dataset named in the proposal ([Notes](../02-paper-notes/perturb-map.md))
 
