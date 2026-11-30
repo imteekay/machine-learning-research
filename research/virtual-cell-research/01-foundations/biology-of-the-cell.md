@@ -312,3 +312,7 @@ Each states a prediction and what would refute it. Concrete experiment numbering
 ## Regulatory vs merely accessible chromatin (from the Perturb-multiome note)
 
 (note, secondary-source) [perturb-multiome](../02-paper-notes/perturb-multiome.md): in primary HSPC erythropoiesis, accessible regions that respond to TF perturbation are <0.3% of the genome yet ~100-fold enriched for blood-trait heritability. **Why it matters for the virtual cell**: perturbation separates *functional* regulatory elements from the many accessible-but-inert ones, which is the signal "context" should carry. Falsifiable: RNA+ATAC predicts held-out-TF responses better than RNA-only specifically at TF-sensitive regions.
+
+## Cytokine signaling in primary cells (from the cytokine dictionary note)
+
+(note, abstract-level) [cytokine-dictionary-pbmc](../02-paper-notes/cytokine-dictionary-pbmc.md): 9.7M PBMCs from 12 donors × 90 cytokines map cell-type-specific responses and cascades (e.g. an IL-32-β cascade rewiring myeloid programmes). **Why it matters for the virtual cell**: immune signaling is pleiotropic and redundant, so held-out-cytokine prediction should exploit similarity structure. Falsifiable: predicting a cytokine from similar cytokines beats mean shift.

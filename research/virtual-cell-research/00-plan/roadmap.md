@@ -595,7 +595,7 @@ Data:
 - [ ] [Replogle et al., Mapping information-rich genotype–phenotype landscapes with genome-scale Perturb-seq](https://doi.org/10.1016/j.cell.2022.05.013) (2022 Cell): genome-wide knockdowns in K562/RPE1, the standard single-gene benchmark ([Notes](../02-paper-notes/replogle-2022-genome-scale-perturb-seq.md))
 - [ ] [X-Atlas/Orion: Genome-wide Perturb-seq datasets via a scalable fix-cryopreserve platform](https://www.biorxiv.org/content/10.1101/2025.06.11.659105v1) (2025 bioRxiv): newer large genome-wide screens ([Notes](../02-paper-notes/x-atlas-orion.md))
 - [ ] [Tahoe-100M: A Giga-Scale Single-Cell Perturbation Atlas](https://www.biorxiv.org/content/10.1101/2025.02.20.639398v1) (2025 bioRxiv): drugs × cancer cell lines, the pharmacology dataset ([Notes](../02-paper-notes/tahoe-100m.md))
-- [ ] [A single-cell cytokine dictionary of human peripheral blood](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1) (2025 bioRxiv): immune signaling perturbations in primary human cells (clinically closer than cell lines)
+- [ ] [A single-cell cytokine dictionary of human peripheral blood](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1) (2025 bioRxiv): immune signaling perturbations in primary human cells (clinically closer than cell lines) ([Notes](../02-paper-notes/cytokine-dictionary-pbmc.md))
 - [ ] [PerturBase](https://academic.oup.com/nar/article/53/D1/D1099/7815638) (2025 NAR): a catalog of perturbation datasets
 - [ ] Perturb-multiome (see Phase 3): perturbation + ATAC, the dataset that tests the Master's hypothesis most directly ([Notes](../02-paper-notes/perturb-multiome.md))
 
