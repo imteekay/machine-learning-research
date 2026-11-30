@@ -288,3 +288,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Curation by agents (from the scBaseCount note)
 
 (note, abstract-level) [scbasecount](../02-paper-notes/scbasecount.md): an AI agent extracts SRA metadata and reads are uniformly reprocessed (>502M cells). **Why it matters for the virtual cell**: uniform alignment removes one batch source, but agent-extracted metadata can be silently wrong and donor/protocol effects remain. Falsifiable: a manual audit finds metadata error rates that matter for annotation transfer; compare with E1.2 where diversity beat uniformity across chemistries.
+
+## Precomputed QC layers (from the cellNexus note)
+
+(note, abstract-level) [cellnexus](../02-paper-notes/cellnexus.md): QC, annotation, pseudobulk and cell–cell communication layers over CELLxGENE, kept in sync with its releases. **Why it matters for the virtual cell**: shared QC reduces pipeline variance, but it also inherits upstream metadata gaps and a non-commercial license. Falsifiable: QC'd subsets improve unseen-donor annotation F1 over raw subsets of equal size.
