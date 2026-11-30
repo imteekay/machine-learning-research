@@ -667,6 +667,11 @@ Reproduce GEARS, a linear/additive baseline and a control-mean baseline on Norma
 - **Metric & success criterion**: R² top-100 DE (scGen), Δ Pearson, residual Pearson after removing the generic response, energy distance. H holds if VAE beats the gene shift by ≥ 0.05 R² and residual ≥ 0.2 above the shuffled control on ≥ 2/3 types ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - **Progress signal**: the residual test runs on real data with negative controls behaving as expected ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+**E4.6: Does the delta gap hold on Norman double perturbations?** ([write-up](../04-experiments/E4.6-delta-gap-norman/README.md))
+- **Hypothesis (H)**: global Pearson cannot separate a no-change control from a good predictor, and a learned combiner beats the additive baseline by ≥ 0.03 on top-DE delta Pearson. *Null*: additive is not beaten.
+- **Why it moves the research forward**: sets the baseline line any combinatorial model must clear and tests whether global Pearson is a usable metric ([Delta Gap](../02-paper-notes/delta-gap-world-models.md)).
+- **Result**: metric claim supported (global 0.986 to 0.998 for all methods); model claim rejected (additive 0.975 on top-20 delta, learned combiners no better). GEARS and CPA not run.
+
 ### Exit Check ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - The Master's thesis question has a defended answer (positive or negative) with strong baselines and OOD splits ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))

@@ -60,3 +60,7 @@ Baselines: the mean-delta linear baseline is strong and is the key comparator. (
 
 - https://arxiv.org/abs/2611.10658
 - https://github.com/gaojunhui68/Delta-Gap
+
+## Tested in E4.6
+
+[E4.6](../04-experiments/E4.6-delta-gap-norman/README.md) ran the delta-gap check on Norman 2019 doubles: global Pearson 0.986 to 0.998 for every method including no change; additive reaches top-20 delta Pearson 0.975 (mean 0.79). Note: Norman is K562 (scPerturb metadata), not A549 as this paper's text says.

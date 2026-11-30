@@ -353,3 +353,10 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## The perturbation data program (from the Perturbation Cell and Tissue Atlas note)
 
 (note, secondary-source) [perturbation-cell-tissue-atlas](../02-paper-notes/perturbation-cell-tissue-atlas.md): proposes a Perturbation Cell and Tissue Atlas as the data basis for a causal foundation model. **Why it matters for the virtual cell**: observational atlases cannot teach interventions (E0.5, AUROC 0.53). Falsifiable: perturbation-pretrained models beat observational-pretrained at equal cell count.
+
+## Does the delta gap hold for combinatorial perturbations? (E4.6)
+
+- **Metric**: on Norman 2019 K562 double perturbations, global expression Pearson is 0.986 to 0.998 for every method, including no change (0.990) and shuffled labels (0.986). Delta Pearson on the top-20 DE genes spreads the same methods from 0 to 0.98. This agrees with the [Delta Gap](../02-paper-notes/delta-gap-world-models.md) claim and E4.1's saturated-metric finding: global Pearson measures the cell's baseline state, not the perturbation.
+- **Best reference depends on data**: on Replogle single knockouts (E4.4) the mean of training perturbations is the hardest baseline. On Norman doubles the additive baseline (sum of the two single deltas) reaches top-20 delta Pearson 0.975 vs 0.79 for the mean, because the singles carry most of the information. A virtual-cell claim must name which baseline it beat.
+- **Interactions**: learned combiners (per-gene calibrated additive, kernel ridge on the two single deltas, n = 131 doubles) did not beat additive on the main metric. Only the interaction residual shows some signal (+0.17 over control for kernel ridge), and that metric needs a no-change reference since doubles are systematically sub-additive (control alone 0.415).
+- **Limits**: pseudobulk, top-DE chosen from truth, one cell line, no GEARS or CPA. The result says simple combiners do not beat additive, not that GEARS fails.

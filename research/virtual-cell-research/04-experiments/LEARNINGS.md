@@ -134,6 +134,10 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 
 - Pseudoreplication: on the same features and model, a cell-level random split gives patient-response AUROC 0.89 and a patient-level split 0.64. With 19 patients the label-permutation 95th percentile is already 0.63 to 0.80, so report it beside every AUROC. A patient-level ΔAUROC against a *below-chance* baseline is not evidence of value; compare against an established signature. (E6.1, *new*)
 
+- Global Pearson ranges 0.986 to 0.998 across all methods on Norman doubles, including a no-change control (0.990) and a shuffled control (0.986); delta Pearson on top-20 DE spreads them 0 to 0.98. (E4.6, *confirms* E4.1 and the Delta Gap note)
+- On Norman doubles the additive baseline (dA + dB) reaches top-20 delta Pearson 0.975 vs 0.79 for the mean of training doubles; a calibrated additive (+0.001, CI [-0.002, 0.004]) and kernel ridge (-0.039) did not beat it. This differs from Replogle, where the mean baseline wins: the best reference depends on whether single-perturbation information exists. (E4.6, *new*; contrasts E4.4)
+- An interaction-residual metric needs a systematic-shrinkage reference: a no-change control scores 0.415 because doubles are sub-additive; kernel ridge adds only +0.17 over it. (E4.6, *new*)
+
 ## Open domains (next wave)
 
 | Domain | Experiment |

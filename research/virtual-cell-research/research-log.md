@@ -15,6 +15,13 @@ Entry format:
 
 ---
 
+## 2026-11-30: Literature expansion and E4.6 (delta gap on Norman)
+
+- **Did**: added 9 paper notes (benchmarks, spatial FMs, ITERPERT) and ran E4.6 on Norman 2019 doubles ([E4.6](./04-experiments/E4.6-delta-gap-norman/README.md)).
+- **Learned**: global Pearson is uninformative (control 0.99); additive is near the ceiling on top-DE delta (0.975) and simple learned combiners do not beat it.
+- **Open questions**: does GEARS or CPA recover synergistic pairs? Does the finding hold with single-cell-level metrics?
+- **Next**: E2.5 zero-shot scFM embeddings vs PCA.
+
 ## 2026-11-27: Virtual Cell Challenge 2026 top-3 report
 
 - **Did**: read Arc's wrap-up and data-design posts and the X-Cell project pages; wrote [virtual-cell-challenge-2026.md](./01-foundations/virtual-cell-challenge-2026.md) (architecture, data learnings, biology for the three winners), added insights I16-I18, and updated the foundations index, README and the Phase 4 reading.
