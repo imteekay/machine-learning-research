@@ -337,3 +337,7 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## Failure modes of distribution distances (from the "far from straightforward" note)
 
 (note, abstract-level) [evaluating-perturbation-far-from-straightforward](../02-paper-notes/evaluating-perturbation-far-from-straightforward.md): Wasserstein fails in high dimension under variance scaling; energy distance can miss disrupted gene–gene dependencies. **Why it matters for the virtual cell**: E-distance (the proposal's metric) can miss broken correlation structure. Falsifiable: E-distance cannot separate a correlation-destroying predictor from the truth at 50 PCs and ~1,000 cells.
+
+## Biological hallucinations (from the scArchon note)
+
+(note, abstract-level) [scarchon](../02-paper-notes/scarchon.md): models with good aggregate scores can fail to retain key perturbation signatures; gene-level evaluation is advocated. **Why it matters for the virtual cell**: whole-transcriptome Pearson hides lost DEGs. Falsifiable: top-DEG recovery separates models that tie on Pearson.
