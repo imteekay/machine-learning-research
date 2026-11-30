@@ -74,3 +74,7 @@ Why it matters: cancer lines and tumours are the dominant source of perturbation
 ## The patient-level baseline (from the RisQ note)
 
 (note, abstract-level) [risq](../02-paper-notes/risq.md): a shared-structure patient model on 488k UK Biobank participants, validated on 257k All of Us, beating disease-specific and tabular FMs. **Why it matters for the virtual cell**: it defines the baseline a cell-derived feature must add value over. Falsifiable: virtual-cell features add predictive value on top of patient embeddings for treatment response.
+
+## Digital twins in oncology (from the AIVC oncology note)
+
+(note, abstract-level) [ai-virtual-cell-precision-oncology](../02-paper-notes/ai-virtual-cell-precision-oncology.md): a perspective on patient-specific digital twins from single-cell and spatial data; limits named: incomplete data, validation, compute. **Why it matters for the virtual cell**: it states the oncology endpoint without validation evidence. Falsifiable: patient drug-response predictions do not beat clinical-covariate baselines.
