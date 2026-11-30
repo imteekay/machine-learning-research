@@ -66,3 +66,7 @@ Why it matters: cancer lines and tumours are the dominant source of perturbation
 ## Concept bottlenecks for clinical prediction (from the Compass note)
 
 (note, abstract-level) [compass-immunotherapy](../02-paper-notes/compass-immunotherapy.md): a bulk-transcriptome FM with a 44-concept immune bottleneck predicted ICI response across 16 cohorts and beat 22 baselines (HR 4.7). **Why it matters for the virtual cell**: interpretable intermediate concepts make patient predictions auditable. Falsifiable: a pseudobulk+clinical baseline matches it.
+
+## Bulk FMs as clinical baselines (from the BulkFormer note)
+
+(note, abstract-level) [bulkformer](../02-paper-notes/bulkformer.md): ~150M-parameter GNN+Performer model pretrained on >500k bulk profiles; reported wins over single-cell FMs on imputation, prognosis, drug response, perturbation and essentiality. **Why it matters for the virtual cell**: clinical cohorts are mostly bulk. Falsifiable: gains vanish against bulk PCA+ridge.
