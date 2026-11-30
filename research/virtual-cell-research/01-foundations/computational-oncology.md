@@ -42,3 +42,7 @@ Why it matters: cancer lines and tumours are the dominant source of perturbation
 ## Spatial context as the clinical frame (from the Cancer Cell spatial omics note)
 
 (note, abstract-level) [spatial-omics-forefront-cancer-cell](../02-paper-notes/spatial-omics-forefront-cancer-cell.md): spatial omics maps tumor-cell arrangement and interactions, with multimodal integration and spatial FMs highlighted. **Why it matters for the virtual cell**: tumor–immune borders are the prime setting for niche-aware prediction. Falsifiable: border-niche features predict immunotherapy response beyond bulk immune signatures.
+
+## Composition beats annotation accuracy (from the CAR T scFM note)
+
+(note, secondary-source) [scfm-car-t-response](../02-paper-notes/scfm-car-t-response.md): annotation F1 fell 0.21–0.25 on CAR T products, yet patient-level composition predicted long B-cell aplasia (LOO AUROC 0.879, n=33). **Why it matters for the virtual cell**: clinical prediction can survive noisy cell labels; but n=33. Falsifiable: a marker-gene composition baseline matches the AUROC.
