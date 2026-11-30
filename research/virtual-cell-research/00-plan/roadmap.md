@@ -691,7 +691,7 @@ Books, foundational papers and code to study for this phase: [Study Guide → Ph
 
 Spatial foundation models:
 
-- [ ] [Nicheformer: a foundation model for single-cell and spatial omics](https://www.nature.com/articles/s41592-025-02814-z) (2025 Nature Methods): joint dissociated + spatial pretraining (SpatialCorpus-110M)
+- [ ] [Nicheformer: a foundation model for single-cell and spatial omics](https://www.nature.com/articles/s41592-025-02814-z) (2025 Nature Methods): joint dissociated + spatial pretraining (SpatialCorpus-110M) ([Notes](../02-paper-notes/nicheformer.md))
 - [ ] [Novae: a graph-based foundation model for spatial transcriptomics data](https://www.nature.com/articles/s41592-025-02899-6) (2025 Nature Methods): graph-based niche representations across technologies ([Notes](../02-paper-notes/novae.md))
 - [ ] [scGPT-spatial: Continual Pretraining of Single-Cell Foundation Model for Spatial Transcriptomics](https://www.biorxiv.org/content/10.1101/2025.02.05.636714v1) (2025 bioRxiv): extending the Master's backbone to space ([Notes](../02-paper-notes/scgpt-spatial.md))
 - [ ] [SToFM: a Multi-scale Foundation Model for Spatial Transcriptomics](https://arxiv.org/abs/2507.11588) (2025 ICML): multi-scale (cell → niche → tissue), plus SToCorpus-88M ([Notes](../02-paper-notes/stofm.md))
