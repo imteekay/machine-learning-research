@@ -203,7 +203,7 @@ Books, foundational papers and code to study for this phase: [Study Guide → Ph
   - [ ] [Single-cell best practices](https://www.sc-best-practices.org): the practical reference for every preprocessing step in Phase 1 ([Notes](../02-paper-notes/single-cell-best-practices.md))
   - [ ] [Hernán & Robins, *Causal Inference: What If*](https://miguelhernan.org/whatifbook): potential outcomes, confounding, target trials (the clinical link) ([Notes](../02-paper-notes/hernan-robins-causal-inference-what-if.md))
   - [ ] Peters, Janzing & Schölkopf, *Elements of Causal Inference*: SCMs, interventions, identifiability ([Notes](../02-paper-notes/peters-janzing-scholkopf-elements-of-causal-inference.md))
-  - [ ] [MIT Multimodal AI course](https://mit-mi.github.io/mmai-course/spring2026) ([Playlist](https://www.youtube.com/playlist?list=PLWzwL390pi04)): alignment, fusion and cross-modal generation
+  - [ ] [MIT Multimodal AI course](https://mit-mi.github.io/mmai-course/spring2026) ([Playlist](https://www.youtube.com/playlist?list=PLWzwL390pi04)): alignment, fusion and cross-modal generation ([Notes](../02-paper-notes/mit-multimodal-ai-course.md))
 
 ### Hands-on Milestone
 
