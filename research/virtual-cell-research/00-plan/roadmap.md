@@ -201,7 +201,7 @@ Books, foundational papers and code to study for this phase: [Study Guide → Ph
 - Books and courses:
   - [ ] Alberts, *Molecular Biology of the Cell*: chapters on gene regulation, chromatin, signaling and cancer ([Notes](../02-paper-notes/alberts-molecular-biology-of-the-cell.md))
   - [ ] [Single-cell best practices](https://www.sc-best-practices.org): the practical reference for every preprocessing step in Phase 1 ([Notes](../02-paper-notes/single-cell-best-practices.md))
-  - [ ] [Hernán & Robins, *Causal Inference: What If*](https://miguelhernan.org/whatifbook): potential outcomes, confounding, target trials (the clinical link)
+  - [ ] [Hernán & Robins, *Causal Inference: What If*](https://miguelhernan.org/whatifbook): potential outcomes, confounding, target trials (the clinical link) ([Notes](../02-paper-notes/hernan-robins-causal-inference-what-if.md))
   - [ ] Peters, Janzing & Schölkopf, *Elements of Causal Inference*: SCMs, interventions, identifiability
   - [ ] [MIT Multimodal AI course](https://mit-mi.github.io/mmai-course/spring2026) ([Playlist](https://www.youtube.com/playlist?list=PLWzwL390pi04)): alignment, fusion and cross-modal generation
 
