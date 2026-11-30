@@ -312,3 +312,7 @@ Perturb-map + Visium (GSE193460; 4 sections, 3 mice; Tgfbr2, Ifngr2, Jak2 and re
 ## Co-profiled vs serial-section pairs (from the multimodal spatial omics review note)
 
 (note, abstract-level) [multimodal-spatial-omics-review](../02-paper-notes/multimodal-spatial-omics-review.md): co-profiling gives exact spatial correspondence without co-registration; serial sections need registration. **Why it matters for the virtual cell**: serial-section pairs are noisy labels, worst at borders where registration errors matter most. Falsifiable: cross-modal alignment trained on serial sections degrades more at borders than in interiors.
+
+## H&E encoders (from the UNI note)
+
+(note, abstract-level) [uni-pathology-fm](../02-paper-notes/uni-pathology-fm.md): a self-supervised H&E encoder (>100M images, >100k slides, 20 tissues, 34 tasks) with academic-only weights. **Why it matters for the virtual cell**: histology is the cheapest patient-level readout; license limits company use. Falsifiable: UNI embeddings predict marker expression as well as OmiCLIP embeddings.
