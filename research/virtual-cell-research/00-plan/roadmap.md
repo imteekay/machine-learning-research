@@ -1007,7 +1007,7 @@ Revisit these when changing phases. They give the broad map and are updated more
 - [ ] [Transformers and genome language models](https://www.nature.com/articles/s42256-025-01007-9) (2025 Nature MI) ([Notes](../02-paper-notes/survey-transformers-genome-language-models.md))
 - [ ] [Tokenization and deep learning architectures in genomics: A comprehensive review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12356405/) (2025 CSBJ) ([Notes](../02-paper-notes/survey-tokenization-genomics.md))
 - [ ] [Computational strategies for cross-species knowledge transfer](https://www.nature.com/articles/s41592-025-02931-9) (2025 Nature Methods): mouse → human translation ([Notes](../02-paper-notes/survey-cross-species-transfer.md))
-- [ ] [Insights, opportunities, and challenges provided by large cell atlases](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-025-03771-8) (2025 Genome Biology)
+- [ ] [Insights, opportunities, and challenges provided by large cell atlases](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-025-03771-8) (2025 Genome Biology) ([Notes](../02-paper-notes/survey-large-cell-atlases.md))
 - [ ] [Large language models for drug discovery and development](https://www.sciencedirect.com/science/article/pii/S2666389925001941) (2025 Patterns)
 - [ ] [Towards the construction of a virtual yeast](https://www.nature.com/articles/s41586-026-10574-9) (2026 Nature): a whole-cell model in a simpler organism, a useful reference point
 - [ ] [Towards predictive virtual embryos with genomics and AI](https://www.nature.com/articles/s41592-026-03055-4) (2026 Nature Methods): virtual development

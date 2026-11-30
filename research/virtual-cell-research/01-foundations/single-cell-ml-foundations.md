@@ -356,3 +356,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Tokenization lessons from genomics (from the tokenization review note)
 
 (note, abstract-level) [survey-tokenization-genomics](../02-paper-notes/survey-tokenization-genomics.md): NLP-borrowed tokenizers can hurt scalability and mis-model motifs; biology-aware tokenization is urged. **Why it matters for the virtual cell**: same issue in scFMs (HEIMDALL). Falsifiable: biology-aware tokenizers beat NLP-style ones on regulatory tasks.
+
+## Atlas reuse (from the large-atlases review note)
+
+(note, abstract-level) [survey-large-cell-atlases](../02-paper-notes/survey-large-cell-atlases.md): a 30-author review of atlas progress, gaps and challenges for reuse. **Why it matters for the virtual cell**: reuse hinges on harmonization. Falsifiable: atlas-scale reuse is limited more by metadata harmonization than by model capacity (E1.2).
