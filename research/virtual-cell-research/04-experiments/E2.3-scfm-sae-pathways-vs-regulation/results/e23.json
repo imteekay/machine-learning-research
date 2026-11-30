@@ -1,0 +1,428 @@
+{
+ "h1": {
+  "pca_geneformer|raw|none": {
+   "n_units": 100.0,
+   "dead_frac": 0.0,
+   "frac_enriched": 0.87,
+   "n_hallmarks": 17.0,
+   "median_neglog10q": 3.743962335622399,
+   "per_seed_frac": [
+    0.87
+   ],
+   "frac_ci": [
+    0.8,
+    0.93
+   ]
+  },
+  "pca_geneformer|within_group|none": {
+   "n_units": 100.0,
+   "dead_frac": 0.0,
+   "frac_enriched": 0.87,
+   "n_hallmarks": 17.0,
+   "median_neglog10q": 3.506167600014633,
+   "per_seed_frac": [
+    0.87
+   ],
+   "frac_ci": [
+    0.8,
+    0.93
+   ]
+  },
+  "pca_geneformer|raw|colz": {
+   "n_units": 100.0,
+   "dead_frac": 0.0,
+   "frac_enriched": 0.43,
+   "n_hallmarks": 15.0,
+   "median_neglog10q": 1.0656708536670978,
+   "per_seed_frac": [
+    0.43
+   ],
+   "frac_ci": [
+    0.33,
+    0.53
+   ]
+  },
+  "pca_geneformer|within_group|colz": {
+   "n_units": 100.0,
+   "dead_frac": 0.0,
+   "frac_enriched": 0.38,
+   "n_hallmarks": 12.0,
+   "median_neglog10q": 0.628986474274859,
+   "per_seed_frac": [
+    0.38
+   ],
+   "frac_ci": [
+    0.29,
+    0.48
+   ]
+  },
+  "random_geneformer|raw|none": {
+   "n_units": 512.0,
+   "dead_frac": 0.0,
+   "frac_enriched": 0.99609375,
+   "n_hallmarks": 12.0,
+   "median_neglog10q": 7.3510281658012495,
+   "per_seed_frac": [
+    0.99609375
+   ],
+   "frac_ci": [
+    0.990234375,
+    1.0
+   ]
+  },
+  "random_geneformer|within_group|none": {
+   "n_units": 512.0,
+   "dead_frac": 0.0,
+   "frac_enriched": 0.986328125,
+   "n_hallmarks": 17.0,
+   "median_neglog10q": 7.139488044403665,
+   "per_seed_frac": [
+    0.986328125
+   ],
+   "frac_ci": [
+    0.9765625,
+    0.99609375
+   ]
+  },
+  "random_geneformer|raw|colz": {
+   "n_units": 512.0,
+   "dead_frac": 0.0,
+   "frac_enriched": 0.8046875,
+   "n_hallmarks": 25.0,
+   "median_neglog10q": 3.0070646857823657,
+   "per_seed_frac": [
+    0.8046875
+   ],
+   "frac_ci": [
+    0.767578125,
+    0.837890625
+   ]
+  },
+  "random_geneformer|within_group|colz": {
+   "n_units": 512.0,
+   "dead_frac": 0.0,
+   "frac_enriched": 0.798828125,
+   "n_hallmarks": 27.0,
+   "median_neglog10q": 3.006149741116123,
+   "per_seed_frac": [
+    0.798828125
+   ],
+   "frac_ci": [
+    0.767578125,
+    0.832080078125
+   ]
+  },
+  "pca_expression|raw|none": {
+   "n_units": 100.0,
+   "dead_frac": 0.0,
+   "frac_enriched": 0.93,
+   "n_hallmarks": 14.0,
+   "median_neglog10q": 3.19528473193658,
+   "per_seed_frac": [
+    0.93
+   ],
+   "frac_ci": [
+    0.87975,
+    0.97
+   ]
+  },
+  "pca_expression|within_group|none": {
+   "n_units": 100.0,
+   "dead_frac": 0.0,
+   "frac_enriched": 0.92,
+   "n_hallmarks": 17.0,
+   "median_neglog10q": 3.743962335622399,
+   "per_seed_frac": [
+    0.92
+   ],
+   "frac_ci": [
+    0.86,
+    0.97
+   ]
+  },
+  "pca_expression|raw|colz": {
+   "n_units": 100.0,
+   "dead_frac": 0.0,
+   "frac_enriched": 0.47,
+   "n_hallmarks": 14.0,
+   "median_neglog10q": 1.0222536884851117,
+   "per_seed_frac": [
+    0.47
+   ],
+   "frac_ci": [
+    0.37975000000000003,
+    0.57
+   ]
+  },
+  "pca_expression|within_group|colz": {
+   "n_units": 100.0,
+   "dead_frac": 0.0,
+   "frac_enriched": 0.5,
+   "n_hallmarks": 15.0,
+   "median_neglog10q": 1.3682263098429734,
+   "per_seed_frac": [
+    0.5
+   ],
+   "frac_ci": [
+    0.4,
+    0.6
+   ]
+  },
+  "sae_geneformer|raw|none": {
+   "n_units": 454.3333333333333,
+   "dead_frac": 0.11263020833333333,
+   "frac_enriched": 0.7322865714411196,
+   "n_hallmarks": 22.333333333333332,
+   "median_neglog10q": 2.9252839169016696,
+   "per_seed_frac": [
+    0.7527839643652561,
+    0.7076923076923077,
+    0.7363834422657952
+   ],
+   "frac_ci": [
+    0.7094644167278064,
+    0.7556859867938371
+   ]
+  },
+  "sae_geneformer|within_group|none": {
+   "n_units": 454.3333333333333,
+   "dead_frac": 0.11263020833333333,
+   "frac_enriched": 0.402849941301402,
+   "n_hallmarks": 23.666666666666668,
+   "median_neglog10q": 0.8432025355375057,
+   "per_seed_frac": [
+    0.40979955456570155,
+    0.4065934065934066,
+    0.39215686274509803
+   ],
+   "frac_ci": [
+    0.37784299339691857,
+    0.43066764490095377
+   ]
+  },
+  "sae_geneformer|raw|colz": {
+   "n_units": 454.3333333333333,
+   "dead_frac": 0.11263020833333333,
+   "frac_enriched": 0.19447717919266894,
+   "n_hallmarks": 19.0,
+   "median_neglog10q": 0.025247725781858476,
+   "per_seed_frac": [
+    0.19599109131403117,
+    0.2087912087912088,
+    0.1786492374727669
+   ],
+   "frac_ci": [
+    0.1745964783565664,
+    0.2164343360234776
+   ]
+  },
+  "sae_geneformer|within_group|colz": {
+   "n_units": 454.3333333333333,
+   "dead_frac": 0.11263020833333333,
+   "frac_enriched": 0.17110716214607213,
+   "n_hallmarks": 19.0,
+   "median_neglog10q": 0.00638819904889787,
+   "per_seed_frac": [
+    0.19376391982182628,
+    0.16923076923076924,
+    0.1503267973856209
+   ],
+   "frac_ci": [
+    0.15187087307410124,
+    0.1922230374174615
+   ]
+  },
+  "sae_expression|raw|none": {
+   "n_units": 510.6666666666667,
+   "dead_frac": 0.0026041666666666665,
+   "frac_enriched": 0.642297283496732,
+   "n_hallmarks": 23.0,
+   "median_neglog10q": 2.263730527620626,
+   "per_seed_frac": [
+    0.6392156862745098,
+    0.6450980392156863,
+    0.642578125
+   ],
+   "frac_ci": [
+    0.6181462140992167,
+    0.6657963446475196
+   ]
+  },
+  "sae_expression|within_group|none": {
+   "n_units": 510.6666666666667,
+   "dead_frac": 0.0026041666666666665,
+   "frac_enriched": 0.4438623366013072,
+   "n_hallmarks": 23.333333333333332,
+   "median_neglog10q": 1.049714931107765,
+   "per_seed_frac": [
+    0.45098039215686275,
+    0.43529411764705883,
+    0.4453125
+   ],
+   "frac_ci": [
+    0.42034921671018277,
+    0.466726501305483
+   ]
+  },
+  "sae_expression|raw|colz": {
+   "n_units": 510.6666666666667,
+   "dead_frac": 0.0026041666666666665,
+   "frac_enriched": 0.18275377859477124,
+   "n_hallmarks": 23.666666666666668,
+   "median_neglog10q": 0.0009164562806074345,
+   "per_seed_frac": [
+    0.18235294117647058,
+    0.17254901960784313,
+    0.193359375
+   ],
+   "frac_ci": [
+    0.16318537859007834,
+    0.20234986945169714
+   ]
+  },
+  "sae_expression|within_group|colz": {
+   "n_units": 510.6666666666667,
+   "dead_frac": 0.0026041666666666665,
+   "frac_enriched": 0.16578839869281045,
+   "n_hallmarks": 22.666666666666668,
+   "median_neglog10q": 0.0,
+   "per_seed_frac": [
+    0.16470588235294117,
+    0.1607843137254902,
+    0.171875
+   ],
+   "frac_ci": [
+    0.1481723237597911,
+    0.18407310704960836
+   ]
+  }
+ },
+ "r2": {
+  "sae_geneformer": [
+   0.8363656401634216,
+   0.8377029895782471,
+   0.8358747959136963
+  ],
+  "sae_expression": [
+   0.8170799612998962,
+   0.819730281829834,
+   0.8184367418289185
+  ]
+ },
+ "grn": {
+  "n_tfs": 147,
+  "n_targets": 600,
+  "prevalence": 0.030804988662131518,
+  "coexpression": {
+   "auprc": 0.04569451799288115,
+   "lo": 0.038363278549616533,
+   "hi": 0.0553665791556069
+  },
+  "coexpression_within_group": {
+   "auprc": 0.04303490175733689,
+   "lo": 0.03562949311279114,
+   "hi": 0.05238616543081203
+  },
+  "genie3_lite": {
+   "auprc": 0.038826335575900206,
+   "lo": 0.034358150427162254,
+   "hi": 0.04523769528357002
+  },
+  "genie3_lite_within_group": {
+   "auprc": 0.03958101680022304,
+   "lo": 0.03409007704975932,
+   "hi": 0.04569656872904427
+  },
+  "pca_geneformer|raw|seed0": {
+   "auprc": 0.03672485468750662,
+   "lo": 0.03235224106062882,
+   "hi": 0.04192113611002974
+  },
+  "pca_geneformer|within_group|seed0": {
+   "auprc": 0.03218403072211189,
+   "lo": 0.028350828646434394,
+   "hi": 0.03702158748846494
+  },
+  "random_geneformer|raw|seed0": {
+   "auprc": 0.03498778462701768,
+   "lo": 0.03118917277369329,
+   "hi": 0.03983504363788879
+  },
+  "random_geneformer|within_group|seed0": {
+   "auprc": 0.031165389491279838,
+   "lo": 0.02771719722831788,
+   "hi": 0.035523624364523866
+  },
+  "pca_expression|raw|seed0": {
+   "auprc": 0.03484159862405318,
+   "lo": 0.030921297940653382,
+   "hi": 0.039622784180074304
+  },
+  "pca_expression|within_group|seed0": {
+   "auprc": 0.029098939686846598,
+   "lo": 0.026135911585242692,
+   "hi": 0.03261948914683967
+  },
+  "sae_geneformer|raw|seed0": {
+   "auprc": 0.038624895257052545,
+   "lo": 0.034080613869935945,
+   "hi": 0.04488030407350376
+  },
+  "sae_geneformer|raw|seed1": {
+   "auprc": 0.038312414175215644,
+   "lo": 0.03398228416773134,
+   "hi": 0.04455522923099124
+  },
+  "sae_geneformer|raw|seed2": {
+   "auprc": 0.0384426914502275,
+   "lo": 0.033963866246697304,
+   "hi": 0.044857121239241016
+  },
+  "sae_geneformer|within_group|seed0": {
+   "auprc": 0.03359087077419447,
+   "lo": 0.029458787279698844,
+   "hi": 0.039451927085314135
+  },
+  "sae_geneformer|within_group|seed1": {
+   "auprc": 0.033214426364253015,
+   "lo": 0.029148759451164248,
+   "hi": 0.038912223259821126
+  },
+  "sae_geneformer|within_group|seed2": {
+   "auprc": 0.03332032261303268,
+   "lo": 0.02930224190941205,
+   "hi": 0.038792506555689006
+  },
+  "sae_expression|raw|seed0": {
+   "auprc": 0.03822851903154994,
+   "lo": 0.0338954049073655,
+   "hi": 0.04408940605410473
+  },
+  "sae_expression|raw|seed1": {
+   "auprc": 0.038682911707782305,
+   "lo": 0.03439282687981503,
+   "hi": 0.044616783316012786
+  },
+  "sae_expression|raw|seed2": {
+   "auprc": 0.03929935613393347,
+   "lo": 0.03476848949242313,
+   "hi": 0.0454026284314379
+  },
+  "sae_expression|within_group|seed0": {
+   "auprc": 0.032711152711134985,
+   "lo": 0.029021165190183662,
+   "hi": 0.0372884250926895
+  },
+  "sae_expression|within_group|seed1": {
+   "auprc": 0.03303243951138926,
+   "lo": 0.029314073261422848,
+   "hi": 0.037464587497094894
+  },
+  "sae_expression|within_group|seed2": {
+   "auprc": 0.033129394667570394,
+   "lo": 0.029502634871933154,
+   "hi": 0.037792951759602345
+  },
+  "random_expected": 0.030804988662131518
+ }
+}

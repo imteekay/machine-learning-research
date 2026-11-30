@@ -15,6 +15,7 @@ One folder per experiment. Each holds the pre-registered write-up (`README.md`),
 | [E6.2](./E6.2-histology-to-expression/) | Can histology carry the virtual cell to patients? | done (synthetic) | `omiclip_mini` |
 | [E0.1](./E0.1-count-likelihoods/) | Which likelihood fits single-cell counts? | done | `scvi_mini` |
 | [E1.3](./E1.3-donor-reidentification/) | How identifiable are donors in your training data? | done | `privacy_mini` |
+| [E2.3](./E2.3-scfm-sae-pathways-vs-regulation/) | Does a Geneformer SAE know pathways or only expression patterns? | done (H1 rejected, H2 supported) | `sae_real_mini` |
 | [E2.4](./E2.4-cross-species-transfer/) | Do protein-language gene tokens transfer cell identity from mouse to human? | done | `uce_mini` |
 | [E3.2](./E3.2-rna-atac-alignment/) | Can paired cells be matched across modalities? | done | `scclip_mini` |
 | [E4.3](./E4.3-distributional-drug-response/) | Do distributional models capture responders vs non-responders to drugs? | done | `flowpert_mini` |

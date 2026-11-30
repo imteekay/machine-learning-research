@@ -25,6 +25,9 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 
 - Co-expression with a TF in control K562 cells barely ranks which genes respond to its knockout (median AUROC 0.53, 2 of 9 TFs beat matched fake TFs) and carries no sign information (0.51). A shared cell-state program makes non-targets as co-expressed as targets. (E0.5, *confirms E0.4 mechanism on real data*; CollecTRI AUROC 0.50 *confirms E0.2*)
 
+- Hallmark enrichment of the genes most correlated with a unit is nearly always significant: with the plain test random directions in a Geneformer embedding are "enriched" in 99.6% of units (PCA 87 to 93%), because well-measured genes correlate with everything and Hallmark sets favour them. A random-direction control and a per-gene offset correction are required (after it: random 0.81, PCA 0.43 to 0.47, SAE 0.19). (E2.3, *new*)
+- TF → target edges (CollecTRI) are recovered by expression-derived scores only slightly above prevalence (co-expression AUPRC 0.046 vs 0.031) and at chance once cell-type × assay means are removed. (E2.3, *confirms E0.5, E0.2*)
+
 ### Essential-gene biology and phenotype-directed screening
 - In K562, inducing the erythroid program follows DNA-replication perturbations (29 of 45 replication genes) and the BCR-ABL axis (BCR, GAB2), not general toxicity; suppressing the proliferation program follows translation, integrator, spliceosome and proteasome knockdowns and none of the replication genes. Essential complexes are not interchangeable: each phenotype has its own hit family. (E6.3, *new*)
 
@@ -124,6 +127,8 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - An ablation of "same model ± feature" needs a context-level base term and a fallback for unseen contexts; without them the learned model lost to the context mean (0.44 vs 0.71) for the wrong reason. (E4.1, *new*)
 - Per-pair relative E-distance is unstable when the no-change distance is tiny (values of 15 and negative); normalise by the median no-change distance. Adding the mean predicted shift to every NT cell is often worse than no change when many cells carry no effect (CRISPRi escape). (E4.1, *new*)
 - Split-half reliability halves the sample size and so understates the full-data ceiling; apply Spearman-Brown. (E4.1, *new*)
+
+- A top-k SAE (512 units, k = 8) on frozen Geneformer V1-10M embeddings is no more aligned with Hallmark pathways than an SAE on expression PCA (corrected enriched fraction 0.19 vs 0.18) and less than dense PCA or random directions; about 12% of units are dead. The enriched fraction is not a valid knowledge measure without a random control and sparse units lose power. GENIE3-style trees and all unit-based scores are no better than co-expression for CollecTRI edges. (E2.3, *new*)
 
 ## Open domains (next wave)
 

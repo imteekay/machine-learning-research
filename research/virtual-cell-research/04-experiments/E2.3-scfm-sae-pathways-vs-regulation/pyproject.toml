@@ -1,0 +1,28 @@
+[project]
+name = "sae-real-mini"
+version = "0.1.0"
+description = "SAE on real Geneformer embeddings: Hallmark pathways vs CollecTRI regulation (E2.3)"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "huggingface_hub>=0.24",
+    "joblib>=1.6.0",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pyarrow>=15",
+    "scikit-learn>=1.5",
+    "scipy>=1.13",
+    "torch>=2.4",
+    "transformers>=4.44,<5",
+]
+
+[build-system]
+requires = ["uv_build>=0.8,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]

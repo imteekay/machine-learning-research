@@ -250,3 +250,7 @@ A synthetic world with 32 known concepts in a 64-d embedding, one confounder W, 
 - Code: [github.com/StanfordMIMI/Glyph](https://github.com/StanfordMIMI/Glyph) (package `pip install glyph-discovery`) · analysis code: [github.com/StanfordMIMI/Glyph-research](https://github.com/StanfordMIMI/Glyph-research)
 - Pretrained dictionaries: [huggingface.co/RobbieHolland/Glyph-research](https://huggingface.co/RobbieHolland/Glyph-research)
 - My PoC: [`glyph-mini/`](../04-experiments/E2.3a-glyph-mini-sae-concept-discovery/) · experiment: [E2.3a](../04-experiments/E2.3a-glyph-mini-sae-concept-discovery/README.md)
+
+## Tested in this repo (E2.3)
+
+The SAE step on real Geneformer V1-10M embeddings (PBMC) gave no more Hallmark enrichment than an SAE on expression, and a random-direction control was enriched in 80 to 99% of units: concept discovery needs such a null. See [E2.3](../04-experiments/E2.3-scfm-sae-pathways-vs-regulation/README.md).

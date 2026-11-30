@@ -1,0 +1,45 @@
+Hallmark genes in panel: 0.41
+SAE train R2 {'sae_geneformer': [0.836, 0.838, 0.836], 'sae_expression': [0.817, 0.82, 0.818]}
+pca_geneformer       raw           none  units  100 enriched 0.870 [0.8, 0.93] hallmarks 17.0
+pca_geneformer       within_group  none  units  100 enriched 0.870 [0.8, 0.93] hallmarks 17.0
+pca_geneformer       raw           colz  units  100 enriched 0.430 [0.33, 0.53] hallmarks 15.0
+pca_geneformer       within_group  colz  units  100 enriched 0.380 [0.29, 0.48] hallmarks 12.0
+random_geneformer    raw           none  units  512 enriched 0.996 [0.990234375, 1.0] hallmarks 12.0
+random_geneformer    within_group  none  units  512 enriched 0.986 [0.9765625, 0.99609375] hallmarks 17.0
+random_geneformer    raw           colz  units  512 enriched 0.805 [0.767578125, 0.837890625] hallmarks 25.0
+random_geneformer    within_group  colz  units  512 enriched 0.799 [0.767578125, 0.832080078125] hallmarks 27.0
+pca_expression       raw           none  units  100 enriched 0.930 [0.87975, 0.97] hallmarks 14.0
+pca_expression       within_group  none  units  100 enriched 0.920 [0.86, 0.97] hallmarks 17.0
+pca_expression       raw           colz  units  100 enriched 0.470 [0.37975000000000003, 0.57] hallmarks 14.0
+pca_expression       within_group  colz  units  100 enriched 0.500 [0.4, 0.6] hallmarks 15.0
+sae_geneformer       raw           none  units  449 enriched 0.732 [0.7094644167278064, 0.7556859867938371] hallmarks 22.3
+sae_geneformer       within_group  none  units  449 enriched 0.403 [0.37784299339691857, 0.43066764490095377] hallmarks 23.7
+sae_geneformer       raw           colz  units  449 enriched 0.194 [0.1745964783565664, 0.2164343360234776] hallmarks 19.0
+sae_geneformer       within_group  colz  units  449 enriched 0.171 [0.15187087307410124, 0.1922230374174615] hallmarks 19.0
+sae_expression       raw           none  units  510 enriched 0.642 [0.6181462140992167, 0.6657963446475196] hallmarks 23.0
+sae_expression       within_group  none  units  510 enriched 0.444 [0.42034921671018277, 0.466726501305483] hallmarks 23.3
+sae_expression       raw           colz  units  510 enriched 0.183 [0.16318537859007834, 0.20234986945169714] hallmarks 23.7
+sae_expression       within_group  colz  units  510 enriched 0.166 [0.1481723237597911, 0.18407310704960836] hallmarks 22.7
+147 TFs, 600 targets, prevalence 0.0308
+coexpression                       0.0457 [0.0384, 0.0554]
+coexpression_within_group          0.0430 [0.0356, 0.0524]
+genie3_lite                        0.0388 [0.0344, 0.0452]
+genie3_lite_within_group           0.0396 [0.0341, 0.0457]
+pca_geneformer|raw|seed0           0.0367 [0.0324, 0.0419]
+pca_geneformer|within_group|seed0  0.0322 [0.0284, 0.0370]
+random_geneformer|raw|seed0        0.0350 [0.0312, 0.0398]
+random_geneformer|within_group|seed0 0.0312 [0.0277, 0.0355]
+pca_expression|raw|seed0           0.0348 [0.0309, 0.0396]
+pca_expression|within_group|seed0  0.0291 [0.0261, 0.0326]
+sae_geneformer|raw|seed0           0.0386 [0.0341, 0.0449]
+sae_geneformer|raw|seed1           0.0383 [0.0340, 0.0446]
+sae_geneformer|raw|seed2           0.0384 [0.0340, 0.0449]
+sae_geneformer|within_group|seed0  0.0336 [0.0295, 0.0395]
+sae_geneformer|within_group|seed1  0.0332 [0.0291, 0.0389]
+sae_geneformer|within_group|seed2  0.0333 [0.0293, 0.0388]
+sae_expression|raw|seed0           0.0382 [0.0339, 0.0441]
+sae_expression|raw|seed1           0.0387 [0.0344, 0.0446]
+sae_expression|raw|seed2           0.0393 [0.0348, 0.0454]
+sae_expression|within_group|seed0  0.0327 [0.0290, 0.0373]
+sae_expression|within_group|seed1  0.0330 [0.0293, 0.0375]
+sae_expression|within_group|seed2  0.0331 [0.0295, 0.0378]

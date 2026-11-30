@@ -360,3 +360,8 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Atlas reuse (from the large-atlases review note)
 
 (note, abstract-level) [survey-large-cell-atlases](../02-paper-notes/survey-large-cell-atlases.md): a 30-author review of atlas progress, gaps and challenges for reuse. **Why it matters for the virtual cell**: reuse hinges on harmonization. Falsifiable: atlas-scale reuse is limited more by metadata harmonization than by model capacity (E1.2).
+
+## What an SAE on a single-cell foundation model does and does not show (E2.3)
+
+Tested on real Geneformer V1-10M embeddings of PBMC (12,000 train and 6,000 test cells). **Result: H1 rejected, H2 supported.** SAE units are not more enriched for MSigDB Hallmark sets than an SAE on expression, than PCA, or than random directions, and no representation recovers CollecTRI TF → target edges better than co-expression (AUPRC 0.046 vs prevalence 0.031). **Why it matters for the virtual cell**: "Explain" claims based on SAE features need a null: the plain enrichment test calls 99.6% of random directions biological. The backbone is not shown to know pathways beyond expression, and it does not know regulatory logic, so regulation has to come from explicit inputs (ATAC, GRN priors). **Known**: one 10M checkpoint, cell-level embeddings, PBMC. **Not known**: gene-token activations, larger models, other tissues. Source: [E2.3 write-up](../04-experiments/E2.3-scfm-sae-pathways-vs-regulation/README.md), [Glyph note](../02-paper-notes/glyph.md).
+
