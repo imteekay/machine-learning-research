@@ -197,7 +197,7 @@ Books, foundational papers and code to study for this phase: [Study Guide → Ph
 - [ ] [Interpretation, extrapolation and perturbation of single cells](https://www.nature.com/articles/s41576-025-00920-4) (2026 Nature Reviews Genetics): the conceptual frame for Phase 4 (what extrapolation means for cells) ([Notes](../02-paper-notes/interpretation-extrapolation-perturbation-review.md))
 - [ ] [Flow matching for generative modelling in bioinformatics and computational biology](https://www.nature.com/articles/s42256-026-01220-0) (2026 Nature MI): the generative toolkit used by most 2026 perturbation models ([Notes](../02-paper-notes/flow-matching-bio-review.md))
 - [ ] [A mini-review on perturbation modelling across single-cell omic modalities](https://doi.org/10.1016/j.csbj.2024.04.058) (2024 CSBJ): short orientation to the perturbation landscape ([Notes](../02-paper-notes/perturbation-modelling-mini-review.md))
-- [ ] [Perturb-seq: dissecting molecular circuits with scalable single-cell RNA profiling of pooled genetic screens](https://doi.org/10.1016/j.cell.2016.11.038) (2016 Cell): the assay behind the training data. Read the methods carefully
+- [ ] [Perturb-seq: dissecting molecular circuits with scalable single-cell RNA profiling of pooled genetic screens](https://doi.org/10.1016/j.cell.2016.11.038) (2016 Cell): the assay behind the training data. Read the methods carefully ([Notes](../02-paper-notes/perturb-seq-dixit-2016.md))
 - Books and courses:
   - [ ] Alberts, *Molecular Biology of the Cell*: chapters on gene regulation, chromatin, signaling and cancer
   - [ ] [Single-cell best practices](https://www.sc-best-practices.org): the practical reference for every preprocessing step in Phase 1
