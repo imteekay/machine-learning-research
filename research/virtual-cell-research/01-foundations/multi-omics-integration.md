@@ -358,3 +358,7 @@ Tested on Perturb-Multiome (GSE274113: primary human erythroid differentiation, 
 ## Cycle-consistency for unpaired modalities (from the SWITCH note)
 
 (note, secondary-source) [switch-spatial-multiomics](../02-paper-notes/switch-spatial-multiomics.md): unpaired spatial ATAC–RNA integration via pseudo-parallel translation with a cycle-consistency loss, plus uncertainty estimates that track imputation error. **Why it matters for the virtual cell**: clinical samples are RNA-only, so unpaired alignment with confidence is needed. Falsifiable: cycle-consistent alignment beats plain contrastive alignment on held-out donors.
+
+## Does fusion add information? (from the compositional FM survey placeholder)
+
+(note, unread/related) [survey-compositional-fm-cell-biology](../02-paper-notes/survey-compositional-fm-cell-biology.md): related work proposes a Synergistic Information Score to test whether fusion adds beyond the best single modality. Falsifiable: RNA+ATAC fusion gain over the best single modality is near zero on held-out donors (E3.1).

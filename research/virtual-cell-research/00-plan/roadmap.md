@@ -999,7 +999,7 @@ See [datasets.md](../03-data/datasets.md) for the full list. These are the datas
 Revisit these when changing phases. They give the broad map and are updated more often than textbooks.
 
 - [ ] [Foundation models in omics research: a comprehensive survey](https://academic.oup.com/bib/article/27/4/bbag439/8766653) (2026 BiB) ([Notes](../02-paper-notes/survey-foundation-models-omics.md))
-- [ ] [From modality-specific to compositional foundation models for cell biology](https://www.cell.com/cell-systems/fulltext/S2405-4712(26)00016-5) (2026 Cell Systems)
+- [ ] [From modality-specific to compositional foundation models for cell biology](https://www.cell.com/cell-systems/fulltext/S2405-4712(26)00016-5) (2026 Cell Systems) ([Notes](../02-paper-notes/survey-compositional-fm-cell-biology.md))
 - [ ] [Why machines don't speak biology: Toward native biological language models](https://www.cell.com/cell/abstract/S0092-8674(26)00801-9) (2026 Cell)
 - [ ] [Multimodal artificial intelligence for predictive and programmable virtual cells](https://www.cell.com/trends-open/fulltext/S3117-3470(26)00081-7) (2026 Trends Open)
 - [ ] [Large Language Models Meet Virtual Cell: A Survey](https://arxiv.org/abs/2510.07706) (2025 arXiv)
