@@ -182,3 +182,7 @@ $$\text{Drug } B \xrightarrow{\text{Latent Similarity}} \text{ Behaves like Drug
 ## Soft vs hard evaluation of agents (from the CellVoyager note)
 
 (note, abstract-level) [cellvoyager](../02-paper-notes/cellvoyager.md): an agent generating scRNA-seq analyses; 80% of hypotheses rated interesting by the original authors. **Why it matters for the virtual cell**: author ratings are soft; verifiable scorecards are the stronger evidence. Falsifiable: hypotheses validated on held-out data are fewer than those rated interesting.
+
+## Agents and verifiers (from the Biomni note)
+
+(note, secondary-source) [biomni](../02-paper-notes/biomni.md): a general biomedical agent over ~150 tools and 59 databases mined from ~2,500 papers, benchmarked against experts on part of the domain. **Why it matters for the virtual cell**: agents help where a cheap verifier exists. Falsifiable: success falls sharply for tasks with no cheap verifier.

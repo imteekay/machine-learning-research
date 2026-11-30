@@ -835,7 +835,7 @@ Lab-in-the-loop and agents:
 - [ ] [Active learning framework leveraging transcriptomics identifies modulators of disease phenotypes](https://www.science.org/doi/10.1126/science.adi8577) (2025 Science): active learning applied to disease phenotypes ([Notes](../02-paper-notes/active-learning-drugreflector.md))
 - [ ] [Many needles in a haystack: Active hit discovery for perturbation experiments](https://arxiv.org/abs/2605.10196) (2026 ICML): experimental design for screens ([Notes](../02-paper-notes/many-needles-active-hit-discovery.md))
 - [ ] [CellForge: Agentic Design of Virtual Cell Models](https://arxiv.org/abs/2508.02276) (2025 arXiv): agents that build perturbation models ([Notes](../02-paper-notes/cellforge.md))
-- [ ] [CellVoyager: AI compbio agent generates new insights by autonomously analyzing biological data](https://www.nature.com/articles/s41592-026-03029-6) (2026 Nature Methods) and [Autonomous biomedical research with an AI agent](https://www.science.org/doi/10.1126/science.adz4351) (2026 Science): autonomous analysis ([Notes: CellVoyager](../02-paper-notes/cellvoyager.md))
+- [ ] [CellVoyager: AI compbio agent generates new insights by autonomously analyzing biological data](https://www.nature.com/articles/s41592-026-03029-6) (2026 Nature Methods) and [Autonomous biomedical research with an AI agent](https://www.science.org/doi/10.1126/science.adz4351) (2026 Science): autonomous analysis ([Notes: CellVoyager](../02-paper-notes/cellvoyager.md)) ([Notes: Biomni](../02-paper-notes/biomni.md))
 - [ ] [Agentic systems are adept at solving well-scoped, verifiable problems in computational biology](https://www.biorxiv.org/content/10.64898/2026.04.06.716850v1) (2026 bioRxiv): where agents actually work
 
 ### Hands-on Milestone
