@@ -272,3 +272,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Batch persists in pretrained embeddings (from the batch-barrier note)
 
 (note, abstract-level) [batch-effects-scfm-barrier](../02-paper-notes/batch-effects-scfm-barrier.md): scFM embeddings keep batch signal, and per-batch centering partly helps. **Why it matters for the virtual cell**: pretraining scale does not buy lab invariance, so the Master's model needs batch covariates or a correction step. Falsifiable: centering closes most of the batch gap to scVI on held-out studies.
+
+## Data loading is a modeling decision (from the scDataset note)
+
+(note, abstract-level) [scdataset](../02-paper-notes/scdataset.md): block sampling plus batched fetching matches random sampling at >100x the speed on Tahoe-100M. **Why it matters for the virtual cell**: perturbation data is stored sorted by condition, so naive sequential or block reads give minibatches dominated by one perturbation, which biases Δ training. Falsifiable: held-out Δ quality drops as block size exceeds a few cells per condition.
