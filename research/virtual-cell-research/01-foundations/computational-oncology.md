@@ -62,3 +62,7 @@ Why it matters: cancer lines and tumours are the dominant source of perturbation
 ## Pooled vs cross-data scores (from the scDrugMap note)
 
 (note, abstract-level) [scdrugmap](../02-paper-notes/scdrugmap.md): pooled F1 reached 0.971 (scFoundation) but cross-data fell to 0.774 (UCE fine-tuned); scGPT led zero-shot at 0.858. **Why it matters for the virtual cell**: split design drives conclusions. Falsifiable: pooled F1 drops to cross-data levels under sample-level splits.
+
+## Concept bottlenecks for clinical prediction (from the Compass note)
+
+(note, abstract-level) [compass-immunotherapy](../02-paper-notes/compass-immunotherapy.md): a bulk-transcriptome FM with a 44-concept immune bottleneck predicted ICI response across 16 cohorts and beat 22 baselines (HR 4.7). **Why it matters for the virtual cell**: interpretable intermediate concepts make patient predictions auditable. Falsifiable: a pseudobulk+clinical baseline matches it.
