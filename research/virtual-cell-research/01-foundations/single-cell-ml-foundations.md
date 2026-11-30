@@ -296,3 +296,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Federated fine-tuning (from the CLIFTI-GPT note)
 
 (note, excerpt-level) [clifti-gpt](../02-paper-notes/clifti-gpt.md): scGPT fine-tuned across sites with SMPC stays within ~4% of centralized performance on annotation and reference mapping. **Why it matters for the virtual cell**: clinical data stays at hospitals, so adaptation must be federated; adapters (LoRA) are a natural fit because only small weights move. Falsifiable: federated LoRA keeps accuracy at lower communication than full fine-tuning.
+
+## JEPA vs reconstruction (from the Cell-JEPA note)
+
+(note) [cell-jepa](../02-paper-notes/cell-jepa.md): replacing/augmenting scGPT's masked-value loss with a latent JEPA loss raised zero-shot AvgBIO from 0.53 to 0.72 and absolute perturbation Pearson, but *worsened* every delta metric (Norman Δpearson 0.059 vs 0.103). **Why it matters for the virtual cell**: latent objectives can improve cell-state geometry without improving the quantity a perturbation model needs. Always report delta metrics and a PCA baseline. Falsifiable: the zero-shot gain vanishes against PCA on held-out donors.

@@ -377,7 +377,7 @@ Core models (read in order; the lineage matters):
 
 New objectives and directions:
 
-- [ ] [Cell-JEPA: Latent Representation Learning for Single-Cell Transcriptomics](https://arxiv.org/abs/2602.02093) (2026 arXiv) and [GeneJepa: A Predictive World Model of the Transcriptome](https://www.biorxiv.org/content/10.1101/2025.10.14.682378v1) (2025 bioRxiv): predicting in latent space instead of reconstructing noisy counts
+- [ ] [Cell-JEPA: Latent Representation Learning for Single-Cell Transcriptomics](https://arxiv.org/abs/2602.02093) (2026 arXiv) and [GeneJepa: A Predictive World Model of the Transcriptome](https://www.biorxiv.org/content/10.1101/2025.10.14.682378v1) (2025 bioRxiv): predicting in latent space instead of reconstructing noisy counts ([Notes: Cell-JEPA](../02-paper-notes/cell-jepa.md))
 - [ ] [ScDiVa: Masked discrete diffusion for joint modeling of single-cell identity and expression](https://arxiv.org/abs/2602.03477) (2026 arXiv): diffusion as a pretraining objective
 - [ ] [Stack: In-Context Learning of Single-Cell Biology](https://www.biorxiv.org/content/10.64898/2026.01.09.698608v1) (2026 bioRxiv): context as a prompt
 - [ ] [scPEFT: parameter-efficient fine-tuning of single-cell LLMs](https://www.nature.com/articles/s42256-025-01170-z) (2025 Nature MI): cheap adaptation to small clinical cohorts
