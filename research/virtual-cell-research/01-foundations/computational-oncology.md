@@ -46,3 +46,7 @@ Why it matters: cancer lines and tumours are the dominant source of perturbation
 ## Composition beats annotation accuracy (from the CAR T scFM note)
 
 (note, secondary-source) [scfm-car-t-response](../02-paper-notes/scfm-car-t-response.md): annotation F1 fell 0.21–0.25 on CAR T products, yet patient-level composition predicted long B-cell aplasia (LOO AUROC 0.879, n=33). **Why it matters for the virtual cell**: clinical prediction can survive noisy cell labels; but n=33. Falsifiable: a marker-gene composition baseline matches the AUROC.
+
+## Do scFMs add clinical value? (from the cancer-outcomes evaluation note)
+
+(note, abstract-level) [scfm-cancer-outcomes-evaluation](../02-paper-notes/scfm-cancer-outcomes-evaluation.md): scFMs annotate TME cells well but add little for patient-level outcomes over simpler baselines. **Why it matters for the virtual cell**: the Phase 6 hypothesis (clinical value beyond baselines) is currently unsupported. Falsifiable: scFM embeddings are within noise of pseudobulk + clinical covariates.

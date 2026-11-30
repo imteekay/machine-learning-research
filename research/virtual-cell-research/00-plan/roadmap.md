@@ -814,7 +814,7 @@ Histology bridge (scalable clinical route):
 Clinical applications and translation:
 
 - [ ] [Single-cell foundation models predict durable CAR T response despite imperfect cell annotation](https://www.researchsquare.com/article/rs-10412263/v1) (2026 Research Square): patient-level response prediction from scFMs ([Notes](../02-paper-notes/scfm-car-t-response.md))
-- [ ] [Empirical Evaluation of Single-Cell Foundation Models for Predicting Cancer Outcomes](https://www.biorxiv.org/content/10.1101/2025.10.31.685892v1) (2025 bioRxiv): an honest test of clinical value
+- [ ] [Empirical Evaluation of Single-Cell Foundation Models for Predicting Cancer Outcomes](https://www.biorxiv.org/content/10.1101/2025.10.31.685892v1) (2025 bioRxiv): an honest test of clinical value ([Notes](../02-paper-notes/scfm-cancer-outcomes-evaluation.md))
 - [ ] [CancerFoundation: a scRNA-seq foundation model to decipher drug resistance in cancer](https://www.biorxiv.org/content/10.1101/2024.11.01.621087v1) (2024 bioRxiv): drug resistance
 - [ ] [EVA: a Foundation Model Advancing Translational Drug Development in Immuno-Inflammation](https://www.biorxiv.org/content/10.1101/2025.05.02.651839v1) (2025 bioRxiv): immunology translation
 - [ ] [scDrugMap: benchmarking large foundation models for drug response prediction](https://www.nature.com/articles/s41467-025-67481-2) (2025 Nature Communications): the drug-response benchmark
