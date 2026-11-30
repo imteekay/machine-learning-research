@@ -336,3 +336,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Mode collapse and loss design (from the Diversity-by-Design note)
 
 (note) [diversity-by-design-mode-collapse](../02-paper-notes/diversity-by-design-mode-collapse.md): Pearson(Δ) correlates with control bias (r≈0.54–0.63); retraining GEARS with a DEG-weighted MSE raised Norman19 Rw² from −0.068 to 0.555. **Why it matters for the virtual cell**: MSE over all genes rewards predicting the mean, so models collapse. Falsifiable: a DEG-weighted loss raises Systema-corrected Pearson in the toy cell.
+
+## Zero-shot embeddings under shift (from the PertEval-scFM note)
+
+(note, abstract-level) [perteval-scfm](../02-paper-notes/perteval-scfm.md): zero-shot scFM embeddings give limited gains over simple baselines for perturbation prediction, especially under distribution shift. **Why it matters for the virtual cell**: frozen embeddings are the weakest use of an FM; perturbation data must teach the model. Falsifiable: the FM–baseline gap is largest on unseen cell types.
