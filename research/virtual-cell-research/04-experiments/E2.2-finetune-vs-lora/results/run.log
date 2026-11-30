@@ -1,0 +1,145 @@
+embedding frozen model...
+{'seed': 0, 'n': 100, 'method': 'pca_lr', 'f1': 0.515, 'acc': 0.774, 'trainable': 0, 'secs': 0.0}
+{'seed': 0, 'n': 100, 'method': 'frozen_lr', 'f1': 0.585, 'acc': 0.818, 'trainable': 0, 'secs': 0.0}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 0, 'n': 100, 'method': 'full', 'f1': 0.337, 'acc': 0.645, 'trainable': 10264583, 'secs': 29.353}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 0, 'n': 100, 'method': 'lora', 'f1': 0.344, 'acc': 0.672, 'trainable': 50951, 'secs': 30.848}
+{'seed': 0, 'n': 100, 'method': 'scratch', 'f1': 0.05, 'acc': 0.207, 'trainable': 10264583, 'secs': 27.55}
+{'seed': 1, 'n': 100, 'method': 'pca_lr', 'f1': 0.537, 'acc': 0.79, 'trainable': 0, 'secs': 0.0}
+{'seed': 1, 'n': 100, 'method': 'frozen_lr', 'f1': 0.589, 'acc': 0.814, 'trainable': 0, 'secs': 0.0}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 1, 'n': 100, 'method': 'full', 'f1': 0.464, 'acc': 0.722, 'trainable': 10264583, 'secs': 27.445}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 1, 'n': 100, 'method': 'lora', 'f1': 0.444, 'acc': 0.706, 'trainable': 50951, 'secs': 29.69}
+{'seed': 1, 'n': 100, 'method': 'scratch', 'f1': 0.142, 'acc': 0.314, 'trainable': 10264583, 'secs': 27.788}
+{'seed': 2, 'n': 100, 'method': 'pca_lr', 'f1': 0.572, 'acc': 0.815, 'trainable': 0, 'secs': 0.0}
+{'seed': 2, 'n': 100, 'method': 'frozen_lr', 'f1': 0.586, 'acc': 0.8, 'trainable': 0, 'secs': 0.0}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 2, 'n': 100, 'method': 'full', 'f1': 0.318, 'acc': 0.62, 'trainable': 10264583, 'secs': 27.453}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 2, 'n': 100, 'method': 'lora', 'f1': 0.345, 'acc': 0.655, 'trainable': 50951, 'secs': 29.606}
+{'seed': 2, 'n': 100, 'method': 'scratch', 'f1': 0.159, 'acc': 0.368, 'trainable': 10264583, 'secs': 27.482}
+{'seed': 0, 'n': 300, 'method': 'pca_lr', 'f1': 0.67, 'acc': 0.851, 'trainable': 0, 'secs': 0.0}
+{'seed': 0, 'n': 300, 'method': 'frozen_lr', 'f1': 0.666, 'acc': 0.81, 'trainable': 0, 'secs': 0.0}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 0, 'n': 300, 'method': 'full', 'f1': 0.562, 'acc': 0.819, 'trainable': 10264583, 'secs': 49.173}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 0, 'n': 300, 'method': 'lora', 'f1': 0.554, 'acc': 0.818, 'trainable': 50951, 'secs': 49.025}
+{'seed': 0, 'n': 300, 'method': 'scratch', 'f1': 0.213, 'acc': 0.439, 'trainable': 10264583, 'secs': 49.089}
+{'seed': 1, 'n': 300, 'method': 'pca_lr', 'f1': 0.6, 'acc': 0.839, 'trainable': 0, 'secs': 0.0}
+{'seed': 1, 'n': 300, 'method': 'frozen_lr', 'f1': 0.655, 'acc': 0.826, 'trainable': 0, 'secs': 0.0}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 1, 'n': 300, 'method': 'full', 'f1': 0.566, 'acc': 0.822, 'trainable': 10264583, 'secs': 48.396}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 1, 'n': 300, 'method': 'lora', 'f1': 0.575, 'acc': 0.829, 'trainable': 50951, 'secs': 48.787}
+{'seed': 1, 'n': 300, 'method': 'scratch', 'f1': 0.232, 'acc': 0.443, 'trainable': 10264583, 'secs': 48.862}
+{'seed': 2, 'n': 300, 'method': 'pca_lr', 'f1': 0.651, 'acc': 0.845, 'trainable': 0, 'secs': 0.0}
+{'seed': 2, 'n': 300, 'method': 'frozen_lr', 'f1': 0.651, 'acc': 0.801, 'trainable': 0, 'secs': 0.0}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 2, 'n': 300, 'method': 'full', 'f1': 0.562, 'acc': 0.818, 'trainable': 10264583, 'secs': 48.493}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 2, 'n': 300, 'method': 'lora', 'f1': 0.57, 'acc': 0.828, 'trainable': 50951, 'secs': 49.321}
+{'seed': 2, 'n': 300, 'method': 'scratch', 'f1': 0.24, 'acc': 0.44, 'trainable': 10264583, 'secs': 49.646}
+{'seed': 0, 'n': 1000, 'method': 'pca_lr', 'f1': 0.729, 'acc': 0.873, 'trainable': 0, 'secs': 0.0}
+{'seed': 0, 'n': 1000, 'method': 'frozen_lr', 'f1': 0.71, 'acc': 0.831, 'trainable': 0, 'secs': 0.0}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 0, 'n': 1000, 'method': 'full', 'f1': 0.626, 'acc': 0.877, 'trainable': 10264583, 'secs': 104.518}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 0, 'n': 1000, 'method': 'lora', 'f1': 0.64, 'acc': 0.882, 'trainable': 50951, 'secs': 100.922}
+{'seed': 0, 'n': 1000, 'method': 'scratch', 'f1': 0.426, 'acc': 0.657, 'trainable': 10264583, 'secs': 103.36}
+{'seed': 1, 'n': 1000, 'method': 'pca_lr', 'f1': 0.763, 'acc': 0.881, 'trainable': 0, 'secs': 0.0}
+{'seed': 1, 'n': 1000, 'method': 'frozen_lr', 'f1': 0.714, 'acc': 0.826, 'trainable': 0, 'secs': 0.0}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 1, 'n': 1000, 'method': 'full', 'f1': 0.622, 'acc': 0.874, 'trainable': 10264583, 'secs': 103.139}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 1, 'n': 1000, 'method': 'lora', 'f1': 0.656, 'acc': 0.884, 'trainable': 50951, 'secs': 100.367}
+{'seed': 1, 'n': 1000, 'method': 'scratch', 'f1': 0.478, 'acc': 0.724, 'trainable': 10264583, 'secs': 105.192}
+{'seed': 2, 'n': 1000, 'method': 'pca_lr', 'f1': 0.755, 'acc': 0.883, 'trainable': 0, 'secs': 0.0}
+{'seed': 2, 'n': 1000, 'method': 'frozen_lr', 'f1': 0.732, 'acc': 0.842, 'trainable': 0, 'secs': 0.0}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 2, 'n': 1000, 'method': 'full', 'f1': 0.621, 'acc': 0.863, 'trainable': 10264583, 'secs': 105.712}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 2, 'n': 1000, 'method': 'lora', 'f1': 0.654, 'acc': 0.879, 'trainable': 50951, 'secs': 100.368}
+{'seed': 2, 'n': 1000, 'method': 'scratch', 'f1': 0.444, 'acc': 0.676, 'trainable': 10264583, 'secs': 104.965}
+{'seed': 0, 'n': 3000, 'method': 'pca_lr', 'f1': 0.835, 'acc': 0.915, 'trainable': 0, 'secs': 0.0}
+{'seed': 0, 'n': 3000, 'method': 'frozen_lr', 'f1': 0.751, 'acc': 0.854, 'trainable': 0, 'secs': 0.0}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 0, 'n': 3000, 'method': 'full', 'f1': 0.712, 'acc': 0.898, 'trainable': 10264583, 'secs': 146.41}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 0, 'n': 3000, 'method': 'lora', 'f1': 0.729, 'acc': 0.9, 'trainable': 50951, 'secs': 141.705}
+{'seed': 0, 'n': 3000, 'method': 'scratch', 'f1': 0.533, 'acc': 0.792, 'trainable': 10264583, 'secs': 152.289}
+{'seed': 1, 'n': 3000, 'method': 'pca_lr', 'f1': 0.826, 'acc': 0.914, 'trainable': 0, 'secs': 0.0}
+{'seed': 1, 'n': 3000, 'method': 'frozen_lr', 'f1': 0.742, 'acc': 0.851, 'trainable': 0, 'secs': 0.0}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 1, 'n': 3000, 'method': 'full', 'f1': 0.726, 'acc': 0.897, 'trainable': 10264583, 'secs': 151.675}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 1, 'n': 3000, 'method': 'lora', 'f1': 0.734, 'acc': 0.9, 'trainable': 50951, 'secs': 141.985}
+{'seed': 1, 'n': 3000, 'method': 'scratch', 'f1': 0.529, 'acc': 0.784, 'trainable': 10264583, 'secs': 148.234}
+{'seed': 0, 'n': 8000, 'method': 'pca_lr', 'f1': 0.86, 'acc': 0.926, 'trainable': 0, 'secs': 0.0}
+{'seed': 0, 'n': 8000, 'method': 'frozen_lr', 'f1': 0.756, 'acc': 0.868, 'trainable': 0, 'secs': 0.0}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 0, 'n': 8000, 'method': 'full', 'f1': 0.748, 'acc': 0.907, 'trainable': 10264583, 'secs': 194.232}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 0, 'n': 8000, 'method': 'lora', 'f1': 0.749, 'acc': 0.903, 'trainable': 50951, 'secs': 184.476}
+{'seed': 0, 'n': 8000, 'method': 'scratch', 'f1': 0.575, 'acc': 0.825, 'trainable': 10264583, 'secs': 187.092}
+{'seed': 1, 'n': 8000, 'method': 'pca_lr', 'f1': 0.857, 'acc': 0.924, 'trainable': 0, 'secs': 0.0}
+{'seed': 1, 'n': 8000, 'method': 'frozen_lr', 'f1': 0.755, 'acc': 0.867, 'trainable': 0, 'secs': 0.0}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 1, 'n': 8000, 'method': 'full', 'f1': 0.757, 'acc': 0.908, 'trainable': 10264583, 'secs': 186.967}
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at data/geneformer/Geneformer-V1-10M and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'seed': 1, 'n': 8000, 'method': 'lora', 'f1': 0.748, 'acc': 0.903, 'trainable': 50951, 'secs': 178.236}
+{'seed': 1, 'n': 8000, 'method': 'scratch', 'f1': 0.589, 'acc': 0.831, 'trainable': 10264583, 'secs': 201.307}
+                 mean    std  count
+n    method                        
+100  frozen_lr  0.587  0.002      3
+     full       0.373  0.079      3
+     lora       0.378  0.057      3
+     pca_lr     0.541  0.029      3
+     scratch    0.117  0.059      3
+300  frozen_lr  0.657  0.008      3
+     full       0.564  0.002      3
+     lora       0.567  0.011      3
+     pca_lr     0.640  0.036      3
+     scratch    0.228  0.014      3
+1000 frozen_lr  0.719  0.012      3
+     full       0.623  0.002      3
+     lora       0.650  0.009      3
+     pca_lr     0.749  0.018      3
+     scratch    0.449  0.027      3
+3000 frozen_lr  0.746  0.007      2
+     full       0.719  0.010      2
+     lora       0.732  0.004      2
+     pca_lr     0.830  0.006      2
+     scratch    0.531  0.002      2
+8000 frozen_lr  0.756  0.000      2
+     full       0.752  0.006      2
+     lora       0.748  0.001      2
+     pca_lr     0.859  0.003      2
+     scratch    0.582  0.010      2

@@ -418,13 +418,14 @@ Fine-tune scGPT (or Geneformer) and train an HVG + PCA + logistic regression bas
 - **Metric & success criterion**: macro-F1 (rare types weighted equally), batch/bio scIB scores, paired bootstrap CIs. H holds only if an FM beats PCA beyond the CI
 - **Progress signal**: you can predict, before running, which tasks an FM will help with
 
-**E2.2: Does fine-tuning close the gap, and at what data size?**
+**E2.2: Does fine-tuning close the gap, and at what data size?** ([write-up](../04-experiments/E2.2-finetune-vs-lora/README.md))
 - **Hypothesis (H)**: fine-tuned FMs beat baselines mostly in the low-data regime (≤ 1k labeled cells), and the advantage disappears with abundant labels. *Null*: no regime where fine-tuning wins
 - **Why it moves the research forward**: clinical cohorts are small. This tells you whether an FM backbone is worth its cost for patient data (Phase 6)
 - **Knowledge tested**: *domain*: rare and disease-specific cell states. *Technical*: learning curves, PEFT/LoRA, overfitting control
 - **Design**: subsample labeled cells (100 → full). Full fine-tune vs LoRA vs baseline
 - **Metric & success criterion**: learning curves with CIs. The crossover point is the result
 - **Progress signal**: a written rule for when to use a pretrained backbone
+- **Result (real Geneformer V1-10M)**: H rejected. Fine-tune and LoRA stay 0.07–0.17 below PCA + LR at every budget; only the frozen embedding + linear probe wins, up to ~300 labels. Pretraining is worth +0.17–0.34 over scratch
 
 **E2.3: Does the model know biology or just expression patterns?**
 - **Hypothesis (H)**: sparse-autoencoder features from an scFM's cell embeddings align with known pathways (MSigDB Hallmark) better than PCA components do, but do not recover known TF → target edges better than co-expression. *Null*: no difference from PCA in either test

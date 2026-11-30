@@ -22,6 +22,7 @@ One folder per experiment. Each holds the pre-registered write-up (`README.md`),
 | [E6.3](./E6.3-active-learning-loop/) | Does closing the loop make discovery cheaper? | done | `loop_mini` |
 | [E0.5](./E0.5-coexpression-vs-intervention/) | Does observational co-expression predict knockout effects? | done (H rejected) | `coexp_mini` |
 | [E1.2](./E1.2-curation-vs-size/) | Does curation matter more than data size? | done (H rejected) | `curation_mini` |
+| [E2.2](./E2.2-finetune-vs-lora/) | Does fine-tuning a pretrained scFM beat baselines, at what label budget? | done (H rejected) | `peft_mini` |
 
 Cross-experiment learnings: [`LEARNINGS.md`](./LEARNINGS.md).
 

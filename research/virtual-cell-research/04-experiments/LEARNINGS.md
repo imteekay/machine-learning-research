@@ -93,6 +93,11 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 
 - Coarse annotation on unseen donors plateaus around 8k cells for one chemistry and 32k for a mixed corpus (PCA + LR / MLP, 7 classes). Past that, more of the same cells adds < 0.005 F1. Diversity (chemistries, datasets) is worth more than size. (E1.2, *new*; consistent with the scaling note in Phase 2)
 
+- Pretraining matters but does not beat PCA: Geneformer V1-10M from scratch is 0.17–0.34 macro-F1 worse than pretrained, yet fine-tuned (full or LoRA) it stays 0.07–0.17 below HVG + PCA + LR at every budget from 100 to 8,000 labels. Only a frozen embedding + linear probe beats PCA, and only up to ~300 labels (+0.045 at 100). (E2.2, *new*; confirms E2.1 with a real model)
+- Frozen and fine-tuned Geneformer both plateau near 0.75 F1 while PCA reaches 0.86: the ceiling is the representation (rank encoding on a 5,000-gene panel), not label count. (E2.2, *new*)
+- LoRA with 51k trainable parameters (0.5%) matches full fine-tuning within 0.03 at every budget. (E2.2, *new*)
+- Fixed-epoch fine-tuning at n = 100 means ~40 gradient steps, so under-training confounds the lowest budget; tune or fix steps rather than epochs. (E2.2, *new*)
+
 ## Open domains (next wave)
 
 | Domain | Experiment |

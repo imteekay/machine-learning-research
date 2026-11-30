@@ -1,0 +1,18 @@
+[project]
+name = "peft-mini"
+version = "0.1.0"
+description = "Fine-tuning vs LoRA vs baselines by label budget, real Geneformer V1-10M on PBMC (E2.2)."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = ["huggingface_hub>=0.24", "numpy>=2.0", "pandas>=2.2", "peft>=0.12", "pyarrow>=15", "scikit-learn>=1.5", "scipy>=1.13", "torch>=2.4", "transformers>=4.44,<5"]
+
+[build-system]
+requires = ["uv_build>=0.8,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
