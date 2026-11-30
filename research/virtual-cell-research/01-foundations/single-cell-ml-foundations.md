@@ -332,3 +332,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## PCA/scVI as the perturbation embedding bar (from the "one PCA" note)
 
 (note) [one-pca-still-rules-them-all](../02-paper-notes/one-pca-still-rules-them-all.md): on Replogle 2022 known-relationship recall (CORUM), scVI 0.503 and PCA 0.450 beat UCE 0.366, scGPT 0.389 and Geneformer 0.149; FMs mix batches well but recover biology poorly. **Why it matters for the virtual cell**: batch mixing is not biology. Falsifiable: the gap shrinks after perturbation-specific fine-tuning.
+
+## Mode collapse and loss design (from the Diversity-by-Design note)
+
+(note) [diversity-by-design-mode-collapse](../02-paper-notes/diversity-by-design-mode-collapse.md): Pearson(Δ) correlates with control bias (r≈0.54–0.63); retraining GEARS with a DEG-weighted MSE raised Norman19 Rw² from −0.068 to 0.555. **Why it matters for the virtual cell**: MSE over all genes rewards predicting the mean, so models collapse. Falsifiable: a DEG-weighted loss raises Systema-corrected Pearson in the toy cell.
