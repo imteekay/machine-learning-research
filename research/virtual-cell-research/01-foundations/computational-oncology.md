@@ -38,3 +38,7 @@ Why it matters: cancer lines and tumours are the dominant source of perturbation
 ## Pharmacology at scale (from the Tahoe-100M note)
 
 (note) [tahoe-100m](../02-paper-notes/tahoe-100m.md): ~100M cells, 50 cancer lines, 379 drugs, 1,135 drug-doses, replicates correlating ~0.975. Cell-line identity and cell cycle drive most structure; drug effects are modest, but genotype-matched effects appear (dabrafenib lowers RAS/RAF signatures in BRAF-mutant lines). **Why it matters for the virtual cell**: drug response is genotype- and context-dependent, and a model can score well by predicting line identity. Falsifiable: drug-specific variance after removing the cell-line mean is a small fraction.
+
+## Spatial context as the clinical frame (from the Cancer Cell spatial omics note)
+
+(note, abstract-level) [spatial-omics-forefront-cancer-cell](../02-paper-notes/spatial-omics-forefront-cancer-cell.md): spatial omics maps tumor-cell arrangement and interactions, with multimodal integration and spatial FMs highlighted. **Why it matters for the virtual cell**: tumor–immune borders are the prime setting for niche-aware prediction. Falsifiable: border-niche features predict immunotherapy response beyond bulk immune signatures.

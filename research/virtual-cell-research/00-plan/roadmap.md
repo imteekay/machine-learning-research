@@ -724,7 +724,7 @@ Evaluation:
 - [ ] [Reusability report: transferability of SSL models from single-cell to spatial transcriptomics](https://www.nature.com/articles/s42256-025-01097-5) (2025 Nature MI): does single-cell pretraining transfer to space? ([Notes](../02-paper-notes/sc-to-spatial-ssl-reusability.md))
 - [ ] [A perspective on developing foundation models for analyzing spatial transcriptomic data](https://onlinelibrary.wiley.com/doi/full/10.1002/qub2.70010) (2025 Quantitative Biology) and [Toward next-generation ML and DL for spatial omics](https://academic.oup.com/bib/article/27/2/bbag131/8553189) (2026 BiB): surveys of the space ([Notes: perspective](../02-paper-notes/perspective-spatial-foundation-models.md)) ([Notes: ML/DL review](../02-paper-notes/ml-dl-spatial-omics-review.md))
 - [ ] [Multimodal spatial omics: From data acquisition to computational integration](https://www.sciencedirect.com/science/article/pii/S2666389926001017) (2026 Patterns): technologies and integration ([Notes](../02-paper-notes/multimodal-spatial-omics-review.md))
-- [ ] [Spatial omics at the forefront: emerging technologies, analytical innovations, and clinical applications](https://www.cell.com/cancer-cell/fulltext/S1535-6108(25)00543-4) (2026 Cancer Cell): the clinical view of spatial omics
+- [ ] [Spatial omics at the forefront: emerging technologies, analytical innovations, and clinical applications](https://www.cell.com/cancer-cell/fulltext/S1535-6108(25)00543-4) (2026 Cancer Cell): the clinical view of spatial omics ([Notes](../02-paper-notes/spatial-omics-forefront-cancer-cell.md))
 
 ### Hands-on Milestone
 
