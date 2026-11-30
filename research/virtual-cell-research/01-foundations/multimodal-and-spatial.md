@@ -280,3 +280,7 @@ Perturb-map + Visium (GSE193460; 4 sections, 3 mice; Tgfbr2, Ifngr2, Jak2 and re
 ## Expression ↔ language alignment (from the CellWhisperer note)
 
 (note, abstract-level) [cellwhisperer](../02-paper-notes/cellwhisperer.md): CLIP-style contrastive alignment of transcriptomes and curated text (~20,000 studies) enables free-text cell retrieval, zero-shot classification and a chat box in CELLxGENE. **Why it matters for the virtual cell**: a clinician-facing interface; but text labels are AI-assisted, so label leakage and rare-state gaps are risks. Falsifiable: retrieval accuracy falls for rare or disease states with sparse text.
+
+## Segmentation-free, multi-scale protein encoders (from the KRONOS note)
+
+(note, abstract-level) [kronos](../02-paper-notes/kronos.md): self-supervised patch-level encoder over 175 markers, 16 tissues, 8 platforms (>47M patches), reported SOTA on phenotyping, treatment response and retrieval over 11 cohorts. **Why it matters for the virtual cell**: protein is the functional layer and patches avoid segmentation error. Falsifiable: patch embeddings predict treatment response above cell-type-composition features.
