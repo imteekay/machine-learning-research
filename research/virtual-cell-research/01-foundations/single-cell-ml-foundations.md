@@ -308,3 +308,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Discrete diffusion as a pretraining objective (from the ScDiVa note)
 
 (note) [scdiva](../02-paper-notes/scdiva.md): masked discrete diffusion with an absorbing mask state avoids gene-order assumptions and Gaussian-noise mismatch; ~94.5M parameters, 59.2M proprietary cells. **Why it matters for the virtual cell**: it is a candidate for generating identity and expression jointly. Evidence on perturbation is thin (two datasets, no delta/linear baselines visible) and data is proprietary. Falsifiable: gains appear for annotation but not unseen-perturbation Δ.
+
+## Context as a prompt (from the Stack note)
+
+(note, abstract-level) [stack](../02-paper-notes/stack.md): tabular attention conditions each cell on other cells from the same donor or perturbation, trained on 149M human cells. **Why it matters for the virtual cell**: it is a route to patient-specific predictions without retraining. Risk: if the context holds the target condition, the model may copy the context population. Falsifiable: the gain over a fixed embedding shrinks when context comes from a different batch than the query.
