@@ -329,3 +329,7 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## Rank metrics expose collapse (from the PerturBench note)
 
 (note) [perturbench](../02-paper-notes/perturbench.md): RMSE/cosine can look good while predictions collapse to the mean; a rank metric (ordering perturbations) reveals it (Srivatsan20 decoder-only cosine 0.30 yet rank 0.47, near random 0.5). **Why it matters for the virtual cell**: report a rank metric in every harness. Falsifiable: rank separates real from shuffled embeddings more than Pearson.
+
+## Shared evaluation implementation (from the principled-evaluation note)
+
+(note, abstract-level) [principled-evaluation-perturbation](../02-paper-notes/principled-evaluation-perturbation.md): scPertEval compares evaluation protocols on seven public datasets because there is no consensus on which capabilities to prioritize. **Why it matters for the virtual cell**: one metric implementation prevents drift between papers. Falsifiable: protocol choice alone reorders model rankings on at least one dataset.
