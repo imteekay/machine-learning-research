@@ -952,7 +952,7 @@ Moved from the [research proposal](./research-proposal.md). Each item is also pl
   - [Code](https://github.com/bunnelab/virtues)
   - [Notes](../02-paper-notes/virtual-tissues-virtues.md)
 - [ ] [scGPT: toward building a foundation model for single-cell multi-omics using generative AI](https://www.nature.com/articles/s41592-024-02201-0) (Phase 2) ([Notes](../02-paper-notes/scgpt.md))
-- [ ] [Cross-modality Matching and Prediction of Perturbation Responses with Labeled Gromov-Wasserstein Optimal Transport](https://arxiv.org/pdf/2405.00838) (Phase 3)
+- [ ] [Cross-modality Matching and Prediction of Perturbation Responses with Labeled Gromov-Wasserstein Optimal Transport](https://arxiv.org/pdf/2405.00838) (Phase 3) ([Notes](../02-paper-notes/labeled-gw-ot-cross-modality-perturbation.md))
 
 ### Courses
 
