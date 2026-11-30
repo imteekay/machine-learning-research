@@ -354,3 +354,7 @@ Tested on Perturb-Multiome (GSE274113: primary human erythroid differentiation, 
 ## Task-dependent method rankings (from the multitask benchmarking note)
 
 (note, abstract-level) [multitask-multimodal-benchmark](../02-paper-notes/multitask-multimodal-benchmark.md): 40 methods across vertical, diagonal, mosaic and cross integration on seven tasks and 86 datasets; rankings depend on the task, deep-learning methods are competitive but costlier, and few offer feature selection. **Why it matters for the virtual cell**: "Explain" needs feature-level outputs, "context" needs embeddings; choose per task. Falsifiable: rankings change between within-donor and held-out-donor splits.
+
+## Cycle-consistency for unpaired modalities (from the SWITCH note)
+
+(note, secondary-source) [switch-spatial-multiomics](../02-paper-notes/switch-spatial-multiomics.md): unpaired spatial ATAC–RNA integration via pseudo-parallel translation with a cycle-consistency loss, plus uncertainty estimates that track imputation error. **Why it matters for the virtual cell**: clinical samples are RNA-only, so unpaired alignment with confidence is needed. Falsifiable: cycle-consistent alignment beats plain contrastive alignment on held-out donors.
