@@ -342,3 +342,7 @@ Tested on Perturb-Multiome (GSE274113: primary human erythroid differentiation, 
 ## Federated integration (from the FedscGen note)
 
 (note, excerpt-level) [fedscgen](../02-paper-notes/fedscgen.md): scGen with secure multiparty computation matches centralized correction on scIB-type metrics without pooling raw data. **Why it matters for the virtual cell**: hospital data cannot be pooled, so integration must work across sites. Caveat: SMPC protects inputs during computation, not leakage from outputs. Falsifiable: federated outputs are no more donor-identifiable than centralized ones.
+
+## Integration benchmarks including FMs (from the SCMBench note)
+
+(note, abstract-level) [scmbench](../02-paper-notes/scmbench.md): 23 methods (domain-specific and foundation models) evaluated on integration accuracy, biomarker detection, trajectory inference and batch correction. **Why it matters for the virtual cell**: it sets the baseline that RNA+ATAC context models must beat. Falsifiable: FM integration beats MultiVI/WNN only on rare cell types.
