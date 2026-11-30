@@ -174,3 +174,7 @@ $$\text{Drug } B \xrightarrow{\text{Latent Similarity}} \text{ Behaves like Drug
 ## Hit-oriented acquisition (from the Many Needles note)
 
 (note, abstract-level) [many-needles-active-hit-discovery](../02-paper-notes/many-needles-active-hit-discovery.md): Probability-of-Hit ranks candidates by posterior probability of exceeding a threshold; up to 6.4% gain on Schmidt IL-2. **Why it matters for the virtual cell**: the loop objective should be hits, not fit. Falsifiable: gains shrink as base hit rate rises (E6.3).
+
+## Agents as model designers (from the CellForge note)
+
+(note, abstract-level) [cellforge](../02-paper-notes/cellforge.md): a multi-agent system designs, trains and evaluates perturbation predictors on six datasets, competitive with hand-crafted models. **Why it matters for the virtual cell**: the harness is what makes agentic design trustworthy; the agent needs verifiable scoring. Falsifiable: agent-designed models converge to mean shift on unseen perturbations under Systema-corrected metrics.
