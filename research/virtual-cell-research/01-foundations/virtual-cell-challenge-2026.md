@@ -282,3 +282,7 @@ Standing rule for every row: report control-mean, perturbation-mean, linear/addi
 - The six cell lines of the full dataset are not named in the post I read, and the 300-target subset definition is unresolved (section 1).
 - The Illumina Billion Cell Atlas details come from a partly truncated page.
 - Next step when sources appear: re-read the X-Cell preprint, the 2026 metrics preprint and any winner write-ups, then replace **(wrap-up)** tags with **(paper)** or **(code)** and add paper notes in `02-paper-notes/`.
+
+## 2025 round facts (from the Challenge commentary note)
+
+(note, secondary-source) [virtual-cell-challenge-turing-test](../02-paper-notes/virtual-cell-challenge-turing-test.md): ~300k CRISPRi profiles of 300 genes in H1 hESC; 2025 task = held-out cell type; >5,000 registrants, >1,200 teams, >300 final submissions; 2026 is zero-shot with no training set. **Why it matters for the virtual cell**: a community OOD test; entries should be checked under systematic-variation-corrected metrics.
