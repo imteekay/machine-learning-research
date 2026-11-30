@@ -264,3 +264,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## scVI as the reference probabilistic model (from the scvi-tools note)
 
 (note) [scvi-tools](../02-paper-notes/scvi-tools.md): scVI uses a latent z, an NB decoder with a latent library size, and batch as a covariate. **Why it matters for the virtual cell**: it is the strongest classical baseline and the template for conditional generative perturbation models (CPA, scGen-style). Batch conditioning removes technical variation but also removes disease signal when disease correlates with batch; this is what E1.1 measures. Falsifiable: NB beats Gaussian-on-log1p in held-out log-likelihood (E0.1).
+
+## Metrics can lie (from the silhouette note)
+
+(note, abstract-level) [silhouette-shortcomings](../02-paper-notes/silhouette-shortcomings.md): silhouette was built for data-driven clusters, but integration benchmarks use external labels, and batch scores are unreliable under nested batch effects. **Why it matters for the virtual cell**: the data a model trains on is chosen by integration rankings, so a bad metric propagates. Rule: pair local-mixing batch metrics with a functional downstream check (held-out donor classification). Falsifiable: rankings by silhouette and by local mixing differ on nested-batch data.
