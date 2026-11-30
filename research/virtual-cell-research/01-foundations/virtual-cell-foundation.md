@@ -154,3 +154,7 @@ $$\text{Drug } B \xrightarrow{\text{Latent Similarity}} \text{ Behaves like Drug
 ## Atlas roles on the path to a model (from the HCA review note)
 
 (note, abstract-level) [hca-census-to-foundation-model](../02-paper-notes/hca-census-to-foundation-model.md): atlas goals progress from cell census, to multi-modal 3D maps, to genotype→phenotype maps, to 4D developmental maps, to foundation models. **Why it matters for the virtual cell**: it matches the roadmap ladder (cell → tissue → patient) and flags genotype→phenotype as the clinically relevant output. Caveat: the model rung is still an aim, not an achievement, per zero-shot benchmarks.
+
+## Cross-scale simulators (from the digital-organism note)
+
+(note, secondary-source) [ai-digital-organism](../02-paper-notes/ai-digital-organism.md): a perspective on linking DNA, protein, cell, tissue and health-outcome models into one simulator, framed as an architecture problem (authors have a financial interest in GenBio AI). **Why it matters for the virtual cell**: names the ladder and its evaluation/causality risks. Falsifiable: a cell-level model adds value to patient-level prediction only for mechanistically coupled diseases.
