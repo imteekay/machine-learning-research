@@ -305,3 +305,7 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## Genome-scale knockdown screens (from the Replogle 2022 note)
 
 (note, abstract-level) [replogle-2022-genome-scale-perturb-seq](../02-paper-notes/replogle-2022-genome-scale-perturb-seq.md): >2.5M cells with CRISPRi in K562 and RPE1; phenotypes range from splicing to chromosomal instability. **Why it matters for the virtual cell**: it is the main single-gene benchmark, and essential-gene knockdowns share a generic stress/proliferation response that mean baselines exploit. Falsifiable: perturbation-specific variance is a small share for most essential knockdowns.
+
+## Dose from guide abundance (from the X-Atlas/Orion note)
+
+(note, abstract-level) [x-atlas-orion](../02-paper-notes/x-atlas-orion.md): in a ~8M-cell genome-wide FiCS Perturb-seq, sgRNA abundance acts as a proxy for knockdown efficacy and reveals dose-dependent effects. **Why it matters for the virtual cell**: perturbations are doses, not switches; escapers and partial knockdowns are signal, not only noise. Falsifiable: effect size rises monotonically with sgRNA-stratified knockdown and dose-blind models lose accuracy on high-dose bins.
