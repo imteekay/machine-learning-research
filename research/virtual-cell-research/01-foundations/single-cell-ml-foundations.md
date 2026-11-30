@@ -320,3 +320,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Tokenization matters under shift (from the HEIMDALL note)
 
 (note, abstract-level) [heimdall](../02-paper-notes/heimdall.md): tokenizer choices (gene identity, expression encoding, order) change results under cross-tissue, cross-species and cross-gene-panel shift but matter little in-distribution. **Why it matters for the virtual cell**: evaluating tokenizers in-distribution hides their effect; unseen perturbations and unseen cell types are shifts by definition. Falsifiable: value-encoding variants differ only on held-out tissue.
+
+## Cells as text (from the Cell2Sentence note)
+
+(note, abstract-level) [cell2sentence](../02-paper-notes/cell2sentence.md): order gene names by expression and fine-tune an off-the-shelf LLM. **Why it matters for the virtual cell**: it imports LLM priors and a language interface at the price of discarding magnitudes (rank only). Falsifiable: rank-only sentences lose delta signal on lowly expressed genes versus value-binned tokens.
