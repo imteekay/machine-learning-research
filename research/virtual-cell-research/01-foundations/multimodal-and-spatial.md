@@ -304,3 +304,7 @@ Perturb-map + Visium (GSE193460; 4 sections, 3 mice; Tgfbr2, Ifngr2, Jak2 and re
 ## Taxonomy of spatial FMs (from the spatial-FM perspective note)
 
 (note, abstract-level) [perspective-spatial-foundation-models](../02-paper-notes/perspective-spatial-foundation-models.md): sequence-based models (Nicheformer, CellPLM), knowledge-based adaptations of LLMs/multimodal models, and hybrids; ST lacks sequence-like structure, so objectives need redesign and no FM has yet yielded validated discoveries. **Why it matters for the virtual cell**: neighbor-set prediction may suit space better than masked-gene reconstruction. Falsifiable: a neighbor-set objective beats masked-gene reconstruction on niche tasks.
+
+## Is a GNN needed? (from the ML/DL spatial omics review note)
+
+(note, partly summary-level) [ml-dl-spatial-omics-review](../02-paper-notes/ml-dl-spatial-omics-review.md): a five-axis decision grid (modality, resolution, architecture, annotation, application); the claim that GNNs/ViTs beat classical ML on nonlinear spatial dependence is unsupported in the text. **Why it matters for the virtual cell**: a neighbor-mean linear baseline must be beaten before crediting a GNN. Falsifiable: kNN-graph GNN beats neighbor-mean-feature linear on niche-level response prediction.
