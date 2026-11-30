@@ -78,3 +78,7 @@ Why it matters: cancer lines and tumours are the dominant source of perturbation
 ## Digital twins in oncology (from the AIVC oncology note)
 
 (note, abstract-level) [ai-virtual-cell-precision-oncology](../02-paper-notes/ai-virtual-cell-precision-oncology.md): a perspective on patient-specific digital twins from single-cell and spatial data; limits named: incomplete data, validation, compute. **Why it matters for the virtual cell**: it states the oncology endpoint without validation evidence. Falsifiable: patient drug-response predictions do not beat clinical-covariate baselines.
+
+## Where AI helps in drug discovery (from the Koller essay note)
+
+(note) [drug-discovery-no-magic-wands](../02-paper-notes/drug-discovery-no-magic-wands.md): AI helps only if it improves mechanism-to-patient understanding; clinical trials are the true ground truth; virtual-cell efforts sample a vanishing fraction of perturbations in narrow cell lines. **Why it matters for the virtual cell**: tie objectives to clinical benefit proxies. Falsifiable: virtual-cell target rankings enrich for human-genetics-supported targets beyond a genetics-only baseline.

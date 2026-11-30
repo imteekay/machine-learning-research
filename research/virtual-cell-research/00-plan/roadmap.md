@@ -827,7 +827,7 @@ Clinical applications and translation:
 - [ ] [The next-generation virtual cell: closed-loop target discovery in complex diseases](https://www.sciencedirect.com/science/article/pii/S0024320526004091) (2026 Life Sciences): target discovery loop ([Notes](../02-paper-notes/closed-loop-target-discovery-virtual-cell.md))
 - [ ] [Toward a foundation model of causal cell and tissue biology with a Perturbation Cell and Tissue Atlas](https://www.cell.com/cell/abstract/S0092-8674(24)00829-8) (2024 Cell): the data program behind causal tissue models ([Notes](../02-paper-notes/perturbation-cell-tissue-atlas.md))
 - Articles:
-  - [ ] [Drug Discovery Has No Magic Wands](https://www.a16z.news/p/drug-discovery-has-no-magic-wands): where AI fits and doesn't in the pipeline
+  - [ ] [Drug Discovery Has No Magic Wands](https://www.a16z.news/p/drug-discovery-has-no-magic-wands): where AI fits and doesn't in the pipeline ([Notes](../02-paper-notes/drug-discovery-no-magic-wands.md))
   - [ ] [Einstein e Siemens Healthineers anunciam Centro Colaborativo de Inovação com foco em medicina de precisão](https://saudedigitalnews.com.br/15/10/2026/einstein-e-siemens-healthineers-anunciam-centro-colaborativo-de-inovacao-com-foco-em-medicina-de-precisao): precision-medicine partners in Brazil
 
 Lab-in-the-loop and agents:
