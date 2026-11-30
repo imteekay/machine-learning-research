@@ -276,3 +276,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Data loading is a modeling decision (from the scDataset note)
 
 (note, abstract-level) [scdataset](../02-paper-notes/scdataset.md): block sampling plus batched fetching matches random sampling at >100x the speed on Tahoe-100M. **Why it matters for the virtual cell**: perturbation data is stored sorted by condition, so naive sequential or block reads give minibatches dominated by one perturbation, which biases Δ training. Falsifiable: held-out Δ quality drops as block size exceeds a few cells per condition.
+
+## Compute backends for preprocessing (from the rapids-singlecell and annbatch notes)
+
+(note, abstract-level) [rapids-singlecell](../02-paper-notes/rapids-singlecell.md) and [annbatch](../02-paper-notes/annbatch.md): GPU preprocessing (hundreds-fold) and AnnData-native out-of-core loaders (~10x) remove the engineering barrier to 100M-cell corpora. **Why it matters for the virtual cell**: data engineering gates pretraining, but backend choice (float precision, approximate neighbors) can shift embeddings; keep one backend per comparison. Falsifiable: model rankings are identical across CPU and GPU preprocessing.
