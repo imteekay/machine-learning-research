@@ -292,7 +292,7 @@ Books, foundational papers and code to study for this phase: [Study Guide → Ph
   - [ ] [Arc Virtual Cell Atlas](https://arcinstitute.org/tools/virtualcellatlas) and [Simpler queries for its 2.5B profiles](https://blog.lamin.ai/arc-virtual-cell-atlas) (2026 Lamin): unified observational + perturbational corpus ([Notes](../02-paper-notes/arc-virtual-cell-atlas.md))
   - [ ] [scBaseCount: an AI agent-curated, uniformly processed single-cell data repository](https://www.biorxiv.org/content/10.1101/2025.02.27.640494v3) (2025 bioRxiv): uniform reprocessing from raw reads, which removes one source of batch effects ([Notes](../02-paper-notes/scbasecount.md))
   - [ ] [hECA v2.0: an AI-ready ensemble cell atlas of single-cell RNA and ATAC sequencing data](https://www.nature.com/articles/s41597-025-06426-2) (2025 Scientific Data): RNA + ATAC atlas, used directly in Phase 3 ([Notes](../02-paper-notes/heca-v2.md))
-  - [ ] [The Human Cell Atlas from a cell census to a unified foundation model](https://www.nature.com/articles/s41586-024-08338-4) (2024 Nature): where the community data effort is heading
+  - [ ] [The Human Cell Atlas from a cell census to a unified foundation model](https://www.nature.com/articles/s41586-024-08338-4) (2024 Nature): where the community data effort is heading ([Notes](../02-paper-notes/hca-census-to-foundation-model.md))
   - [ ] [cellNexus: Quality control, annotation, aggregation and analytical layers for the Human Cell Atlas data](https://www.biorxiv.org/content/10.64898/2026.04.14.718336v1) (2026 bioRxiv): ready-made QC layers
 - Privacy:
   - [ ] [Private information leakage from single-cell count matrices](https://www.cell.com/cell/fulltext/S0092-8674(24)01030-4) (2024 Cell): why patient single-cell data is sensitive

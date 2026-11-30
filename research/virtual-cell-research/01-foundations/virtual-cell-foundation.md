@@ -150,3 +150,7 @@ $$\text{Drug } B \xrightarrow{\text{Latent Similarity}} \text{ Behaves like Drug
 ## Observational + perturbational corpora (from the Arc Virtual Cell Atlas note)
 
 (note) [arc-virtual-cell-atlas](../02-paper-notes/arc-virtual-cell-atlas.md): ~600M cells mixing scBaseCount (observational, >500M), Tahoe-100M (drug perturbations) and Challenge screens, versioned by release tag (counts and organism totals changed between releases). **Why it matters for the virtual cell**: the corpus is mostly observational, so whether observational pretraining helps perturbation prediction is an empirical question, and results are only reproducible with a pinned tag. Falsifiable: adding scBaseCount pretraining does not improve unseen-drug prediction beyond Tahoe fine-tuning.
+
+## Atlas roles on the path to a model (from the HCA review note)
+
+(note, abstract-level) [hca-census-to-foundation-model](../02-paper-notes/hca-census-to-foundation-model.md): atlas goals progress from cell census, to multi-modal 3D maps, to genotype→phenotype maps, to 4D developmental maps, to foundation models. **Why it matters for the virtual cell**: it matches the roadmap ladder (cell → tissue → patient) and flags genotype→phenotype as the clinically relevant output. Caveat: the model rung is still an aim, not an achievement, per zero-shot benchmarks.
