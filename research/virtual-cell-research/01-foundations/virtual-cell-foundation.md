@@ -198,3 +198,7 @@ $$\text{Drug } B \xrightarrow{\text{Latent Similarity}} \text{ Behaves like Drug
 ## A tractable whole-cell testbed (from the virtual yeast note)
 
 (note, secondary-source) [survey-virtual-yeast](../02-paper-notes/survey-virtual-yeast.md): a perspective on data, modelling and experiments for a virtual yeast (press: eight LLM-coordinated modules). **Why it matters for the virtual cell**: yeast deletion libraries are a high-coverage ground truth. Falsifiable: a model trained on part of the yeast knockout library generalizes to unseen deletions above a mean baseline.
+
+## Development as a world-model testbed (from the virtual embryos note)
+
+(note, aggregator-level) [survey-virtual-embryos](../02-paper-notes/survey-virtual-embryos.md): predictive embryo models combining single-cell and spatial data; the related NeurIPS Virtual Embryo Challenge has mutant-perturbation and forecasting tracks. Falsifiable: a spatio-temporal model predicts mutants better than interpolating wild-type stages.
