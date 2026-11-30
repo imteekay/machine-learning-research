@@ -644,13 +644,14 @@ Reproduce GEARS, a linear/additive baseline and a control-mean baseline on Norma
 - **Metric & success criterion**: E-distance, mixture-component recovery (fraction of responders predicted vs observed), calibrated metrics from "Diversity by Design"
 - **Progress signal**: predicted responder fractions match observed ones within CI on held-out perturbations
 
-**E4.4: Are we learning the target or the shortcut?**
+**E4.4: Are we learning the target or the shortcut?** ([write-up](../04-experiments/E4.4-target-or-shortcut/README.md))
 - **Hypothesis (H)**: after removing the shared "generic perturbation response" (Systema-style), your model's predictions still correlate with the *target-specific* response better than the linear baseline. *Null*: all apparent skill came from systematic variation
 - **Why it moves the research forward**: it is the hardest honest test. Passing it is what makes the virtual cell usable for target discovery; failing it tells you exactly what the model lacks
 - **Knowledge tested**: *domain*: generic stress / proliferation programs vs target-specific programs. *Technical*: residualization, permutation of perturbation labels, negative controls
 - **Design**: residualize predictions and truths by the average perturbation effect. Add a label-shuffled control model
 - **Metric & success criterion**: Pearson on residual Δ; the gap vs the label-shuffled model
 - **Progress signal**: this test runs automatically in your evaluation harness for every model you train from now on
+- **Result (K562 GWPS, 2,737 perturbations)**: supported, small effect. The mean baseline beats every model on raw Pearson (0.24 vs 0.16); after centering a co-response prior beats the shuffled control by +0.054 (centered 0.05, 0.10 with a close relative); another cell line's effect of the same gene reaches 0.18
 
 **E4.5: Does latent arithmetic predict the response of an unseen cell type?** ([write-up](../04-experiments/E4.5-scgen-unseen-cell-type/README.md))
 - **Hypothesis (H)**: a mini scGen VAE (latent δ learned on other cell types) predicts an unseen cell type's IFN-β response better than no change and than the gene-space mean shift, and keeps skill after removing the shared response. *Null*: all skill is the generic ISG program (no gain over the gene shift; residual matched by a shuffled-δ control)

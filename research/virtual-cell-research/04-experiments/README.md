@@ -24,6 +24,7 @@ One folder per experiment. Each holds the pre-registered write-up (`README.md`),
 | [E1.2](./E1.2-curation-vs-size/) | Does curation matter more than data size? | done (H rejected) | `curation_mini` |
 | [E2.2](./E2.2-finetune-vs-lora/) | Does fine-tuning a pretrained scFM beat baselines, at what label budget? | done (H rejected) | `peft_mini` |
 | [E3.3](./E3.3-chromatin-predicts-response/) | Does baseline chromatin predict which cells respond to a TF knockout? | done (not supported) | `chromresp_mini` |
+| [E4.4](./E4.4-target-or-shortcut/) | Are we learning the target or the shortcut? | done (H supported, small effect) | `shortcut_mini` |
 
 Cross-experiment learnings: [`LEARNINGS.md`](./LEARNINGS.md).
 

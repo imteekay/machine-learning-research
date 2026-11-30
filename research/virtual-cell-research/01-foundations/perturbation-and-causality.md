@@ -229,6 +229,8 @@ General pitfalls: (1) train/test leakage through shared control cells, batches, 
 
 **Measured on real data (E0.5).** In the Dixit K562 TF screen, correlation with a TF in control cells ranks the TF's knockout responders barely above chance (median AUROC 0.53 over 9 TFs; matched fake TFs reach 0.51-0.67) and its sign agrees with the knockout only 51% of the time. A hidden shared state (cell cycle, erythroid program) makes non-targets as co-expressed as true targets; the toy SCM in the test reproduces this (0.68 vs 0.57). So atlas co-expression is a weak prior for unseen knockouts, and any "beats co-expression" claim needs a matched random-gene null. See [E0.5](../04-experiments/E0.5-coexpression-vs-intervention/README.md).
 
+**Measured on real genome-wide data (E4.4).** On 2,737 active K562 perturbations the mean of the other perturbations reaches raw Pearson 0.24 with a held-out perturbation's Δ, above a response-embedding ridge or kNN (0.16) and above a label-shuffled control (0.14). After subtracting the training mean from both prediction and truth, the embedding models keep a small target-specific signal (centered Pearson 0.05 vs -0.004 for the shuffled control; Wilcoxon p ~ 1e-100), which rises from 0.02 to 0.10 from the lowest to the highest quartile of similarity to a training perturbation. The same gene's knockout in RPE1 gives centered 0.18 (top-50 genes 0.49). So raw Δ-Pearson cannot rank models, isolated genes are essentially unpredicted by co-response priors, and headroom from a good context prior is about 3.5×. See [E4.4](../04-experiments/E4.4-target-or-shortcut/README.md).
+
 ---
 
 ## 14. Falsifiable experiments tied to the roadmap
@@ -242,7 +244,7 @@ Existing write-ups: [E0.2](../04-experiments/E0.2-tf-knockout-targets/README.md)
 | E0.3 | Metrics (12), distributional (9) | at equal mean, E-distance separates a bimodal prediction from a mean-collapsed one while MSE on the mean does not | both metrics rank them the same |
 | E0.4 | Priors (5), systematic variation (10) | on a toy cell with a known GRN, a co-expression-embedding MLP beats a shuffled-embedding MLP and mean shift on unseen knockouts | no gain over shuffled embeddings (the model learned the shortcut) |
 | E4.5 | Latent arithmetic (3) | a mini scGen VAE beats gene-space shift and keeps skill after removing the shared response, on held-out cell types | residual skill matches a shuffled-δ control |
-| E4.4 | Systematic variation (10) | after residualizing the generic response, the model still beats the linear baseline | all apparent skill came from systematic variation |
+| E4.4 | Systematic variation (10) | after residualizing the generic response, the model still beats the linear baseline | all apparent skill came from systematic variation. **Observed (K562 GWPS): mean beats models on raw Pearson (0.24 vs 0.16); centered skill exceeds shuffled by +0.054, mostly for genes with a close training relative** |
 | E4.1 | Split axes (2), priors (5) | RNA + ATAC conditioning lowers OOD error versus the same model RNA-only for unseen knockouts and unseen contexts | gain within CI or gone after Systema correction |
 | E4.2 | Priors (5), causal (11) | ATAC gain concentrates on chromatin regulators/TFs and on genes with many distal peaks | gain uniform across classes |
 | E4.3 | Flow/diffusion (7, 8), sets (9) | flow-matching/OT models match observed responder fractions better than mean predictors at equal Δ accuracy | equal E-distance once the mean is matched |

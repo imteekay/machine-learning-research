@@ -37,6 +37,9 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - A model trained on one chemistry (10x 3' v3) does best on that chemistry at 8k cells (T_v3 F1 0.887 vs 0.871 for a mixed corpus) but loses 0.03 on other chemistries. Chemistry shift is a real domain shift even for coarse blood cell types. (E1.2, *new*)
 - Standard QC (≥ 500 genes, ≥ 1,000 counts; 84% of cells pass) changes annotation F1 by less than 0.01 at n ≥ 8k. Its gain is at 2k cells. (E1.2, *new*)
 
+- In K562 genome-wide Perturb-seq, essential-gene knockouts share a large generic response: the mean of the other perturbations has a raw Pearson of 0.24 with a held-out perturbation, higher than any prior-based model (0.16), and a label-shuffled model still gets 0.14. (E4.4, *new*; confirms E0.4's mechanism on real data)
+- Target-specific signal is concentrated in genes with a close relative among the training perturbations (same complexes): centered Pearson 0.02 → 0.10 from the lowest to the highest similarity quartile. Isolated genes are not predicted. (E4.4, *new*)
+
 ### Immunology and interferon signalling
 - The type-I IFN (ISG) response happens in every cell type but with different strength: monocytes respond hardest. The shared ISG program explains 70–84% of every type's response. (E1.1, E4.5, *new* → *confirmed*)
 - In Kang 2018, donors were multiplexed in the same lanes, so differences between donors are biology, not batch. (E1.1, *new*)
@@ -102,6 +105,8 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 
 - Heterogeneous-effect tests need a matched random-feature null and repeated sample splits: uncorrected per-TF p-values were different sets of TFs in each of three splits. Selecting features and evaluating on different halves avoids selection leakage. (E3.3, *new*)
 - Silent dtype overflow (int16 counts → negative counts) corrupted expression until a NaN surfaced in one seed: assert count ranges after loading. (E3.3, *new*)
+
+- Raw Δ-Pearson rewards the mean: report centered (Systema) Pearson, a shuffled-label control and a cross-context reference together. The same gene's knockout in another cell line (RPE1) is a useful headroom check: centered 0.18, top-50 0.49 vs 0.05 / 0.13 for a co-response prior. (E4.4, *new*)
 
 ## Open domains (next wave)
 

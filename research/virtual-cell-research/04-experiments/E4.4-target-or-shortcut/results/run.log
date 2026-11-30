@@ -1,0 +1,95 @@
+K562 active perturbations (2737, 8248) non-finite entries zeroed 6881
+0 0 {'mean': 0.0, 'ridge': 0.052, 'knn': 0.051, 'shuffled': -0.004}
+0 1 {'mean': 0.0, 'ridge': 0.057, 'knn': 0.053, 'shuffled': -0.012}
+0 2 {'mean': 0.0, 'ridge': 0.047, 'knn': 0.063, 'shuffled': 0.001}
+0 3 {'mean': 0.0, 'ridge': 0.045, 'knn': 0.059, 'shuffled': -0.009}
+0 4 {'mean': 0.0, 'ridge': 0.046, 'knn': 0.055, 'shuffled': 0.004}
+1 0 {'mean': 0.0, 'ridge': 0.057, 'knn': 0.06, 'shuffled': -0.002}
+1 1 {'mean': 0.0, 'ridge': 0.053, 'knn': 0.035, 'shuffled': 0.001}
+1 2 {'mean': 0.0, 'ridge': 0.062, 'knn': 0.066, 'shuffled': -0.003}
+1 3 {'mean': 0.0, 'ridge': 0.05, 'knn': 0.045, 'shuffled': -0.01}
+1 4 {'mean': 0.0, 'ridge': 0.058, 'knn': 0.067, 'shuffled': -0.007}
+2 0 {'mean': 0.0, 'ridge': 0.043, 'knn': 0.054, 'shuffled': 0.002}
+2 1 {'mean': 0.0, 'ridge': 0.057, 'knn': 0.054, 'shuffled': -0.002}
+2 2 {'mean': 0.0, 'ridge': 0.047, 'knn': 0.047, 'shuffled': 0.001}
+2 3 {'mean': 0.0, 'ridge': 0.047, 'knn': 0.045, 'shuffled': 0.006}
+2 4 {'mean': 0.0, 'ridge': 0.059, 'knn': 0.064, 'shuffled': -0.007}
+{
+ "n_perturbations": 2737,
+ "mean": {
+  "raw": 0.23729170852190207,
+  "cen": 0.0,
+  "top": 0.0
+ },
+ "ridge": {
+  "raw": 0.15832432795820514,
+  "cen": 0.04885953398602435,
+  "top": 0.12626700182983241
+ },
+ "knn": {
+  "raw": 0.1645127244468645,
+  "cen": 0.05041458030685991,
+  "top": 0.13629235268476436
+ },
+ "shuffled": {
+  "raw": 0.14076086769788734,
+  "cen": -0.0036405510582563547,
+  "top": -0.00963331733180286
+ },
+ "xline": {
+  "raw": 0.24993625784005158,
+  "cen": 0.18349144683967294,
+  "top": 0.48591465034145864
+ },
+ "ridge_minus_shuffled_cen": {
+  "median": 0.053687527106641875,
+  "wilcoxon_p": 7.497003951923836e-104
+ },
+ "knn_minus_shuffled_cen": {
+  "median": 0.05540072547875938,
+  "wilcoxon_p": 8.053014909544954e-99
+ },
+ "mean_over_best_raw": 1.4423912151460616,
+ "H_a": true,
+ "H_b": true,
+ "knn_cen_by_strength_quartile": [
+  0.076,
+  0.055,
+  0.043,
+  0.033
+ ],
+ "ridge_cen_by_strength_quartile": [
+  0.054,
+  0.035,
+  0.037,
+  0.079
+ ],
+ "knn_cen_by_similarity_quartile": [
+  0.023,
+  0.042,
+  0.062,
+  0.098
+ ],
+ "ridge_cen_by_similarity_quartile": [
+  0.023,
+  0.044,
+  0.048,
+  0.104
+ ],
+ "knn_top_by_similarity_quartile": [
+  0.064,
+  0.124,
+  0.155,
+  0.231
+ ],
+ "similarity_quartile_edges": [
+  0.077,
+  0.175,
+  0.251,
+  0.362,
+  0.851
+ ],
+ "xline_n": 1374,
+ "frac_knn_cen_gt_0.1": 0.36134453781512604,
+ "frac_ridge_cen_gt_0.1": 0.33649981731823164
+}
