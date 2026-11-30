@@ -804,7 +804,7 @@ World models and virtual-cell frameworks:
 
 Histology bridge (scalable clinical route):
 
-- [ ] [OmiCLIP: A visual–omics foundation model to bridge histopathology with spatial transcriptomics](https://www.nature.com/articles/s41592-025-02707-1) (2025 Nature Methods): contrastive H&E ↔ expression
+- [ ] [OmiCLIP: A visual–omics foundation model to bridge histopathology with spatial transcriptomics](https://www.nature.com/articles/s41592-025-02707-1) (2025 Nature Methods): contrastive H&E ↔ expression ([Notes](../02-paper-notes/omiclip-loki.md))
 - [ ] [STPath: a generative foundation model for integrating spatial transcriptomics and whole-slide images](https://www.nature.com/articles/s41746-025-02020-3) (2025 npj Digital Medicine): generate spatial expression from slides ([Notes](../02-paper-notes/stpath.md))
 - [ ] [HEX: AI-enabled virtual spatial proteomics from histopathology for interpretable biomarker discovery in lung cancer](https://www.nature.com/articles/s41591-025-04060-4) (2026 Nature Medicine): clinical-grade example of virtual spatial omics ([Notes](../02-paper-notes/hex-virtual-spatial-proteomics.md))
 - [ ] [DeepSpot-M: transcriptome-wide virtual spatial transcriptomics from histology](https://www.medrxiv.org/content/10.64898/2026.06.19.26356060v1) (2026 medRxiv) and [STORM: spatial transcriptomics + histology for discovery and clinical prediction](https://arxiv.org/abs/2604.03630) (2026 arXiv): newest histology–omics models ([Notes](../02-paper-notes/deepspot-m-and-storm.md))
