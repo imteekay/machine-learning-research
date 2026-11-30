@@ -832,7 +832,7 @@ Clinical applications and translation:
 
 Lab-in-the-loop and agents:
 
-- [ ] [Active learning framework leveraging transcriptomics identifies modulators of disease phenotypes](https://www.science.org/doi/10.1126/science.adi8577) (2025 Science): active learning applied to disease phenotypes
+- [ ] [Active learning framework leveraging transcriptomics identifies modulators of disease phenotypes](https://www.science.org/doi/10.1126/science.adi8577) (2025 Science): active learning applied to disease phenotypes ([Notes](../02-paper-notes/active-learning-drugreflector.md))
 - [ ] [Many needles in a haystack: Active hit discovery for perturbation experiments](https://arxiv.org/abs/2605.10196) (2026 ICML): experimental design for screens
 - [ ] [CellForge: Agentic Design of Virtual Cell Models](https://arxiv.org/abs/2508.02276) (2025 arXiv): agents that build perturbation models
 - [ ] [CellVoyager: AI compbio agent generates new insights by autonomously analyzing biological data](https://www.nature.com/articles/s41592-026-03029-6) (2026 Nature Methods) and [Autonomous biomedical research with an AI agent](https://www.science.org/doi/10.1126/science.adz4351) (2026 Science): autonomous analysis

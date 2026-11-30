@@ -166,3 +166,7 @@ $$\text{Drug } B \xrightarrow{\text{Latent Similarity}} \text{ Behaves like Drug
 ## Closed-loop discovery (from the closed-loop review placeholder)
 
 (note, unread) [closed-loop-target-discovery-virtual-cell](../02-paper-notes/closed-loop-target-discovery-virtual-cell.md): source inaccessible; related work reports a ~3x PPV gain from closing the loop in T-cell activation. Falsifiable: an acquisition-driven loop finds more hits per round than random at equal budget (E6.3).
+
+## Closed-loop hit-rate gains (from the DrugReflector note)
+
+(note, abstract-level) [active-learning-drugreflector](../02-paper-notes/active-learning-drugreflector.md): an active-learning loop on transcriptomic signatures raised phenotypic hit rate 13–17× in two hematological campaigns. **Why it matters for the virtual cell**: it is the best-evidenced model-in-the-loop result. Falsifiable: active selection beats a one-shot predictor trained on the same initial data (E6.3).
