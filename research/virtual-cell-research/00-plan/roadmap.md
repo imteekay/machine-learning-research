@@ -957,7 +957,7 @@ Moved from the [research proposal](./research-proposal.md). Each item is also pl
 ### Courses
 
 - [Multimodal AI](https://www.youtube.com/playlist?list=PLWzwL390pi04) (Phase 0)
-  - [ ] [Course](https://mit-mi.github.io/mmai-course/spring2026)
+  - [ ] [Course](https://mit-mi.github.io/mmai-course/spring2026) ([Notes](../02-paper-notes/mit-multimodal-ai-course.md))
 
 ### Articles
 
