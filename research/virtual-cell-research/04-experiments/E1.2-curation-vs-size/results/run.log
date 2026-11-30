@@ -1,0 +1,104 @@
+{'A': 64000, 'T': 30000, 'V': 45000} QC pass {'A': 0.841, 'T': 0.825, 'V': 0.76}
+{'seed': 0, 'corpus': 'A_het', 'n_req': 2000, 'n': 2000, 'model': 'lr', 'f1_all': 0.798, 'f1_v3': 0.819, 'f1_nonv3': 0.787, 'n_chem': 17, 'n_ds': 58}
+{'seed': 0, 'corpus': 'A_het', 'n_req': 2000, 'n': 2000, 'model': 'mlp', 'f1_all': 0.772, 'f1_v3': 0.799, 'f1_nonv3': 0.758, 'n_chem': 17, 'n_ds': 58}
+{'seed': 0, 'corpus': 'A_qc', 'n_req': 2000, 'n': 2000, 'model': 'lr', 'f1_all': 0.813, 'f1_v3': 0.825, 'f1_nonv3': 0.804, 'n_chem': 17, 'n_ds': 58}
+{'seed': 0, 'corpus': 'A_qc', 'n_req': 2000, 'n': 2000, 'model': 'mlp', 'f1_all': 0.821, 'f1_v3': 0.838, 'f1_nonv3': 0.812, 'n_chem': 17, 'n_ds': 58}
+{'seed': 0, 'corpus': 'B_uniform', 'n_req': 2000, 'n': 2000, 'model': 'lr', 'f1_all': 0.762, 'f1_v3': 0.802, 'f1_nonv3': 0.744, 'n_chem': 1, 'n_ds': 19}
+{'seed': 0, 'corpus': 'B_uniform', 'n_req': 2000, 'n': 2000, 'model': 'mlp', 'f1_all': 0.764, 'f1_v3': 0.808, 'f1_nonv3': 0.741, 'n_chem': 1, 'n_ds': 19}
+{'seed': 0, 'corpus': 'A_het', 'n_req': 8000, 'n': 8000, 'model': 'lr', 'f1_all': 0.858, 'f1_v3': 0.877, 'f1_nonv3': 0.85, 'n_chem': 17, 'n_ds': 58}
+{'seed': 0, 'corpus': 'A_het', 'n_req': 8000, 'n': 8000, 'model': 'mlp', 'f1_all': 0.864, 'f1_v3': 0.879, 'f1_nonv3': 0.857, 'n_chem': 17, 'n_ds': 58}
+{'seed': 0, 'corpus': 'A_qc', 'n_req': 8000, 'n': 8000, 'model': 'lr', 'f1_all': 0.854, 'f1_v3': 0.875, 'f1_nonv3': 0.843, 'n_chem': 17, 'n_ds': 58}
+{'seed': 0, 'corpus': 'A_qc', 'n_req': 8000, 'n': 8000, 'model': 'mlp', 'f1_all': 0.866, 'f1_v3': 0.89, 'f1_nonv3': 0.856, 'n_chem': 17, 'n_ds': 58}
+{'seed': 0, 'corpus': 'B_uniform', 'n_req': 8000, 'n': 8000, 'model': 'lr', 'f1_all': 0.836, 'f1_v3': 0.883, 'f1_nonv3': 0.82, 'n_chem': 1, 'n_ds': 19}
+{'seed': 0, 'corpus': 'B_uniform', 'n_req': 8000, 'n': 8000, 'model': 'mlp', 'f1_all': 0.835, 'f1_v3': 0.879, 'f1_nonv3': 0.818, 'n_chem': 1, 'n_ds': 19}
+{'seed': 0, 'corpus': 'A_het', 'n_req': 32000, 'n': 32000, 'model': 'lr', 'f1_all': 0.869, 'f1_v3': 0.885, 'f1_nonv3': 0.86, 'n_chem': 17, 'n_ds': 58}
+{'seed': 0, 'corpus': 'A_het', 'n_req': 32000, 'n': 32000, 'model': 'mlp', 'f1_all': 0.887, 'f1_v3': 0.899, 'f1_nonv3': 0.882, 'n_chem': 17, 'n_ds': 58}
+{'seed': 0, 'corpus': 'A_qc', 'n_req': 32000, 'n': 32000, 'model': 'lr', 'f1_all': 0.867, 'f1_v3': 0.889, 'f1_nonv3': 0.855, 'n_chem': 17, 'n_ds': 58}
+{'seed': 0, 'corpus': 'A_qc', 'n_req': 32000, 'n': 32000, 'model': 'mlp', 'f1_all': 0.886, 'f1_v3': 0.889, 'f1_nonv3': 0.883, 'n_chem': 17, 'n_ds': 58}
+{'seed': 0, 'corpus': 'B_uniform', 'n_req': 32000, 'n': 32000, 'model': 'lr', 'f1_all': 0.831, 'f1_v3': 0.877, 'f1_nonv3': 0.815, 'n_chem': 1, 'n_ds': 19}
+{'seed': 0, 'corpus': 'B_uniform', 'n_req': 32000, 'n': 32000, 'model': 'mlp', 'f1_all': 0.838, 'f1_v3': 0.884, 'f1_nonv3': 0.824, 'n_chem': 1, 'n_ds': 19}
+{'seed': 0, 'corpus': 'A_het', 'n_req': 64000, 'n': 64000, 'model': 'lr', 'f1_all': 0.872, 'f1_v3': 0.885, 'f1_nonv3': 0.866, 'n_chem': 17, 'n_ds': 58}
+{'seed': 0, 'corpus': 'A_het', 'n_req': 64000, 'n': 64000, 'model': 'mlp', 'f1_all': 0.888, 'f1_v3': 0.904, 'f1_nonv3': 0.883, 'n_chem': 17, 'n_ds': 58}
+{'seed': 1, 'corpus': 'A_het', 'n_req': 2000, 'n': 2000, 'model': 'lr', 'f1_all': 0.799, 'f1_v3': 0.798, 'f1_nonv3': 0.795, 'n_chem': 17, 'n_ds': 58}
+{'seed': 1, 'corpus': 'A_het', 'n_req': 2000, 'n': 2000, 'model': 'mlp', 'f1_all': 0.808, 'f1_v3': 0.823, 'f1_nonv3': 0.8, 'n_chem': 17, 'n_ds': 58}
+{'seed': 1, 'corpus': 'A_qc', 'n_req': 2000, 'n': 2000, 'model': 'lr', 'f1_all': 0.804, 'f1_v3': 0.817, 'f1_nonv3': 0.797, 'n_chem': 17, 'n_ds': 58}
+{'seed': 1, 'corpus': 'A_qc', 'n_req': 2000, 'n': 2000, 'model': 'mlp', 'f1_all': 0.817, 'f1_v3': 0.818, 'f1_nonv3': 0.814, 'n_chem': 17, 'n_ds': 58}
+{'seed': 1, 'corpus': 'B_uniform', 'n_req': 2000, 'n': 2000, 'model': 'lr', 'f1_all': 0.787, 'f1_v3': 0.828, 'f1_nonv3': 0.771, 'n_chem': 1, 'n_ds': 19}
+{'seed': 1, 'corpus': 'B_uniform', 'n_req': 2000, 'n': 2000, 'model': 'mlp', 'f1_all': 0.801, 'f1_v3': 0.843, 'f1_nonv3': 0.784, 'n_chem': 1, 'n_ds': 19}
+{'seed': 1, 'corpus': 'A_het', 'n_req': 8000, 'n': 8000, 'model': 'lr', 'f1_all': 0.849, 'f1_v3': 0.864, 'f1_nonv3': 0.841, 'n_chem': 17, 'n_ds': 58}
+{'seed': 1, 'corpus': 'A_het', 'n_req': 8000, 'n': 8000, 'model': 'mlp', 'f1_all': 0.859, 'f1_v3': 0.878, 'f1_nonv3': 0.851, 'n_chem': 17, 'n_ds': 58}
+{'seed': 1, 'corpus': 'A_qc', 'n_req': 8000, 'n': 8000, 'model': 'lr', 'f1_all': 0.855, 'f1_v3': 0.877, 'f1_nonv3': 0.844, 'n_chem': 17, 'n_ds': 58}
+{'seed': 1, 'corpus': 'A_qc', 'n_req': 8000, 'n': 8000, 'model': 'mlp', 'f1_all': 0.868, 'f1_v3': 0.878, 'f1_nonv3': 0.862, 'n_chem': 17, 'n_ds': 58}
+{'seed': 1, 'corpus': 'B_uniform', 'n_req': 8000, 'n': 8000, 'model': 'lr', 'f1_all': 0.84, 'f1_v3': 0.892, 'f1_nonv3': 0.82, 'n_chem': 1, 'n_ds': 19}
+{'seed': 1, 'corpus': 'B_uniform', 'n_req': 8000, 'n': 8000, 'model': 'mlp', 'f1_all': 0.856, 'f1_v3': 0.902, 'f1_nonv3': 0.84, 'n_chem': 1, 'n_ds': 19}
+{'seed': 1, 'corpus': 'A_het', 'n_req': 32000, 'n': 32000, 'model': 'lr', 'f1_all': 0.869, 'f1_v3': 0.881, 'f1_nonv3': 0.863, 'n_chem': 17, 'n_ds': 58}
+{'seed': 1, 'corpus': 'A_het', 'n_req': 32000, 'n': 32000, 'model': 'mlp', 'f1_all': 0.889, 'f1_v3': 0.897, 'f1_nonv3': 0.885, 'n_chem': 17, 'n_ds': 58}
+{'seed': 1, 'corpus': 'A_qc', 'n_req': 32000, 'n': 32000, 'model': 'lr', 'f1_all': 0.866, 'f1_v3': 0.885, 'f1_nonv3': 0.855, 'n_chem': 17, 'n_ds': 58}
+{'seed': 1, 'corpus': 'A_qc', 'n_req': 32000, 'n': 32000, 'model': 'mlp', 'f1_all': 0.883, 'f1_v3': 0.897, 'f1_nonv3': 0.875, 'n_chem': 17, 'n_ds': 58}
+{'seed': 1, 'corpus': 'B_uniform', 'n_req': 32000, 'n': 32000, 'model': 'lr', 'f1_all': 0.838, 'f1_v3': 0.873, 'f1_nonv3': 0.824, 'n_chem': 1, 'n_ds': 19}
+{'seed': 1, 'corpus': 'B_uniform', 'n_req': 32000, 'n': 32000, 'model': 'mlp', 'f1_all': 0.841, 'f1_v3': 0.878, 'f1_nonv3': 0.828, 'n_chem': 1, 'n_ds': 19}
+{'seed': 1, 'corpus': 'A_het', 'n_req': 64000, 'n': 64000, 'model': 'lr', 'f1_all': 0.872, 'f1_v3': 0.892, 'f1_nonv3': 0.863, 'n_chem': 17, 'n_ds': 58}
+{'seed': 1, 'corpus': 'A_het', 'n_req': 64000, 'n': 64000, 'model': 'mlp', 'f1_all': 0.89, 'f1_v3': 0.905, 'f1_nonv3': 0.884, 'n_chem': 17, 'n_ds': 58}
+{'seed': 2, 'corpus': 'A_het', 'n_req': 2000, 'n': 2000, 'model': 'lr', 'f1_all': 0.787, 'f1_v3': 0.789, 'f1_nonv3': 0.782, 'n_chem': 17, 'n_ds': 58}
+{'seed': 2, 'corpus': 'A_het', 'n_req': 2000, 'n': 2000, 'model': 'mlp', 'f1_all': 0.745, 'f1_v3': 0.715, 'f1_nonv3': 0.747, 'n_chem': 17, 'n_ds': 58}
+{'seed': 2, 'corpus': 'A_qc', 'n_req': 2000, 'n': 2000, 'model': 'lr', 'f1_all': 0.801, 'f1_v3': 0.801, 'f1_nonv3': 0.797, 'n_chem': 17, 'n_ds': 58}
+{'seed': 2, 'corpus': 'A_qc', 'n_req': 2000, 'n': 2000, 'model': 'mlp', 'f1_all': 0.795, 'f1_v3': 0.803, 'f1_nonv3': 0.789, 'n_chem': 17, 'n_ds': 58}
+{'seed': 2, 'corpus': 'B_uniform', 'n_req': 2000, 'n': 2000, 'model': 'lr', 'f1_all': 0.788, 'f1_v3': 0.827, 'f1_nonv3': 0.771, 'n_chem': 1, 'n_ds': 19}
+{'seed': 2, 'corpus': 'B_uniform', 'n_req': 2000, 'n': 2000, 'model': 'mlp', 'f1_all': 0.779, 'f1_v3': 0.827, 'f1_nonv3': 0.759, 'n_chem': 1, 'n_ds': 19}
+{'seed': 2, 'corpus': 'A_het', 'n_req': 8000, 'n': 8000, 'model': 'lr', 'f1_all': 0.853, 'f1_v3': 0.871, 'f1_nonv3': 0.845, 'n_chem': 17, 'n_ds': 58}
+{'seed': 2, 'corpus': 'A_het', 'n_req': 8000, 'n': 8000, 'model': 'mlp', 'f1_all': 0.867, 'f1_v3': 0.895, 'f1_nonv3': 0.856, 'n_chem': 17, 'n_ds': 58}
+{'seed': 2, 'corpus': 'A_qc', 'n_req': 8000, 'n': 8000, 'model': 'lr', 'f1_all': 0.857, 'f1_v3': 0.873, 'f1_nonv3': 0.846, 'n_chem': 17, 'n_ds': 58}
+{'seed': 2, 'corpus': 'A_qc', 'n_req': 8000, 'n': 8000, 'model': 'mlp', 'f1_all': 0.866, 'f1_v3': 0.888, 'f1_nonv3': 0.855, 'n_chem': 17, 'n_ds': 58}
+{'seed': 2, 'corpus': 'B_uniform', 'n_req': 8000, 'n': 8000, 'model': 'lr', 'f1_all': 0.836, 'f1_v3': 0.886, 'f1_nonv3': 0.818, 'n_chem': 1, 'n_ds': 19}
+/Users/leandro.kinoshita/projects/machine-learning-research/research/virtual-cell-research/04-experiments/E1.2-curation-vs-size/.venv/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (60) reached and the optimization hasn't converged yet.
+  warnings.warn(
+{'seed': 2, 'corpus': 'B_uniform', 'n_req': 8000, 'n': 8000, 'model': 'mlp', 'f1_all': 0.845, 'f1_v3': 0.891, 'f1_nonv3': 0.828, 'n_chem': 1, 'n_ds': 19}
+{'seed': 2, 'corpus': 'A_het', 'n_req': 32000, 'n': 32000, 'model': 'lr', 'f1_all': 0.868, 'f1_v3': 0.884, 'f1_nonv3': 0.86, 'n_chem': 17, 'n_ds': 58}
+{'seed': 2, 'corpus': 'A_het', 'n_req': 32000, 'n': 32000, 'model': 'mlp', 'f1_all': 0.883, 'f1_v3': 0.901, 'f1_nonv3': 0.876, 'n_chem': 17, 'n_ds': 58}
+{'seed': 2, 'corpus': 'A_qc', 'n_req': 32000, 'n': 32000, 'model': 'lr', 'f1_all': 0.87, 'f1_v3': 0.889, 'f1_nonv3': 0.859, 'n_chem': 17, 'n_ds': 58}
+{'seed': 2, 'corpus': 'A_qc', 'n_req': 32000, 'n': 32000, 'model': 'mlp', 'f1_all': 0.882, 'f1_v3': 0.896, 'f1_nonv3': 0.874, 'n_chem': 17, 'n_ds': 58}
+{'seed': 2, 'corpus': 'B_uniform', 'n_req': 32000, 'n': 32000, 'model': 'lr', 'f1_all': 0.823, 'f1_v3': 0.871, 'f1_nonv3': 0.804, 'n_chem': 1, 'n_ds': 19}
+{'seed': 2, 'corpus': 'B_uniform', 'n_req': 32000, 'n': 32000, 'model': 'mlp', 'f1_all': 0.833, 'f1_v3': 0.882, 'f1_nonv3': 0.817, 'n_chem': 1, 'n_ds': 19}
+{'seed': 2, 'corpus': 'A_het', 'n_req': 64000, 'n': 64000, 'model': 'lr', 'f1_all': 0.871, 'f1_v3': 0.888, 'f1_nonv3': 0.863, 'n_chem': 17, 'n_ds': 58}
+{'seed': 2, 'corpus': 'A_het', 'n_req': 64000, 'n': 64000, 'model': 'mlp', 'f1_all': 0.89, 'f1_v3': 0.909, 'f1_nonv3': 0.883, 'n_chem': 17, 'n_ds': 58}
+                             n  f1_all  f1_v3  f1_nonv3
+corpus    n_req model                                  
+A_het     2000  lr      2000.0   0.795  0.802     0.788
+                mlp     2000.0   0.775  0.779     0.768
+          8000  lr      8000.0   0.853  0.871     0.845
+                mlp     8000.0   0.863  0.884     0.855
+          32000 lr     32000.0   0.868  0.883     0.861
+                mlp    32000.0   0.886  0.899     0.881
+          64000 lr     64000.0   0.872  0.889     0.864
+                mlp    64000.0   0.890  0.906     0.883
+A_qc      2000  lr      2000.0   0.806  0.815     0.799
+                mlp     2000.0   0.811  0.819     0.805
+          8000  lr      8000.0   0.855  0.875     0.845
+                mlp     8000.0   0.867  0.885     0.858
+          32000 lr     32000.0   0.868  0.888     0.856
+                mlp    32000.0   0.884  0.894     0.878
+B_uniform 2000  lr      2000.0   0.779  0.819     0.762
+                mlp     2000.0   0.781  0.826     0.761
+          8000  lr      8000.0   0.837  0.887     0.819
+                mlp     8000.0   0.846  0.891     0.829
+          32000 lr     32000.0   0.831  0.874     0.814
+                mlp    32000.0   0.837  0.881     0.823
+{
+ "lr": {
+  "B8k_minus_A32k": -0.03111784342320134,
+  "B8k_minus_A8k": -0.01609810504598978,
+  "boot95_B8k_minus_A32k_seed0": [
+   -0.046821337737194414,
+   -0.017869103221990996
+  ]
+ },
+ "mlp": {
+  "B8k_minus_A32k": -0.04067884233726197,
+  "B8k_minus_A8k": -0.017671458507501365,
+  "boot95_B8k_minus_A32k_seed0": [
+   -0.06109435138101934,
+   -0.04432731291695043
+  ]
+ },
+ "H_holds": false
+}

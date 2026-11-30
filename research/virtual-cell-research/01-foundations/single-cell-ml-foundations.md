@@ -242,3 +242,8 @@ Roadmap IDs from `../00-plan/roadmap.md`; thesis hypotheses from `../00-plan/res
 | E4.5 | Does latent arithmetic (scGen) transfer to unseen cell types vs a text-prior kNN (LangPert-style)? (section 11) | The text prior adds nothing for poorly annotated genes | Decide if LLM priors enter the thesis model |
 
 Standing rule for all of them (from VCBench): report linear and kNN baselines, donor-level splits, CIs across seeds, and a pretraining-overlap statement where possible.
+
+
+## Data curation vs size (E1.2)
+
+On CELLxGENE blood (139k cells, donor-level split, 7-class annotation, PCA + linear / MLP), a chemistry-uniform 8k corpus beat a mixed 8k corpus on its own chemistry (T_v3 F1 0.887 vs 0.871) but lost 0.03 to 0.04 macro-F1 against a 4× larger mixed corpus on mixed-chemistry unseen donors (95% donor-bootstrap CI excludes 0). Uniform data saturates early (8k → 32k: no gain) while mixed data keeps improving until about 32k and then flattens. Basic QC adds under 0.01 beyond 2k cells. Rule for the pipeline: curate for known covariates (chemistry, dataset) and keep diversity; do not scale cells of one kind. Caveat: dataset count is confounded with chemistry (19 vs 58 datasets) and Census cannot be reprocessed from reads. See [E1.2](../04-experiments/E1.2-curation-vs-size/README.md).

@@ -33,6 +33,10 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - Subpopulation responses concentrate in epigenetic regulators (HDAC inhibitors: 62 of 86 heterogeneous conditions) and Aurora kinase inhibitors, and grow with dose (2.6% at 10 nM to 17% at 10 µM). (E4.3, *new*)
 - A new dose of a known drug is easy to predict; a new drug from its MoA label alone is hard (mean-shift Pearson 0.53 vs 0.97 for the oracle). (E4.3, *new*)
 
+### Technical variation: chemistry and QC
+- A model trained on one chemistry (10x 3' v3) does best on that chemistry at 8k cells (T_v3 F1 0.887 vs 0.871 for a mixed corpus) but loses 0.03 on other chemistries. Chemistry shift is a real domain shift even for coarse blood cell types. (E1.2, *new*)
+- Standard QC (≥ 500 genes, ≥ 1,000 counts; 84% of cells pass) changes annotation F1 by less than 0.01 at n ≥ 8k. Its gain is at 2k cells. (E1.2, *new*)
+
 ### Immunology and interferon signalling
 - The type-I IFN (ISG) response happens in every cell type but with different strength: monocytes respond hardest. The shared ISG program explains 70–84% of every type's response. (E1.1, E4.5, *new* → *confirmed*)
 - In Kang 2018, donors were multiplexed in the same lanes, so differences between donors are biology, not batch. (E1.1, *new*)
@@ -86,6 +90,8 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - Spatial block CV is required. What the model can explain is bounded by its receptive field. (E5.1, *new*)
 
 - Always add a matched random-gene null: fake TFs of matched expression already reach AUROC 0.51–0.67 against a knockout's responders, because variable genes respond to everything. Rank-based fixed-size responder sets avoid the 0–1,364 swing of an FDR cutoff. (E0.5, *new*)
+
+- Coarse annotation on unseen donors plateaus around 8k cells for one chemistry and 32k for a mixed corpus (PCA + LR / MLP, 7 classes). Past that, more of the same cells adds < 0.005 F1. Diversity (chemistries, datasets) is worth more than size. (E1.2, *new*; consistent with the scaling note in Phase 2)
 
 ## Open domains (next wave)
 

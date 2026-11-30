@@ -21,6 +21,7 @@ One folder per experiment. Each holds the pre-registered write-up (`README.md`),
 | [E5.3](./E5.3-cross-tissue-niches/) | Does a niche model generalize to unseen tissues? | done | `novae_mini` |
 | [E6.3](./E6.3-active-learning-loop/) | Does closing the loop make discovery cheaper? | done | `loop_mini` |
 | [E0.5](./E0.5-coexpression-vs-intervention/) | Does observational co-expression predict knockout effects? | done (H rejected) | `coexp_mini` |
+| [E1.2](./E1.2-curation-vs-size/) | Does curation matter more than data size? | done (H rejected) | `curation_mini` |
 
 Cross-experiment learnings: [`LEARNINGS.md`](./LEARNINGS.md).
 

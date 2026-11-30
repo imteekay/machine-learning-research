@@ -314,13 +314,14 @@ Build a pipeline (config-driven, version-controlled) that pulls a CELLxGENE Cens
 - **Metric & success criterion**: variance explained by batch vs cell type (linear mixed model on the latent space). scIB bio-conservation vs batch-removal. Disease-vs-healthy classifier AUROC on the held-out study (donor-level split). H holds if batch variance drops and disease AUROC does not
 - **Progress signal**: you can predict which method over-corrects on your data and say why
 
-**E1.2: Does data curation matter more than data size?**
+**E1.2: Does data curation matter more than data size?** ([write-up](../04-experiments/E1.2-curation-vs-size/README.md))
 - **Hypothesis (H)**: a model trained on a smaller, uniformly processed dataset (scBaseCount-style) matches or beats one trained on a larger, heterogeneously processed dataset for cell-type annotation on unseen donors. *Null*: more data always wins
 - **Why it moves the research forward**: it decides where pretraining effort goes (curation vs scale) and previews the scaling debate of Phase 2
 - **Knowledge tested**: *domain*: sources of technical variation (chemistry versions, alignment, reference genomes). *Technical*: learning curves, donor-level splits, controlled ablations
 - **Design**: same tissue, two corpora of different size and processing uniformity. Train identical classifiers (logistic regression on PCA + a small MLP). Evaluate on held-out donors
 - **Metric & success criterion**: macro-F1 on unseen donors, with a learning curve over data size
 - **Progress signal**: a written data policy for your Master's pipeline (what to include, how to process it)
+- **Result**: H rejected on mixed-chemistry unseen donors (B 8k − A 32k = −0.03); supported within chemistry (10x 3' v3). Diversity beats uniformity, size plateaus past ~8–32k cells
 
 **E1.3: How identifiable are donors in your training data?** ([write-up](../04-experiments/E1.3-donor-reidentification/README.md))
 - **Hypothesis (H)**: donor identity can be predicted from expression profiles (e.g., via sex/HLA/eQTL-linked genes) well above chance, and removing those genes lowers re-identification risk with little loss in cell-type accuracy. *Null*: donors are not identifiable from count matrices
