@@ -345,3 +345,7 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## Generalization falls with train–test dissimilarity (from the VCBench in-the-wild note)
 
 (note) [vcbench-in-the-wild](../02-paper-notes/vcbench-in-the-wild.md): with embedding-guided holdouts, top-50 DE overlap fell 21% below random while PDCorr fell only 3%; Kang models had PDCorr >0.9 but top-50 DE overlap ~0.35; Linear Additive had the best mean rank on held-out donors. **Why it matters for the virtual cell**: aggregate correlation hides lost affected genes; extra data helps only if it narrows the distance to the target. Falsifiable: error rises monotonically with train–test distance.
+
+## Efficacy prediction as dose proxy (from the DeepRNAi placeholder)
+
+(note, unread) [deeprnai](../02-paper-notes/deeprnai.md): source inaccessible. Idea worth testing regardless: sequence-based knockdown predictors could explain escaper fractions in Perturb-seq. Falsifiable: predicted efficacy explains part of the escaper rate.
