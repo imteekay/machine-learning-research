@@ -405,3 +405,7 @@ Related material outside this folder: [`../00-plan/roadmap.md`](../00-plan/roadm
 ## Open: do "spatial" models use space? (from the spatial-FM evaluation note, placeholder)
 
 (note, unread) [spatial-fm-multiscale-evaluation](../02-paper-notes/spatial-fm-multiscale-evaluation.md): the source was inaccessible. The control is cheap regardless: permute spatial coordinates within a tissue and compare. Falsifiable: a spatial model's score is unchanged under permutation, meaning it ignores space.
+
+## Scale vs grounding (from the native-biology-LMs note)
+
+(note, partial abstract) [survey-native-biological-language-models](../02-paper-notes/survey-native-biological-language-models.md): argues scaling alone will not teach AI biology; ground models in canonical biological processes and world models. **Why it matters for the virtual cell**: consistent with the data on scaling returns. Falsifiable: perturbation prediction scaling with pretraining data is flat past a threshold.
