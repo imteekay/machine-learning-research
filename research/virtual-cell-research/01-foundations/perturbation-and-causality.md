@@ -231,6 +231,8 @@ General pitfalls: (1) train/test leakage through shared control cells, batches, 
 
 **Measured on real genome-wide data (E4.4).** On 2,737 active K562 perturbations the mean of the other perturbations reaches raw Pearson 0.24 with a held-out perturbation's Δ, above a response-embedding ridge or kNN (0.16) and above a label-shuffled control (0.14). After subtracting the training mean from both prediction and truth, the embedding models keep a small target-specific signal (centered Pearson 0.05 vs -0.004 for the shuffled control; Wilcoxon p ~ 1e-100), which rises from 0.02 to 0.10 from the lowest to the highest quartile of similarity to a training perturbation. The same gene's knockout in RPE1 gives centered 0.18 (top-50 genes 0.49). So raw Δ-Pearson cannot rank models, isolated genes are essentially unpredicted by co-response priors, and headroom from a good context prior is about 3.5×. See [E4.4](../04-experiments/E4.4-target-or-shortcut/README.md).
 
+**Measured rollouts (E6.4).** On the Perturb-Multiome time course (days 7, 9, 11, 14; 19 held-out TF knockouts given only their day-7 cells) a one-step map trained on optimal-transport pairs and applied recursively keeps the energy distance to the observed population at 0.11, 0.24 and 0.40 at days 9, 11 and 14, against 0.28, 0.73 and 1.58 for generic (NT) dynamics and 37.5 for no change at day 14; it wins over generic dynamics in 19 of 19 knockouts at day 14 and keeps a knockout-specific gene-level correlation (0.39 vs 0.09). A small JEPA-style latent rollout (EMA target encoder, no reconstruction loss, ridge decoder) was worse at every horizon (0.83, 2.8, 8.3) and carries a decode-encode floor of 0.71, so latent prediction needs a reconstruction path or latent-space evaluation. Gene-level mean change is dominated by the shared differentiation program (r = 0.99), so score rollouts relative to NT at the same day and with a distributional metric. See [E6.4](../04-experiments/E6.4-multistep-rollouts/README.md).
+
 ---
 
 ## 14. Falsifiable experiments tied to the roadmap
@@ -250,7 +252,7 @@ Existing write-ups: [E0.2](../04-experiments/E0.2-tf-knockout-targets/README.md)
 | E4.3 | Flow/diffusion (7, 8), sets (9) | flow-matching/OT models match observed responder fractions better than mean predictors at equal Δ accuracy | equal E-distance once the mean is matched |
 | E3.2 | OT (6) | labeled OT can attach ATAC context to RNA-only screens (matching perturbation labels) | no better than unlabeled matching |
 | E6.3 | Closed loop (13) | uncertainty-driven selection finds hit perturbations with fewer experiments than random | no reduction; poor calibration |
-| E6.4 | World model (13) | a latent-prediction model keeps lower error over k-step rollouts than recursive one-step generation | error compounds equally |
+| E6.4 | World model (13) | a latent-prediction model keeps lower error over k-step rollouts than recursive one-step generation | error compounds equally. **Observed (erythroid days 7-14): rejected; recursive one-step map E-dist 0.11/0.24/0.40 vs untuned JEPA 0.83/2.8/8.3, JEPA decode floor 0.71** |
 
 Extensions worth considering (each tied to an existing E-ID):
 

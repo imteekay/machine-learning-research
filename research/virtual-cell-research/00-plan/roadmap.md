@@ -868,13 +868,14 @@ Pick one clinical question (e.g., immunotherapy or CAR-T response, or drug resis
 - **Metric & success criterion**: hits found vs experiments run (area under the discovery curve), expected calibration error of predicted effects
 - **Progress signal**: a ready-to-run protocol for a real lab collaboration
 
-**E6.4: Is the world model stable over multi-step rollouts?**
+**E6.4: Is the world model stable over multi-step rollouts?** ([write-up](../04-experiments/E6.4-multistep-rollouts/README.md))
 - **Hypothesis (H)**: a latent-prediction (JEPA-style) world model keeps lower error over k-step rollouts on time-course perturbation data than a one-step generative model applied recursively. *Null*: error compounds equally
 - **Why it moves the research forward**: "watch the cascading effects" needs rollouts. This tests whether the virtual cell can simulate time, not just endpoints
 - **Knowledge tested**: *domain*: temporal order of response (immediate-early genes → secondary programs → state change). *Technical*: world models, compounding error, latent vs observation-space prediction
 - **Design**: time-course perturbation data (PerturbGen / dose–time series). Compare CellOS/Chreode-style vs recursive one-step models
 - **Metric & success criterion**: E-distance per horizon k; correct ordering of immediate-early vs late programs
 - **Progress signal**: rollouts that recover known temporal programs
+- **Result (Perturb-Multiome days 7–14, 19 held-out TFs)**: H rejected. Recursive one-step OT map: E-distance 0.11 → 0.24 → 0.40, beats generic dynamics in 19/19 TFs at day 14; the small JEPA-style latent rollout is worse (0.83 → 2.8 → 8.3) and has a decode floor of 0.71
 
 ### Exit Check
 

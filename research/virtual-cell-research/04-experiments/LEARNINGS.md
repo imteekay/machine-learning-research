@@ -56,6 +56,9 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - Smoothing each cell's expression over its 15 nearest neighbours doubles niche recovery over the cell alone (NMI 0.31 vs 0.16); coarse cell-class composition does not (0.15), so niche identity lives in fine cell states. (E5.3, *new*)
 - Niche recovery is limited by the test tissue, not the training tissue: the transfer matrix is flat by row and varies 5× by column (cerebellum below 0.1, thalamus and hippocampus 0.33). Niches generalise to another animal and cutting plane. (E5.3, *new*)
 
+### Differentiation dynamics (erythroid time course)
+- In primary erythroid differentiation (days 7 → 14) the shared differentiation program dominates the gene-level change (mean-change correlation 0.99 for any model that moves the population), so rollouts must be scored on the knockout-specific part (relative to NT at the same day). A recursive one-step map keeps KO-specific signal at day 14 (r 0.39 vs 0.09 for generic dynamics). (E6.4, *new*)
+
 ### Tissue and tumor microenvironment (TME)
 - In Perturb-map Visium (mouse lung tumors), knockout lesions are tumor nodules, so only 2–10 non-tumor spots sit within 100 µm of a Tgfbr2 or Ifngr2 lesion. Neighbour effects at the transcriptome level are not transferable across sections (ring-1 Pearson 0.04 vs permutation null −0.001; worse than a no-effect model), while a TGF-β/stroma gene set rises around Tgfbr2 lesions (+0.29 at ring 1 to +0.12 at ring 4, uncorrected p = 0.04, absent in one of three sections). (E5.2, *new*; exploratory)
 - IFN signalling is paracrine and short-range, and immune-excluded tumors produce border effects. Segmentation spillover is a real confound. (E5.1, *new*, synthetic)
@@ -110,6 +113,9 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - Raw Δ-Pearson rewards the mean: report centered (Systema) Pearson, a shuffled-label control and a cross-context reference together. The same gene's knockout in another cell line (RPE1) is a useful headroom check: centered 0.18, top-50 0.49 vs 0.05 / 0.13 for a co-response prior. (E4.4, *new*)
 
 - Spatial transfer of an average effect can be worse than the isolated (no-effect) model when the effect varies by section; counterfactual spatial evaluation needs a null from permuting perturbation labels within sections, a difference in differences against reference lesions, and enough bystander cells per ring (count them before modelling). (E5.2, *new*)
+
+- A recursive one-step map trained on OT-matched pairs is a strong world-model baseline: energy distance 0.11 → 0.24 → 0.40 over 3 steps, 4× below generic-dynamics prediction at day 14, and better than it for 19 of 19 held-out knockouts. A small latent-prediction (JEPA-style) model without a reconstruction loss was worse at every horizon (0.83 → 2.8 → 8.3) and has a decode-encode floor (0.71) above the one-step map's entire error. (E6.4, *new*; limited to this untuned implementation)
+- When day and replicate are the same variable, a time model also learns batch; check whether the baseline (NT shift) already captures the batch displacement. (E6.4, *new*)
 
 ## Open domains (next wave)
 
