@@ -962,6 +962,7 @@ These run through every phase. Revisit them at each exit check. ([Notes](../02-p
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 ### Evaluation Science ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+- Synthesis of metrics and controls from the notes and experiments: [How to measure a biology / virtual-cell model](../01-foundations/evaluation-metrics-for-biology-models.md)
 **Why it matters**: the single most common failure in this field is an evaluation that rewards the wrong thing. Treat evaluation as research, not bookkeeping. ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - Readings: [Benchmarking biomedical foundation models](https://www.nature.com/articles/s41592-026-03182-y) (2026 Nature Methods), [Defining and benchmarking open problems in single-cell analysis](https://www.nature.com/articles/s41587-025-02694-w) (2025 Nature Biotechnology), [The current landscape and emerging challenges of benchmarking single-cell methods](https://doi.org/10.1093/bib/bbaf380) (2025 BiB), [Perspectives on benchmarking foundation models for network biology](https://pmc.ncbi.nlm.nih.gov/articles/PMC12806037/) (2024), [GeneRNIB: a living benchmark for GRN inference](https://www.biorxiv.org/content/10.1101/2025.02.25.640181v1) ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
