@@ -334,3 +334,7 @@ Tested on Perturb-Multiome (GSE274113: primary human erythroid differentiation, 
 ## Metadata as a modeling input (from the metadata-as-language note)
 
 (note) [single-cell-metadata-as-language](../02-paper-notes/single-cell-metadata-as-language.md): embedding each cell's JSON metadata with a text model clusters cells by dataset, then tissue and disease, and places PBMC near "Blood" without supervision. **Why it matters for the virtual cell**: embeddings can condition models on unseen contexts, which one-hot covariates cannot. Caveat: dataset-of-origin clustering means the embedding can encode the lab. Falsifiable: on a held-out study, metadata-embedding conditioning beats one-hot without raising batch leakage in the latent.
+
+## Unpaired vs paired RNA+ATAC data (from the hECA v2.0 note)
+
+(note, abstract-level) [heca-v2](../02-paper-notes/heca-v2.md): ~10.8M RNA and ~1.4M ATAC cells across ~40 organs, harmonized and re-annotated, but largely from *different* experiments. **Why it matters for the virtual cell**: it enables unpaired alignment at scale, while paired multiome (the real test of regulatory context) is orders of magnitude smaller. Falsifiable: alignment trained on unpaired hECA recovers true pairs in held-out multiome above a donor-shuffled null.
