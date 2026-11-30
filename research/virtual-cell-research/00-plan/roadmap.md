@@ -524,13 +524,14 @@ Train a joint RNA + ATAC model (start from scGPT or CLM-X, or a MultiVI baseline
 - **Metric & success criterion**: FOSCTTM (lower is better), top-k matching accuracy, cell-type transfer accuracy
 - **Progress signal**: a working "ATAC imputation for RNA-only cells" module with known error bars
 
-**E3.3: Does chromatin predict which cells respond to a regulator knockout?**
+**E3.3: Does chromatin predict which cells respond to a regulator knockout?** ([write-up](../04-experiments/E3.3-chromatin-predicts-response/README.md))
 - **Hypothesis (H)**: in Perturb-multiome data, baseline accessibility at a TF's motif sites (before perturbation) predicts how strongly that cell's targets change after the TF is knocked out. *Null*: baseline accessibility has no predictive value beyond cell type
 - **Why it moves the research forward**: this is a small, direct test of the Master's hypothesis *before* building the full model. If it fails, the thesis must change target (e.g., chromatin remodelers instead of TFs)
 - **Knowledge tested**: *domain*: TF pioneer vs settler activity, motif accessibility, cell-type-specific regulation. *Technical*: chromVAR, heterogeneous treatment effects, regression with controls
 - **Design**: Perturb-multiome (Science 2025). Regress per-cell target response on baseline motif accessibility (estimated from matched control cells or aligned ATAC), controlling for cell type and knockdown efficiency
 - **Metric & success criterion**: partial R² of accessibility. A significant positive coefficient across most TFs
 - **Progress signal**: a figure that would sit in the thesis motivation chapter
+- **Result (GSE274113, 4 replicates)**: not supported. 0 of 4 responsive TFs show baseline chromatin beating a matched random-peak null; the same cell's post-perturbation chromatin does track the response (R² 0.10–0.16)
 
 ### Exit Check
 

@@ -1,0 +1,31 @@
+{'n_ko_eval': 1062, 'cohen_d': 0.0974, 'partial_r2': 0.0019, 'sign': 1.0, 'null_mean': 0.0129, 'p': 0.9751, 'partial_r2_own_atac': 0.0028, 'sign_own': -1.0, 'partial_r2_baseline_rna': 0.0004, 'resp_sd': 0.1138, 'frac_dep_open': 0.2371, 'tf': 'ATF4'} 5 s
+{'n_ko_eval': 799, 'cohen_d': 0.1425, 'partial_r2': 0.0012, 'sign': -1.0, 'null_mean': 0.0026, 'p': 0.5721, 'partial_r2_own_atac': 0.0256, 'sign_own': -1.0, 'partial_r2_baseline_rna': 0.0121, 'resp_sd': 0.1139, 'frac_dep_open': 0.2779, 'tf': 'BCL11A'} 5 s
+{'n_ko_eval': 1110, 'cohen_d': 0.2003, 'partial_r2': 0.0435, 'sign': -1.0, 'null_mean': 0.0043, 'p': 0.005, 'partial_r2_own_atac': 0.008, 'sign_own': -1.0, 'partial_r2_baseline_rna': 0.0059, 'resp_sd': 0.1181, 'frac_dep_open': 0.2309, 'tf': 'FOSL1'} 5 s
+{'n_ko_eval': 663, 'cohen_d': 0.4559, 'partial_r2': 0.0157, 'sign': 1.0, 'null_mean': 0.0075, 'p': 0.1343, 'partial_r2_own_atac': 0.1296, 'sign_own': -1.0, 'partial_r2_baseline_rna': 0.0538, 'resp_sd': 0.1632, 'frac_dep_open': 0.2549, 'tf': 'GATA1'} 5 s
+{'n_ko_eval': 1503, 'cohen_d': 0.1103, 'partial_r2': 0.0001, 'sign': 1.0, 'null_mean': 0.0027, 'p': 0.9353, 'partial_r2_own_atac': 0.0007, 'sign_own': 1.0, 'partial_r2_baseline_rna': 0.002, 'resp_sd': 0.1143, 'frac_dep_open': 0.1941, 'tf': 'GATA2'} 5 s
+{'n_ko_eval': 941, 'cohen_d': 0.3897, 'partial_r2': 0.0094, 'sign': 1.0, 'null_mean': 0.0032, 'p': 0.1194, 'partial_r2_own_atac': 0.0807, 'sign_own': -1.0, 'partial_r2_baseline_rna': 0.0623, 'resp_sd': 0.1631, 'frac_dep_open': 0.2797, 'tf': 'GFI1B'} 6 s
+{'n_ko_eval': 1891, 'cohen_d': 0.0301, 'partial_r2': 0.0038, 'sign': 1.0, 'null_mean': 0.0034, 'p': 0.3682, 'partial_r2_own_atac': 0.0003, 'sign_own': -1.0, 'partial_r2_baseline_rna': 0.0369, 'resp_sd': 0.1009, 'frac_dep_open': 0.2088, 'tf': 'IRF1'} 5 s
+{'n_ko_eval': 992, 'cohen_d': 0.1153, 'partial_r2': 0.0076, 'sign': 1.0, 'null_mean': 0.0019, 'p': 0.0547, 'partial_r2_own_atac': 0.0013, 'sign_own': 1.0, 'partial_r2_baseline_rna': 0.0578, 'resp_sd': 0.1233, 'frac_dep_open': 0.1556, 'tf': 'IRF9'} 4 s
+{'n_ko_eval': 1315, 'cohen_d': 0.1698, 'partial_r2': 0.0365, 'sign': 1.0, 'null_mean': 0.0165, 'p': 0.0448, 'partial_r2_own_atac': 0.0328, 'sign_own': -1.0, 'partial_r2_baseline_rna': 0.0276, 'resp_sd': 0.1304, 'frac_dep_open': 0.2148, 'tf': 'KLF1'} 5 s
+{'n_ko_eval': 866, 'cohen_d': 0.1371, 'partial_r2': 0.0, 'sign': 1.0, 'null_mean': 0.0007, 'p': 0.8856, 'partial_r2_own_atac': 0.0094, 'sign_own': -1.0, 'partial_r2_baseline_rna': 0.0225, 'resp_sd': 0.0989, 'frac_dep_open': 0.2088, 'tf': 'LDB1'} 5 s
+{'n_ko_eval': 1051, 'cohen_d': 0.1674, 'partial_r2': 0.0192, 'sign': 1.0, 'null_mean': 0.0024, 'p': 0.005, 'partial_r2_own_atac': 0.0082, 'sign_own': -1.0, 'partial_r2_baseline_rna': 0.0131, 'resp_sd': 0.129, 'frac_dep_open': 0.2386, 'tf': 'LMO2'} 5 s
+{'n_ko_eval': 489, 'cohen_d': 0.2707, 'partial_r2': 0.0154, 'sign': 1.0, 'null_mean': 0.0035, 'p': 0.0498, 'partial_r2_own_atac': 0.0031, 'sign_own': -1.0, 'partial_r2_baseline_rna': 0.0156, 'resp_sd': 0.1369, 'frac_dep_open': 0.2859, 'tf': 'MYB'} 5 s
+{'n_ko_eval': 1351, 'cohen_d': 0.2535, 'partial_r2': 0.0199, 'sign': 1.0, 'null_mean': 0.028, 'p': 0.8358, 'partial_r2_own_atac': 0.1473, 'sign_own': -1.0, 'partial_r2_baseline_rna': 0.0012, 'resp_sd': 0.1276, 'frac_dep_open': 0.1598, 'tf': 'NFE2'} 5 s
+{'n_ko_eval': 1229, 'cohen_d': 0.0964, 'partial_r2': 0.0001, 'sign': 1.0, 'null_mean': 0.0034, 'p': 0.9502, 'partial_r2_own_atac': 0.0012, 'sign_own': -1.0, 'partial_r2_baseline_rna': 0.0006, 'resp_sd': 0.1075, 'frac_dep_open': 0.166, 'tf': 'PRDM16'} 5 s
+{'n_ko_eval': 682, 'cohen_d': 0.3625, 'partial_r2': 0.0001, 'sign': -1.0, 'null_mean': 0.0004, 'p': 0.6418, 'partial_r2_own_atac': 0.0005, 'sign_own': -1.0, 'partial_r2_baseline_rna': 0.0823, 'resp_sd': 0.1038, 'frac_dep_open': 0.1883, 'tf': 'RUNX1'} 5 s
+{'n_ko_eval': 1238, 'cohen_d': 0.0815, 'partial_r2': 0.0008, 'sign': 1.0, 'null_mean': 0.002, 'p': 0.5522, 'partial_r2_own_atac': 0.0045, 'sign_own': -1.0, 'partial_r2_baseline_rna': 0.0, 'resp_sd': 0.1101, 'frac_dep_open': 0.1892, 'tf': 'SNAI2'} 5 s
+{'n_ko_eval': 1532, 'cohen_d': 0.063, 'partial_r2': 0.0011, 'sign': -1.0, 'null_mean': 0.0004, 'p': 0.0945, 'partial_r2_own_atac': 0.0102, 'sign_own': -1.0, 'partial_r2_baseline_rna': 0.0434, 'resp_sd': 0.1019, 'frac_dep_open': 0.2047, 'tf': 'SOX12'} 5 s
+{'n_ko_eval': 960, 'cohen_d': 0.1589, 'partial_r2': 0.0136, 'sign': 1.0, 'null_mean': 0.0009, 'p': 0.005, 'partial_r2_own_atac': 0.0012, 'sign_own': 1.0, 'partial_r2_baseline_rna': 0.0048, 'resp_sd': 0.1068, 'frac_dep_open': 0.1541, 'tf': 'SPI1'} 4 s
+{'n_ko_eval': 851, 'cohen_d': 0.3009, 'partial_r2': 0.0156, 'sign': 1.0, 'null_mean': 0.0033, 'p': 0.0398, 'partial_r2_own_atac': 0.0837, 'sign_own': -1.0, 'partial_r2_baseline_rna': 0.042, 'resp_sd': 0.1619, 'frac_dep_open': 0.2563, 'tf': 'TAL1'} 5 s
+{
+ "n_tf": 19,
+ "n_responsive": 4,
+ "frac_q<0.05_positive": 0.0,
+ "n_significant_positive": 0,
+ "n_significant_negative": 0,
+ "median_partial_r2": 0.012546407478625732,
+ "median_null_r2": 0.003253905313345801,
+ "median_partial_r2_own_atac": 0.0821802170713452,
+ "median_partial_r2_baseline_rna": 0.058028014687010104,
+ "H_holds": false
+}

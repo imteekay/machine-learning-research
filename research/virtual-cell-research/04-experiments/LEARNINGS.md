@@ -47,6 +47,8 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - ATAC LSI has a large site offset: a global-mean imputation has R² of −0.18 on an unseen site. (E3.2, *new*)
 - Housekeeping promoters stay open regardless of expression level, while lineage genes open and close with cell identity. Most nearby peaks do not regulate the gene. (E3.1, *new*)
 
+- In primary erythroid Perturb-Multiome (GATA1, GFI1B, RUNX1, TAL1, 19 TFs), a per-cell knockout response is measurable (Cohen d ≥ 0.3) for only 4 TFs. Baseline accessibility of a TF's dependent sites in matched control cells does not predict it beyond random frequency-matched peaks (0 of 4 significant, median partial R² 0.01 vs null 0.004), while the same cell's own post-perturbation accessibility does (R² 0.10–0.16 for GATA1, GFI1B, NFE2): chromatin follows the perturbation. (E3.3, *new*; consistent with E3.2: RNA state already carries most chromatin information)
+
 ### Spatial niches (mouse brain)
 - Smoothing each cell's expression over its 15 nearest neighbours doubles niche recovery over the cell alone (NMI 0.31 vs 0.16); coarse cell-class composition does not (0.15), so niche identity lives in fine cell states. (E5.3, *new*)
 - Niche recovery is limited by the test tissue, not the training tissue: the transfer matrix is flat by row and varies 5× by column (cerebellum below 0.1, thalamus and hippocampus 0.33). Niches generalise to another animal and cutting plane. (E5.3, *new*)
@@ -97,6 +99,9 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - Frozen and fine-tuned Geneformer both plateau near 0.75 F1 while PCA reaches 0.86: the ceiling is the representation (rank encoding on a 5,000-gene panel), not label count. (E2.2, *new*)
 - LoRA with 51k trainable parameters (0.5%) matches full fine-tuning within 0.03 at every budget. (E2.2, *new*)
 - Fixed-epoch fine-tuning at n = 100 means ~40 gradient steps, so under-training confounds the lowest budget; tune or fix steps rather than epochs. (E2.2, *new*)
+
+- Heterogeneous-effect tests need a matched random-feature null and repeated sample splits: uncorrected per-TF p-values were different sets of TFs in each of three splits. Selecting features and evaluating on different halves avoids selection leakage. (E3.3, *new*)
+- Silent dtype overflow (int16 counts → negative counts) corrupted expression until a NaN surfaced in one seed: assert count ranges after loading. (E3.3, *new*)
 
 ## Open domains (next wave)
 

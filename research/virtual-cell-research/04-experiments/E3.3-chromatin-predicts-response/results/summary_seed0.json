@@ -1,0 +1,12 @@
+{
+ "n_tf": 19,
+ "n_responsive": 4,
+ "frac_q<0.05_positive": 0.0,
+ "n_significant_positive": 0,
+ "n_significant_negative": 0,
+ "median_partial_r2": 0.008165939086284347,
+ "median_null_r2": 0.007604116156041157,
+ "median_partial_r2_own_atac": 0.08444777377200773,
+ "median_partial_r2_baseline_rna": 0.022877838556346654,
+ "H_holds": false
+}
