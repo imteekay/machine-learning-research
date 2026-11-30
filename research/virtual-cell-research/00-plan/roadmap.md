@@ -473,7 +473,7 @@ Books, foundational papers and code to study for this phase: [Study Guide → Ph
 
 ATAC and regulation foundation models:
 
-- [ ] [GET: A foundation model of transcription across human cell types](https://www.nature.com/articles/s41586-024-08391-z) (2025 Nature): predicts expression from accessibility + sequence and generalizes to unseen cell types. A key reference for the Master's hypothesis
+- [ ] [GET: A foundation model of transcription across human cell types](https://www.nature.com/articles/s41586-024-08391-z) (2025 Nature): predicts expression from accessibility + sequence and generalizes to unseen cell types. A key reference for the Master's hypothesis ([Notes](../02-paper-notes/get-general-expression-transformer.md))
 - [ ] [EpiAgent: foundation model for single-cell epigenomics](https://www.nature.com/articles/s41592-025-02822-z) (2025 Nature Methods): scATAC FM that includes perturbation (in-silico KO) tasks ([Notes](../02-paper-notes/epiagent.md))
 - [ ] [ChromFound: Towards A Universal Foundation Model for Single-Cell Chromatin Accessibility Data](https://arxiv.org/abs/2505.12638) (2025 NeurIPS): how to tokenize hundreds of thousands of peaks ([Notes](../02-paper-notes/chromfound.md))
 - [ ] [Atacformer: a transformer-based foundation model for ATAC-seq](https://www.biorxiv.org/content/10.1101/2025.11.03.685753v1) (2025 bioRxiv): an alternative tokenization of regions ([Notes](../02-paper-notes/atacformer.md))
