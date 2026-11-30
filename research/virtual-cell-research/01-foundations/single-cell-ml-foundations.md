@@ -304,3 +304,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Fourier value encoding and latent "knockouts" (from the GeneJepa note)
 
 (note) [genejepa](../02-paper-notes/genejepa.md): a JEPA with Fourier-feature value encoding (no binning) and a Perceiver encoder, trained on Tahoe-100M, gives much stronger frozen-probe PBMC3k Macro-F1 than scGPT (0.69 vs 0.23) and claims in-silico knockouts by latent arithmetic. **Why it matters for the virtual cell**: a latent move is not a validated knockout; the direction depends on proxy gene sets. Falsifiable: latent knockouts correlate with measured Perturb-seq Δ above a shuffled-gene control.
+
+## Discrete diffusion as a pretraining objective (from the ScDiVa note)
+
+(note) [scdiva](../02-paper-notes/scdiva.md): masked discrete diffusion with an absorbing mask state avoids gene-order assumptions and Gaussian-noise mismatch; ~94.5M parameters, 59.2M proprietary cells. **Why it matters for the virtual cell**: it is a candidate for generating identity and expression jointly. Evidence on perturbation is thin (two datasets, no delta/linear baselines visible) and data is proprietary. Falsifiable: gains appear for annotation but not unseen-perturbation Δ.
