@@ -602,7 +602,7 @@ Data:
 Evaluation (first-class topic; read *before* claiming any result):
 
 - [ ] [Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines](https://www.nature.com/articles/s41592-025-02772-6) (2025 Nature Methods): the critique every thesis must answer ([Notes](../02-paper-notes/deep-learning-vs-linear-baselines.md))
-- [ ] [Benchmarking Transcriptomics Foundation Models for Perturbation Analysis: one PCA still rules them all](https://arxiv.org/abs/2410.13956) (2024 arXiv): same message, different setting
+- [ ] [Benchmarking Transcriptomics Foundation Models for Perturbation Analysis: one PCA still rules them all](https://arxiv.org/abs/2410.13956) (2024 arXiv): same message, different setting ([Notes](../02-paper-notes/one-pca-still-rules-them-all.md))
 - [ ] [Systema: evaluating genetic perturbation response prediction beyond systematic variation](https://www.nature.com/articles/s41587-025-02777-8) (2025 Nature Biotechnology): how to remove the systematic-variation shortcut from metrics
 - [ ] [Deep Learning-Based Genetic Perturbation Models Do Outperform Uninformative Baselines on Well-Calibrated Metrics](https://www.biorxiv.org/content/10.1101/2025.10.20.683304v1) (2025 bioRxiv) and [Diversity by Design: Addressing Mode Collapse](https://arxiv.org/abs/2506.22641) (2025 arXiv): the counter-argument (metric calibration matters)
 - [ ] [PerturBench: Benchmarking ML Models for Cellular Perturbation Analysis](https://openreview.net/forum?id=PPPDuyiZaG) (2025 NeurIPS; [arXiv](https://arxiv.org/abs/2408.10609)): a standard harness with OOD splits
