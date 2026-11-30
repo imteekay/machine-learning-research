@@ -352,3 +352,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Oracle vs agent LLMs (from the LLMs-meet-virtual-cell survey note)
 
 (note, abstract-level) [survey-llms-meet-virtual-cell](../02-paper-notes/survey-llms-meet-virtual-cell.md): LLMs split into oracles (direct cellular modeling) and agents (coordinating tasks). **Why it matters for the virtual cell**: it maps the roadmap's LLM-bridge and agent tracks. Falsifiable: oracle-type LLM predictors lose to linear baselines more often than agent-built ones.
+
+## Tokenization lessons from genomics (from the tokenization review note)
+
+(note, abstract-level) [survey-tokenization-genomics](../02-paper-notes/survey-tokenization-genomics.md): NLP-borrowed tokenizers can hurt scalability and mis-model motifs; biology-aware tokenization is urged. **Why it matters for the virtual cell**: same issue in scFMs (HEIMDALL). Falsifiable: biology-aware tokenizers beat NLP-style ones on regulatory tasks.
