@@ -43,7 +43,7 @@ Review; not read beyond the abstract.
 
 ## 8. Related work
 
-[Tabula Sapiens](./tabula-sapiens.md), [Insights from large cell atlases](./large-cell-atlases-insights.md).
+[Tabula Sapiens](./tabula-sapiens.md), [Insights from large cell atlases](./survey-large-cell-atlases.md).
 
 ## Resources
 
