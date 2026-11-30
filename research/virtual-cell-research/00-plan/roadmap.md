@@ -381,7 +381,7 @@ New objectives and directions:
 - [ ] [ScDiVa: Masked discrete diffusion for joint modeling of single-cell identity and expression](https://arxiv.org/abs/2602.03477) (2026 arXiv): diffusion as a pretraining objective ([Notes](../02-paper-notes/scdiva.md))
 - [ ] [Stack: In-Context Learning of Single-Cell Biology](https://www.biorxiv.org/content/10.64898/2026.01.09.698608v1) (2026 bioRxiv): context as a prompt ([Notes](../02-paper-notes/stack.md))
 - [ ] [scPEFT: parameter-efficient fine-tuning of single-cell LLMs](https://www.nature.com/articles/s42256-025-01170-z) (2025 Nature MI): cheap adaptation to small clinical cohorts ([Notes](../02-paper-notes/scpeft.md))
-- [ ] [HEIMDALL: A Modular Framework for Tokenization in Single-Cell Foundation Models](https://www.biorxiv.org/content/10.1101/2025.11.09.687403v3) (2025 bioRxiv): controlled study of tokenization choices
+- [ ] [HEIMDALL: A Modular Framework for Tokenization in Single-Cell Foundation Models](https://www.biorxiv.org/content/10.1101/2025.11.09.687403v3) (2025 bioRxiv): controlled study of tokenization choices ([Notes](../02-paper-notes/heimdall.md))
 
 Critical evaluation (read *alongside* the models):
 
