@@ -346,3 +346,7 @@ Tested on Perturb-Multiome (GSE274113: primary human erythroid differentiation, 
 ## Integration benchmarks including FMs (from the SCMBench note)
 
 (note, abstract-level) [scmbench](../02-paper-notes/scmbench.md): 23 methods (domain-specific and foundation models) evaluated on integration accuracy, biomarker detection, trajectory inference and batch correction. **Why it matters for the virtual cell**: it sets the baseline that RNA+ATAC context models must beat. Falsifiable: FM integration beats MultiVI/WNN only on rare cell types.
+
+## Evaluating modality translation (from the scTranslation note)
+
+(note, abstract-level) [sctranslation-benchmark](../02-paper-notes/sctranslation-benchmark.md): six translation methods compared on RNA–ATAC and RNA–protein; the authors argue MSE alone hides cell-type and batch failures. **Why it matters for the virtual cell**: predicting a missing modality from RNA is the clinical default. Always include a cell-type-mean baseline. Falsifiable: RNA→ATAC translation does not beat the cell-type mean at single-cell resolution.
