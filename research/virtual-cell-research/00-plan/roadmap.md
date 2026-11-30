@@ -592,7 +592,7 @@ Model lineage (read in order):
 Data:
 
 - [ ] [Norman et al., Exploring genetic interaction manifolds constructed from rich single-cell phenotypes](https://doi.org/10.1126/science.aax4438) (2019 Science): the standard combinatorial CRISPRa benchmark ([Notes](../02-paper-notes/norman-2019-genetic-interactions.md))
-- [ ] [Replogle et al., Mapping information-rich genotype–phenotype landscapes with genome-scale Perturb-seq](https://doi.org/10.1016/j.cell.2022.05.013) (2022 Cell): genome-wide knockdowns in K562/RPE1, the standard single-gene benchmark
+- [ ] [Replogle et al., Mapping information-rich genotype–phenotype landscapes with genome-scale Perturb-seq](https://doi.org/10.1016/j.cell.2022.05.013) (2022 Cell): genome-wide knockdowns in K562/RPE1, the standard single-gene benchmark ([Notes](../02-paper-notes/replogle-2022-genome-scale-perturb-seq.md))
 - [ ] [X-Atlas/Orion: Genome-wide Perturb-seq datasets via a scalable fix-cryopreserve platform](https://www.biorxiv.org/content/10.1101/2025.06.11.659105v1) (2025 bioRxiv): newer large genome-wide screens
 - [ ] [Tahoe-100M: A Giga-Scale Single-Cell Perturbation Atlas](https://www.biorxiv.org/content/10.1101/2025.02.20.639398v1) (2025 bioRxiv): drugs × cancer cell lines, the pharmacology dataset
 - [ ] [A single-cell cytokine dictionary of human peripheral blood](https://www.biorxiv.org/content/10.64898/2025.12.12.693897v1) (2025 bioRxiv): immune signaling perturbations in primary human cells (clinically closer than cell lines)

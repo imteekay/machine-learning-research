@@ -301,3 +301,7 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## Combinatorial perturbations (from the Norman 2019 note)
 
 (note, abstract-level) [norman-2019-genetic-interactions](../02-paper-notes/norman-2019-genetic-interactions.md): CRISPRa Perturb-seq on strong interactions in K562 gives an interaction manifold; it is the standard combinatorial benchmark. **Why it matters for the virtual cell**: for most pairs an additive baseline already works, so only non-additive pairs test a model. Falsifiable: models beat additive only on interacting pairs.
+
+## Genome-scale knockdown screens (from the Replogle 2022 note)
+
+(note, abstract-level) [replogle-2022-genome-scale-perturb-seq](../02-paper-notes/replogle-2022-genome-scale-perturb-seq.md): >2.5M cells with CRISPRi in K562 and RPE1; phenotypes range from splicing to chromosomal instability. **Why it matters for the virtual cell**: it is the main single-gene benchmark, and essential-gene knockdowns share a generic stress/proliferation response that mean baselines exploit. Falsifiable: perturbation-specific variance is a small share for most essential knockdowns.
