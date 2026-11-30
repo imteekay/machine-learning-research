@@ -316,3 +316,7 @@ Each states a prediction and what would refute it. Concrete experiment numbering
 ## Cytokine signaling in primary cells (from the cytokine dictionary note)
 
 (note, abstract-level) [cytokine-dictionary-pbmc](../02-paper-notes/cytokine-dictionary-pbmc.md): 9.7M PBMCs from 12 donors × 90 cytokines map cell-type-specific responses and cascades (e.g. an IL-32-β cascade rewiring myeloid programmes). **Why it matters for the virtual cell**: immune signaling is pleiotropic and redundant, so held-out-cytokine prediction should exploit similarity structure. Falsifiable: predicting a cytokine from similar cytokines beats mean shift.
+
+## Agnology (from the cross-species transfer review note)
+
+(note, abstract-level) [survey-cross-species-transfer](../02-paper-notes/survey-cross-species-transfer.md): four transfer problems (annotations, equivalent components, equivalent perturbed genes, equivalent cell types) and the concept of *agnology* (functional equivalence regardless of evolutionary origin). **Why it matters for the virtual cell**: mouse models only help if perturbation and cell-type equivalence transfer, not just orthologs. Falsifiable: response transfer is better for agnologous sets than 1:1 orthologs only (E2.4).
