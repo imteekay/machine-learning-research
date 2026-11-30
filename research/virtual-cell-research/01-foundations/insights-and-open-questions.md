@@ -393,3 +393,7 @@ Related material outside this folder: [`../00-plan/roadmap.md`](../00-plan/roadm
 ## Data, not architecture, as the bottleneck (from the "data problem" note)
 
 (note) [ml-life-sciences-data-problem](../02-paper-notes/ml-life-sciences-data-problem.md): AlphaFold succeeded on curated public structures; biology lacks an equivalent for cells, and pharma data is trapped in manual workflows. **Why it matters for the virtual cell**: the highest-leverage work is curated, standardized, raw, perturbational data. Open question: what *kind* of curation (uniformity vs diversity) helps; E1.2 found diversity beat uniformity across chemistries.
+
+## Open: which generalization axis breaks first? (from the generalizable-perturbation-benchmark note, provisional)
+
+(note, unverified) [generalizable-perturbation-benchmark](../02-paper-notes/generalizable-perturbation-benchmark.md): the source article was not accessible; related benchmarks (13–27 methods, 25–29 datasets) test unseen perturbation, combination and cross-cell-type transfer. Open question: does performance fall faster along the perturbation axis or the cell-type axis? Falsifiable: method rankings differ by axis. Revisit when the full text is available.
