@@ -20,6 +20,7 @@ One folder per experiment. Each holds the pre-registered write-up (`README.md`),
 | [E4.3](./E4.3-distributional-drug-response/) | Do distributional models capture responders vs non-responders to drugs? | done | `flowpert_mini` |
 | [E5.3](./E5.3-cross-tissue-niches/) | Does a niche model generalize to unseen tissues? | done | `novae_mini` |
 | [E6.3](./E6.3-active-learning-loop/) | Does closing the loop make discovery cheaper? | done | `loop_mini` |
+| [E0.5](./E0.5-coexpression-vs-intervention/) | Does observational co-expression predict knockout effects? | done (H rejected) | `coexp_mini` |
 
 Cross-experiment learnings: [`LEARNINGS.md`](./LEARNINGS.md).
 

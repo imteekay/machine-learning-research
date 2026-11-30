@@ -243,6 +243,12 @@ Run a full Scanpy + scvi-tools workflow on a public 10x Multiome PBMC dataset (Q
 - **Metric & success criterion**: per regulator knockout, Systema Pearson (against the perturbed mean) and MSE on the 20 most affected genes. H holds if, in ≥ 4 of 5 worlds, the co-expression MLP beats the shuffled MLP (median ΔPearson ≥ 0.1, Wilcoxon p < 0.01) *and* beats mean shift on MSE (p < 0.01, closing ≥ 20% of the gap to the oracle)
 - **Progress signal**: you can explain from the simulator's mechanism why co-expression generalizes and where it fails (null knockouts inside regulator modules). Any new model runs through the harness as one function
 
+**E0.5: Does observational co-expression predict interventional effects?** ([write-up](../04-experiments/E0.5-coexpression-vs-intervention/README.md))
+- **Hypothesis (H)**: in the Dixit K562 TF screen, co-expression with a TF in control cells ranks the genes that respond to its knockout above matched random fake TFs (AUROC > 0.6) but carries no sign information. *Null*: no better than the fake TFs, or as good as the intervention
+- **Why it moves the research forward**: it measures P(Y|X) against P(Y|do(X)) on real data, which tells you whether atlas-trained co-expression priors can stand in for perturbation data
+- **Knowledge tested**: *domain*: confounding by shared cell-state programs, Cas9 KO vs mRNA. *Technical*: observational vs interventional contrasts, matched-null AUROC
+- **Result**: median AUROC 0.53, sign agreement 0.51: H rejected on the ranking criterion (n = 9 TFs)
+
 ### Exit Check
 
 - Explain to a biologist what an ATAC peak is and why it might change a knockout's effect

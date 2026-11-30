@@ -1,0 +1,32 @@
+{
+ "n_tf_total": 9,
+ "n_tf_analysed": 9,
+ "auroc": {
+  "median": 0.5343567961165049,
+  "n": 9,
+  "wilcoxon_p_vs_null": 0.00390625
+ },
+ "spearman": {
+  "median": -0.004782795645905459,
+  "n": 9,
+  "wilcoxon_p_vs_null": 0.734375
+ },
+ "sign_acc": {
+  "median": 0.51,
+  "n": 9,
+  "wilcoxon_p_vs_null": 0.93359375
+ },
+ "prec_k": {
+  "median": 0.04,
+  "n": 9,
+  "wilcoxon_p_vs_null": 0.0546875
+ },
+ "prior_auroc": {
+  "median": 0.5037336428872942,
+  "n": 9,
+  "wilcoxon_p_vs_null": 0.00390625
+ },
+ "frac_tf_auroc_p<0.05": 0.2222222222222222,
+ "frac_tf_auroc>0.6": 0.1111111111111111,
+ "median_base_rate": 0.02066969822240595
+}

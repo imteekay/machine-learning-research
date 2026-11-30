@@ -227,6 +227,8 @@ General pitfalls: (1) train/test leakage through shared control cells, batches, 
 
 **Why it matters for the virtual cell.** Medicine needs interventions over time (drug, then cascading effects) and a cheaper way to pick the next experiment. The two cheap, falsifiable checks are error growth over rollout horizons (E6.4) and discovery efficiency versus random selection (E6.3).
 
+**Measured on real data (E0.5).** In the Dixit K562 TF screen, correlation with a TF in control cells ranks the TF's knockout responders barely above chance (median AUROC 0.53 over 9 TFs; matched fake TFs reach 0.51-0.67) and its sign agrees with the knockout only 51% of the time. A hidden shared state (cell cycle, erythroid program) makes non-targets as co-expressed as true targets; the toy SCM in the test reproduces this (0.68 vs 0.57). So atlas co-expression is a weak prior for unseen knockouts, and any "beats co-expression" claim needs a matched random-gene null. See [E0.5](../04-experiments/E0.5-coexpression-vs-intervention/README.md).
+
 ---
 
 ## 14. Falsifiable experiments tied to the roadmap
@@ -236,6 +238,7 @@ Existing write-ups: [E0.2](../04-experiments/E0.2-tf-knockout-targets/README.md)
 | ID | Concept (section) | Falsifiable claim | What would refute it |
 |---|---|---|---|
 | E0.2 | Data (1) | TF knockouts shift their annotated targets more than expression-matched random gene sets | equal shifts: weak knockdown or poor priors |
+| E0.5 | Causal framing (11) | co-expression in control cells ranks knockout responders above matched fake TFs (AUROC > 0.6) but gives no sign | no better than fake TFs. **Observed: 0.53, rejected** |
 | E0.3 | Metrics (12), distributional (9) | at equal mean, E-distance separates a bimodal prediction from a mean-collapsed one while MSE on the mean does not | both metrics rank them the same |
 | E0.4 | Priors (5), systematic variation (10) | on a toy cell with a known GRN, a co-expression-embedding MLP beats a shuffled-embedding MLP and mean shift on unseen knockouts | no gain over shuffled embeddings (the model learned the shortcut) |
 | E4.5 | Latent arithmetic (3) | a mini scGen VAE beats gene-space shift and keeps skill after removing the shared response, on held-out cell types | residual skill matches a shuffled-δ control |

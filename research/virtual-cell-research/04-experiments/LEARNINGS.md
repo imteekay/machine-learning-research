@@ -23,6 +23,8 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - Annotated TF → target edges (CollecTRI) are pooled across cell types and often do not hold in K562. ETS1 is not expressed in K562 at all. (E0.2, *new*)
 - Co-expression is symmetric, so it cannot tell a regulator from its target: P(Y|X) ≠ P(Y|do(X)). (E0.4, *new*)
 
+- Co-expression with a TF in control K562 cells barely ranks which genes respond to its knockout (median AUROC 0.53, 2 of 9 TFs beat matched fake TFs) and carries no sign information (0.51). A shared cell-state program makes non-targets as co-expressed as targets. (E0.5, *confirms E0.4 mechanism on real data*; CollecTRI AUROC 0.50 *confirms E0.2*)
+
 ### Essential-gene biology and phenotype-directed screening
 - In K562, inducing the erythroid program follows DNA-replication perturbations (29 of 45 replication genes) and the BCR-ABL axis (BCR, GAB2), not general toxicity; suppressing the proliferation program follows translation, integrator, spliceosome and proteasome knockdowns and none of the replication genes. Essential complexes are not interchangeable: each phenotype has its own hit family. (E6.3, *new*)
 
@@ -82,6 +84,8 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - SAEs: Matryoshka nesting costs ~2 R² points. Rare features need a minimum count and a null outcome. Odds ratios are non-collapsible. (E2.3a, *new*)
 - Under patient-grouped CV a constant baseline is anti-correlated, not neutral. CLIP + kNN compresses differences between patients. (E6.2, *new*)
 - Spatial block CV is required. What the model can explain is bounded by its receptive field. (E5.1, *new*)
+
+- Always add a matched random-gene null: fake TFs of matched expression already reach AUROC 0.51–0.67 against a knockout's responders, because variable genes respond to everything. Rank-based fixed-size responder sets avoid the 0–1,364 swing of an FDR cutoff. (E0.5, *new*)
 
 ## Open domains (next wave)
 
