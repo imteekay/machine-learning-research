@@ -325,3 +325,7 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## Calibrate the metric with controls (from the calibrated-metrics note)
 
 (note, abstract-level) [calibrated-metrics-dl-outperform](../02-paper-notes/calibrated-metrics-dl-outperform.md): with positive (technical duplicate) and negative (control mean) controls on 14 datasets/13 metrics, weighted and rank-based metrics were better calibrated and DL beat uninformative baselines. **Why it matters for the virtual cell**: the sign of "DL vs baseline" depends on metric calibration; always show the noise ceiling. Falsifiable: rankings flip between control-referenced Pearson and weighted mean-referenced metrics.
+
+## Rank metrics expose collapse (from the PerturBench note)
+
+(note) [perturbench](../02-paper-notes/perturbench.md): RMSE/cosine can look good while predictions collapse to the mean; a rank metric (ordering perturbations) reveals it (Srivatsan20 decoder-only cosine 0.30 yet rank 0.47, near random 0.5). **Why it matters for the virtual cell**: report a rank metric in every harness. Falsifiable: rank separates real from shuffled embeddings more than Pearson.
