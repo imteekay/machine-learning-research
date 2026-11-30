@@ -304,3 +304,7 @@ Each states a prediction and what would refute it. Concrete experiment numbering
 ## Same donor, many tissues (from the Tabula Sapiens note)
 
 (note, abstract-level) [tabula-sapiens](../02-paper-notes/tabula-sapiens.md): sampling many organs from the same donors (24 donors, 28 tissues, >1.1M cells in v2) allows tissue effects to be separated from donor effects, and reveals shared T-cell clones and tissue-specific splicing in one person. **Why it matters for the virtual cell**: cell state is tissue-contextual. Falsifiable: a cell-type embedding predicts a held-out tissue's state better from the same donor than from another donor.
+
+## RNA reveals genotype (from the count-matrix leakage note)
+
+(note, via secondary sources) [sc-count-matrix-privacy-leakage](../02-paper-notes/sc-count-matrix-privacy-leakage.md): cell-type-specific eQTLs let an attacker predict genotype from a count matrix and link it to a person (tested on lupus and OneK1K). **Why it matters for the virtual cell**: genetic variation is visible in expression, so patient-derived single-cell data is identifiable. Falsifiable: donor re-identification rises with cells per donor and falls after removing sex/HLA/eQTL-linked genes (E1.3).
