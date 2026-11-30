@@ -844,7 +844,7 @@ Pick one clinical question (e.g., immunotherapy or CAR-T response, or drug resis
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 ### Experiments & Hypotheses ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
-**E6.1: Do virtual-cell features add clinical value?** ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+**E6.1: Do virtual-cell features add clinical value?** ([write-up](../04-experiments/E6.1-clinical-value-of-cell-features/README.md)) ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - **Hypothesis (H)**: patient-level features from the virtual cell (cell-state composition, predicted drug-response scores, niche features) improve prediction of response or survival beyond clinical covariates and established bulk signatures, on an *external* cohort. *Null*: no added value (ΔAUROC or ΔC-index CI includes 0) ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - **Why it moves the research forward**: this is the bridge from research to healthcare. A positive result supports a translational paper and collaborations with hospitals. A null result shows what the virtual cell is missing for patient-level use ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - **Knowledge tested**: *domain*: the clinical question (response definitions such as RECIST, confounders like prior lines of therapy, tumor type). *Technical*: survival analysis, calibration, nested CV, external validation, patient-level (not cell-level) splits ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))

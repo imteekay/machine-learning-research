@@ -12,6 +12,7 @@ One folder per experiment. Each holds the pre-registered write-up (`README.md`),
 | [E3.1](./E3.1-atac-regulatory-info/) | Is the ATAC information regulatory? | done | `get_mini` |
 | [E4.5](./E4.5-scgen-unseen-cell-type/) | Does latent arithmetic predict an unseen cell type's response? | done | `scgen_mini` |
 | [E5.1](./E5.1-niche-context/) | Does niche context add information beyond cell type? | done (synthetic) | `nicheformer_mini` |
+| [E6.1](./E6.1-clinical-value-of-cell-features/) | Do patient-level cell features add clinical value for checkpoint response? | done (not supported; internal validation, 19 patients) | `clinval_mini` |
 | [E6.2](./E6.2-histology-to-expression/) | Can histology carry the virtual cell to patients? | done (synthetic) | `omiclip_mini` |
 | [E0.1](./E0.1-count-likelihoods/) | Which likelihood fits single-cell counts? | done | `scvi_mini` |
 | [E1.3](./E1.3-donor-reidentification/) | How identifiable are donors in your training data? | done | `privacy_mini` |

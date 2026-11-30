@@ -58,6 +58,8 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - In primary erythroid Perturb-Multiome, adding measured baseline ATAC context (6 PCs of NT pseudobulk per cell type × day) to an RNA-context ridge does not lower error for an unseen TF or an unseen cell state: it is slightly worse on MAE (+0.0006 to +0.0008, CI excludes 0) and on centered Pearson (-0.014 to -0.018). RNA state already encodes the chromatin state. (E4.1, *confirms E3.3*)
 - The small ATAC gain, where it exists, is on non-lineage TFs (SPI1, IRF1, IRF9, FOSL1, ATF4, SNAI2: +0.011 to +0.015 centered Pearson) and negative for lineage TFs (GATA1, KLF1, TAL1) and progenitor regulators, the opposite of the "chromatin regulators benefit" prediction. Exploratory, 16 contexts. (E4.2, *new*)
 
+- In pre-treatment melanoma CD45+ cells (19 patients), a 6-gene IFN-γ signature separates responders from non-responders (AUROC 0.77) as well as cell-state composition (0.78) or a mean Geneformer embedding (0.74), and therapy type alone has no signal (0.38). Post-treatment samples must be excluded: they carry the outcome. (E6.1, *new*)
+
 ### Spatial niches (mouse brain)
 - Smoothing each cell's expression over its 15 nearest neighbours doubles niche recovery over the cell alone (NMI 0.31 vs 0.16); coarse cell-class composition does not (0.15), so niche identity lives in fine cell states. (E5.3, *new*)
 - Niche recovery is limited by the test tissue, not the training tissue: the transfer matrix is flat by row and varies 5× by column (cerebellum below 0.1, thalamus and hippocampus 0.33). Niches generalise to another animal and cutting plane. (E5.3, *new*)
@@ -129,6 +131,8 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - Split-half reliability halves the sample size and so understates the full-data ceiling; apply Spearman-Brown. (E4.1, *new*)
 
 - A top-k SAE (512 units, k = 8) on frozen Geneformer V1-10M embeddings is no more aligned with Hallmark pathways than an SAE on expression PCA (corrected enriched fraction 0.19 vs 0.18) and less than dense PCA or random directions; about 12% of units are dead. The enriched fraction is not a valid knowledge measure without a random control and sparse units lose power. GENIE3-style trees and all unit-based scores are no better than co-expression for CollecTRI edges. (E2.3, *new*)
+
+- Pseudoreplication: on the same features and model, a cell-level random split gives patient-response AUROC 0.89 and a patient-level split 0.64. With 19 patients the label-permutation 95th percentile is already 0.63 to 0.80, so report it beside every AUROC. A patient-level ΔAUROC against a *below-chance* baseline is not evidence of value; compare against an established signature. (E6.1, *new*)
 
 ## Open domains (next wave)
 
