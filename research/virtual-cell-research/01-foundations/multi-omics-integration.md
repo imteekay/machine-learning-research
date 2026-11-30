@@ -366,3 +366,7 @@ Tested on Perturb-Multiome (GSE274113: primary human erythroid differentiation, 
 ## Cross-attention fusion (from the multiscale transformer perspective note)
 
 (note, abstract-level) [survey-multimodal-transformers-genomics](../02-paper-notes/survey-multimodal-transformers-genomics.md): proposes a modular Super Transformer with cross-attention across data types. Falsifiable: cross-attention fusion of sequence and accessibility beats late fusion on held-out TF knockouts (E3.x).
+
+## Sequence models for regulation (from the genome LM review note)
+
+(note, abstract-level) [survey-transformers-genome-language-models](../02-paper-notes/survey-transformers-genome-language-models.md): reviews transformer genome LMs and open problems. **Why it matters for the virtual cell**: sequence models carry cis-regulatory knowledge that expression-only models lack. Falsifiable: sequence-model features add information to RNA+ATAC for held-out TFs.
