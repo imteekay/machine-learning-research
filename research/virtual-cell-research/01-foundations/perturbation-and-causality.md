@@ -321,3 +321,7 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## Systematic variation (from the Systema note)
 
 (note, abstract-level) [systema](../02-paper-notes/systema.md): across ten datasets, systematic variation (consistent perturbed-vs-control shifts from selection bias or confounders) correlates strongly with existing methods' scores; simple baselines match them. **Why it matters for the virtual cell**: a high score may be the generic response. Report raw and Systema-corrected scores; centering also removes real shared biology. Falsifiable: in a toy cell with a tunable shared stress program, model score tracks the systematic share.
+
+## Calibrate the metric with controls (from the calibrated-metrics note)
+
+(note, abstract-level) [calibrated-metrics-dl-outperform](../02-paper-notes/calibrated-metrics-dl-outperform.md): with positive (technical duplicate) and negative (control mean) controls on 14 datasets/13 metrics, weighted and rank-based metrics were better calibrated and DL beat uninformative baselines. **Why it matters for the virtual cell**: the sign of "DL vs baseline" depends on metric calibration; always show the noise ceiling. Falsifiable: rankings flip between control-referenced Pearson and weighted mean-referenced metrics.
