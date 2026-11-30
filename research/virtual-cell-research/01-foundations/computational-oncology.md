@@ -82,3 +82,7 @@ Why it matters: cancer lines and tumours are the dominant source of perturbation
 ## Where AI helps in drug discovery (from the Koller essay note)
 
 (note) [drug-discovery-no-magic-wands](../02-paper-notes/drug-discovery-no-magic-wands.md): AI helps only if it improves mechanism-to-patient understanding; clinical trials are the true ground truth; virtual-cell efforts sample a vanishing fraction of perturbations in narrow cell lines. **Why it matters for the virtual cell**: tie objectives to clinical benefit proxies. Falsifiable: virtual-cell target rankings enrich for human-genetics-supported targets beyond a genetics-only baseline.
+
+## Clinical translation partners (from the Einstein–Siemens news note)
+
+(note, news-level) [einstein-siemens-cci](../02-paper-notes/einstein-siemens-cci.md): Einstein and Siemens Healthineers are co-developing precision-medicine solutions in a five-year innovation center with a clinical-validation focus. **Why it matters for the virtual cell**: hospital–industry partnerships are the realistic path for Phase 6 validation; patient data is governed by LGPD. No hypothesis; an access question: what data-use terms would permit research use.
