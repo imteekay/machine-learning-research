@@ -21,13 +21,13 @@ A metric is only informative if it can tell a *useless* predictor from a *good* 
 | Interaction residual (pred − additive vs true − additive) | Non-additive biology | A no-change control already scores 0.415 because doubles are sub-additive (E4.6) | the control as reference |
 | Direction / DE-gene overlap (AUPRC, sign accuracy) | Which genes move and which way | Threshold-dependent | per-perturbation, with a null |
 
-Always add: the **mean baseline** (best on Replogle singles, E4.4), the **additive baseline** (best on Norman doubles, E4.6: top-20 delta 0.975 vs 0.79 for the mean), a **label-shuffled** model, and a **cross-context** reference (the same perturbation in another cell line, E4.4). Which baseline is hardest depends on the data, so name the one that was beaten. Systema ([note](../02-paper-notes/systema.md), abstract-level) and PerturBench ([note](../02-paper-notes/perturbench.md)) formalise the systematic-variation correction and standard OOD splits.
+Always add: the **mean baseline** (best on Replogle singles, E4.4), the **additive baseline** (best on Norman doubles, E4.6: top-20 delta 0.975 vs 0.79 for the mean), a **label-shuffled** model, and a **cross-context** reference (the same perturbation in another cell line, E4.4). Which baseline is hardest depends on the data, so name the one that was beaten. See section 10 for what the full-text reads of Systema, PerturBench and the calibration papers say.
 
 **Ground-truth quality.** Knockdown escape dilutes measured responses by (1 − e)² and differs by cell type ([escape fraction](../02-paper-notes/escape-fraction-crispr-screens.md), note). Report a **noise ceiling** (split-half with Spearman-Brown, E4.1) so "0.71" can be read against the best possible 0.70.
 
 ## 3. Embeddings and cell-state representations
 
-- Standard scIB-style metrics (label-based bio conservation + batch mixing) can be gamed by label supervision; a supervised MLP scores best while its geometry is wrong, and scGraph (preserved cell–cell relations) flags it ([drifting islands](../02-paper-notes/drifting-islands-embedding-metrics.md), note). Silhouette is a poor integration score ([note](../02-paper-notes/silhouette-shortcomings.md), note).
+- Standard scIB-style metrics (label-based bio conservation + batch mixing) can be gamed by label supervision; a supervised MLP scores best while its geometry is wrong, and scGraph (preserved cell–cell relations) flags it ([drifting islands](../02-paper-notes/drifting-islands-embedding-metrics.md), note; full text read). Silhouette is a poor integration score ([note](../02-paper-notes/silhouette-shortcomings.md), note).
 - **(exp, E2.5)** Report batch leakage *per unit of biological signal*, with a random-init network and a shuffled-batch control: frozen Geneformer leaks 0.773 per unit of purity vs 0.800 for PCA; a random-init model still carries assay structure (0.28) and "wins" on leakage only because it has no signal. Also check nuisance covariates directly: log total counts are predicted with R² 0.97 from Geneformer vs 0.83 from PCA.
 - **(exp, E2.1, E2.2)** The reference is HVG + PCA + a linear model; a representation must beat it, not just a random-init network. Small kNN benchmarks are unstable: the purity ordering flipped between 1,500 and 6,000 cells (E2.5).
 
@@ -69,8 +69,35 @@ Always add: the **mean baseline** (best on Replogle singles, E4.4), the **additi
 6. Negative controls specific to the claim: shuffled graph, shuffled prior, random-init network.
 7. Stratify by difficulty (train–test similarity, perturbation strength) before averaging.
 
+## 10. What the metrics literature says (full-text reads)
+
+Status of each source is in its note; items marked *partial* were not read to the end.
+
+**Perturbation metrics**
+- **Systematic variation** ([Systema](../02-paper-notes/systema.md), read): current methods barely beat a perturbed-mean baseline. Dataset-level r is 0.91 for fine-tuned scGPT and 0.95 for GEARS, which mostly reflects shared response. Fix: re-reference to the perturbed centroid and score *centroid accuracy* (does the prediction identify the right perturbation).
+- **Baselines** ([PEREGGRN](../02-paper-notes/peregrn-expression-forecasting-benchmark.md), read): the training-mean baseline is almost always the top performer on held-out genetic perturbations. ([CRISPR-informed mean](../02-paper-notes/crispr-informed-mean-simple-controls.md), read): setting the target to 0 (CRISPRi) or doubling it (CRISPRa) on top of the mean beats GEARS and scGPT; scGPT pretraining added nothing (PD difference 0.004, P = 0.89). Always include this control.
+- **Calibration** ([calibrated metrics](../02-paper-notes/calibrated-metrics-dl-outperform.md), read with gaps): MSE and control-referenced Pearson are miscalibrated. With calibrated metrics (WMSE, weighted R², NIR) deep models *do* beat the mean, control and linear baselines. So the negative-result papers and this rebuttal disagree because of metric choice, not only models.
+- **Protocol** ([principled evaluation](../02-paper-notes/principled-evaluation-perturbation.md), skimmed): full-gene centroid metrics have low dynamic range; retrieval metrics separate models best; energy distance and MMD work better in PCA space than on top-50 DE genes. ([PerturBench](../02-paper-notes/perturbench.md), read): fit metrics hide mode collapse; a rank metric exposes it.
+- **Reliability and ceilings** ([reliable perturbations](../02-paper-notes/reliable-perturbations-ceiling-efficiency.md), read; last 25k characters unread): 65% of perturbations are unreliable across 29 datasets; scoring only perturbation-specific ones changes the top method in 5 of 8 settings. ([shared clones](../02-paper-notes/shared-clones-random-halves.md), read, single-author): random cell halves share clones, so null perturbations look reproducible in 99% of random halves vs 49% between independent sgRNAs. Split-half ceilings built from random cell halves are therefore inflated; use independent guides or replicates (this qualifies the split-half ceiling used in E4.1).
+
+**Embedding and integration metrics**
+- **Silhouette** ([note](../02-paper-notes/silhouette-shortcomings.md), read preprint): batch ASW stays near maximum even for an overcorrected simulation; use CiLISI/BRAS and pair local mixing with ARI/NMI.
+- **Label gaming** ([drifting islands](../02-paper-notes/drifting-islands-embedding-metrics.md), read): a label-trained MLP tops all 12 scIB metrics on 11 atlases while distorting structure; scGraph is the complement.
+- **Within-type variation** ([scIB-E](../02-paper-notes/scib-e-intra-celltype-conservation.md), read v1): scIB misses intra-cell-type variation; add PCR-comparison and Jaccard indices.
+- **Ontology-aware** ([Cell-Ontology metrics](../02-paper-notes/scfm-benchmark-ontology-metrics.md), read): scGraph-OntoRWR, LCAD and ROGI reorder six scFMs relative to scIB and track downstream utility better; risk of circularity, since a benchmarked model's text encoder is used in the metric.
+- **Batch in scFMs** ([note](../02-paper-notes/batch-effects-scfm-barrier.md), read): 8 scFMs underperform Harmony and scVI on scIB (except scCello), and batch is more decodable from scFM embeddings; per-batch mean-centering helps only partly (matches E2.5).
+- **Multi-omics and translation** ([scMBench](../02-paper-notes/scmbench.md), partial; [translation benchmark](../02-paper-notes/sctranslation-benchmark.md), read): no universally best method; high PCC coexists with large MSE, and distribution metrics improve under dropout because models regress to the mean; no cell-type-mean baseline was used.
+
+**Spatial and regulatory**
+- **Spatial FMs** ([SAFFRON](../02-paper-notes/spatial-fm-multiscale-evaluation.md), read): only Novae learns global gradients better than baselines (median |rho| 0.72 vs 0.39); no spatial FM beats PCA or a gene-SAE baseline on local microenvironment variation (consistent with E5.3, E5.4).
+- **SVGs** ([benchmark](../02-paper-notes/svg-benchmark-spatially-variable-genes.md), read): SPARK-X best, Moran's I a strong baseline, most methods have poorly calibrated p-values.
+- **GRNs** ([geneRNIB](../02-paper-notes/genernib-grn-benchmark.md), read about 63%): scoring without a true network; expression-only methods match multiome methods and foundation models.
+
+**Corrections.** An earlier note claimed Islander was lowest on scGraph in 7 of 11 atlases; that figure is not in the paper text and was withdrawn. Still shallow: [informed batch correction](../02-paper-notes/informed-batch-correction.md) (paywalled Perspective, abstract only).
+
 ## Open questions
 
 - Which single metric best tracks usefulness for target discovery? None of the experiments tested a downstream-task metric (hit recovery, ranking of known targets).
 - How should interaction metrics be referenced when sub-additivity is systematic?
-- No agreed noise-ceiling protocol for sparse single-cell data (E3.4 lacked one).
+- No agreed noise-ceiling protocol for sparse single-cell data (E3.4 lacked one), and random-half ceilings are inflated by shared clones (see section 10).
+- Do calibrated metrics (WMSE, NIR) and centroid-accuracy agree on model ranking? Untested here.
