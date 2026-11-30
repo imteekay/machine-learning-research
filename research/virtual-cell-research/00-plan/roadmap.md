@@ -946,7 +946,7 @@ Moved from the [research proposal](./research-proposal.md). Each item is also pl
 - [ ] [TheBioCollection: Unified Pre-Training Scale LLM Corpus for Biology](https://arxiv.org/abs/2607.08803) (Phase 2, LLM bridges)
 - [ ] [scVIVA: a probabilistic framework for representation of cells and their environments in spatial transcriptomics](https://www.biorxiv.org/content/10.1101/2025.06.01.657182v1.full.pdf) ([Video](https://www.youtube.com/watch?v=ykVoYVyCVd0)) (Phase 5) ([Notes](../02-paper-notes/scviva.md))
 - [ ] [Virtual Cells: Predict, Explain, Discover](https://arxiv.org/abs/2505.14613) ([Video](https://www.youtube.com/watch?v=QSfVjsa1i4g)) (Phase 0) ([Notes](../02-paper-notes/virtual-cells-predict-explain-discover.md))
-- [ ] [Towards multimodal foundation models in molecular cell biology](https://www.nature.com/articles/s41586-025-08710-y) ([Video](https://www.youtube.com/watch?v=7LW9Pn7-YtE)) (Phase 0)
+- [ ] [Towards multimodal foundation models in molecular cell biology](https://www.nature.com/articles/s41586-025-08710-y) ([Video](https://www.youtube.com/watch?v=7LW9Pn7-YtE)) (Phase 0) ([Notes](../02-paper-notes/multimodal-foundation-models-cell-biology.md))
 - [ ] [Universal cell embedding provides a foundation model for cell biology](https://www.nature.com/articles/s41586-026-10689-z) ([Video](https://www.youtube.com/watch?v=IWjKDYDJSt8)) (Phase 2)
 - [ ] [The Virtual Tissues foundation model resolves spatial proteomics across scales](https://www.nature.com/articles/s41586-026-10884-y) (Phase 5)
   - [Code](https://github.com/bunnelab/virtues)
