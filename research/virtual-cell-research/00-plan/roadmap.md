@@ -285,7 +285,7 @@ Books, foundational papers and code to study for this phase: [Study Guide → Ph
 - [ ] [Batch Effects Remain a Fundamental Barrier to Universal Embeddings in Single-Cell Foundation Models](https://www.biorxiv.org/content/10.64898/2025.12.19.695371v1) (2025 bioRxiv): pretraining does not solve batch effects for free ([Notes](../02-paper-notes/batch-effects-scfm-barrier.md))
 - [ ] [scDataset: Scalable Data Loading for Deep Learning on Large-Scale Single-Cell Omics](https://arxiv.org/html/2506.01883v3) (2026 ICML) and [annbatch](https://arxiv.org/abs/2604.01949) (2026 arXiv): data loading at pretraining scale ([Notes: scDataset](../02-paper-notes/scdataset.md)) ([Notes: annbatch](../02-paper-notes/annbatch.md))
 - [ ] [GPU-accelerated single-cell analysis at scale with rapids-singlecell](https://arxiv.org/abs/2603.02402) (2026 arXiv): makes atlas-scale preprocessing feasible on one GPU ([Notes](../02-paper-notes/rapids-singlecell.md))
-- [ ] [Single-cell metadata as language](https://www.nxn.se/valent/2024/2/4/single-cell-metadata-as-language) (2024 blog): metadata as a modeling signal
+- [ ] [Single-cell metadata as language](https://www.nxn.se/valent/2024/2/4/single-cell-metadata-as-language) (2024 blog): metadata as a modeling signal ([Notes](../02-paper-notes/single-cell-metadata-as-language.md))
 - Atlases and repositories:
   - [ ] [CZ CELLxGENE Discover](https://academic.oup.com/nar/article/53/D1/D886/7912032) ([portal](https://cellxgene.cziscience.com/)) (2025 NAR): main pretraining source (Census)
   - [ ] [Tabula Sapiens](https://doi.org/10.1126/science.abl4896) (2022 Science) and [Tabula Sapiens 2.0](https://www.cell.com/cell/fulltext/S0092-8674(26)00937-2) (2026 Cell): multi-organ, same-donor reference for healthy human cells

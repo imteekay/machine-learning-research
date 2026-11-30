@@ -330,3 +330,7 @@ Tested on Perturb-Multiome (GSE274113: primary human erythroid differentiation, 
 ## Cleaning vs integration (from the informed batch correction note)
 
 (note, abstract-level) [informed-batch-correction](../02-paper-notes/informed-batch-correction.md) separates *data cleaning* (known artifacts) from *data integration* (alignment), and argues for explicit models of technical vs biological variation. **Why it matters for the virtual cell**: correction strength is a choice that decides whether disease or perturbation signal survives. Falsifiable: plot batch variance vs held-out-study disease AUROC across correction strengths; the curve shows where over-correction starts.
+
+## Metadata as a modeling input (from the metadata-as-language note)
+
+(note) [single-cell-metadata-as-language](../02-paper-notes/single-cell-metadata-as-language.md): embedding each cell's JSON metadata with a text model clusters cells by dataset, then tissue and disease, and places PBMC near "Blood" without supervision. **Why it matters for the virtual cell**: embeddings can condition models on unseen contexts, which one-hot covariates cannot. Caveat: dataset-of-origin clustering means the embedding can encode the lab. Falsifiable: on a held-out study, metadata-embedding conditioning beats one-hot without raising batch leakage in the latent.
