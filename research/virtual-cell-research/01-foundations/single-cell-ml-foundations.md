@@ -292,3 +292,7 @@ Real Geneformer V1-10M on PBMC (7 coarse classes, unseen donors, 5,000-gene pane
 ## Precomputed QC layers (from the cellNexus note)
 
 (note, abstract-level) [cellnexus](../02-paper-notes/cellnexus.md): QC, annotation, pseudobulk and cell–cell communication layers over CELLxGENE, kept in sync with its releases. **Why it matters for the virtual cell**: shared QC reduces pipeline variance, but it also inherits upstream metadata gaps and a non-commercial license. Falsifiable: QC'd subsets improve unseen-donor annotation F1 over raw subsets of equal size.
+
+## Federated fine-tuning (from the CLIFTI-GPT note)
+
+(note, excerpt-level) [clifti-gpt](../02-paper-notes/clifti-gpt.md): scGPT fine-tuned across sites with SMPC stays within ~4% of centralized performance on annotation and reference mapping. **Why it matters for the virtual cell**: clinical data stays at hospitals, so adaptation must be federated; adapters (LoRA) are a natural fit because only small weights move. Falsifiable: federated LoRA keeps accuracy at lower communication than full fine-tuning.
