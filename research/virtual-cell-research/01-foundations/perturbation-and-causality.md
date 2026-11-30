@@ -349,3 +349,7 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 ## Efficacy prediction as dose proxy (from the DeepRNAi placeholder)
 
 (note, unread) [deeprnai](../02-paper-notes/deeprnai.md): source inaccessible. Idea worth testing regardless: sequence-based knockdown predictors could explain escaper fractions in Perturb-seq. Falsifiable: predicted efficacy explains part of the escaper rate.
+
+## The perturbation data program (from the Perturbation Cell and Tissue Atlas note)
+
+(note, secondary-source) [perturbation-cell-tissue-atlas](../02-paper-notes/perturbation-cell-tissue-atlas.md): proposes a Perturbation Cell and Tissue Atlas as the data basis for a causal foundation model. **Why it matters for the virtual cell**: observational atlases cannot teach interventions (E0.5, AUROC 0.53). Falsifiable: perturbation-pretrained models beat observational-pretrained at equal cell count.
