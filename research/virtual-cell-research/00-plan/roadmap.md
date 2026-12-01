@@ -355,6 +355,7 @@ Build a pipeline (config-driven, version-controlled) that pulls a CELLxGENE Cens
 - **Interpretability (attention, sparse autoencoders, gene importance)**: what the model learned → "Explain" requires it. Attention-derived GRNs have weak evidence; SAEs show biological features but little regulatory logic ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - **Baselines (HVG + PCA, scVI, linear models, parameter-free representations)**: the minimum bar → any FM claim without them is not a claim ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - **LLM–cell bridges (Cell2Sentence, GenePT, CellWhisperer)**: link expression to text knowledge → an inexpensive source of gene priors (text embeddings) for unseen perturbations and a natural-language interface for clinicians ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+- **Gene-native tokenization and rank truncation for LLMs (CellGemma)**: one dedicated token per gene instead of subword fragments, and a top-K ranked cell sentence → it sets sequence length, what a model can see (lowly expressed regulators and exact values are dropped) and whether depth leaks into length. Why it matters: every LLM-on-cells result depends on this choice, and it is cheap to test before training anything ([E2.6](../04-experiments/E2.6-gene-tokens-and-rank-truncation/README.md), [Notes: CellGemma](../02-paper-notes/cellgemma.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 ### Readings ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
@@ -405,6 +406,7 @@ LLM bridges (short track): ([Notes](../02-paper-notes/awesome-fm-single-cell-lis
 - [ ] [GenePT: Simple and effective embedding model for single-cell biology built from ChatGPT](https://www.nature.com/articles/s41551-024-01284-6) (2025 Nature BME): text-derived gene embeddings, a strong prior for unseen genes ([Notes](../02-paper-notes/genept.md)) ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - [ ] [CellWhisperer: chat-based exploration of single-cell data](https://www.nature.com/articles/s41587-025-02857-9) (2025 Nature Biotechnology): a natural-language interface that clinicians could use ([Notes](../02-paper-notes/cellwhisperer.md)) ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - [ ] [CellVerse: Do Large Language Models Really Understand Cell Biology?](https://arxiv.org/abs/2505.07865) (2025 NeurIPS): the reality check for LLMs ([Notes](../02-paper-notes/cellverse.md)) ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+- [ ] [CellGemma: Predicting Transcriptional Responses to Diverse Perturbations](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf) (2026-12 DeepMind preprint, [weights](https://huggingface.co/google/cellgemma-e4b)): a Gemma 4 cell-sentence LLM with one token per gene that generates the residual over the mean shift; the best current test of whether an LLM can beat the mean ([Notes: CellGemma](../02-paper-notes/cellgemma.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 ### Hands-on Milestone ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
@@ -450,6 +452,14 @@ Fine-tune scGPT (or Geneformer) and train an HVG + PCA + logistic regression bas
 - **Hypothesis (H)**: frozen Geneformer embeddings carry ≥ 10% less within-type assay leakage per unit of cell-type purity than PCA-50. *Null*: equal or higher.
 - **Why it moves the research forward**: rank encoding is claimed to be batch-robust; if not, cross-cohort claims (E1.1, E6.1) cannot assume scFM embeddings remove platform effects ([Harmonised benchmarking](../02-paper-notes/harmonised-benchmarking-fms-sc-spatial.md)).
 - **Result**: rejected. Leakage per purity 0.773 vs 0.800; depth R² 0.97 vs 0.83; random-init still leaks (0.28).
+
+**E2.6: Does one-token-per-gene rank truncation keep the annotation signal?** ([write-up](../04-experiments/E2.6-gene-tokens-and-rank-truncation/README.md))
+- **Hypothesis (H)**: kNN cell-type annotation on top-K rank cell sentences (one token per gene) reaches ≥ 95% of HVG+PCA macro-F1 at K = 1000 and is lower than at K = 1000 by more than the bootstrap CI at K = 100; and a large share of HGNC symbols fragment into several subword tokens in open tokenizers. *Null*: K = 100 already matches PCA, or K = 1000 loses > 5%.
+- **Why it moves the research forward**: it decides whether a cell-sentence LLM (E-series with CellGemma or C2S) is limited by truncation before any training is spent, and sets K for later experiments. It is also the repo's first test on the LLM side of the cell-sentence bridge, on a tissue outside blood.
+- **Knowledge tested**: *domain*: how many genes define a cell type in lung/pancreas, marker vs housekeeping genes. *Technical*: rank encoding, tokenizer fragmentation, kNN probes, donor-level splits, paired bootstrap.
+- **Design**: CELLxGENE Census lung (about 200k cells), donor-level split. Representations: HVG+PCA, top-K rank sentences (K = 100/300/1000, Jaccard or rank-weighted kNN), random-gene and shuffled-rank controls. Tokenizer audit on the 19.9k HGNC protein-coding symbols with an open tokenizer.
+- **Metric & success criterion**: macro-F1 with paired bootstrap CI, fraction of symbols with ≥ 2 subword tokens. Thresholds fixed in the write-up before running.
+- **Progress signal**: a number for how much annotation signal the top-K truncation keeps, with controls behaving as expected.
 
 ### Exit Check ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
@@ -578,11 +588,14 @@ Train a joint RNA + ATAC model (start from scGPT or CLM-X, or a MultiVI baseline
 - **Chemical perturbations and dose–response**: drugs instead of genes → links genetic screens to pharmacology (Tahoe-100M, sci-Plex style data) ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - **Causal identification (CINEMA-OT, confounder separation)**: separate the treatment effect from confounding variation → this makes "the model predicts the effect of X" defensible ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - **Reinforcement fine-tuning and reward design for perturbation models**: optimize for evaluation-aligned rewards → a 2026 direction. It needs good metrics first or it optimizes the shortcut ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+- **Residual over a given mean-shift prior, and the generalization ladder (CellGemma)**: hand the model the empirical mean response and ask it for the deviation, scored on a ladder from unseen pair to unseen mechanism and unseen cell line → it separates the shared response from the context-specific part. Why it matters: a "beats mean-shift" claim is meaningless unless the prior available and the ladder rung are stated, and a linear model with the same prior may close the gap ([E4.7](../04-experiments/E4.7-mean-shift-split-ladder/README.md), [Notes: CellGemma](../02-paper-notes/cellgemma.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 ### Readings ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 Books, foundational papers and code to study for this phase: [Study Guide → Phase 4](./study-guide.md#phase-4-perturbation-modeling-and-causal-prediction). ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+Residual-over-mean-shift LLMs: ([Notes](../02-paper-notes/cellgemma.md))
+- [ ] [CellGemma report](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf) (2026-12 preprint): 32-setting benchmark with seven regimes, normalized recovery, ablations of the residual prior, STRING sentences and the asymmetric decoder; read the supplement for per-setting numbers ([Notes: CellGemma](../02-paper-notes/cellgemma.md))
 Model lineage (read in order): ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - [ ] [scGen predicts single-cell perturbation responses](https://www.nature.com/articles/s41592-019-0494-8) (2019 Nature Methods): latent arithmetic, the simplest generative perturbation model ([Notes](../02-paper-notes/scgen.md)) ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
@@ -697,6 +710,14 @@ Reproduce GEARS, a linear/additive baseline and a control-mean baseline on Norma
 - **Hypothesis (H)**: global Pearson cannot separate a no-change control from a good predictor, and a learned combiner beats the additive baseline by ≥ 0.03 on top-DE delta Pearson. *Null*: additive is not beaten.
 - **Why it moves the research forward**: sets the baseline line any combinatorial model must clear and tests whether global Pearson is a usable metric ([Delta Gap](../02-paper-notes/delta-gap-world-models.md)).
 - **Result**: metric claim supported (global 0.986 to 0.998 for all methods); model claim rejected (additive 0.975 on top-20 delta, learned combiners no better). GEARS and CPA not run.
+
+**E4.7: Does the gain over mean-shift shrink along the split-difficulty ladder, even for a linear model?** ([write-up](../04-experiments/E4.7-mean-shift-split-ladder/README.md))
+- **Hypothesis (H)**: on Tahoe-100M (pseudobulk), a ridge model on drug fingerprint and cell-line mean has a gain over the mean-shift baseline that decreases from unseen pair to unseen drug to unseen mechanism to unseen cell line (the ordering CellGemma reports), and under Systema correction the unseen-cell-line gain is within the bootstrap CI of zero. *Null*: the gain does not decrease, or the ladder ordering is not reproduced.
+- **Why it moves the research forward**: it tells how much of an LLM's reported gain is explained by priors plus a linear map. If H holds, the bar for an LLM is the ridge model with the same priors, not mean-shift; if it fails, there is something non-linear to learn and an LLM or MLP is justified.
+- **Knowledge tested**: *domain*: drug mechanism-of-action classes, cell-line-specific sensitivity. *Technical*: pseudobulk differential expression, Pearson on delta, Systema correction, split design that withholds MoA, bootstrap over perturbations.
+- **Design**: Tahoe-100M subset (largest real chemical perturbation data in the repo so far, previously unused). Splits: unseen pair, unseen drug, unseen MoA, unseen cell line. Models: control, mean-shift (per-drug, per-cell-line, global as the regime allows), ridge on Morgan fingerprint plus cell-line mean. Optional flagged extension: zero-shot `google/cellgemma-e4b` on the same held-out drugs if GPU is available.
+- **Metric & success criterion**: Pearson on top-DE delta with perturbation-level bootstrap CI; thresholds fixed in the write-up before running.
+- **Progress signal**: a four-rung table with CIs and Systema-corrected values, the repo's first drug-level split ladder.
 
 ### Exit Check ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
@@ -826,11 +847,14 @@ Pretrain or fine-tune a niche-aware model (Novae / Nicheformer / scGPT-spatial) 
 - **Active learning and Bayesian experimental design**: choose the next most informative experiment → this is the "lab-in-the-loop" that makes discovery cheaper. It needs calibrated uncertainty ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - **AI agents for analysis and hypothesis generation**: LLM agents that run analyses and propose experiments → they speed up the loop but need verifiable tasks and human oversight ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - **Drug discovery pipeline and translation (target ID → validation → trials)**: where a virtual cell fits and where it doesn't → "there are no magic wands". Knowing the pipeline prevents over-claiming ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+- **Virtual screen to wet-lab loop and hit enrichment (CellGemma GPNMB)**: rank thousands of perturbations in silico for a target phenotype, test a handful → the practical use of a virtual cell. Why it matters: validation needs a random-compound control arm and a hit-rate-versus-k curve; 3 of 5 tested compounds had an effect in the paper with no control arm ([E6.7](../04-experiments/E6.7-virtual-screen-hit-enrichment/README.md), [Notes: CellGemma](../02-paper-notes/cellgemma.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 ### Readings ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 Books, foundational papers and code to study for this phase: [Study Guide → Phase 6](./study-guide.md#phase-6-world-models-closed-loop-and-clinical-translation). ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+Virtual screening with wet-lab follow-up: ([Notes](../02-paper-notes/cellgemma.md))
+- [ ] [CellGemma GPNMB CAR T case study](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf) (2026-12 preprint, Section 3 and M.4): 19,880 virtual knockdowns plus 15,000 compounds, target-drug concordance, five compounds tested in three thyroid lines ([Notes: CellGemma](../02-paper-notes/cellgemma.md))
 World models and virtual-cell frameworks: ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - [ ] [What Makes a Virtual Cell a World Model? Three Gaps, Three Experiments, and a Roadmap](https://openreview.net/forum?id=YyI469JbU3) (2026 OpenReview): concrete criteria for calling something a world model ([Notes](../02-paper-notes/vcwm-three-gaps.md)) ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
@@ -928,6 +952,14 @@ Pick one clinical question (e.g., immunotherapy or CAR-T response, or drug resis
 - **Hypothesis (H)**: posterior-variance selection with the RPE1 profile as prior reaches random's final K562 accuracy with ≤ 50% of the labels, and not with a shuffled prior. *Null*: no saving.
 - **Why it moves the research forward**: a closed-loop virtual cell must choose experiments before any model exists ([ITERPERT](../02-paper-notes/iterpert-active-learning-perturb-seq.md), [PertAdapt](../02-paper-notes/pertadapt-closing-the-loop.md)).
 - **Result**: supported. 200 vs 550 labels; shuffled prior 500; k-center equals variance (coverage, not uncertainty).
+
+**E6.7: Do virtual screens enrich for real hits once same-mechanism drugs are removed?** ([write-up](../04-experiments/E6.7-virtual-screen-hit-enrichment/README.md))
+- **Hypothesis (H)**: on held-out Tahoe drugs, ranking drugs by predicted increase of a fixed target gene set (an MHC-I / antigen-presentation proxy for the GPNMB screen logic) with a ridge or mean-shift predictor gives precision@20 ≥ 2x random against measured upregulation, and the enrichment stays ≥ 1.5x random after removing drugs of the held-out mechanism class. *Null*: enrichment falls to ≤ 1.2x random when same-mechanism drugs are removed (the screen only rediscovers known mechanisms).
+- **Why it moves the research forward**: hit enrichment is the metric a screen is bought for and nothing in the repo tests it (see the open question in the metrics note). If H holds, simple predictors are a usable screening baseline; if it fails, the closed loop in E6.3/E6.5 needs mechanism-aware selection.
+- **Knowledge tested**: *domain*: drug mechanism classes, antigen-presentation programs, tumor-antigen modulation for cell therapy. *Technical*: precision@k and hit-rate curves, enrichment over random with CIs, mechanism-grouped splits, multiple-testing awareness.
+- **Design**: Tahoe-100M pseudobulk across cell lines; pick a target gene set and define measured "hits" by a fixed threshold before looking at the models; predictors: per-cell-line mean, ridge on fingerprint, random. Report hit-rate-vs-k curves with and without same-mechanism drugs.
+- **Metric & success criterion**: precision@20 and enrichment over random with bootstrap CI; thresholds in the H are fixed before running.
+- **Progress signal**: an enrichment curve that can be compared with any future model, and a first measure of how much of a screen is mechanism rediscovery.
 
 ### Exit Check ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))

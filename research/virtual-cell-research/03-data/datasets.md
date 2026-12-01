@@ -547,6 +547,11 @@ The six datasets above give **reference, population-variant, regulatory, cell-st
 | Genetic perturbations (Master's) | Replogle 2022 genome-wide Perturb-seq (K562/RPE1), Norman 2019 (combinatorial CRISPRa), Adamson 2016 |
 | Chemical perturbations | Tahoe-100M, sci-Plex; aggregated in the [Arc Virtual Cell Atlas](https://arcinstitute.org/tools/virtualcellatlas) |
 | Spatial (PhD) | 10x Visium / Xenium, MERFISH, and Perturb-map for spatial perturbations |
+| Drug combinations and cancer pharmacology | EmeraldBay (single-cell cancer pharmacology incl. combinations); LINCS L1000 (bulk, 978 landmark genes; a different assay, so models do not transfer to single-cell without retraining) (via [CellGemma](../02-paper-notes/cellgemma.md)) |
+| Cytokine responses | Parse 10M PBMC (multi-donor cytokine panel); Dong PBMC (single and combinatorial cytokines); cytokine dictionary data (via [CellGemma](../02-paper-notes/cellgemma.md)) |
+| Perturbation to a stem-cell state | Virtual Cell Challenge (VCC) CRISPR knockdowns in hESCs (see [virtual-cell-challenge-2026](../01-foundations/virtual-cell-challenge-2026.md)) |
+| Clinical response cohorts | TISCH2 tumor-microenvironment cohorts under immunotherapy/targeted therapy (via [CellGemma](../02-paper-notes/cellgemma.md)) |
+| Cross-species single-cell corpus | scBaseCount (24 species); WikiCrow literature-derived gene summaries as a text corpus (via [CellGemma](../02-paper-notes/cellgemma.md)) |
 
 Perturbation metrics from the proposal to apply once those datasets are added:
 

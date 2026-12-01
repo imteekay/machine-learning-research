@@ -51,6 +51,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 
 | Note | Paper | Roadmap phase |
 | --- | --- | --- |
+| [cellgemma.md](./02-paper-notes/cellgemma.md) | *Predicting Transcriptional Responses to Diverse Perturbations with CellGemma* (DeepMind preprint 2026) · [weights](https://huggingface.co/google/cellgemma-e4b) | 2, 4, 6 |
 | [virtual-tissues-virtues.md](./02-paper-notes/virtual-tissues-virtues.md) | *The Virtual Tissues foundation model resolves spatial proteomics across scales* (Nature 2026) | 5 |
 | [glyph.md](./02-paper-notes/glyph.md) | *Glyph: An Interpretability Engine for AI-Driven Scientific Discovery from Clinical Data* (arXiv 2026) · [code](https://github.com/StanfordMIMI/Glyph) · [PoC](./04-experiments/E2.3a-glyph-mini-sae-concept-discovery/) | 2, 6 |
 | [genomic-language-benchmarking-livingmodels.md](./02-paper-notes/genomic-language-benchmarking-livingmodels.md) | *Genomic Language Benchmarking* (Living Models blog, 2026-12-01): gLM benchmarks, label/task-signal checklists | Evaluation Science, 3 |

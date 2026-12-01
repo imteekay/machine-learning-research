@@ -114,3 +114,9 @@ Status of each source is in its note; items marked *partial* were not read to th
 - How should interaction metrics be referenced when sub-additivity is systematic?
 - No agreed noise-ceiling protocol for sparse single-cell data (E3.4 lacked one), and random-half ceilings are inflated by shared clones (see section 10).
 - Do calibrated metrics (WMSE, NIR) and centroid-accuracy agree on model ranking? Untested here.
+
+## Normalized recovery, DEG R2 and hit enrichment (from the CellGemma note)
+
+(note) [cellgemma](../02-paper-notes/cellgemma.md): **Normalized Recovery** rescales a metric to 0 at the unperturbed control and 1 at empirical replicate agreement, because ceilings differ by assay (0.59 on L1000, 0.98 on Norman), so raw Pearson-delta values cannot be compared across datasets. **Benchmark Score** scores unsupported splits as zero, which rewards coverage and is not a fidelity measure; report both. **DEG R2 at k = 20 / 100** exposes that all published learned models fall below the no-change control on top-gene magnitude, while ROC-AUC (ranking) looks fine, so choose the metric family to match the claim. Ranking-only output (a truncated gene list) loses on genome-wide ROC-AUC and PR-AUC.
+
+Gaps I would insist on **[mine]**: confidence intervals over perturbations (the card's "±" is undefined), a linear model with the same priors, and for virtual screens a hit-rate-versus-k curve against a random-compound arm and with same-mechanism drugs removed (tested in E6.7). This partly answers the open question above on a downstream metric: nothing here tests hit recovery yet, E6.7 will.
