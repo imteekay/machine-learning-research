@@ -66,7 +66,7 @@ Pretraining: CZ CELLxGENE + HCA, scBaseCount (24 species), WikiCrow gene summari
 - Hypotheses worth testing:
   - *the CellGemma gain over mean-shift shrinks monotonically with split difficulty even for a simple linear model* (applies to [E4.7](../04-experiments/E4.7-mean-shift-split-ladder/README.md); **result**: rejected, a ridge model with the same priors adds at most +0.015 on Tahoe and the gain is not monotone; the paper's own Tahoe gaps are not monotone either: +0.20 pair, +0.30 drug, +0.26 MoA, +0.14 cell line).
   - *rank-truncated cell sentences (K = 100 to 1000) retain annotation signal comparable to HVG-PCA, and gene symbols fragment into multiple subwords in standard tokenizers* (applies to [E2.6](../04-experiments/E2.6-gene-tokens-and-rank-truncation/README.md); **result**: supported, K = 1000 gives 0.890 vs 0.880 for PCA, K = 100 0.815, Gemma 4 tokenizer splits 99.2% of symbols).
-  - *a simple predictor's top-k hit enrichment on held-out drugs survives removing same-mechanism drugs* (applies to [E6.7](../04-experiments/E6.7-virtual-screen-hit-enrichment/README.md)).
+  - *a simple predictor's top-k hit enrichment on held-out drugs survives removing same-mechanism drugs* (applies to [E6.7](../04-experiments/E6.7-virtual-screen-hit-enrichment/README.md); **result**: rejected for a fingerprint ridge: top-20 enrichment 0.95x / 0.86x vs random 1x, Tanimoto neighbours 1.3 to 1.5x, oracle 3x).
 
 ## 8. Related work
 

@@ -1,0 +1,166 @@
+{
+ "program_genes": [
+  "HLA-A",
+  "HLA-B",
+  "HLA-C",
+  "HLA-E",
+  "B2M",
+  "TAPBP",
+  "CALR",
+  "PDIA3",
+  "CANX"
+ ],
+ "thresholds": [
+  {
+   "regime": "drug",
+   "seed": 0,
+   "threshold": 0.06782691180706024,
+   "train_hit_rate": 0.10004530353367563,
+   "test_hit_rate": 0.11502838362712878
+  },
+  {
+   "regime": "drug",
+   "seed": 1,
+   "threshold": 0.0674542561173439,
+   "train_hit_rate": 0.10006766408540711,
+   "test_hit_rate": 0.11945288753799392
+  },
+  {
+   "regime": "drug",
+   "seed": 2,
+   "threshold": 0.07236646860837936,
+   "train_hit_rate": 0.10004533776635938,
+   "test_hit_rate": 0.07834375930890676
+  },
+  {
+   "regime": "moa",
+   "seed": 0,
+   "threshold": 0.06767764687538147,
+   "train_hit_rate": 0.1000677659814773,
+   "test_hit_rate": 0.11691842900302114
+  },
+  {
+   "regime": "moa",
+   "seed": 1,
+   "threshold": 0.06592762470245361,
+   "train_hit_rate": 0.1,
+   "test_hit_rate": 0.13440048323769255
+  },
+  {
+   "regime": "moa",
+   "seed": 2,
+   "threshold": 0.05870329588651657,
+   "train_hit_rate": 0.1000677659814773,
+   "test_hit_rate": 0.1930513595166163
+  }
+ ],
+ "enrichment_at_20": {
+  "drug": {
+   "prior_line_mean": {
+    "enrichment": 1.0028004586606825,
+    "lo": 0.9123255534929006,
+    "hi": 1.092148401379829,
+    "mean_precision": 0.10477941176470588,
+    "mean_base": 0.10448680079848277,
+    "n_screens": 136
+   },
+   "ridge_resid": {
+    "enrichment": 0.9535400852527893,
+    "lo": 0.8627744180891852,
+    "hi": 1.0385774083974753,
+    "mean_precision": 0.09963235294117648,
+    "mean_base": 0.10448680079848277,
+    "n_screens": 136
+   },
+   "ridge_direct": {
+    "enrichment": 0.9605772814539169,
+    "lo": 0.8755211150900084,
+    "hi": 1.0452597139796167,
+    "mean_precision": 0.10036764705882353,
+    "mean_base": 0.10448680079848277,
+    "n_screens": 136
+   },
+   "tanimoto_knn5": {
+    "enrichment": 1.3300300820131155,
+    "lo": 1.2491454983299446,
+    "hi": 1.4054257536006416,
+    "mean_precision": 0.1389705882352941,
+    "mean_base": 0.10448680079848277,
+    "n_screens": 136
+   },
+   "oracle_other_lines": {
+    "enrichment": 3.20544286961362,
+    "lo": 3.081704168765758,
+    "hi": 3.316689307671421,
+    "mean_precision": 0.33492647058823527,
+    "mean_base": 0.10448680079848277,
+    "n_screens": 136
+   },
+   "random": {
+    "enrichment": 0.9922446643589911,
+    "lo": 0.8975879661988005,
+    "hi": 1.089053391604226,
+    "mean_precision": 0.1036764705882353,
+    "mean_base": 0.10448680079848277,
+    "n_screens": 136
+   }
+  },
+  "moa": {
+   "prior_line_mean": {
+    "enrichment": 1.0189593701137947,
+    "lo": 0.947520204808386,
+    "hi": 1.095027424875669,
+    "mean_precision": 0.1503703703703704,
+    "mean_base": 0.14757248893405578,
+    "n_screens": 135
+   },
+   "ridge_resid": {
+    "enrichment": 0.8583352329529993,
+    "lo": 0.779172965390425,
+    "hi": 0.9402211947819087,
+    "mean_precision": 0.12666666666666668,
+    "mean_base": 0.14757248893405578,
+    "n_screens": 135
+   },
+   "ridge_direct": {
+    "enrichment": 0.7880621729451512,
+    "lo": 0.7098674576175418,
+    "hi": 0.8640709646646969,
+    "mean_precision": 0.11629629629629629,
+    "mean_base": 0.14757248893405578,
+    "n_screens": 135
+   },
+   "tanimoto_knn5": {
+    "enrichment": 1.5234195508844166,
+    "lo": 1.4447412951960112,
+    "hi": 1.6116770945761585,
+    "mean_precision": 0.2248148148148148,
+    "mean_base": 0.14757248893405578,
+    "n_screens": 135
+   },
+   "oracle_other_lines": {
+    "enrichment": 3.0117025717649097,
+    "lo": 2.903962011168931,
+    "hi": 3.1102551595341126,
+    "mean_precision": 0.4444444444444445,
+    "mean_base": 0.14757248893405578,
+    "n_screens": 135
+   },
+   "random": {
+    "enrichment": 0.9737838315373208,
+    "lo": 0.8975993758804451,
+    "hi": 1.0459729410513345,
+    "mean_precision": 0.14370370370370372,
+    "mean_base": 0.14757248893405578,
+    "n_screens": 135
+   }
+  }
+ },
+ "decision": {
+  "drug_split_ge_2x": false,
+  "moa_split_ge_1_5x": false,
+  "moa_split_le_1_2x": true,
+  "H_supported": false,
+  "null_met": true
+ }
+}

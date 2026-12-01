@@ -962,6 +962,7 @@ Pick one clinical question (e.g., immunotherapy or CAR-T response, or drug resis
 - **Design**: Tahoe-100M pseudobulk across cell lines; pick a target gene set and define measured "hits" by a fixed threshold before looking at the models; predictors: per-cell-line mean, ridge on fingerprint, random. Report hit-rate-vs-k curves with and without same-mechanism drugs.
 - **Metric & success criterion**: precision@20 and enrichment over random with bootstrap CI; thresholds in the H are fixed before running.
 - **Progress signal**: an enrichment curve that can be compared with any future model, and a first measure of how much of a screen is mechanism rediscovery.
+- **Result**: rejected. Tahoe pseudobulk, MHC-I program (9 genes), top-20 screens per cell line: ridge-on-residual enrichment 0.95x (drug split) and 0.86x (MoA split) vs random 0.99x/0.97x; Tanimoto 5-NN 1.33x/1.52x; oracle from other lines 3.2x/3.0x. A model that adds +0.015 Pearson (E4.7) has no screening value here. Linear model only; no CellGemma run.
 
 ### Exit Check ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))

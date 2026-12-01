@@ -36,6 +36,13 @@ Entry format:
 - **Open questions**: do an MLP or CellGemma beat ridge-on-residual on DEG metrics; a replicate noise ceiling.
 - **Next**: E6.7 reuses these rows.
 
+## 2026-12-01: E6.7 virtual-screen hit enrichment (run)
+
+- **Did**: ran [E6.7](./04-experiments/E6.7-virtual-screen-hit-enrichment/README.md) on the E4.7 Tahoe rows: top-20 screens per cell line for an MHC-I program, drug split and MoA split, with random, ridge, Tanimoto-neighbour and oracle arms.
+- **Learned**: H rejected. Ridge enrichment 0.95x / 0.86x (random 1x); Tanimoto 1.33x / 1.52x; oracle 3.2x / 3.0x. A model with +0.015 Pearson over mean-shift has no screening value; Pearson does not forecast hit enrichment.
+- **Open questions**: does an MLP, GEARS-style model or CellGemma beat the Tanimoto baseline; DEG-based hit definition; the missing TAP/PSMB genes.
+- **Next**: add a non-linear predictor to E4.7/E6.7 on the same rows; run zero-shot CellGemma on the held-out drugs if a GPU is available.
+
 ## 2026-12-01: Genomic language model benchmarking notes
 
 - **Did**: read the [Living Models post](./02-paper-notes/genomic-language-benchmarking-livingmodels.md) and its linked resources (causal-variant page, DNALLM-Mark, PlantCAD2, Xi & Beer 2018, Sasse 2023); added a genomic-LM metrics table to [evaluation metrics](./01-foundations/evaluation-metrics-for-biology-models.md) and a proposed experiment to the roadmap.

@@ -157,6 +157,10 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - A ridge on fingerprint and cell embeddings adds at most +0.015 over the right prior and nothing for unseen drugs or MoA; fitted without the prior it is 0.31 to 0.33 worse when the drug is seen. (E4.7, *new*)
 - Check a source's numbers before pre-registering a direction: CellGemma's Tahoe gaps over mean-shift (+0.20, +0.30, +0.26, +0.14) are not monotone. (E4.7, *contradicts its own H premise*)
 
+### Virtual screens
+- A ridge model that adds +0.015 Pearson over mean-shift (E4.7) has no screening value: top-20 enrichment for MHC-I program induction on held-out Tahoe drugs was 0.95x (drug split) and 0.86x (MoA split) vs random 1x; Tanimoto nearest neighbours 1.3 to 1.5x; the oracle from other lines 3.0 to 3.2x. (E6.7, *new*)
+- Report a random arm and an oracle ceiling with any enrichment; random runs moved by 0.1 between code revisions. (E6.7, *new*)
+
 ## Open domains (next wave)
 
 | Domain | Experiment |
