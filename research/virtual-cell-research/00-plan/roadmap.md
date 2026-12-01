@@ -993,6 +993,17 @@ These run through every phase. Revisit them at each exit check. ([Notes](../02-p
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - Readings: [CellAgent](https://openreview.net/forum?id=BsA2GNkJhz) (2025 ICLR), [scPilot](https://arxiv.org/abs/2602.11609), [CASSIA](https://www.nature.com/articles/s41467-025-67084-x), [Agentic AI and the rise of in silico team science](https://www.nature.com/articles/s41587-026-03035-1), [LLM4Cell survey](https://arxiv.org/abs/2510.07793) ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+- [ ] Genomic Language Benchmarking (Living Models blog, 2026-12-01): gLM label-provenance and task-signal checklists; six third-party benchmarks; vendor-authored ([Notes](../02-paper-notes/genomic-language-benchmarking-livingmodels.md))
+- [ ] DNA-model eval sources: [DNALLM-Mark](../02-paper-notes/dnallmmark.md), [PlantCAD2](../02-paper-notes/plantcad2.md), [causal-variant benchmark](../02-paper-notes/causal-variants-botanic1-benchmark.md), [TargetFinder leakage](../02-paper-notes/xi-beer-2018-targetfinder-leakage.md), [Enformer per-individual](../02-paper-notes/sasse-2023-enformer-per-individual.md)
+
+**Proposed experiment (E-eval-DNA, not yet run): do trivial baselines match a pretrained DNA LM?**
+- **Hypothesis (H)**: on at least one standard DNA-sequence task, a k-mer logistic regression (or GC/random-init baseline) is within seed noise of a pretrained gLM's frozen-embedding linear probe. **Null**: the gLM beats every trivial baseline by more than the seed standard deviation on every task.
+- **Why it moves the research forward**: tells me which gLM benchmarks carry signal before I trust any gLM as the sequence encoder for regulatory or multi-omics models, and gives a reusable leakage-and-baseline harness for all later evals.
+- **Knowledge tested**: *domain*: what each task's label means (genome property vs condition-specific, experimental vs predicted). *Technical*: entity-grouped splits, linear probing on frozen embeddings, seed variance, bootstrap CIs.
+- **Design**: DNA is an untested domain in this repo. Use real, larger data: several DNALLM-Mark or Genomic Benchmarks-style tasks, or a human regulatory task. Models: one public pretrained gLM (frozen embeddings + linear probe), random-init copy of the same network, k-mer logistic regression, GC-content baseline. Splits: random vs chromosome-grouped, so the gap is a leakage score. 3 seeds per model.
+- **Metric & success criterion**: MCC or AUROC (classification) / Pearson (regression) with bootstrap CIs. H holds if the best trivial baseline is within 1 seed-std of the gLM on at least one task; also report the random-vs-grouped gap per task.
+- **Progress signal**: a table of tasks x models with seed-std and leakage gap, plus a short list of tasks that fail the "separates model sizes beyond seed noise" criterion ([Notes](../02-paper-notes/genomic-language-benchmarking-livingmodels.md))
+
 ## Appendix A: Original Resources ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 Moved from the [research proposal](./research-proposal.md). Each item is also placed in the phase where it fits. ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))

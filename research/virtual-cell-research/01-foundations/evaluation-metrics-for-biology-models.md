@@ -95,6 +95,19 @@ Status of each source is in its note; items marked *partial* were not read to th
 
 **Corrections.** An earlier note claimed Islander was lowest on scGraph in 7 of 11 atlases; that figure is not in the paper text and was withdrawn. Still shallow: [informed batch correction](../02-paper-notes/informed-batch-correction.md) (paywalled Perspective, abstract only).
 
+**Genomic language models (DNA)** (from [Living Models post](../02-paper-notes/genomic-language-benchmarking-livingmodels.md), read; blog by the authors of the top-ranked model, so treat rankings as vendor-authored). Tag (note) = synthesis, not an experiment here.
+
+| Metric / protocol | What it rewards | Failure mode | Use with |
+| --- | --- | --- | --- |
+| Recall@top-k% of a causal SNP among candidates ([causal-variants](../02-paper-notes/causal-variants-botanic1-benchmark.md)) | ranking the one experimentally validated variant high | tie handling decides baselines (PhyloP ties a median of 39 top variants); SNPs only | PhyloP/PhastCons/VEP, shuffled ranking |
+| Zero-shot LLR scoring | no task-specific training | scoring rule differs across models (unidirectional Evo2 vs masked models); the post rescored with an unpublished "corrected" LLR | same scoring rule for every model |
+| Mean rank / mean percentile rank across tasks ([DNALLM-Mark](../02-paper-notes/dnallmmark.md), PlantCAD2) | one number across many tasks | depends on which models ran which tasks; hides effect sizes | MinMax / z-score aggregates, leave-one-task-out |
+| Median per-gene Pearson across contexts (CROP-1) | within-gene, across-context signal | 86% of test genes were training genes; a no-DNA kNN on the gene's own labels scores 0.716 | no-DNA baseline, new-gene split |
+| Per-gene across-individual Pearson + sign check ([Sasse 2023](../02-paper-notes/sasse-2023-enformer-per-individual.md)) | predicting direction of variant effect | genome-wide R of 0.58 coexists with mean per-gene R = 0.01 and 33% of significant genes anti-correlated | PrediXcan-style linear baseline |
+| Entity-grouped splits ([TargetFinder](../02-paper-notes/xi-beer-2018-targetfinder-leakage.md)) | generalisation to unseen chromosomes/promoters | random CV: F1 0.84 vs 0.13 chromosome-sorted | report the random-vs-grouped gap as a leakage score |
+| Trivial baselines: GC/coding overlap, k-mer model, annotation-only, random-init network, majority class | detecting shortcuts | majority stop-codon baseline (0.466) beat every model on one PlantCAD2 task | freeze the task before testing models |
+| Protocol choice (probe vs fine-tune, layer selected on validation not test) | fair comparison | picking the best layer on the test split improves rank (RiceBenchmark) | same tuning budget per model |
+
 ## Open questions
 
 - Which single metric best tracks usefulness for target discovery? None of the experiments tested a downstream-task metric (hit recovery, ranking of known targets).

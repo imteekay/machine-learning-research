@@ -15,6 +15,13 @@ Entry format:
 
 ---
 
+## 2026-12-01: Genomic language model benchmarking notes
+
+- **Did**: read the [Living Models post](./02-paper-notes/genomic-language-benchmarking-livingmodels.md) and its linked resources (causal-variant page, DNALLM-Mark, PlantCAD2, Xi & Beer 2018, Sasse 2023); added a genomic-LM metrics table to [evaluation metrics](./01-foundations/evaluation-metrics-for-biology-models.md) and a proposed experiment to the roadmap.
+- **Learned**: the same eval failures recur: leaky splits (F1 0.84 to 0.13), trivial baselines that beat models (no-DNA kNN 0.716; majority stop codon 0.466), and genome-wide metrics hiding per-gene failure (mean r 0.01). The post is vendor-authored.
+- **Open questions**: Sbal and the 22 tasks (technical report full text unread); PlantCAD2 leaderboard and four paywalled sources unread; are DNALLM-Mark splits chromosome-grouped?
+- **Next**: run the trivial-baseline vs gLM experiment on real DNA tasks (untested domain); read the Botanic-1 report full text.
+
 ## 2026-11-30: E3.4 ATAC to RNA within a cell type
 
 - **Did**: [E3.4](./04-experiments/E3.4-atac-to-rna-within-type/README.md) on BMMC Multiome, leave-one-site-out, within-type residual scoring.

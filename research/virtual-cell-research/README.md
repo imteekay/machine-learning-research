@@ -53,6 +53,12 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | --- | --- | --- |
 | [virtual-tissues-virtues.md](./02-paper-notes/virtual-tissues-virtues.md) | *The Virtual Tissues foundation model resolves spatial proteomics across scales* (Nature 2026) | 5 |
 | [glyph.md](./02-paper-notes/glyph.md) | *Glyph: An Interpretability Engine for AI-Driven Scientific Discovery from Clinical Data* (arXiv 2026) · [code](https://github.com/StanfordMIMI/Glyph) · [PoC](./04-experiments/E2.3a-glyph-mini-sae-concept-discovery/) | 2, 6 |
+| [genomic-language-benchmarking-livingmodels.md](./02-paper-notes/genomic-language-benchmarking-livingmodels.md) | *Genomic Language Benchmarking* (Living Models blog, 2026-12-01): gLM benchmarks, label/task-signal checklists | Evaluation Science, 3 |
+| [causal-variants-botanic1-benchmark.md](./02-paper-notes/causal-variants-botanic1-benchmark.md) | Botanic-1 causal-variant zero-shot benchmark (report page) | Evaluation Science |
+| [dnallmmark.md](./02-paper-notes/dnallmmark.md) | DNALLM-Mark leaderboard · [code](https://github.com/zhangtaolab/dnallmmark) | Evaluation Science |
+| [plantcad2.md](./02-paper-notes/plantcad2.md) | PlantCAD2 plant gLM + zero-shot leaderboard (bioRxiv 2025) | Evaluation Science |
+| [xi-beer-2018-targetfinder-leakage.md](./02-paper-notes/xi-beer-2018-targetfinder-leakage.md) | Xi & Beer 2018: TargetFinder split leakage (PLOS Comput Biol) | Evaluation Science |
+| [sasse-2023-enformer-per-individual.md](./02-paper-notes/sasse-2023-enformer-per-individual.md) | Sasse et al. 2023: Enformer across individuals (bioRxiv) | Evaluation Science, 3 |
 
 PDFs without a note yet:
 - [How to build the virtual cell with AI](./papers/how-to-build-the-virtual-cell-with-ai.pdf)
