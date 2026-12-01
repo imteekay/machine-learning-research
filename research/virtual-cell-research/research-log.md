@@ -20,7 +20,14 @@ Entry format:
 - **Did**: read the [CellGemma](./02-paper-notes/cellgemma.md) blog, model card and report (main text, prompt/training/ablation methods; supplement tables skimmed); added foundation blocks ([single-cell](./01-foundations/single-cell-ml-foundations.md), [perturbation](./01-foundations/perturbation-and-causality.md), [metrics](./01-foundations/evaluation-metrics-for-biology-models.md)), dataset rows, roadmap readings/concepts, and experiments [E2.6](./04-experiments/E2.6-gene-tokens-and-rank-truncation/README.md), [E4.7](./04-experiments/E4.7-mean-shift-split-ladder/README.md), [E6.7](./04-experiments/E6.7-virtual-screen-hit-enrichment/README.md) (all planned, not run).
 - **Learned**: the win over mean-shift comes from conditioning on the mean and generating the residual (an MLP with the same priors gets 0.352 vs 0.426 Pearson-delta); perturbation breadth beats depth when scaling; the wet-lab hit rate (3 of 5) has no random-compound control; the reported gaps carry no CIs.
 - **Open questions**: does a ridge model with the same priors close the gap; Gemma 4 tokenizer fragmentation of gene symbols; per-dataset cell counts and the supplement's per-setting tables are unread.
-- **Next**: run E4.7 and E6.7 on a Tahoe-100M subset (untested domain, large real data), then E2.6 on Census lung.
+- **Next**: run E4.7 and E6.7 on a Tahoe-100M subset (untested domain, large real data).
+
+## 2026-12-01: E2.6 gene tokens and rank truncation (run)
+
+- **Did**: ran [E2.6](./04-experiments/E2.6-gene-tokens-and-rank-truncation/README.md) on 80,850 Census lung cells (15 coarse classes, donor-level split).
+- **Learned**: top-300 rank sentences match HVG+PCA (0.880), top-1000 slightly exceed it (0.890), top-100 lose 0.066; set membership carries most of it (set only 0.874); the Gemma 4 tokenizer splits 99.2% of gene symbols (mean 3.9 tokens).
+- **Open questions**: does an LLM extract this signal; does sentence length leak depth; a held-out-dataset split.
+- **Next**: E4.7 on Tahoe-100M.
 
 ## 2026-12-01: Genomic language model benchmarking notes
 

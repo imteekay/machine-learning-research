@@ -1,0 +1,18 @@
+[project]
+name = "gene-tokens-mini"
+version = "0.1.0"
+description = "Rank-truncated cell sentences vs HVG+PCA for annotation, plus a gene-symbol tokenizer audit (E2.6)."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = ["cellxgene-census>=1.16", "matplotlib>=3.9", "numpy>=2.0", "pandas>=2.2", "pyarrow>=15", "scikit-learn>=1.5", "scipy>=1.13", "transformers>=4.44,<5", "protobuf>=4", "sentencepiece>=0.2"]
+
+[build-system]
+requires = ["uv_build>=0.8,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]

@@ -460,6 +460,7 @@ Fine-tune scGPT (or Geneformer) and train an HVG + PCA + logistic regression bas
 - **Design**: CELLxGENE Census lung (about 200k cells), donor-level split. Representations: HVG+PCA, top-K rank sentences (K = 100/300/1000, Jaccard or rank-weighted kNN), random-gene and shuffled-rank controls. Tokenizer audit on the 19.9k HGNC protein-coding symbols with an open tokenizer.
 - **Metric & success criterion**: macro-F1 with paired bootstrap CI, fraction of symbols with ≥ 2 subword tokens. Thresholds fixed in the write-up before running.
 - **Progress signal**: a number for how much annotation signal the top-K truncation keeps, with controls behaving as expected.
+- **Result**: supported. Lung, 15 classes, held-out donors: K = 1000 macro-F1 0.890 vs HVG+PCA 0.880 (ratio 1.011), K = 300 0.880, K = 100 0.815 (-0.075 vs K = 1000, outside CI); set-only 0.874, shuffled 0.867, random panel 0.721. Gemma 4 tokenizer splits 99.2% of gene symbols into >= 2 tokens (mean 3.9).
 
 ### Exit Check ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))

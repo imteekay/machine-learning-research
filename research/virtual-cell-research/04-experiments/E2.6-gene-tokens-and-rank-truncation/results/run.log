@@ -1,0 +1,43 @@
+train 59816 test 21034 types 15 genes 20080 test donors 84
+hvg_pca 0.876
+sentences 18
+rank_K100 0.809
+set_K100 0.829
+rank_K300 0.876
+set_K300 0.868
+rank_K1000 0.887
+set_K1000 0.871
+shuffled_rank_K1000 0.863
+random_panel_K1000 0.723
+depth_only 0.115
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+google/gemma-4-E4B {'n_symbols': 20054, 'share_multi_token': 0.9920714072005585, 'mean_tokens': 3.9016655031415177, 'p90_tokens': 5.0}
+gpt2 {'n_symbols': 20054, 'share_multi_token': 0.9972574050064825, 'mean_tokens': 3.605215917024035, 'p90_tokens': 5.0}
+EleutherAI/pythia-160m {'n_symbols': 20054, 'share_multi_token': 0.996409693826668, 'mean_tokens': 3.5373491572753566, 'p90_tokens': 5.0}
+{
+ "accuracy": {
+  "hvg_pca": 0.876343063611296,
+  "rank_K100": 0.8089759437101836,
+  "set_K100": 0.8294190358467244,
+  "rank_K300": 0.8758201007891985,
+  "set_K300": 0.8680707426072074,
+  "rank_K1000": 0.8869449462774556,
+  "set_K1000": 0.8705904725682229,
+  "shuffled_rank_K1000": 0.8630788247599125,
+  "random_panel_K1000": 0.7234952933346012,
+  "depth_only": 0.11476656841304554
+ },
+ "ratio_k1000_to_pca": 1.0111109930547129,
+ "k100_vs_k1000": {
+  "f1": 0.8148496842345416,
+  "f1_ci": [
+   0.8099206040456125,
+   0.8195748844815889
+  ],
+  "diff_vs_ref": -0.07539537956386055,
+  "diff_ci": [
+   -0.07997450928535764,
+   -0.07144066060848943
+  ]
+ }
+}

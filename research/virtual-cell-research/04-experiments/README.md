@@ -35,7 +35,7 @@ One folder per experiment. Each holds the pre-registered write-up (`README.md`),
 | [E5.2](./E5.2-bystander-effects/) | Do knockout lesions change unperturbed neighbours (Perturb-map)? | done (not supported; exploratory pathway hint) | `bystander_mini` |
 | [E6.4](./E6.4-multistep-rollouts/) | Is the world model stable over multi-step rollouts (JEPA vs recursive)? | done (H rejected) | `rollout_mini` |
 | [E6.5](./E6.5-active-perturbation-selection/) | Can a cross-line prior choose which perturbations to run next? | done (H supported) | `activepert_mini` |
-| [E2.6](./E2.6-gene-tokens-and-rank-truncation/) | Does one-token-per-gene rank truncation keep the annotation signal? | planned | - |
+| [E2.6](./E2.6-gene-tokens-and-rank-truncation/) | Does one-token-per-gene rank truncation keep the annotation signal? | done (H supported) | `gene_tokens_mini` |
 | [E4.7](./E4.7-mean-shift-split-ladder/) | Does the gain over mean-shift shrink along the split ladder, even for a linear model? | planned | - |
 | [E6.7](./E6.7-virtual-screen-hit-enrichment/) | Do virtual screens enrich for real hits once same-mechanism drugs are removed? | planned | - |
 

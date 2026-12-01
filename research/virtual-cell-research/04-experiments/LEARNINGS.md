@@ -148,6 +148,10 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 
 - Across unseen sites and donors, ATAC gene-activity PCA-50 predicts within-cell-type RNA residuals with median per-gene Pearson 0.034 (shuffled -0.002, direct gene activity 0.023); adding it to the cell-type mean raises total correlation only from 0.219 to 0.226, and per-site centering adds just +0.009. ATAC's value for RNA is mostly cell identity. (E3.4, *new*; consistent with E4.1 and E3.3)
 
+### Cell sentences and tokenization
+- Top-300 rank sentences match HVG+PCA for 15 coarse lung classes (macro-F1 0.880 vs 0.880), top-1000 slightly exceed it (0.890), top-100 lose 0.066; gene membership carries most of the signal (set only 0.874, a random 1,000-gene panel 0.721). (E2.6, *new*)
+- Gene symbols fragment into 3.5 to 3.9 tokens in GPT-2, Pythia and Gemma 4 tokenizers (99% multi-token), so gene-native tokens shorten a 1,000-gene sentence about 4x. (E2.6, *new*)
+
 ## Open domains (next wave)
 
 | Domain | Experiment |
