@@ -54,7 +54,7 @@ Pretraining: CZ CELLxGENE + HCA, scBaseCount (24 species), WikiCrow gene summari
 - **Limitations (paper)**: priors depend on training coverage and are weaker for unseen perturbations/contexts; truncated residual hurts threshold-free metrics; data skew to cancer lines and immune cells; wet-lab only in established lines; shared model assumptions could make both screens wrong together.
 - **Weaknesses I see (my take)**:
   - The strongest baseline is mean-shift plus published deep models retrained by the authors; no ridge/linear model on fingerprints or on gene embeddings (the kind of baseline in the reports they cite as [3, 30]) and no Systema-style correction in the main text.
-  - Mean-shift is not a no-information baseline for the unseen-cell-line and unseen-perturbation splits where the paper reports the smallest gaps: those priors are computed from other conditions; see the ladder in E4.7.
+  - Mean-shift is not a no-information baseline for the unseen-cell-line and unseen-perturbation splits where the paper reports the smallest gaps: those priors are computed from other conditions; in E4.7 the per-drug mean prior alone reaches Pearson 0.83 on held-out Tahoe lines.
   - Ranking is at the level of conditions and pseudobulk; no per-cell paired residuals, so the "cell-specific" claim is a claim about condition-level means.
   - The "+0.02 to +0.31" gaps come without confidence intervals; the model-card spread is undefined and overlaps for Dong.
   - Hit rate in the wet lab is 3 of 5 chosen leads with any effect, none vs a random-compound or mean-shift-ranked control arm; "enrichment" is untested. Selected leads were also filtered by hand for viability/toxicity/druggability.
@@ -64,7 +64,7 @@ Pretraining: CZ CELLxGENE + HCA, scBaseCount (24 species), WikiCrow gene summari
 ## 7. Relevance to my research
 
 - Hypotheses worth testing:
-  - *the CellGemma gain over mean-shift shrinks monotonically with split difficulty even for a simple linear model* (applies to [E4.7](../04-experiments/E4.7-mean-shift-split-ladder/README.md)).
+  - *the CellGemma gain over mean-shift shrinks monotonically with split difficulty even for a simple linear model* (applies to [E4.7](../04-experiments/E4.7-mean-shift-split-ladder/README.md); **result**: rejected, a ridge model with the same priors adds at most +0.015 on Tahoe and the gain is not monotone; the paper's own Tahoe gaps are not monotone either: +0.20 pair, +0.30 drug, +0.26 MoA, +0.14 cell line).
   - *rank-truncated cell sentences (K = 100 to 1000) retain annotation signal comparable to HVG-PCA, and gene symbols fragment into multiple subwords in standard tokenizers* (applies to [E2.6](../04-experiments/E2.6-gene-tokens-and-rank-truncation/README.md); **result**: supported, K = 1000 gives 0.890 vs 0.880 for PCA, K = 100 0.815, Gemma 4 tokenizer splits 99.2% of symbols).
   - *a simple predictor's top-k hit enrichment on held-out drugs survives removing same-mechanism drugs* (applies to [E6.7](../04-experiments/E6.7-virtual-screen-hit-enrichment/README.md)).
 

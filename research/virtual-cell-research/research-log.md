@@ -29,6 +29,13 @@ Entry format:
 - **Open questions**: does an LLM extract this signal; does sentence length leak depth; a held-out-dataset split.
 - **Next**: E4.7 on Tahoe-100M.
 
+## 2026-12-01: E4.7 mean-shift ladder on Tahoe-100M (run)
+
+- **Did**: streamed 424 of 3,388 Tahoe shards (5 uM + DMSO), built 16,591 drug x line pseudobulk rows, ran [E4.7](./04-experiments/E4.7-mean-shift-split-ladder/README.md) (4 rungs x 3 splits, ridge on residual vs mean-shift prior).
+- **Learned**: H rejected. Prior Pearson-delta 0.832 / 0.435 / 0.406 / 0.832 (pair / drug / MoA / cell line); ridge adds +0.015 / -0.015 / 0.000 / +0.005. Difficulty is whether the drug is seen. My H also misstated the paper: its Tahoe gaps are not monotone.
+- **Open questions**: do an MLP or CellGemma beat ridge-on-residual on DEG metrics; a replicate noise ceiling.
+- **Next**: E6.7 reuses these rows.
+
 ## 2026-12-01: Genomic language model benchmarking notes
 
 - **Did**: read the [Living Models post](./02-paper-notes/genomic-language-benchmarking-livingmodels.md) and its linked resources (causal-variant page, DNALLM-Mark, PlantCAD2, Xi & Beer 2018, Sasse 2023); added a genomic-LM metrics table to [evaluation metrics](./01-foundations/evaluation-metrics-for-biology-models.md) and a proposed experiment to the roadmap.

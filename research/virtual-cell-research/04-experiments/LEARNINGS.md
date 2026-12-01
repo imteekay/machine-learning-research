@@ -152,6 +152,11 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - Top-300 rank sentences match HVG+PCA for 15 coarse lung classes (macro-F1 0.880 vs 0.880), top-1000 slightly exceed it (0.890), top-100 lose 0.066; gene membership carries most of the signal (set only 0.874, a random 1,000-gene panel 0.721). (E2.6, *new*)
 - Gene symbols fragment into 3.5 to 3.9 tokens in GPT-2, Pythia and Gemma 4 tokenizers (99% multi-token), so gene-native tokens shorten a 1,000-gene sentence about 4x. (E2.6, *new*)
 
+### Perturbation priors and split ladders
+- On Tahoe pseudobulk the per-drug mean over other cell lines predicts a held-out line at Pearson-delta 0.83 (top-50 variable genes); the per-cell-line mean for an unseen drug gives 0.41 to 0.44. Difficulty is set by whether the drug was seen. (E4.7, *new*)
+- A ridge on fingerprint and cell embeddings adds at most +0.015 over the right prior and nothing for unseen drugs or MoA; fitted without the prior it is 0.31 to 0.33 worse when the drug is seen. (E4.7, *new*)
+- Check a source's numbers before pre-registering a direction: CellGemma's Tahoe gaps over mean-shift (+0.20, +0.30, +0.26, +0.14) are not monotone. (E4.7, *contradicts its own H premise*)
+
 ## Open domains (next wave)
 
 | Domain | Experiment |

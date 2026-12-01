@@ -719,6 +719,7 @@ Reproduce GEARS, a linear/additive baseline and a control-mean baseline on Norma
 - **Design**: Tahoe-100M subset (largest real chemical perturbation data in the repo so far, previously unused). Splits: unseen pair, unseen drug, unseen MoA, unseen cell line. Models: control, mean-shift (per-drug, per-cell-line, global as the regime allows), ridge on Morgan fingerprint plus cell-line mean. Optional flagged extension: zero-shot `google/cellgemma-e4b` on the same held-out drugs if GPU is available.
 - **Metric & success criterion**: Pearson on top-DE delta with perturbation-level bootstrap CI; thresholds fixed in the write-up before running.
 - **Progress signal**: a four-rung table with CIs and Systema-corrected values, the repo's first drug-level split ladder.
+- **Result**: rejected. Tahoe pseudobulk (16,591 drug x line rows, 12.5% of shards, 5 uM): mean-shift prior Pearson-delta 0.832 (pair), 0.435 (drug), 0.406 (MoA), 0.832 (cell line); ridge on the residual adds +0.015, -0.015, -0.000, +0.005, so the ordering fails and the Systema-style cell-line gain (+0.0075) excludes zero though negligible. My H misread the paper: its own Tahoe gaps (+0.20, +0.30, +0.26, +0.14) are not monotone. Linear model, one dose, no CellGemma run.
 
 ### Exit Check ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
