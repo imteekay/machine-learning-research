@@ -368,3 +368,14 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 The right prior changes with the regime: per-perturbation mean for unseen contexts, per-cell-line mean for unseen perturbations, a dataset-wide mean for unseen cell lines, additive sum of two single mean shifts for unseen gene pairs (consistent with [E4.6](../04-experiments/E4.6-delta-gap-norman/README.md), where additive was the baseline to beat).
 
 **Why it matters for the virtual cell**: a "beats the mean" claim is only meaningful with the ladder rung and the prior that was available to the model stated. Tested in E4.7: a ridge model with the same prior adds at most +0.015 over mean-shift, with no monotone ladder (rejected). Falsifiable next: *an MLP or LLM with the same priors beats the ridge-on-residual on unseen drugs under a DEG-based metric*.
+
+## Choosing the prior for each split, and fitting the residual (from E4.7 and E6.7)
+
+| Rung withheld | Best non-learned prior | Notes |
+|---|---|---|
+| Pair (drug and line seen separately) | per-drug mean over training lines | strong on Tahoe: Pearson 0.83 |
+| Cell line | per-drug mean over training lines | same prior as pair, so equally easy on Tahoe (0.83) |
+| Drug / MoA | per-cell-line mean over training drugs | constant across drugs in a line: Pearson 0.41 to 0.44 and no ranking information for a screen |
+| Gene pair | additive sum of the two single mean shifts | see E4.6 |
+
+Rules from the runs: (1) always fit a model on the residual over the rung's prior (leave-one-out for training rows); a ridge without the prior was 0.31 to 0.33 Pearson worse when the drug was seen and 0.04 worse for unseen drugs. (2) A Systema-style correction that subtracts the same quantity as the prior makes the corrected prior exactly zero (unseen drug, MoA rungs), so state the correction centre and use a different reference there. (3) Hold out whole mechanism classes, not single drugs, to avoid analogue leakage. (4) The paper's Tahoe gains over mean-shift are not monotone along these rungs (+0.20 pair, +0.30 drug, +0.26 MoA, +0.14 cell line), so a "ladder" must be shown with the same metric and prior, not assumed. Evidence: [E4.7](../04-experiments/E4.7-mean-shift-split-ladder/README.md), [E6.7](../04-experiments/E6.7-virtual-screen-hit-enrichment/README.md).

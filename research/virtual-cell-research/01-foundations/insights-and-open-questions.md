@@ -228,6 +228,42 @@ Roadmap: [`../00-plan/roadmap.md`](../00-plan/roadmap.md) · Proposal: [`../00-p
 
 ---
 
+### I19. The strongest baseline is a prior, it depends on the split, and the model should fit the residual over it
+
+**Intuition.** CellGemma ([paper note](../02-paper-notes/cellgemma.md)) gets its edge by being handed the empirical mean shift and generating only the residual; an MLP with the same prior goes from Pearson-delta 0.164 to 0.352. In [E4.7](../04-experiments/E4.7-mean-shift-split-ladder/README.md) on Tahoe-100M the right prior depends on what is withheld: the per-drug mean over other cell lines when the drug is seen (Pearson 0.832 on held-out pairs and held-out lines), the per-cell-line mean when it is not (0.435 unseen drug, 0.406 unseen MoA). A ridge on fingerprint and cell embeddings adds at most +0.015 over the right prior (+0.015 pair, -0.015 drug, 0.000 MoA, +0.005 cell line) and is 0.31 to 0.33 worse than the prior when fitted without it. The paper's own Tahoe gaps over mean-shift (+0.20, +0.30, +0.26, +0.14) are not monotone in "difficulty".
+
+**Why it matters.** "Beats mean-shift" is meaningless without stating the prior available and the rung withheld; a linear model with the same prior is the minimum bar; and for unseen drugs the per-cell-line prior is a constant, so it carries no ranking information across drugs.
+
+**Evidence.** E4.7 (Tahoe, 16,591 drug x line rows, 12.5% of shards, 5 uM, linear models only); [perturbation-and-causality](./perturbation-and-causality.md); CellGemma ablation (paper).
+
+**Confidence: Medium.** One dataset, one dose, linear model, my own Systema-style correction; the MLP/LLM comparison is untested.
+
+---
+
+### I20. Correlation on delta does not forecast screening value; a screen needs its own arms
+
+**Intuition.** In [E6.7](../04-experiments/E6.7-virtual-screen-hit-enrichment/README.md) the same ridge that beats the prior by +0.015 Pearson ranks held-out drugs at 0.95x (drug split) and 0.86x (MoA split) of random for raising an MHC-I program in the top 20 per cell line. A Tanimoto 5-nearest-neighbour baseline gets 1.33x and 1.52x; an oracle that uses the drug's own effect in the other lines reaches 3.2x and 3.0x, so the property is repeatable and the gap to 1x is real signal a model must capture. CellGemma's wet-lab test (3 of 5 compounds with any effect) has no random-compound arm.
+
+**Why it matters.** Report hit-rate-vs-k with a random arm, a same-chemistry baseline and an oracle ceiling; remove same-mechanism drugs; do not infer screening value from a correlation gain. Random runs moved by 0.1 across code revisions, so differences of about 0.1 around 1x are noise.
+
+**Evidence.** E6.7; [evaluation-metrics](./evaluation-metrics-for-biology-models.md).
+
+**Confidence: Medium-Low.** Linear predictor only; 9-gene program from a 3,000-gene panel; threshold at the training q90; transcript change, not protein.
+
+---
+
+### I21. Cell sentences keep annotation signal at modest K, and what they keep is gene membership; ordinary tokenizers fragment gene symbols
+
+**Intuition.** In [E2.6](../04-experiments/E2.6-gene-tokens-and-rank-truncation/README.md) (Census lung, 15 coarse classes, held-out donors) top-300 rank sentences match HVG+PCA (macro-F1 0.880 vs 0.880), top-1000 slightly exceed it (0.890), top-100 lose 0.066; the set alone scores 0.874, shuffled order 0.867, a random 1,000-gene panel 0.721. The Gemma 4 tokenizer splits 99.2% of 20,054 symbols into several tokens (mean 3.9), GPT-2 99.7%.
+
+**Why it matters.** A top-K sentence is a sound input for annotation-type signal; gene-native tokens cut a 1,000-gene sentence from about 4,000 tokens to 1,000; rank order adds little beyond which genes are present, so claims about "rank-value encoding" need a set-only control. It does not show that an LLM extracts this signal.
+
+**Evidence.** E2.6; [single-cell-ml-foundations](./single-cell-ml-foundations.md).
+
+**Confidence: Medium.** One tissue, coarse labels, SVD probe, no test of sentence-length depth leakage.
+
+---
+
 ## 2. Contradictions and tensions
 
 | # | Tension | Side A (notes) | Side B (notes) | Experiment that would resolve it |
@@ -327,6 +363,9 @@ Quick, cheap checks worth slotting in early (no new data): contamination check o
 8. **What is the measurable test for "closed loop" and "world model"?** Perspective notes give definitions without success criteria.
 9. **How should unseen contexts be defined** (donor, tissue, chromatin state, niche) so that a position like "virtual cells need context" is testable per axis?
 10. **Are virtual-TCGA style atlases safe as ground truth?** Errors propagate silently ([deepspot-m-and-storm](../02-paper-notes/deepspot-m-and-storm.md)).
+11. **Does a non-linear model (MLP, GEARS-style, CellGemma) beat ridge-on-residual and the Tanimoto neighbour baseline on held-out-drug screens?** (E4.7 and E6.7 tested only linear models; the zero-shot CellGemma extension was not run.)
+12. **What is the replicate noise ceiling on the Tahoe pseudobulk rows**, and how much of the oracle's 3x is noise-limited? Not measured.
+13. **Does sentence length leak depth into cell-sentence LLM inputs**, and does the K = 300 to 1000 result hold on a held-out-dataset split? (E2.6 split by donor only.)
 
 ### 4.2 Verify first (key claims not backed by full text)
 
