@@ -15,6 +15,13 @@ Entry format:
 
 ---
 
+## 2026-12-02: Foundations for spatial proteomics and multimodal tissue models
+
+- **Did**: wrote [spatial-proteomics-and-multimodal-tissue-models.md](./01-foundations/spatial-proteomics-and-multimodal-tissue-models.md) (platforms, crops/registration, DINO/iBOT/KDE, ESM-2 marker tokens, fusion, frozen-encoder metrics, virtual staining), each concept with its why. Kept it separate from [multimodal-and-spatial.md](./01-foundations/multimodal-and-spatial.md), which is the roadmap-level survey.
+- **Learned**: panel-robustness claims need a mean-intensity baseline; small survival validation cohorts need CIs, not point C-indices.
+- **Open questions**: does ESM-2 identity beat a learned marker-ID embedding for rare markers?
+- **Next**: design the panel-robustness experiment.
+
 ## 2026-12-02: VirTues-M2 paper and code notes
 
 - **Did**: wrote [virtues-m2.md](./02-paper-notes/virtues-m2.md) from the arXiv paper (Methods, Tab. S31, results text) and the repo (model, multiplex tokenizer). Did not store the 47 MB PDF; linked arXiv instead. Added the paper to Phase 5 of the roadmap and spora to [datasets](./03-data/datasets.md).

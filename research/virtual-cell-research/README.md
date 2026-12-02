@@ -45,6 +45,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | [perturbation-and-causality.md](./01-foundations/perturbation-and-causality.md) | Perturbation data, priors, OT/flow/diffusion/sets, causal framing, metrics | 4, 6 |
 | [causality-across-biological-scales.md](./01-foundations/causality-across-biological-scales.md) | Multi-level causation: upward/downward causality, feedback and emergence, implications for virtual-cell design (from two opinion posts, not data) | 4, 5, 6 |
 | [virtual-cell-challenge-2026.md](./01-foundations/virtual-cell-challenge-2026.md) | Top-3 winners of the Virtual Cell Challenge 2026: architecture, data learnings, biological insights | 4 |
+| [spatial-proteomics-and-multimodal-tissue-models.md](./01-foundations/spatial-proteomics-and-multimodal-tissue-models.md) | Multiplex imaging, DINO/iBOT pretraining, marker-panel tokens, early fusion, frozen-encoder evaluation (C-index, ABMIL) | 5 |
 | [multimodal-and-spatial.md](./01-foundations/multimodal-and-spatial.md) | Multimodal, spatial and histology modelling | 3, 5, 6 |
 | [insights-and-open-questions.md](./01-foundations/insights-and-open-questions.md) | Cross-paper synthesis: insights I1-I18, tensions, ranked experiments | all |
 
