@@ -560,3 +560,7 @@ Perturbation metrics from the proposal to apply once those datasets are added:
 - **Top-k DE-gene overlap / direction accuracy:** whether the model recovers the genes that actually change
 - **Baselines:** always compare against mean-of-perturbations, control (no change), and linear/PCA models ([PerturBench](https://arxiv.org/abs/2408.10609), ["one PCA still rules them all"](https://arxiv.org/abs/2410.13956))
 - **Split strategy:** hold out unseen perturbations (and unseen cell types) to test OOD generalization, which is the core of the hypothesis
+
+## spora (spatial proteomics collection)
+
+Harmonised open collection of multiplex spatial proteomics datasets (IMC, MIBI, PhenoCycler/CODEX, Orion; partly paired with H&E), hosted on the BioImage Archive with docs at https://spora.epfl.ch/docs/. Used to pretrain [VirTues-M2](../02-paper-notes/virtues-m2.md). Per its docs: 13,546 multiplex images, 5,477 patients, 35 cohorts (the paper reports 37 cohorts / 5,849 patients, so the release is probably a subset). Licences vary per cohort (many CC BY 4.0). Also relevant: the new USZ NSCLC cohort (1,053 patients) described in the paper; I did not verify whether it is public.

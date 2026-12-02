@@ -15,6 +15,13 @@ Entry format:
 
 ---
 
+## 2026-12-02: VirTues-M2 paper and code notes
+
+- **Did**: wrote [virtues-m2.md](./02-paper-notes/virtues-m2.md) from the arXiv paper (Methods, Tab. S31, results text) and the repo (model, multiplex tokenizer). Did not store the 47 MB PDF; linked arXiv instead. Added the paper to Phase 5 of the roadmap and spora to [datasets](./03-data/datasets.md).
+- **Learned**: multiplex tokens are made channel-count independent by marker attention at each spatial position (ESM-2 identity added per channel); the repo pins CUDA/xformers, so a Mac run needs a workaround.
+- **Open questions**: is there a controlled panel-removal curve vs a mean-intensity baseline? Does the open spora release match the 37 pretraining cohorts?
+- **Next**: foundations note, then a panel-robustness experiment.
+
 ## 2026-12-02: Causality across biological scales (foundation note)
 
 - **Did**: wrote [causality-across-biological-scales.md](./01-foundations/causality-across-biological-scales.md) from two Chris Hayduk posts (opinion, no data; Noble attribution secondhand). Proposed E0.6, E2.7, E4.8, E5.5, E6.8 (not yet in the roadmap, not run).
