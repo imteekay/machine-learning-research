@@ -15,6 +15,13 @@ Entry format:
 
 ---
 
+## 2026-12-02: Causality across biological scales (foundation note)
+
+- **Did**: wrote [causality-across-biological-scales.md](./01-foundations/causality-across-biological-scales.md) from two Chris Hayduk posts (opinion, no data; Noble attribution secondhand). Proposed E0.6, E2.7, E4.8, E5.5, E6.8 (not yet in the roadmap, not run).
+- **Learned**: the cardiac channel-voltage loop is a clean example of up/down causation; existing causal notes assume modularity, which strong cross-level feedback would break.
+- **Open questions**: read Noble's primary papers; read the OpenAI protein-design preprint; check dataset availability for E4.8, E5.5, E6.8.
+- **Next**: run E0.6 (reanalysis only), then decide whether to add the experiments to the roadmap.
+
 ## 2026-12-01: CellGemma notes and three new experiments
 
 - **Did**: read the [CellGemma](./02-paper-notes/cellgemma.md) blog, model card and report (main text, prompt/training/ablation methods; supplement tables skimmed); added foundation blocks ([single-cell](./01-foundations/single-cell-ml-foundations.md), [perturbation](./01-foundations/perturbation-and-causality.md), [metrics](./01-foundations/evaluation-metrics-for-biology-models.md)), dataset rows, roadmap readings/concepts, and experiments [E2.6](./04-experiments/E2.6-gene-tokens-and-rank-truncation/README.md), [E4.7](./04-experiments/E4.7-mean-shift-split-ladder/README.md), [E6.7](./04-experiments/E6.7-virtual-screen-hit-enrichment/README.md) (all planned, not run).
