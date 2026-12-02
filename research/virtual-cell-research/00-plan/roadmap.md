@@ -827,6 +827,8 @@ Pretrain or fine-tune a niche-aware model (Novae / Nicheformer / scGPT-spatial) 
 - **Why it moves the research forward**: spatial FMs ([SAGE-FM](../02-paper-notes/sage-fm.md), [SPATIA](../02-paper-notes/spatia.md)) report no smoothing baseline; this is the floor for the Phase 5 claim that spatial context must be learned.
 - **Result**: rejected. GCN ≈ neighbour mean (+0.003) and −0.030 vs tuned kernel smoothing on random holdouts; the shuffled-graph control is at 0.
 
+**E5.5: Does VirTues-M2 degrade more gracefully than a mean-intensity baseline when markers are removed?** ([write-up](../04-experiments/E5.5-vm2-marker-panel-robustness/README.md)) ([Notes](../02-paper-notes/virtues-m2.md)): done, supported in 2 of 3 crops (3 example images only).
+
 ### Exit Check ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - Explain how a localized perturbation physically spreads in a tissue, and how your model represents it ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))

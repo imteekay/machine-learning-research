@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+hub/
+xet/
+.agent_harnesses.json
+results/run.log

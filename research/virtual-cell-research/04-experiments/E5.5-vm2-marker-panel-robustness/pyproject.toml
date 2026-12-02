@@ -1,0 +1,21 @@
+[project]
+name = "panelrobust-mini"
+version = "0.1.0"
+description = "VirTues-M2 marker-panel robustness: frozen-embedding marker completion under panel removal vs a mean-intensity baseline (E5.5)."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "torch==2.6.0", "numpy>=2.0,<2.3", "pandas>=2.2", "scikit-learn>=1.5", "scipy>=1.13", "matplotlib>=3.8",
+  "einops", "loguru", "omegaconf", "huggingface_hub", "safetensors", "pillow",
+]
+
+[build-system]
+requires = ["uv_build>=0.8,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]

@@ -15,6 +15,13 @@ Entry format:
 
 ---
 
+## 2026-12-02: E5.5 VirTues-M2 marker-panel robustness
+
+- **Did**: ran [E5.5](./04-experiments/E5.5-vm2-marker-panel-robustness/README.md) on the 3 example crops shipped with the repo (disk had ~3 GB free, so no spora cohort): frozen VirTues-M2 tokens vs mean-intensity ridge for held-out-marker completion under 75/50/25% panels. Cleared the uv cache (3 GB, regenerable) to make room.
+- **Learned**: robustness holds in the 2 CyCIF crops (D at f=0.25 = +0.18 and +0.24, CIs above 0) but not in the 13-marker CODEX crop; the baseline is slightly better on the full panel. Only 13 of crop 3's 56 markers have shipped ESM-2 embeddings.
+- **Open questions**: does it hold across many tissues with patient-level splits, and against a matched-capacity baseline?
+- **Next**: repeat on a spora cohort once there is disk space.
+
 ## 2026-12-02: Foundations for spatial proteomics and multimodal tissue models
 
 - **Did**: wrote [spatial-proteomics-and-multimodal-tissue-models.md](./01-foundations/spatial-proteomics-and-multimodal-tissue-models.md) (platforms, crops/registration, DINO/iBOT/KDE, ESM-2 marker tokens, fusion, frozen-encoder metrics, virtual staining), each concept with its why. Kept it separate from [multimodal-and-spatial.md](./01-foundations/multimodal-and-spatial.md), which is the roadmap-level survey.

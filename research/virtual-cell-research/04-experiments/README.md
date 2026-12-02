@@ -23,6 +23,7 @@ One folder per experiment. Each holds the pre-registered write-up (`README.md`),
 | [E3.2](./E3.2-rna-atac-alignment/) | Can paired cells be matched across modalities? | done | `scclip_mini` |
 | [E4.3](./E4.3-distributional-drug-response/) | Do distributional models capture responders vs non-responders to drugs? | done | `flowpert_mini` |
 | [E5.3](./E5.3-cross-tissue-niches/) | Does a niche model generalize to unseen tissues? | done | `novae_mini` |
+| [E5.5](./E5.5-vm2-marker-panel-robustness/) | Does VirTues-M2 degrade more gracefully than a mean-intensity baseline when markers are removed? | done (supported in 2 of 3 crops; 3 images only) | `panelrobust_mini` |
 | [E5.4](./E5.4-masked-spot-gcn-vs-smoothing/) | Does a masked-spot GCN beat spatial smoothing on Visium? | done (H rejected) | `maskedspot_mini` |
 | [E6.3](./E6.3-active-learning-loop/) | Does closing the loop make discovery cheaper? | done | `loop_mini` |
 | [E0.5](./E0.5-coexpression-vs-intervention/) | Does observational co-expression predict knockout effects? | done (H rejected) | `coexp_mini` |

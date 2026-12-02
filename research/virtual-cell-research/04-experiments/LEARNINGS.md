@@ -165,3 +165,10 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 
 | Domain | Experiment |
 |---|---|
+
+## E5.5 additions (VirTues-M2 marker-panel robustness)
+
+- Biology: with correlated lineage markers (CD45/CD45RO, CD3/CD4/CD8), a held-out marker is largely predictable from its relatives, so panel reduction hurts less than the marker count suggests. (E5.5, *new*)
+- ML: frozen VirTues-M2 tokens lose less marker-completion accuracy than raw mean intensities when 75% of markers are removed (2 of 3 crops), but a raw-intensity ridge is as good or better on the full panel. Small data (3 crops). (E5.5, *new*)
+- ML: a pure-torch xformers stand-in runs the 0.3B model on CPU in a few seconds per crop. HF xet downloads can need about 2x the file size on disk. (E5.5, *new*)
+
