@@ -15,6 +15,14 @@ Entry format:
 
 ---
 
+## 2026-12-04: TP53 deep-mutagenesis scores vs. Li-Fraumeni outcomes
+
+- **Did**: wrote [deep-crispr-mutagenesis-liver-cancer-risk.md](./02-paper-notes/deep-crispr-mutagenesis-liver-cancer-risk.md) and added section 5 to the [human-genetics primer](./01-foundations/human-genetics-and-variant-effects.md). The slug says "liver" from the truncated file name; the paper is about Li-Fraumeni syndrome.
+- **Learned**: a cell-line saturation-mutagenesis score stratified patient cancer-free survival (HR 0.41), but the cut-point was tuned on the same cohort and no computational predictor was compared.
+- **Open questions**: does the score beat AlphaMissense on the same carriers, and does it transfer across cell types?
+- **Next**: paper 3 (population-scale pathogenic variants).
+
+
 ## 2026-12-04: SRSF3 de novo variants paper and a human-genetics primer
 
 - **Did**: wrote [splicing-factor-denovo-variants.md](./02-paper-notes/splicing-factor-denovo-variants.md) and started [human-genetics-and-variant-effects.md](./01-foundations/human-genetics-and-variant-effects.md). Six new human-genetics PDFs arrived; this is the first. PDF text was extracted with pypdf because `pdftoppm` is not installed.

@@ -10,6 +10,7 @@ How to read this file: each concept is *what it is → why it matters for the vi
 - [2. Nonsense-mediated decay and transcriptional compensation](#2-nonsense-mediated-decay-and-transcriptional-compensation)
 - [3. Constraint scores and de novo evidence](#3-constraint-scores-and-de-novo-evidence)
 - [4. Splicing factors and the SR-protein cycle](#4-splicing-factors-and-the-sr-protein-cycle)
+- [5. Saturation mutagenesis and functional scores as clinical evidence](#5-saturation-mutagenesis-and-functional-scores-as-clinical-evidence)
 
 ## 1. Allele classes: LoF, missense, truncation, dominant-negative
 
@@ -34,3 +35,13 @@ How to read this file: each concept is *what it is → why it matters for the vi
 **What**: SR proteins (SRSF1–12) bind exonic enhancers via one or two RNA recognition motifs (RRM) and carry a C-terminal RS domain whose phosphorylation (SRPK kinases) controls nuclear localisation, binding to nascent RNA and export (YTHDC1, NXF1). **[solid; paper: SRSF3]**
 
 **Why it matters**: splicing is a layer that gene-level expression models and most single-cell foundation models do not see; a splicing-factor perturbation may change isoforms with little change in gene-level counts. SRSF3 fibroblasts showed no clear global splicing change at the event-count level, which also warns that an RNA-seq readout may be insensitive to the defect. **[paper: SRSF3; mine]**
+
+## 5. Saturation mutagenesis and functional scores as clinical evidence
+
+**What**: deep (saturation) mutagenesis introduces thousands of variants into one gene in a cell line and reads out a fitness or function score per variant by sequencing (for *TP53*, 9,225 variants, selection under TP53 activators). Variant classes separate on the score: nonsense and frameshift are mostly pathogenic, synonymous mostly benign, missense broad. **[paper: TP53 letter]**
+
+**Why it matters**: this is a ground-truth, per-variant perturbation readout that is not an expression profile. A virtual cell that predicts variant effects can be scored against it, and it ranks the *hypomorphic* middle that binary pathogenic/benign labels hide. **[mine]**
+
+**Clinical validation is possible, with caveats**: the score split 437 carriers by time to first cancer (HR 0.41; 0.43 without NULL variants) and LFS vs. attenuated LFS (RR 5.0). Two cautions to carry into any similar analysis: a cut-point tuned on the evaluation cohort inflates the effect, and relatives share a variant and background, so family clustering matters. **[paper; mine]**
+
+**Context limit**: the score came from a colorectal line and covers only the DNA-binding domain. Whether it transfers to other tissues is exactly the cell-type context question. **[paper]**
