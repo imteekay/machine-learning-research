@@ -12,6 +12,7 @@ How to read this file: each concept is *what it is → why it matters for the vi
 - [4. Splicing factors and the SR-protein cycle](#4-splicing-factors-and-the-sr-protein-cycle)
 - [5. Saturation mutagenesis and functional scores as clinical evidence](#5-saturation-mutagenesis-and-functional-scores-as-clinical-evidence)
 - [6. Paralogs are not exchangeable, and variant class is not a label that transfers](#6-paralogs-are-not-exchangeable-and-variant-class-is-not-a-label-that-transfers)
+- [7. Position effects, CTCF sites and non-coding structural variants](#7-position-effects-ctcf-sites-and-non-coding-structural-variants)
 
 ## 1. Allele classes: LoF, missense, truncation, dominant-negative
 
@@ -54,3 +55,11 @@ How to read this file: each concept is *what it is → why it matters for the vi
 **Why it matters**: a perturbation model that encodes "LoF in a complex subunit" with a shared label, or embeds paralogs close together by sequence similarity, will average over a real difference. Gene identity (and dosage sensitivity) has to be a feature, not only variant class. **[mine]**
 
 **Population cohorts as an unselected perturbation readout**: biobank WGS gives penetrance for thousands of rare variants without clinical ascertainment, but phenotypes are coarse (ICD-10, uACR), ancestry is mostly European, and healthy-volunteer selection can lower penetrance. Burden scores built and tested in one cohort can make a GWAS locus "disappear" partly by construction. **[paper; mine]**
+
+## 7. Position effects, CTCF sites and non-coding structural variants
+
+**What**: a gene's expression depends on distal enhancers and on CTCF-bound boundaries that organise chromatin contacts. A structural change (here an interchromosomal insertion near *SOX3*) can move or add enhancers and CTCF sites without touching the coding sequence, which is a *position effect*. **[solid; paper: SOX3 correction, title and Figure 4 title]**
+
+**Why it matters**: this is the strongest argument in the batch for sequence-plus-chromatin inputs. A model whose input is only the gene's own expression or sequence cannot represent such edits. The paper's nested deletions and inversions are a built-in dose-response and orientation test for any regulatory model. **[mine]**
+
+**What I could check, and what I could not**: the file is a correction. From the figure panels, deleting more of the insertion raised *SOX3* mRNA in a graded way (to ~6× for the largest deletion) while neighbours *RBMX* and *ZIC3* barely moved, and inversions lowered it. I did not read the mechanism or the contact-map data, so the direction of the CTCF effect is unconfirmed here. **[figure reading; unverified]**

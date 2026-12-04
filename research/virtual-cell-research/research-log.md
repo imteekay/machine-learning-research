@@ -15,6 +15,14 @@ Entry format:
 
 ---
 
+## 2026-12-04: SOX3 position effect (correction notice only)
+
+- **Did**: wrote [sox3-position-effect.md](./02-paper-notes/sox3-position-effect.md) and added section 7 to the [human-genetics primer](./01-foundations/human-genetics-and-variant-effects.md). The PDF is a 7-page correction (corrected and original Figures 4, S10, S11), not the original article; figures were read by eye from extracted images.
+- **Learned**: in the edited iPSCs, deleting more of the insertion raised *SOX3* graded up to ~6× while neighbouring genes barely moved, and inversions lowered it. The mechanism and CTCF direction need the original article.
+- **Open questions**: can a sequence-plus-chromatin model order these edits better than a distance baseline?
+- **Next**: get the original article (AJHG 113, 1736–1753), then paper 5 (ABI2).
+
+
 ## 2026-12-04: Collagen IV paralogs in UK Biobank
 
 - **Did**: wrote [population-scale-pathogenic-variants.md](./02-paper-notes/population-scale-pathogenic-variants.md) and added section 6 to the [human-genetics primer](./01-foundations/human-genetics-and-variant-effects.md).
