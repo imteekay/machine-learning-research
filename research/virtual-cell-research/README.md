@@ -47,6 +47,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | [virtual-cell-challenge-2026.md](./01-foundations/virtual-cell-challenge-2026.md) | Top-3 winners of the Virtual Cell Challenge 2026: architecture, data learnings, biological insights | 4 |
 | [spatial-proteomics-and-multimodal-tissue-models.md](./01-foundations/spatial-proteomics-and-multimodal-tissue-models.md) | Multiplex imaging, DINO/iBOT pretraining, marker-panel tokens, early fusion, frozen-encoder evaluation (C-index, ABMIL) | 5 |
 | [multimodal-and-spatial.md](./01-foundations/multimodal-and-spatial.md) | Multimodal, spatial and histology modelling | 3, 5, 6 |
+| [human-genetics-and-variant-effects.md](./01-foundations/human-genetics-and-variant-effects.md) | Allele classes, NMD and compensation, constraint, splicing factors; variants vs. knockouts (from rare-disease and population-genetics papers) | 4, 6 |
 | [insights-and-open-questions.md](./01-foundations/insights-and-open-questions.md) | Cross-paper synthesis: insights I1-I18, tensions, ranked experiments | all |
 
 ### 02-paper-notes: Paper deep dives
@@ -56,6 +57,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | [cellgemma.md](./02-paper-notes/cellgemma.md) | *Predicting Transcriptional Responses to Diverse Perturbations with CellGemma* (DeepMind preprint 2026) · [weights](https://huggingface.co/google/cellgemma-e4b) | 2, 4, 6 |
 | [virtues-m2.md](./02-paper-notes/virtues-m2.md) | *A multimodal foundation model for tissue proteomics and morphology in cancer* (arXiv 2026) · [code](https://github.com/bunnelab/virtues-m2) | 5 |
 | [virtual-tissues-virtues.md](./02-paper-notes/virtual-tissues-virtues.md) | *The Virtual Tissues foundation model resolves spatial proteomics across scales* (Nature 2026) | 5 |
+| [splicing-factor-denovo-variants.md](./02-paper-notes/splicing-factor-denovo-variants.md) | *De novo variants in the essential splicing factor gene SRSF3 cause variable developmental phenotypes* (AJHG 2026) | 4, 6 |
 | [glyph.md](./02-paper-notes/glyph.md) | *Glyph: An Interpretability Engine for AI-Driven Scientific Discovery from Clinical Data* (arXiv 2026) · [code](https://github.com/StanfordMIMI/Glyph) · [PoC](./04-experiments/E2.3a-glyph-mini-sae-concept-discovery/) | 2, 6 |
 | [genomic-language-benchmarking-livingmodels.md](./02-paper-notes/genomic-language-benchmarking-livingmodels.md) | *Genomic Language Benchmarking* (Living Models blog, 2026-12-01): gLM benchmarks, label/task-signal checklists | Evaluation Science, 3 |
 | [causal-variants-botanic1-benchmark.md](./02-paper-notes/causal-variants-botanic1-benchmark.md) | Botanic-1 causal-variant zero-shot benchmark (report page) | Evaluation Science |

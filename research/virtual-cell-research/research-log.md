@@ -15,6 +15,14 @@ Entry format:
 
 ---
 
+## 2026-12-04: SRSF3 de novo variants paper and a human-genetics primer
+
+- **Did**: wrote [splicing-factor-denovo-variants.md](./02-paper-notes/splicing-factor-denovo-variants.md) and started [human-genetics-and-variant-effects.md](./01-foundations/human-genetics-and-variant-effects.md). Six new human-genetics PDFs arrived; this is the first. PDF text was extracted with pypdf because `pdftoppm` is not installed.
+- **Learned**: variants are not knockouts. Five SRSF3 variants gave five different molecular defects, and an NMD-targeted allele was fully compensated in fibroblasts.
+- **Open questions**: do perturbation models trained on knockdowns capture cell-type-specific compensation?
+- **Next**: read the remaining five papers and extend the primer.
+
+
 ## 2026-12-02: E5.5 VirTues-M2 marker-panel robustness
 
 - **Did**: ran [E5.5](./04-experiments/E5.5-vm2-marker-panel-robustness/README.md) on the 3 example crops shipped with the repo (disk had ~3 GB free, so no spora cohort): frozen VirTues-M2 tokens vs mean-intensity ridge for held-out-marker completion under 75/50/25% panels. Cleared the uv cache (3 GB, regenerable) to make room.

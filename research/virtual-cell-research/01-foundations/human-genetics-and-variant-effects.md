@@ -1,0 +1,36 @@
+# Human Genetics and Variant Effects: Foundations
+
+Primer on what rare-disease and population genetics papers teach a virtual-cell project: variants are not knockouts, one gene can fail in several ways, and human cohorts are a source of natural perturbation ground truth. It complements [perturbation-and-causality.md](./perturbation-and-causality.md) (engineered perturbations) and [biology-of-the-cell.md](./biology-of-the-cell.md) (gene regulation).
+
+How to read this file: each concept is *what it is → why it matters for the virtual cell*. Tags: **[solid]** = textbook, **[paper]** = from a paper I read, **[mine]** = my inference, untested. Built paper by paper; sections are added as each note is written.
+
+## Table of Contents
+
+- [1. Allele classes: LoF, missense, truncation, dominant-negative](#1-allele-classes-lof-missense-truncation-dominant-negative)
+- [2. Nonsense-mediated decay and transcriptional compensation](#2-nonsense-mediated-decay-and-transcriptional-compensation)
+- [3. Constraint scores and de novo evidence](#3-constraint-scores-and-de-novo-evidence)
+- [4. Splicing factors and the SR-protein cycle](#4-splicing-factors-and-the-sr-protein-cycle)
+
+## 1. Allele classes: LoF, missense, truncation, dominant-negative
+
+**What**: a gene can be damaged by deleting it (loss of function), by changing one residue (missense), by cutting the protein short (truncation) or by making a protein that interferes with the normal copy (dominant-negative). **[solid]**
+
+**Why it matters**: CRISPR knockout and CRISPRi screens, the training data for most perturbation models, only sample the first class. In SRSF3, five variants gave five different molecular defect profiles (phosphorylation, stability, shuttling, export-factor binding, RNA binding), and no single readout ordered them. **[paper: SRSF3]** A model labelled "gene X perturbation" is therefore predicting the loss-of-expression allele, not a patient variant. **[mine]**
+
+## 2. Nonsense-mediated decay and transcriptional compensation
+
+**What**: mRNAs with a premature stop codon are usually degraded (NMD). Predictors such as `aenmd` flag which truncations should be degraded; the last-exon and near-last-exon rules mean many truncations escape. NMD fragments can also trigger *transcriptional adaptation*, upregulating the wild-type allele or paralogs. **[solid; paper: SRSF3]**
+
+**Why it matters**: in SRSF3 patient fibroblasts, only ~12.5% of reads carried the NMD-targeted allele, but total RNA and protein matched controls. A heterozygous "50% dose" is not guaranteed, and it depends on the cell type. Perturbation models trained in one cell line inherit that line's compensation behaviour. This is a concrete example of the context dependence the proposal relies on. **[paper: SRSF3; mine]**
+
+## 3. Constraint scores and de novo evidence
+
+**What**: pLI/LOEUF (tolerance to LoF) and missense Z (tolerance to missense) are computed from observed vs. expected variant counts in gnomAD. A de novo variant in a constrained gene, absent from gnomAD, with predicted damage and matched cases is the standard route to a new gene–disease link. **[solid]**
+
+**Why it matters**: constraint is a free per-gene prior that is independent of expression data. It is a candidate covariate for "which perturbations will matter" in a screen, and a check on whether a model's predicted effect size tracks essentiality. **[mine]**
+
+## 4. Splicing factors and the SR-protein cycle
+
+**What**: SR proteins (SRSF1–12) bind exonic enhancers via one or two RNA recognition motifs (RRM) and carry a C-terminal RS domain whose phosphorylation (SRPK kinases) controls nuclear localisation, binding to nascent RNA and export (YTHDC1, NXF1). **[solid; paper: SRSF3]**
+
+**Why it matters**: splicing is a layer that gene-level expression models and most single-cell foundation models do not see; a splicing-factor perturbation may change isoforms with little change in gene-level counts. SRSF3 fibroblasts showed no clear global splicing change at the event-count level, which also warns that an RNA-seq readout may be insensitive to the defect. **[paper: SRSF3; mine]**
