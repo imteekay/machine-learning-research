@@ -15,6 +15,14 @@ Entry format:
 
 ---
 
+## 2026-12-04: Collagen IV paralogs in UK Biobank
+
+- **Did**: wrote [population-scale-pathogenic-variants.md](./02-paper-notes/population-scale-pathogenic-variants.md) and added section 6 to the [human-genetics primer](./01-foundations/human-genetics-and-variant-effects.md).
+- **Learned**: truncating and NC1 variants are strongly pathogenic in *COL4A4* but weak in *COL4A3* (proteinuria case rates 52.7% vs. 17.1% for truncating), while glycine substitutions are alike. Variant class alone does not transfer across paralogs.
+- **Open questions**: do Perturb-seq paralog pairs in one complex show distinct responses that shared gene embeddings blur?
+- **Next**: paper 4 (SOX3 position effect).
+
+
 ## 2026-12-04: TP53 deep-mutagenesis scores vs. Li-Fraumeni outcomes
 
 - **Did**: wrote [deep-crispr-mutagenesis-liver-cancer-risk.md](./02-paper-notes/deep-crispr-mutagenesis-liver-cancer-risk.md) and added section 5 to the [human-genetics primer](./01-foundations/human-genetics-and-variant-effects.md). The slug says "liver" from the truncated file name; the paper is about Li-Fraumeni syndrome.

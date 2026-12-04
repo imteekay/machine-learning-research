@@ -11,6 +11,7 @@ How to read this file: each concept is *what it is → why it matters for the vi
 - [3. Constraint scores and de novo evidence](#3-constraint-scores-and-de-novo-evidence)
 - [4. Splicing factors and the SR-protein cycle](#4-splicing-factors-and-the-sr-protein-cycle)
 - [5. Saturation mutagenesis and functional scores as clinical evidence](#5-saturation-mutagenesis-and-functional-scores-as-clinical-evidence)
+- [6. Paralogs are not exchangeable, and variant class is not a label that transfers](#6-paralogs-are-not-exchangeable-and-variant-class-is-not-a-label-that-transfers)
 
 ## 1. Allele classes: LoF, missense, truncation, dominant-negative
 
@@ -45,3 +46,11 @@ How to read this file: each concept is *what it is → why it matters for the vi
 **Clinical validation is possible, with caveats**: the score split 437 carriers by time to first cancer (HR 0.41; 0.43 without NULL variants) and LFS vs. attenuated LFS (RR 5.0). Two cautions to carry into any similar analysis: a cut-point tuned on the evaluation cohort inflates the effect, and relatives share a variant and background, so family clustering matters. **[paper; mine]**
 
 **Context limit**: the score came from a colorectal line and covers only the DNA-binding domain. Whether it transfers to other tissues is exactly the cell-type context question. **[paper]**
+
+## 6. Paralogs are not exchangeable, and variant class is not a label that transfers
+
+**What**: paralogous genes (here *COL4A3* and *COL4A4*, chains of one heterotrimeric collagen IV) can share a syndrome and still differ in how much a given variant class hurts. In UK Biobank, truncating and NC1-domain missense variants were strongly associated with proteinuria in *COL4A4* carriers (case rate 52.7% and 37.2%) and weakly in *COL4A3* (17.1% and 12.1%), while glycine substitutions behaved alike. Frequency and CADD did not explain the gap. **[paper: collagen IV]**
+
+**Why it matters**: a perturbation model that encodes "LoF in a complex subunit" with a shared label, or embeds paralogs close together by sequence similarity, will average over a real difference. Gene identity (and dosage sensitivity) has to be a feature, not only variant class. **[mine]**
+
+**Population cohorts as an unselected perturbation readout**: biobank WGS gives penetrance for thousands of rare variants without clinical ascertainment, but phenotypes are coarse (ICD-10, uACR), ancestry is mostly European, and healthy-volunteer selection can lower penetrance. Burden scores built and tested in one cohort can make a GWAS locus "disappear" partly by construction. **[paper; mine]**
