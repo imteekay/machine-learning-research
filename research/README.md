@@ -106,7 +106,7 @@
 
 - [Towards Performance Insights and Optimizations in TypeScript](./my-proposal)
 - [RecSys & Search Ranking Research](./recsys-search-ranking-research)
-- [Science + Machine Learning](https://github.com/imteekay/science-and-machine-learning-research)
+- [Machine Learning Research](https://github.com/imteekay/machine-learning-research)
 
 ## Labs
 
