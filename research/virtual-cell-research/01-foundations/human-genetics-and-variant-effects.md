@@ -14,6 +14,7 @@ How to read this file: each concept is *what it is → why it matters for the vi
 - [6. Paralogs are not exchangeable, and variant class is not a label that transfers](#6-paralogs-are-not-exchangeable-and-variant-class-is-not-a-label-that-transfers)
 - [7. Position effects, CTCF sites and non-coding structural variants](#7-position-effects-ctcf-sites-and-non-coding-structural-variants)
 - [8. Recurrent hotspots, de novo evidence and allele-specific phenotypes](#8-recurrent-hotspots-de-novo-evidence-and-allele-specific-phenotypes)
+- [9. Tandem repeats: sequence and haplotype, not length, carry the signal](#9-tandem-repeats-sequence-and-haplotype-not-length-carry-the-signal)
 
 ## 1. Allele classes: LoF, missense, truncation, dominant-negative
 
@@ -72,3 +73,13 @@ How to read this file: each concept is *what it is → why it matters for the vi
 **Why it matters**: allele-specific phenotypes within one gene are the case a gene-level perturbation label cannot represent. A virtual cell that takes a variant, not a gene, as input has to explain why one residue in an interaction domain behaves differently from two others elsewhere in the protein. **[mine]**
 
 **Evidence caveats to carry forward**: gene-disease claims from small case series rely on de novo status and recurrence, and need a burden test against the expected de novo missense rate; loss-of-function vs. gain-of-function stays open without truncating-variant data or functional assays. Numbering also differs between transcripts (Tyr491 in the 542-residue MANE isoform is Tyr462 in the 513-residue UniProt entry), which breaks joins between variant tables and structure models if not mapped. **[paper; mine]**
+
+## 9. Tandem repeats: sequence and haplotype, not length, carry the signal
+
+**What**: tandem repeats (~8% of the genome) mutate far faster than the genome average. Standard genotypes reduce a repeat to one motif and a count. Pentanucleotide repeats (PNTRs) cause at least 11 neurological disorders, where pathogenic alleles combine kilobase expansions with a *non-reference motif* (the pathogenic motif can be 1% to over 90% of the tract). Long-read genotyping (TRGT on PacBio HiFi, Medaka-Tandem on ONT) recovers the full sequence. **[solid; paper: PNTR]**
+
+**What the population data show** (543 HiFi and 500 ONT genomes): all 11 disease loci sit in the extreme tail for length variability (above the 98th percentile) and for top allele length, and 9 of 11 are among the 1.4% of genic loci with any motif diversity. Catalog features (reference motif, genic location, Alu overlap) do not separate them. Sequence-resolved calls reveal 37.5% (HiFi) to 132.8% (ONT) more allele states than length alone, and variability concentrates on specific haplotypes (e.g., *SAMD12* H1). **[paper]**
+
+**Why it matters**: (1) a model that tokenises a repeat as a count cannot see the pathogenic feature; (2) variability across healthy people is a free, ascertainment-light prior for "where could a damaging allele arise", the same logic as the constraint scores in section 3, but for non-coding structural variation; (3) haplotype background modulates which alleles exist, so a person-specific virtual cell needs phased context, not a single reference. **[mine]**
+
+**Caveats**: the enrichment is tested only on the 11 known loci (no held-out discovery), the null model assumes loci are independent, the two cohorts are different people and tools, and the haplotype-seeding model is a hypothesis. **[paper; mine]**

@@ -15,6 +15,14 @@ Entry format:
 
 ---
 
+## 2026-12-04: Pentanucleotide repeat architecture
+
+- **Did**: wrote [pentanucleotide-repeat-architecture.md](./02-paper-notes/pentanucleotide-repeat-architecture.md) and added section 9 to the [human-genetics primer](./01-foundations/human-genetics-and-variant-effects.md). That finishes the six new AJHG papers. I read the summary, results through Figure 3's start, and the full discussion; figures and supplement were not seen.
+- **Learned**: all 11 disease PNTR loci are extreme outliers in population length variability and allele size, and 9 of 11 are among the 1.4% of loci with motif diversity. Catalog features alone do not separate them. Sequence-resolved calls show 37.5% to 132.8% more allele states than length.
+- **Open questions**: does repeat-variability rank new loci prospectively, and does motif-resolved input beat counts for host-gene expression?
+- **Next**: fetch the original SOX3 article (the PDF was a correction), then decide whether any of the six warrant a cross-paper insight (I22) in [insights-and-open-questions.md](./01-foundations/insights-and-open-questions.md).
+
+
 ## 2026-12-04: ABI2 p.Tyr491Cys hotspot
 
 - **Did**: wrote [abi2-tyr491cys-denovo.md](./02-paper-notes/abi2-tyr491cys-denovo.md) and added section 8 to the [human-genetics primer](./01-foundations/human-genetics-and-variant-effects.md).
