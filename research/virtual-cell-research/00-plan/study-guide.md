@@ -78,6 +78,13 @@ Machine learning:
 - [ ] **Karpathy, [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html)** (videos): build a GPT from scratch. After this, scFM code reads like a variant of something you already wrote
 - [ ] **[MIT Multimodal AI](https://mit-mi.github.io/mmai-course/spring2026)** (from the roadmap): alignment, fusion, cross-modal generation
 
+Stanford deep learning lectures to follow through the roadmap:
+
+- [ ] **[CS231n: Deep Learning for Computer Vision (Spring 2025)](https://www.youtube.com/playlist?list=PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16)**: start with image classification, optimization, backpropagation and CNNs as a refresher on how to train and debug neural networks. Return to segmentation, self-supervised learning and vision-language models when you reach tissue imaging in [Phase 5](#phase-5-spatial-and-tissue-level-modeling) and histology in [Phase 6](#phase-6-world-models-closed-loop-and-clinical-translation).
+- [ ] **[CS224n: Natural Language Processing with Deep Learning (Spring 2024)](https://www.youtube.com/playlist?list=PLoROMvodv4rOaMFbaqxPDoLWjDaRAdP9D)**: study embeddings, language modeling, attention and transformers before [Phase 2](#phase-2-single-cell-foundation-models). When reading a single-cell model paper, compare what counts as a token, how order is handled and what the training objective predicts. These choices do not carry over unchanged from NLP.
+
+Work through the relevant lectures alongside the matching phase; neither full playlist is a prerequisite for starting experiments.
+
 ### Foundational Papers
 
 These are not in the roadmap, but the roadmap papers assume them.
