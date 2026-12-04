@@ -15,6 +15,14 @@ Entry format:
 
 ---
 
+## 2026-12-04: ABI2 p.Tyr491Cys hotspot
+
+- **Did**: wrote [abi2-tyr491cys-denovo.md](./02-paper-notes/abi2-tyr491cys-denovo.md) and added section 8 to the [human-genetics primer](./01-foundations/human-genetics-and-variant-effects.md).
+- **Learned**: a recurrent SH3-domain missense (7 of 9 people) had a consistent MRI phenotype while two outside-SH3 variants did not. Mechanism is untested, and transcript numbering differs by isoform (Tyr491 vs. Tyr462).
+- **Open questions**: does AlphaMissense rank the hotspot above other SH3 missense variants?
+- **Next**: paper 6 (pentanucleotide repeats).
+
+
 ## 2026-12-04: SOX3 position effect (correction notice only)
 
 - **Did**: wrote [sox3-position-effect.md](./02-paper-notes/sox3-position-effect.md) and added section 7 to the [human-genetics primer](./01-foundations/human-genetics-and-variant-effects.md). The PDF is a 7-page correction (corrected and original Figures 4, S10, S11), not the original article; figures were read by eye from extracted images.

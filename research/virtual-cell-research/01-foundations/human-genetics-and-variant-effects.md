@@ -13,6 +13,7 @@ How to read this file: each concept is *what it is → why it matters for the vi
 - [5. Saturation mutagenesis and functional scores as clinical evidence](#5-saturation-mutagenesis-and-functional-scores-as-clinical-evidence)
 - [6. Paralogs are not exchangeable, and variant class is not a label that transfers](#6-paralogs-are-not-exchangeable-and-variant-class-is-not-a-label-that-transfers)
 - [7. Position effects, CTCF sites and non-coding structural variants](#7-position-effects-ctcf-sites-and-non-coding-structural-variants)
+- [8. Recurrent hotspots, de novo evidence and allele-specific phenotypes](#8-recurrent-hotspots-de-novo-evidence-and-allele-specific-phenotypes)
 
 ## 1. Allele classes: LoF, missense, truncation, dominant-negative
 
@@ -63,3 +64,11 @@ How to read this file: each concept is *what it is → why it matters for the vi
 **Why it matters**: this is the strongest argument in the batch for sequence-plus-chromatin inputs. A model whose input is only the gene's own expression or sequence cannot represent such edits. The paper's nested deletions and inversions are a built-in dose-response and orientation test for any regulatory model. **[mine]**
 
 **What I could check, and what I could not**: the file is a correction. From the figure panels, deleting more of the insertion raised *SOX3* mRNA in a graded way (to ~6× for the largest deletion) while neighbours *RBMX* and *ZIC3* barely moved, and inversions lowered it. I did not read the mechanism or the contact-map data, so the direction of the CTCF effect is unconfirmed here. **[figure reading; unverified]**
+
+## 8. Recurrent hotspots, de novo evidence and allele-specific phenotypes
+
+**What**: when the same missense change arises independently de novo in several unrelated people (here p.Tyr491Cys in seven), recurrence at a single residue is strong evidence of causality and often marks a functionally critical site, such as a protein-interaction (SH3) domain. In this case the recurrent allele had a consistent MRI signature and the two other variants did not. **[paper: ABI2]**
+
+**Why it matters**: allele-specific phenotypes within one gene are the case a gene-level perturbation label cannot represent. A virtual cell that takes a variant, not a gene, as input has to explain why one residue in an interaction domain behaves differently from two others elsewhere in the protein. **[mine]**
+
+**Evidence caveats to carry forward**: gene-disease claims from small case series rely on de novo status and recurrence, and need a burden test against the expected de novo missense rate; loss-of-function vs. gain-of-function stays open without truncating-variant data or functional assays. Numbering also differs between transcripts (Tyr491 in the 542-residue MANE isoform is Tyr462 in the 513-residue UniProt entry), which breaks joins between variant tables and structure models if not mapped. **[paper; mine]**
