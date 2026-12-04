@@ -22,7 +22,7 @@
 
 ### Crafting Research
 
-- [The craft of research](the-craft-of-research.md)
+- [The Craft of ML Research](craft-of-research.md)
 - [How to Read a Paper](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf)
 - [On research taste](https://kejunying.com/blog/research-taste)
 - [An Unofficial Guide to Prepare for a Research Position Application](https://pub.sakana.ai/Unofficial_Guide)
