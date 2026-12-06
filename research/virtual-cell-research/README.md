@@ -54,6 +54,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 
 | Note | Paper | Roadmap phase |
 | --- | --- | --- |
+| [zo1-retrieval-not-pretraining.md](./02-paper-notes/zo1-retrieval-not-pretraining.md) | *Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction* (arXiv 2026) · [weights (gated)](https://huggingface.co/zolabs/zo1) | 2, 4, 6 |
 | [cellgemma.md](./02-paper-notes/cellgemma.md) | *Predicting Transcriptional Responses to Diverse Perturbations with CellGemma* (DeepMind preprint 2026) · [weights](https://huggingface.co/google/cellgemma-e4b) | 2, 4, 6 |
 | [virtues-m2.md](./02-paper-notes/virtues-m2.md) | *A multimodal foundation model for tissue proteomics and morphology in cancer* (arXiv 2026) · [code](https://github.com/bunnelab/virtues-m2) | 5 |
 | [virtual-tissues-virtues.md](./02-paper-notes/virtual-tissues-virtues.md) | *The Virtual Tissues foundation model resolves spatial proteomics across scales* (Nature 2026) | 5 |

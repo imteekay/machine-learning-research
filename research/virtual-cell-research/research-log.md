@@ -15,6 +15,13 @@ Entry format:
 
 ---
 
+## 2026-12-06: Zo-1 paper (retrieval, not pretraining)
+
+- **Did**: read [Zo-1](./02-paper-notes/zo1-retrieval-not-pretraining.md) (arXiv 2612.04139, PDF in `papers/`) and added insight I22 to [insights-and-open-questions](./01-foundations/insights-and-open-questions.md). Weights are gated, so no code was read.
+- **Learned**: a closed-form kernel-retrieval + rescaling operator is claimed to beat State on transport and zero-shot lines; with no evidence the model reduces to a control-expression rescaling of the average response; prediction norm may serve as a reliability score. All author-reported.
+- **Open questions**: does control-rescaling (Eq. 11) explain line-specific gains on Replogle data? Does prediction norm rank accuracy outside the authors' setup?
+- **Next**: design and run a PoC re-implementation on public data.
+
 ## 2026-12-04: Pentanucleotide repeat architecture
 
 - **Did**: wrote [pentanucleotide-repeat-architecture.md](./02-paper-notes/pentanucleotide-repeat-architecture.md) and added section 9 to the [human-genetics primer](./01-foundations/human-genetics-and-variant-effects.md). That finishes the six new AJHG papers. I read the summary, results through Figure 3's start, and the full discussion; figures and supplement were not seen.

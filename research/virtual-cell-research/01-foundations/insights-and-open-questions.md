@@ -264,6 +264,18 @@ Roadmap: [`../00-plan/roadmap.md`](../00-plan/roadmap.md) · Proposal: [`../00-p
 
 ---
 
+### I22. Retrieval of measured effects plus a closed-form operator is the bar; the line-specific part may be a control-expression rescaling, and prediction size may tell you when to trust it
+
+**Intuition.** Zo-1 ([paper note](../02-paper-notes/zo1-retrieval-not-pretraining.md)) forms the condition mean from a kernel-weighted average of measured responses (identity kernel across donor lines, STRING neighbours for unseen genes) and fits a 0.52M-parameter ridge plus rank-128 correction per target line in about 6 s. With no measured evidence in the target line the operator collapses to the panel-average response rescaled gene-wise by (target control / average control)^γ, which the authors report at 0.756 pooled Pearson Δ on Tahoe zero-shot lines against 0.597 for State. Swapping in another line's control profile gives -0.395. The norm of the predicted response alone ranks queries by realised accuracy at Spearman 0.836 (full head 0.867); answering the top half lifts mean Pearson Δ from 0.503 to 0.732, but the ranking fails on Tahoe (ρ 0.154) where Pearson Δ is near ceiling.
+
+**Why it matters.** (1) It extends I16/I17: the line-specific component can be small and mechanistic (multiplicative transport), so the context baseline is retrieval plus rescaling, not a single-dataset linear fit. (2) It is the closest published instance of I19's "fit the residual over the right prior". (3) A cheap abstention score (prediction norm) is directly testable for screens (I20). (4) "Transport", "unseen perturbation" and "zero-shot context" are different tasks with different supports; results must be labelled by task, as the paper does with its Table 1.
+
+**Evidence.** [zo1-retrieval-not-pretraining](../02-paper-notes/zo1-retrieval-not-pretraining.md) (author-reported, preprint, weights gated, no independent reproduction; Systema competitor numbers read from figures); consistent with [virtual-cell-challenge-2026](./virtual-cell-challenge-2026.md); I1, I2, I16, I17, I19.
+
+**Confidence: Low-Medium.** Claims are from one preprint; the evaluation gates (re-scoring, paired bootstrap, Holm, control-profile falsification) are stronger than usual, but the main comparison model is State only and the transport wins use the query perturbation in other lines.
+
+---
+
 ## 2. Contradictions and tensions
 
 | # | Tension | Side A (notes) | Side B (notes) | Experiment that would resolve it |
