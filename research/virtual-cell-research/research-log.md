@@ -15,6 +15,13 @@ Entry format:
 
 ---
 
+## 2026-12-06: E4.8 Zo-1-style retrieval transport on four lines
+
+- **Did**: pre-registered and ran [E4.8](./04-experiments/E4.8-zo1-retrieval-transport/README.md): leave-one-line-out transport over K562, RPE1, HepG2, Jurkat (1,743 shared knockdowns, 2,000 genes; HepG2/Jurkat streamed from GEO, ~400k cells), donor average vs closed-form diagonal + rank-128 operator vs shuffled controls, and prediction norm as a reliability score.
+- **Learned**: H1-H3 supported. Donor average centered Pearson 0.37-0.47, operator 0.50-0.69, shuffled ≈ 0-0.10; norm ranks accuracy at Spearman ~0.6 but is largely an effect-size proxy. Raw Pearson Δ would have hidden this. Transport task only, no model comparison.
+- **Open questions**: does a STRING kernel beat E4.4's response-embedding prior for unseen perturbations? Does Eq. 11 control rescaling hold in log1p-delta space for zero-shot lines?
+- **Next**: STRING unseen-perturbation arm; effect-size-matched reliability check.
+
 ## 2026-12-06: Zo-1 paper (retrieval, not pretraining)
 
 - **Did**: read [Zo-1](./02-paper-notes/zo1-retrieval-not-pretraining.md) (arXiv 2612.04139, PDF in `papers/`) and added insight I22 to [insights-and-open-questions](./01-foundations/insights-and-open-questions.md). Weights are gated, so no code was read.

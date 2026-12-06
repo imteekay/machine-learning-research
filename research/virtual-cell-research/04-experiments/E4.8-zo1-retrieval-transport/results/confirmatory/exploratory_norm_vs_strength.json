@@ -1,0 +1,42 @@
+{
+ "K562": {
+  "spearman_norm_vs_strength": 0.7175696079259807,
+  "within_tertile_spearman": [
+   -0.1237350804875079,
+   0.4584673568072504,
+   0.6753747201491969
+  ],
+  "strength_vs_acc_spearman": 0.47696228182317413,
+  "partial_spearman_given_strength": 0.3727301612109863
+ },
+ "RPE1": {
+  "spearman_norm_vs_strength": 0.722854455743564,
+  "within_tertile_spearman": [
+   0.2661700379293825,
+   0.4230882190077664,
+   0.6247049444030758
+  ],
+  "strength_vs_acc_spearman": 0.4426168726258308,
+  "partial_spearman_given_strength": 0.39923506819184973
+ },
+ "HepG2": {
+  "spearman_norm_vs_strength": 0.704198299065444,
+  "within_tertile_spearman": [
+   0.07761640233168722,
+   0.3396407630420112,
+   0.7878633318505857
+  ],
+  "strength_vs_acc_spearman": 0.5066329165176973,
+  "partial_spearman_given_strength": 0.3677827343357243
+ },
+ "Jurkat": {
+  "spearman_norm_vs_strength": 0.738323490312894,
+  "within_tertile_spearman": [
+   0.21787918521886035,
+   0.42927904803919353,
+   0.6901825982514183
+  ],
+  "strength_vs_acc_spearman": 0.44362405072890454,
+  "partial_spearman_given_strength": 0.47554638677019884
+ }
+}

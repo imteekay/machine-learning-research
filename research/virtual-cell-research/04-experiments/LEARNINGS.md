@@ -157,6 +157,13 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 - A ridge on fingerprint and cell embeddings adds at most +0.015 over the right prior and nothing for unseen drugs or MoA; fitted without the prior it is 0.31 to 0.33 worse when the drug is seen. (E4.7, *new*)
 - Check a source's numbers before pre-registering a direction: CellGemma's Tahoe gaps over mean-shift (+0.20, +0.30, +0.26, +0.14) are not monotone. (E4.7, *contradicts its own H premise*)
 
+### Retrieval transport across cell lines (E4.8)
+- Essential-gene knockdown responses transfer across K562, RPE1, HepG2 and Jurkat: the uniform donor average gives centered Pearson 0.37-0.47 on the held-out line vs ≈ 0-0.10 for shuffled donors. (E4.8, *new*; *consistent with E4.4's* K562-from-RPE1 0.183)
+- A closed-form low-rank operator adds +0.06 to +0.13 over plain transport, from the rank-128 cross-gene term (the per-gene rescale alone adds ≈ 0), and nothing on shuffled donors. (E4.8, *new*)
+- Prediction norm ranks accuracy (Spearman ~0.6, top-half gain +0.10) and beats donor agreement, but it is largely an effect-size proxy (partial Spearman 0.37-0.48) and carries no signal among the weakest perturbations. (E4.8, *new*)
+- Raw Pearson Δ hides the effect: the constant mean reaches 0.29-0.58 raw and beats plain transport on RPE1. (E4.8, *confirms E4.4, I2*)
+- Pseudobulk from 400k raw cells can be built by streaming a GEO h5ad into per-(perturbation, gem group) sums with no disk use. (E4.8, *new*)
+
 ### Virtual screens
 - A ridge model that adds +0.015 Pearson over mean-shift (E4.7) has no screening value: top-20 enrichment for MHC-I program induction on held-out Tahoe drugs was 0.95x (drug split) and 0.86x (MoA split) vs random 1x; Tanimoto nearest neighbours 1.3 to 1.5x; the oracle from other lines 3.0 to 3.2x. (E6.7, *new*)
 - Report a random arm and an oracle ceiling with any enrichment; random runs moved by 0.1 between code revisions. (E6.7, *new*)

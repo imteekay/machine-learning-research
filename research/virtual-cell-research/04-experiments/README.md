@@ -39,6 +39,7 @@ One folder per experiment. Each holds the pre-registered write-up (`README.md`),
 | [E2.6](./E2.6-gene-tokens-and-rank-truncation/) | Does one-token-per-gene rank truncation keep the annotation signal? | done (H supported) | `gene_tokens_mini` |
 | [E4.7](./E4.7-mean-shift-split-ladder/) | Does the gain over mean-shift shrink along the split ladder, even for a linear model? | done (H rejected) | `meanshift_ladder` |
 | [E6.7](./E6.7-virtual-screen-hit-enrichment/) | Do virtual screens enrich for real hits once same-mechanism drugs are removed? | done (H rejected) | `hit_enrichment` |
+| [E4.8](./E4.8-zo1-retrieval-transport/) | Does retrieval transport across four Replogle-Nadig lines beat the mean, and does prediction size flag when to trust it? | done (H1-H3 supported; transport only) | `zo1_mini` |
 
 Cross-experiment learnings: [`LEARNINGS.md`](./LEARNINGS.md).
 
