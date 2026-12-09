@@ -57,6 +57,7 @@ Always add: the **mean baseline** (best on Replogle singles, E4.4), the **additi
 
 - Pretraining contamination: a per-cell audit found large overlaps between common benchmark datasets and a pretraining corpus ([scContam](../02-paper-notes/sc-pretraining-contamination-scontam.md), note; abstract-level only, verify before citing).
 - Privacy: membership inference on synthetic data can reach AUC 1.0 when raw genes are copied ([note](../02-paper-notes/synthetic-sc-privacy-onek1k-camda.md)); see also E1.3.
+- Split by similarity component, not by row: [NanoFold](../02-paper-notes/nanofold.md) keeps MMseqs2 clusters and PDB entries whole, stratifies on metadata and seals the test labels (protein domain; partial read, see [I24](./insights-and-open-questions.md)). Report seed spread before calling a small gap a separation.
 - Pre-register the design after a pilot and before the confirmatory run, as in [pre-registered evaluation](../02-paper-notes/preregistered-external-eval-tfms.md) and every experiment README here. Pilots are not evidence (E2.5).
 
 ## 9. A minimal checklist for any new model

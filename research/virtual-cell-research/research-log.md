@@ -15,6 +15,15 @@ Entry format:
 
 ---
 
+
+## 2026-12-09: NanoFold (arXiv 2612.09436), notes only, no POC
+
+- **Did**: verified the source (v1, 2026-12-06, CC BY 4.0) and read the arXiv HTML verbatim through Appendix A.1.2; Table 5 onward, Appendices A.2–A.6, Tables 7 and 9 were model-summarised only, and the saved PDF could not be text-extracted (no PDF tool installed). Wrote [the note](./02-paper-notes/nanofold.md), saved the [PDF](./papers/nanofold-reproducible-protein-structure-benchmarks.pdf), added insight [I24](./01-foundations/insights-and-open-questions.md), a README index row, a [datasets](./03-data/datasets.md) entry, a checklist bullet in [evaluation metrics](./01-foundations/evaluation-metrics-for-biology-models.md), and a design addition to E-eval-DNA in the [roadmap](./00-plan/roadmap.md). Inspected only the code README and the dataset card; ran no author code and downloaded no data.
+- **Learned**: the paper's value for this repo is benchmark design (similarity-component splits, sealed set, budget-normalised AUC), not protein results. Its ablations are single-seed on public validation, and some gaps (0.455 vs 0.457) are too small to call. The abstract's 94M/368M parameter counts are unreconciled with the summary-only Table 7.
+- **POC decision**: none warranted. Reproducing training needs about 262 H100-hours and would not change a virtual-cell decision. A cheap random-vs-grouped leakage test on protein chains would re-confirm a known effect already measured by the authors (Table 5) and overlaps the planned E-eval-DNA random-vs-grouped arm and the logged random-halves lesson. The new ideas (learning-curve AUC, component-grouped arm, seed-std rule) were folded into E-eval-DNA instead.
+- **Open questions**: do the hidden-set and public-validation rankings agree? Do 94M/368M match Table 7? Does a component-grouped split change DNA-benchmark rankings beyond chromosome grouping?
+- **Next**: extract the PDF text (`brew install poppler`) to verify Tables 5/7/9 and Appendix A.6, then mark the roadmap reading complete; run E-eval-DNA with the added arms.
+
 ## 2026-12-09: CELLens intake and E4.9 graph-edit selection
 
 - **Did**: read the [CELLens preprint](./02-paper-notes/cellens.md), added [I23](./01-foundations/insights-and-open-questions.md#i23-model-counterfactuals-propose-graph-edits-independent-outcomes-test-them), and pre-registered and ran [E4.9](./04-experiments/E4.9-causal-graph-edit-validation/README.md) on 160 abstract linear Gaussian DAGs after an eight-graph smoke run.

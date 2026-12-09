@@ -568,3 +568,12 @@ Harmonised open collection of multiplex spatial proteomics datasets (IMC, MIBI, 
 ## Rice single-cell multi-omics atlas
 
 [Wang et al., Nature (2025)](https://doi.org/10.1038/s41586-025-09251-0) jointly profiled RNA expression and chromatin accessibility in 116,564 cells across eight rice organs. The atlas paper lists [GSE232863](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232863), [GSE273875](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE273875) and [GSE245410](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE245410) for its raw and processed datasets. [CELLens](../02-paper-notes/cellens.md) used the expression modality only (115,393 cells retained, top 2,000 genes). The atlas is the observational input to the CELLens case study, not its independent perturbation test set. No atlas data were downloaded for E4.9.
+
+## nanofold-public (protein structure methodology set)
+
+A public train/validation release of the NanoFold benchmark ([paper note](../02-paper-notes/nanofold.md)). It is a **protein-chain** dataset, not a cell dataset: use it only to test evaluation methodology (split construction, leakage, learning-curve scoring), not biology.
+
+- **Contents** (dataset card): 11,000 rows (10,000 train + 1,000 validation), 1.02 GB Parquet, CC-BY-4.0. One row per chain: `aatype`, `msa`, `deletions`, `atom14_positions`, `ca_coords`, masks, `length` (40–256), `msa_depth`, `resolution`, SHA-256 fingerprints; template columns are empty. Hidden chains and labels are not released.
+- **Provenance**: OpenProteinSet (CC BY 4.0) and RCSB PDB (CC0). MSA rows homologous to validation/hidden targets are filtered at 30% identity, 80% coverage.
+- **Pitfalls**: the hidden set is sealed, so no official score can be reproduced locally; train/validation are already similarity-grouped, so a random-vs-grouped comparison needs re-splitting from the train rows. Not yet downloaded or used here.
+- **Access**: `load_dataset("ChrisHayduk/nanofold-public")` (card). https://huggingface.co/datasets/ChrisHayduk/nanofold-public

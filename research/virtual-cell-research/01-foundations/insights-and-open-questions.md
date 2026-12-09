@@ -290,6 +290,20 @@ Roadmap: [`../00-plan/roadmap.md`](../00-plan/roadmap.md) · Proposal: [`../00-p
 
 ---
 
+### I24. Benchmark design is part of the result: split by similarity component, report a budget-normalised curve, and show seed noise
+
+**Intuition.** [NanoFold](../02-paper-notes/nanofold.md) builds a protein benchmark so that no similarity cluster or PDB entry spans splits, stratifies on structural metadata, seals the test labels, and ranks methods by area under the learning curve at a fixed sample budget rather than by one final number. Cell benchmarks hit the same failure: random rows or cells share clones, donors or homologs across the split.
+
+**Why it matters.** It is a concrete template for virtual-cell evaluations: group by connected component (donor, guide, clone, gene family), stratify on metadata, hold a sealed set, report the curve. Its own ablations also show the cost of skipping seed noise: several reported gaps (0.455 vs 0.457; 0.457 vs 0.472) come from one seed per model.
+
+**Paper evidence.** Design and splits: §3–4 (verbatim). Ablation numbers are public-validation FoldScores, one seed each (§5). Tables 5, 7, 9 and the appendices were not read verbatim.
+
+**Experiment evidence.** None. The proposed [E-eval-DNA](../00-plan/roadmap.md) now also asks for a learning-curve AUC and a component-grouped split (my take, untested).
+
+**Confidence.** Low to medium: partial read of one benchmark paper from another domain; the transfer to cells is my inference.
+
+---
+
 ## 2. Contradictions and tensions
 
 | # | Tension | Side A (notes) | Side B (notes) | Experiment that would resolve it |
