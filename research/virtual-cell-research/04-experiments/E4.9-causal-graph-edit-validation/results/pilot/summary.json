@@ -1,0 +1,53 @@
+{
+  "mode": "pilot",
+  "graph_count": 8,
+  "seed_range_inclusive": [
+    0,
+    7
+  ],
+  "arms": {
+    "intervention": {
+      "mean_effect_rmse": 0.14558611832945906,
+      "mean_structural_hamming": 2.75,
+      "mean_edit_precision": 0.3125
+    },
+    "observational": {
+      "mean_effect_rmse": 0.12094099132796776,
+      "mean_structural_hamming": 2.0,
+      "mean_edit_precision": 0.4375
+    },
+    "random": {
+      "mean_effect_rmse": 0.17495148152544557,
+      "mean_structural_hamming": 3.625,
+      "mean_edit_precision": 0.0625
+    },
+    "unchanged": {
+      "mean_effect_rmse": 0.1505338096538757,
+      "mean_structural_hamming": 2.0,
+      "mean_edit_precision": null
+    },
+    "known_graph": {
+      "mean_effect_rmse": 0.07974231641216752,
+      "mean_structural_hamming": 0.0,
+      "mean_edit_precision": null
+    }
+  },
+  "paired_mean_rmse_reduction": -0.024645127001491317,
+  "paired_rmse_reduction_ci95": [
+    -0.08490369595152561,
+    0.03664697816183784
+  ],
+  "relative_rmse_reduction": -0.20377811303579169,
+  "relative_rmse_reduction_ci95": [
+    -1.040578388082333,
+    0.2193154992729375
+  ],
+  "beats_unchanged": true,
+  "verdict": "pilot_only",
+  "runtime": {
+    "python": "3.9.12",
+    "numpy": "2.0.2",
+    "platform": "macOS-26.7.3-arm64-arm-64bit"
+  },
+  "elapsed_seconds": 0.132
+}

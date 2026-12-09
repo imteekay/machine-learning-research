@@ -40,9 +40,10 @@ One folder per experiment. Each holds the pre-registered write-up (`README.md`),
 | [E4.7](./E4.7-mean-shift-split-ladder/) | Does the gain over mean-shift shrink along the split ladder, even for a linear model? | done (H rejected) | `meanshift_ladder` |
 | [E6.7](./E6.7-virtual-screen-hit-enrichment/) | Do virtual screens enrich for real hits once same-mechanism drugs are removed? | done (H rejected) | `hit_enrichment` |
 | [E4.8](./E4.8-zo1-retrieval-transport/) | Does retrieval transport across four Replogle-Nadig lines beat the mean, and does prediction size flag when to trust it? | done (H1-H3 supported; transport only) | `zo1_mini` |
+| [E4.9](./E4.9-causal-graph-edit-validation/) | Does intervention-based graph-edit ranking beat observational fit on unseen intervention targets? | done (H not supported; abstract simulated graphs) | `benchmark.py` |
 
 Cross-experiment learnings: [`LEARNINGS.md`](./LEARNINGS.md).
 
 Other: [`_template.md`](./_template.md) (copy into a new `E<id>-<slug>/README.md`), [`_paper-selection/`](./_paper-selection/).
 
-Run an experiment: `cd E<id>-<slug> && uv sync && uv run pytest -q` (see its `CODE.md`).
+See each experiment's `CODE.md` for exact commands. Packaged experiments typically start with `uv sync && uv run pytest -q`.

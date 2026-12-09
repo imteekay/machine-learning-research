@@ -596,6 +596,8 @@ Train a joint RNA + ATAC model (start from scGPT or CLM-X, or a MultiVI baseline
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 Books, foundational papers and code to study for this phase: [Study Guide → Phase 4](./study-guide.md#phase-4-perturbation-modeling-and-causal-prediction). ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+- [x] [CELLens](https://arxiv.org/abs/2608.08430v1): human-guided graph and concept edits; separate simulated plausibility checks from independent evaluation ([Notes](../02-paper-notes/cellens.md)).
+
 Residual-over-mean-shift LLMs: ([Notes](../02-paper-notes/cellgemma.md))
 - [ ] [CellGemma report](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf) (2026-12 preprint): 32-setting benchmark with seven regimes, normalized recovery, ablations of the residual prior, STRING sentences and the asymmetric decoder; read the supplement for per-setting numbers ([Notes: CellGemma](../02-paper-notes/cellgemma.md))
 Model lineage (read in order): ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
@@ -730,6 +732,10 @@ Reproduce GEARS, a linear/additive baseline and a control-mean baseline on Norma
 - **Metric & success criterion**: Pearson on top-DE delta with perturbation-level bootstrap CI; thresholds fixed in the write-up before running.
 - **Progress signal**: a four-rung table with CIs and Systema-corrected values, the repo's first drug-level split ladder.
 - **Result**: rejected. Tahoe pseudobulk (16,591 drug x line rows, 12.5% of shards, 5 uM): mean-shift prior Pearson-delta 0.832 (pair), 0.435 (drug), 0.406 (MoA), 0.832 (cell line); ridge on the residual adds +0.015, -0.015, -0.000, +0.005, so the ordering fails and the Systema-style cell-line gain (+0.0075) excludes zero though negligible. My H misread the paper: its own Tahoe gaps (+0.20, +0.30, +0.26, +0.14) are not monotone. Linear model, one dose, no CellGemma run.
+
+**E4.9: Can independent intervention evidence improve graph repair?** ([write-up](../04-experiments/E4.9-causal-graph-edit-validation/README.md))
+- **Hypothesis:** intervention-based graph-edit ranking reduces held-out target effect RMSE by at least 10% versus observational likelihood ranking, with paired evidence and a win over no edits.
+- **Result:** not supported. Across 160 abstract DAGs, intervention ranking gave 0.1240 RMSE vs. 0.0941 for observational ranking and 0.1327 for no edits. Evaluate on independent interventions, but keep observational selection as a baseline.
 
 ### Exit Check ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))

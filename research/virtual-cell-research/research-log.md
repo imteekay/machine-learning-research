@@ -15,6 +15,13 @@ Entry format:
 
 ---
 
+## 2026-12-09: CELLens intake and E4.9 graph-edit selection
+
+- **Did**: read the [CELLens preprint](./02-paper-notes/cellens.md), added [I23](./01-foundations/insights-and-open-questions.md#i23-model-counterfactuals-propose-graph-edits-independent-outcomes-test-them), and pre-registered and ran [E4.9](./04-experiments/E4.9-causal-graph-edit-validation/README.md) on 160 abstract linear Gaussian DAGs after an eight-graph smoke run.
+- **Learned**: CELLens shows how edits change a simulator, not whether the change matches an independently measured intervention. In E4.9, intervention-based ranking beat no edits but lost to observational ranking on unseen target effects (0.1240 vs. 0.0941 RMSE); predictive and structural outcomes diverged.
+- **Open questions**: Does greater validation target coverage or more samples per target change the ordering? Can allowing zero edits improve either selector?
+- **Next**: Keep observational selection as a baseline and independent intervention targets for final evaluation. Do not treat this abstract POC as CELLens or rice validation.
+
 ## 2026-12-06: E4.8 Zo-1-style retrieval transport on four lines
 
 - **Did**: pre-registered and ran [E4.8](./04-experiments/E4.8-zo1-retrieval-transport/README.md): leave-one-line-out transport over K562, RPE1, HepG2, Jurkat (1,743 shared knockdowns, 2,000 genes; HepG2/Jurkat streamed from GEO, ~400k cells), donor average vs closed-form diagonal + rank-128 operator vs shuffled controls, and prediction norm as a reliability score.

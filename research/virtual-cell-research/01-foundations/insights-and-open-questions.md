@@ -276,6 +276,18 @@ Roadmap: [`../00-plan/roadmap.md`](../00-plan/roadmap.md) · Proposal: [`../00-p
 
 **Confidence: Medium for transport + operator (paper plus a replication on 2 new lines); Low for the rest.** Claims are from one preprint; the evaluation gates (re-scoring, paired bootstrap, Holm, control-profile falsification) are stronger than usual, but the main comparison model is State only and the transport wins use the query perturbation in other lines.
 
+### I23. Model counterfactuals propose graph edits; independent outcomes test them
+
+**Intuition.** [CELLens](../02-paper-notes/cellens.md) exposes two distinct sources of error: the edges between concepts and the membership of each concept. A conspicuous simulated response can tell an expert where to look. It is not independent evidence that the revised graph is right: the simulation is conditioned on the structure being revised.
+
+**Why it matters.** Record edits and their rationale, distinguish directed links from associations, separate edge-only and membership-only ablations, and keep intervention targets used to assess generalization out of edit selection. Score held-out response prediction and graph recovery separately; either can improve without the other.
+
+**Paper evidence.** One guided rice case and five expert interviews. The refined simulator matched an expected direction in its own generated responses; the preprint did not test that result against independently measured interventions.
+
+**Experiment evidence ([E4.9](../04-experiments/E4.9-causal-graph-edit-validation/README.md)).** Across 160 abstract linear Gaussian DAGs, ranking edits by four independent validation interventions gave 0.1240 RMSE on unseen targets, better than no edits (0.1327) but worse than ranking by observational likelihood (0.0941; 31.8% higher, paired 95% CI 20.8%–43.6%). It also increased structural Hamming distance versus no edits (2.31 vs. 1.99). Hold interventions out for evaluation even if observational evidence turns out to be the stronger edit selector; do not infer graph recovery from predictive improvement.
+
+**Confidence.** The benchmark supports this distinction for its matched linear simulator, fixed two-edit budget, and limited intervention coverage. It does not show whether CELLens-style edits improve biological prediction or recover mechanisms. Target coverage and measurement noise are open variables, not established explanations for the result.
+
 ---
 
 ## 2. Contradictions and tensions

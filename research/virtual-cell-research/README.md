@@ -54,6 +54,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 
 | Note | Paper | Roadmap phase |
 | --- | --- | --- |
+| [cellens.md](./02-paper-notes/cellens.md) | *Human-Guided Causal Knowledge Injection for Virtual Cells* (arXiv 2026) · [E4.9](./04-experiments/E4.9-causal-graph-edit-validation/README.md) | 4 |
 | [zo1-retrieval-not-pretraining.md](./02-paper-notes/zo1-retrieval-not-pretraining.md) | *Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction* (arXiv 2026) · [weights (gated)](https://huggingface.co/zolabs/zo1) | 2, 4, 6 |
 | [cellgemma.md](./02-paper-notes/cellgemma.md) | *Predicting Transcriptional Responses to Diverse Perturbations with CellGemma* (DeepMind preprint 2026) · [weights](https://huggingface.co/google/cellgemma-e4b) | 2, 4, 6 |
 | [virtues-m2.md](./02-paper-notes/virtues-m2.md) | *A multimodal foundation model for tissue proteomics and morphology in cancer* (arXiv 2026) · [code](https://github.com/bunnelab/virtues-m2) | 5 |

@@ -564,3 +564,7 @@ Perturbation metrics from the proposal to apply once those datasets are added:
 ## spora (spatial proteomics collection)
 
 Harmonised open collection of multiplex spatial proteomics datasets (IMC, MIBI, PhenoCycler/CODEX, Orion; partly paired with H&E), hosted on the BioImage Archive with docs at https://spora.epfl.ch/docs/. Used to pretrain [VirTues-M2](../02-paper-notes/virtues-m2.md). Per its docs: 13,546 multiplex images, 5,477 patients, 35 cohorts (the paper reports 37 cohorts / 5,849 patients, so the release is probably a subset). Licences vary per cohort (many CC BY 4.0). Also relevant: the new USZ NSCLC cohort (1,053 patients) described in the paper; I did not verify whether it is public.
+
+## Rice single-cell multi-omics atlas
+
+[Wang et al., Nature (2025)](https://doi.org/10.1038/s41586-025-09251-0) jointly profiled RNA expression and chromatin accessibility in 116,564 cells across eight rice organs. The atlas paper lists [GSE232863](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232863), [GSE273875](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE273875) and [GSE245410](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE245410) for its raw and processed datasets. [CELLens](../02-paper-notes/cellens.md) used the expression modality only (115,393 cells retained, top 2,000 genes). The atlas is the observational input to the CELLens case study, not its independent perturbation test set. No atlas data were downloaded for E4.9.

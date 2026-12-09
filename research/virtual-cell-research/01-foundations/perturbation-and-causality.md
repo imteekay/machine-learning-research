@@ -192,6 +192,10 @@ Why linear and mean models are strong: the signal that is shared and low-dimensi
 
 **Why it matters for the virtual cell.** "The model predicts the effect of X" is a causal claim that needs the assumption stated and a test that would fail if it were false (negative controls, label shuffles, held-out interventions). Observational atlases train representations; only interventional data train the intervention map ([roadmap track](../00-plan/roadmap.md#causal-inference-for-perturbations)).
 
+**Editing a causal prior.** Use model-generated counterfactuals to identify where a graph or its concept definitions merit inspection. A revised model agreeing with the assumption inserted during editing is a consistency check. To evaluate predictive value, score edits against independently measured outcomes and keep final intervention targets disjoint from the targets used to select edits. Better response prediction is not, by itself, evidence of correct edge recovery. See [CELLens](../02-paper-notes/cellens.md) and [I23](./insights-and-open-questions.md#i23-model-counterfactuals-propose-graph-edits-independent-outcomes-test-them).
+
+**Selection and evaluation need not use the same evidence.** In [E4.9](../04-experiments/E4.9-causal-graph-edit-validation/README.md), observational likelihood ranked edits better than a small intervention validation panel on unseen intervention targets, despite holding the final measurement source fixed. Keep observational scoring as a baseline and use independent intervention outcomes to arbitrate. This result is synthetic and does not establish which selector wins in a cell model.
+
 ---
 
 ## 12. Evaluation metrics and pitfalls
