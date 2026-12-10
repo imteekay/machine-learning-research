@@ -598,6 +598,7 @@ Books, foundational papers and code to study for this phase: [Study Guide → Ph
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - [x] [CELLens](https://arxiv.org/abs/2608.08430v1): human-guided graph and concept edits; separate simulated plausibility checks from independent evaluation ([Notes](../02-paper-notes/cellens.md)).
 - [x] [Causal machine learning for single-cell genomics](https://arxiv.org/abs/2310.14935v1) (Tejada-Lapuerta et al., arXiv 2023): the default cellSCM and the biological assumptions it breaks (latent variables, time, cycles, imperfect interventions); a checklist for what a causal perturbation model assumes ([Notes](../02-paper-notes/causal-ml-single-cell-genomics.md)).
+- [ ] [A Survey of AI Virtual Cells: Representation Learning, Perturbation Prediction, and Intervention Design](https://doi.org/10.20944/preprints202611.0779.v1) (Ruan et al., Preprints.org 2026, not peer-reviewed): holdout and information-matching checklist for evaluation; partial read, so not ticked ([Notes](../02-paper-notes/ai-virtual-cells-survey-ruan.md)).
 
 Residual-over-mean-shift LLMs: ([Notes](../02-paper-notes/cellgemma.md))
 - [ ] [CellGemma report](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf) (2026-12 preprint): 32-setting benchmark with seven regimes, normalized recovery, ablations of the residual prior, STRING sentences and the asymmetric decoder; read the supplement for per-setting numbers ([Notes: CellGemma](../02-paper-notes/cellgemma.md))

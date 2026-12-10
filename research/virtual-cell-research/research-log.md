@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: Ruan et al., A Survey of AI Virtual Cells (table row 8), partial read, no POC
+
+- **Did**: fetched the Preprints.org PDF (the fetch tool returned raw bytes; I extracted the text locally with `pypdf` from the harness-saved copy). Verified it is the right paper: posted 2026-11-09, v1, Review, not peer-reviewed, CC BY 4.0, DOI 10.20944/preprints202611.0779.v1, five authors (Ruan, He, Yang, Luo, Quan). Wrote [the note](./02-paper-notes/ai-virtual-cells-survey-ruan.md), saved the [PDF](./papers/ai-virtual-cells-survey-ruan.pdf), added a README row and an unticked roadmap reading. Read verbatim the abstract, introduction start, table captions, Sections 6.5 to 7.3, Section 9 and the conclusion; Sections 2 to 6.4 and the table contents were not read in detail.
+- **Learned**: two table discrepancies. The PDF's title is "Representation Learning, Perturbation Prediction, and Intervention Design", not the table's wording. The table says it "compares out-of-distribution generalization", but in the sections I read it has no quantitative cross-model comparison; it discusses OOD design and cites other groups' findings, which I did not check against the originals. Its useful addition is the information-matching rule (a completion model needs a comparator that sees the same observed layer), which fits the existing E4.4 to E4.9 evaluation structure. Its reference list also gives State as Cell 189(19):5914-5931 (doi 10.1016/j.cell.2026.07.052), a second-hand pointer to confirm at row 11.
+- **POC decision**: none warranted. A survey with no new measurements, and its open question (corpus coverage vs size) is already H-CTX1.
+- **Open questions**: do Sections 2 to 6.4 or Table 4 hold claims that matter for later rows (CInA, LCD-CLIPR, scLDM, PerturbNet, Stack, X-Cell)?
+- **Next**: start the Causal Foundation Models group with row 9 (CInA, ICML 2024), which has no note.
+
 ## 2026-12-10: Dibaeinia et al., Virtual Cells Need Context, Not Just Scale (table row 7), audit with small correction, no POC
 
 - **Did**: audited the full-text [note](./02-paper-notes/virtual-cells-need-context.md) against the table row by extracting text from the saved PDF (`pypdf` in a scratchpad virtualenv). Confirmed the table's figures against the data-filtering appendix: about 18M cells across 10,570 perturbations after keeping perturbations with at least 50% knockdown in at least two donors per timepoint and at least 100 cells; the raw corpus is 22M cells and about 12,000 knockdowns. The note only had the raw numbers, so I added the post-filter ones with their source.
