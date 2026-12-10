@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: Rood, Hupalowska, Regev Perturbation Cell and Tissue Atlas (table row 2), blocked on full text, no POC
+
+- **Did**: audited the existing [note](./02-paper-notes/perturbation-cell-tissue-atlas.md) (status skimmed, built from secondary summaries; verbatim abstract never read). Tried the primary sources: PubMed search returned a browser-verification page, the Cell full-text page returned 403, and the DOI resolver redirected to a publisher stub with no content. No PMCID was found, so PMC was not reached.
+- **Learned**: nothing new. The table's description (conceptual vision for a Perturbation Cell and Tissue Atlas, not a trained model) matches the note, but it is itself a summary, so it cannot upgrade the note's evidence level.
+- **POC decision**: none warranted. It is a vision paper with no empirical claim to test.
+- **Open questions**: the paper's concrete proposals (atlas scales, readouts, validation plan) remain unverified from the primary text.
+- **Next**: if the user can supply the PDF or a PMC link, upgrade the note to full text and then tick the roadmap reading; until then it stays `skimmed`, and [I-level](./01-foundations/insights-and-open-questions.md) claims that rely on it stay Low. Continue with row 3 (Xing and Song, world model of the virtual cell).
+
 ## 2026-12-10: Bunne et al. AIVC perspective (table row 1), audit only, no POC
 
 - **Did**: started the causal-FM / virtual-cell table loop (41 rows, one commit per row). Row 1 already has a full-text [note](./02-paper-notes/ai-virtual-cell-priorities.md) (status read, [PDF](./papers/how-to-build-the-virtual-cell-with-ai.pdf), arXiv 2409.11654). Checked the table's claims against it: AIVC as a multi-scale simulator, a conceptual agenda with no implemented model, and open needs in evaluation. All match the note; the table adds only a ResearchGate link, which is a mirror, not a new version.
