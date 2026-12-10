@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: Dibaeinia et al., Virtual Cells Need Context, Not Just Scale (table row 7), audit with small correction, no POC
+
+- **Did**: audited the full-text [note](./02-paper-notes/virtual-cells-need-context.md) against the table row by extracting text from the saved PDF (`pypdf` in a scratchpad virtualenv). Confirmed the table's figures against the data-filtering appendix: about 18M cells across 10,570 perturbations after keeping perturbations with at least 50% knockdown in at least two donors per timepoint and at least 100 cells; the raw corpus is 22M cells and about 12,000 knockdowns. The note only had the raw numbers, so I added the post-filter ones with their source.
+- **Learned**: the table and the paper agree. Its "diminishing returns" claim is the paper's argument (more data from the same contexts refines training contexts, not the mechanism in a new context), supported by its scLDM experiment, which is the authors' own run, not an independent measurement. The two sample sizes (22M raw, 18M filtered) must not be mixed when this dataset enters [datasets](./03-data/datasets.md) at row 20.
+- **POC decision**: none warranted. The note already carries H-CTX1 (contexts vs cells at fixed compute), and the CD4 data (about 18M cells) is far beyond the scoped compute and download limits.
+- **Open questions**: appendices C and D remain unread in detail (as the note says).
+- **Next**: row 8 (Ruan et al., AI Virtual Cells survey, Preprints.org), which has no note.
+
 ## 2026-12-10: Evaluating AI Virtual Cells as Causal World Models (table row 6), blocked, no note, no POC
 
 - **Did**: searched the repo for the OpenReview ID `qjIq4JWFVs` and the title; no note exists. It is a different submission from [vcwm-three-gaps](./02-paper-notes/vcwm-three-gaps.md) (`YyI469JbU3`). The OpenReview PDF returned a browser-verification page. I did not try to get past the check or use alternate endpoints on the same host.

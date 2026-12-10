@@ -39,6 +39,8 @@ The field equates progress with bigger models and more cells. Benchmarks keep sh
 
 Genome-scale Perturb-seq of primary human CD4+ T cells (Zhu et al. 2025): 22 million cells, about 12,000 knockdowns, 4 donors, 3 activation timepoints (resting, 8 h, 48 h). Context = donor x timepoint. **(paper)**
 
+Post-filtering (data appendix; verified against the saved PDF on 2026-12-10): perturbations were kept only if the target's knockdown ratio was below 0.5 (at least a 50% reduction) in at least two donors per timepoint; cells were kept only if their own knockdown ratio was below 0.5; perturbations with fewer than 100 remaining cells were dropped. This leaves about 18 million cells across 10,570 perturbations. **(paper)** The 22M and 12,000 figures describe the raw corpus; any number used for modelling should say which of the two it refers to. **(my take)**
+
 ## 5. Evaluation and results
 
 - Aggregate Δ metrics look fine, DEG recovery does not: precision about 0.67, recall about 0.09; DEG-F1 correlates only r = 0.26 and r = -0.05 with Correlation-Δ and L2-Δ. **(paper)**
