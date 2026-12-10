@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: Evaluating AI Virtual Cells as Causal World Models (table row 6), blocked, no note, no POC
+
+- **Did**: searched the repo for the OpenReview ID `qjIq4JWFVs` and the title; no note exists. It is a different submission from [vcwm-three-gaps](./02-paper-notes/vcwm-three-gaps.md) (`YyI469JbU3`). The OpenReview PDF returned a browser-verification page. I did not try to get past the check or use alternate endpoints on the same host.
+- **Learned**: nothing from the paper. The only description I have is the table's one-line summary (evaluation should test held-out intervention outcomes and counterfactuals, not scalar fit), which is unverified, so I wrote no note and made no foundations, roadmap or README edits.
+- **POC decision**: none; there is no evidence to base one on. The "held-out intervention outcomes beat scalar fit" point is already measured by E4.6 to E4.8 on their own data.
+- **Open questions**: title, authors (anonymous per the table), venue status and the proposed evaluation framework are all unverified.
+- **Next**: if the user can paste the title and abstract or the PDF text, or give an arXiv mirror, write a note with the correct read-status. Otherwise continue with row 7 (Dibaeinia et al., Virtual Cells Need Context), which has a full-text note to audit.
+
 ## 2026-12-10: Dimitrov et al., Interpretation, extrapolation and perturbation of single cells (table row 5), abstract-level check, no POC
 
 - **Did**: checked the DOI in Europe PMC (PMID 41478891). Authors are Dimitrov, Schrod, Rohbeck and Stegle; online 2026-01-02, print Nature Reviews Genetics 27(5):349-370 (May 2026). Not open access and no PMCID, so the full text stays unread. Updated the citation and status in [the note](./02-paper-notes/interpretation-extrapolation-perturbation-review.md) and added a verification note.
