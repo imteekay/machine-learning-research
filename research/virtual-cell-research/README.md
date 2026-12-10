@@ -62,6 +62,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | [tabpfn-cfm-causal-foundation-model.md](./02-paper-notes/tabpfn-cfm-causal-foundation-model.md) | *A Causal Foundation Model for Structure and Outcome Prediction* (arXiv 2606.26467 v1, ICML 2026 FMSD workshop) | 4 |
 | [lcd-clipr-latent-causal-diffusions.md](./02-paper-notes/lcd-clipr-latent-causal-diffusions.md) | *Latent causal diffusions for single-cell perturbation modeling* (PNAS 2026; arXiv 2601.15341) | 4 |
 | [scldm-latent-diffusion.md](./02-paper-notes/scldm-latent-diffusion.md) | *Scalable Single-Cell Gene Expression Generation with Latent Diffusion Models* (ICML 2026) | 4 |
+| [perturbnet.md](./02-paper-notes/perturbnet.md) | *PerturbNet predicts single-cell responses to unseen chemical and genetic perturbations* (Mol Syst Biol 2025) | 4 |
 | [zo1-retrieval-not-pretraining.md](./02-paper-notes/zo1-retrieval-not-pretraining.md) | *Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction* (arXiv 2026) · [weights (gated)](https://huggingface.co/zolabs/zo1) | 2, 4, 6 |
 | [cellgemma.md](./02-paper-notes/cellgemma.md) | *Predicting Transcriptional Responses to Diverse Perturbations with CellGemma* (DeepMind preprint 2026) · [weights](https://huggingface.co/google/cellgemma-e4b) | 2, 4, 6 |
 | [virtues-m2.md](./02-paper-notes/virtues-m2.md) | *A multimodal foundation model for tissue proteomics and morphology in cancer* (arXiv 2026) · [code](https://github.com/bunnelab/virtues-m2) | 5 |

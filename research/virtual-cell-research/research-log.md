@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: PerturbNet (table row 15), read, no POC
+
+- **Did**: verified the record in Europe PMC (Mol Syst Biol 21(8):960-982, DOI 10.1038/s44320-025-00131-3, open access, PMC12322087, four authors). Downloaded the article XML to the scratchpad and read the Introduction, Results, Discussion and the key methods and tables myself. Wrote [the note](./02-paper-notes/perturbnet.md) with the results tables, added a README row and a ticked roadmap reading. The Appendix, Table 5, figures and the GATA1 analysis were not read in detail; code not opened.
+- **Learned**: the table's "inverse intervention design" is **not in the paper**: the only "inverse" is the cINN's reverse translation, and there is no design task. "Extrapolation bounded by training coverage" holds, with the authors' own statements that it cannot handle unseen perturbations in unseen cell types or unseen proteins. The paper's tables show thin margins over simple baselines: LINCS-Drug mean R² 0.894 vs the training mean 0.881 (median DEG Pearson tied at 0.971), Norman DEG R² 0.535 vs linear 0.489. The clearest gain is for completely unseen genetic targets on large-effect genes. The paper's stereoisomer analysis shows leakage inflating scores until duplicates are removed.
+- **POC decision**: none now. A KNN-on-GenotypeVAE-embedding check (H-a) is feasible on Norman but needs the released model and overlaps the retrieval question E4.8 already answered with Zo-1.
+- **Open questions**: what does the Appendix (A.6, integrated gradients) show, and does Table 5 on the Jorge data hold the same pattern?
+- **Next**: row 16 (PerturbDiff, ICML 2026), which has an existing note to audit.
+
 ## 2026-12-10: scLDM, Scalable Single-Cell Gene Expression Generation (table row 14), partial read, no POC
 
 - **Did**: verified the PMLR record (ICML 2026, PMLR 306:95607-95648, published 2026-09-29, eight authors including P. Dibaeinia and A. Khan, code czi-ai/scldm). Downloaded the 42-page PDF to the scratchpad, extracted the text, and read the contribution list, Sections 4.1 to 4.3 with Tables 1 to 4, the limitations, the compute table and Appendix K.6 to K.7. Wrote [the note](./02-paper-notes/scldm-latent-diffusion.md) and added a README row and an unticked roadmap reading. The PDF was not saved (9.9 MB, license not verified). Method derivations and most appendices were not read; the code was not opened.
