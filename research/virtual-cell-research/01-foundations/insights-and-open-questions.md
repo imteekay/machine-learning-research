@@ -314,6 +314,18 @@ Roadmap: [`../00-plan/roadmap.md`](../00-plan/roadmap.md) · Proposal: [`../00-p
 
 **Confidence.** Low to medium: one full-text perspective with no empirical benchmark, plus a related but not identical abstract experiment of mine.
 
+### I26. Differential expression is a total effect; direct effects need a dynamics model, and so far the real-data check overlaps with DE
+
+**Intuition.** [LCD-CLIPR](../02-paper-notes/lcd-clipr-latent-causal-diffusions.md) models expression as a stationary diffusion and shows that the post-perturbation mean (differential expression) equals the unrolled effect of direct links, so DE cannot be read as direct regulation. Its estimator separates the two, provably only for a linear true drift.
+
+**Why it matters.** It sharpens the assumption audit in [I25](#i25-a-causal-perturbation-models-failure-is-ambiguous-until-you-can-test-it-where-its-assumptions-hold): a model that relaxes "no time, no cycles" still needs ground truth for the nonlinear case.
+
+**Paper evidence.** Main text of the PNAS article read in full: Theorem 1 statement, simulations on linear systems (AUROC 0.74 to 0.98), K562 implication check (top-50 accuracy 0.66, base rate 0.138). The proof and SI were not read.
+
+**Experiment evidence.** None.
+
+**Confidence.** Low to medium: one full-text paper, with the guarantee and the simulation both under linear truth and the real-data check partly overlapping with DE.
+
 ---
 
 ## 2. Contradictions and tensions

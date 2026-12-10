@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: LCD-CLIPR, Latent causal diffusions (table row 11), read, no POC
+
+- **Did**: verified the PNAS record through Europe PMC (PNAS 123(41):e2602630123, open access, PMC13663777; six authors; a preprint is arXiv:2601.15341). Downloaded the article XML to the scratchpad, parsed it locally, and read the Results, Discussion and Materials and Methods myself instead of relying on a subagent's partly summarised read. Wrote [the note](./02-paper-notes/lcd-clipr-latent-causal-diffusions.md), a section in [perturbation-and-causality](./01-foundations/perturbation-and-causality.md), insight [I26](./01-foundations/insights-and-open-questions.md), a README row and a ticked roadmap reading. Did not open or run the code repository, and did not read the SI Appendix or the preprint.
+- **Learned**: the table's claims hold, with two refinements. "Genome-wide screens" means the K562 genome-wide assay but only 1,000 genes were modeled. "Provably identifies under linear drift" is right, and the simulations also use linear truth, so nonlinear identification has no ground-truth test. The K562 check (top-50 accuracy 0.66 vs base rate 0.138) is a DE-implication test on the same screen, and the authors note large CLIPR effects align with DE. LCD predicts only combinations of perturbations seen individually.
+- **POC decision**: none now. H-a (nonlinear drift misattribution) and H-b (CLIPR vs a plain DE ranking on the same pairs) are recorded in the note. Testing them needs the authors' drift learner or a reimplementation, which I have not inspected; the cheaper H-b could be folded into the planned amortized-causal experiment if its design allows.
+- **Open questions**: what does the SI show about seeds, run-to-run variation and the proof's conditions? Which top-50 edges are not ribosomal-protein genes?
+- **Next**: row 12 (STATE, Adduri et al., Cell 2026), which has an existing skimmed note to audit; the Ruan survey's reference gives Cell 189(19):5914-5931.
+
 ## 2026-12-10: TabPFN-CFM, A Causal Foundation Model for Structure and Outcome Prediction (table row 10), read, POC deferred
 
 - **Did**: verified arXiv 2606.26467 (v1 only, 2026-06-25, four authors, CC BY 4.0). The page says it is a workshop paper (ICML 2026 Workshop on Foundation Models for Structured Data), which the table did not mention. Extracted the PDF text locally and re-checked every table number a subagent reported against the PDF before using it. Wrote [the note](./02-paper-notes/tabpfn-cfm-causal-foundation-model.md), saved the [PDF](./papers/tabpfn-cfm-causal-foundation-model.pdf), added a README row and a ticked roadmap reading.

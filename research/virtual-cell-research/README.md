@@ -60,6 +60,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | [ai-virtual-cells-survey-ruan.md](./02-paper-notes/ai-virtual-cells-survey-ruan.md) | *A Survey of AI Virtual Cells* (Preprints.org 2026, not peer-reviewed) | 4, 6 |
 | [cina-causal-inference-with-attention.md](./02-paper-notes/cina-causal-inference-with-attention.md) | *Towards Causal Foundation Model: on Duality between Optimal Balancing and Attention* (ICML 2024) | 4 |
 | [tabpfn-cfm-causal-foundation-model.md](./02-paper-notes/tabpfn-cfm-causal-foundation-model.md) | *A Causal Foundation Model for Structure and Outcome Prediction* (arXiv 2606.26467 v1, ICML 2026 FMSD workshop) | 4 |
+| [lcd-clipr-latent-causal-diffusions.md](./02-paper-notes/lcd-clipr-latent-causal-diffusions.md) | *Latent causal diffusions for single-cell perturbation modeling* (PNAS 2026; arXiv 2601.15341) | 4 |
 | [zo1-retrieval-not-pretraining.md](./02-paper-notes/zo1-retrieval-not-pretraining.md) | *Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction* (arXiv 2026) · [weights (gated)](https://huggingface.co/zolabs/zo1) | 2, 4, 6 |
 | [cellgemma.md](./02-paper-notes/cellgemma.md) | *Predicting Transcriptional Responses to Diverse Perturbations with CellGemma* (DeepMind preprint 2026) · [weights](https://huggingface.co/google/cellgemma-e4b) | 2, 4, 6 |
 | [virtues-m2.md](./02-paper-notes/virtues-m2.md) | *A multimodal foundation model for tissue proteomics and morphology in cancer* (arXiv 2026) · [code](https://github.com/bunnelab/virtues-m2) | 5 |
