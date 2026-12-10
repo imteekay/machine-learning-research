@@ -1,6 +1,6 @@
 # Zo-1: retrieval plus a closed-form operator matches or beats pretrained perturbation models
 
-> Brilli D., Georgila M. *Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction*. arXiv preprint (2 Dec 2026, v1, Zo Labs). [PDF](../papers/zo1-retrieval-not-pretraining.pdf) · arXiv: 2612.04139 · Code: paper says https://github.com/Zo-Labs/zo-1; weights on Hugging Face `zolabs/zo1` (gated, manual access review, Apache-2.0 per the card)
+> Brilli D., Georgila M. *Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction*. arXiv preprint (v1 2 Dec 2026, v2 4 Dec 2026; Zo Labs). [PDF v1](../papers/zo1-retrieval-not-pretraining.pdf) · [PDF v2](../papers/zo1-retrieval-not-pretraining-v2.pdf) · arXiv: [2612.04139](https://arxiv.org/abs/2612.04139) · Code: paper says https://github.com/Zo-Labs/zo-1; weights on Hugging Face `zolabs/zo1` (gated, manual access review, Apache-2.0 per the card)
 
 Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo; **(my take)** = my own inference, not the authors' claim.
 
@@ -88,3 +88,12 @@ State (Adduri 2026), Stack, X-Cell, SLIM (bilinear STRING model, closest to the 
 - Weights: https://huggingface.co/zolabs/zo1 (gated)
 - Code: https://github.com/Zo-Labs/zo-1 (linked in the paper; not checked)
 - Foundations: [insights-and-open-questions](../01-foundations/insights-and-open-questions.md) I22
+
+## Version note (2026-12-10)
+
+arXiv lists v1 (2026-12-02) and v2 (2026-12-04). This note and its numbers were written from **v1**. I extracted the text of both PDFs and compared them word by word: 14 differences, none in a number or table value. Substantive changes in v2 **(paper, my diff)**:
+- The abstract no longer says the model is state of the art "against every method with released code or weights"; it now ends "genetic and chemical." with no such qualifier. The headline counts (86 of 92 paired comparisons, 32 of 42, 0.756 vs 0.597 Pearson Δ, 14 of 16 columns) are unchanged.
+- The code link moves from github.com/Zo-Labs/zo-1 to huggingface.co/zolabs/zo1. Neither was opened here beyond what the earlier note recorded.
+- The preprint date line changes (December 3 to December 7, 2026); the rest is layout.
+
+Consequence **(my take)**: the E4.8 write-up, which used v1 numbers, is unaffected; the dropped "every method" qualifier is a reason to keep treating the "state of the art on every task" framing as the authors' claim, not a measured fact.

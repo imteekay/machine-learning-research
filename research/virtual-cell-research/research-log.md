@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: Zo-1, arXiv 2612.04139 v2 (table row 13), version diff, no new POC
+
+- **Did**: audited the full-text [note](./02-paper-notes/zo1-retrieval-not-pretraining.md) against the table. The table's numbers (86 of 92 paired comparisons against State; 0.756 vs 0.597 pooled Pearson Δ on five held-out Tahoe lines) match the PDF text. Found that the note and saved PDF are v1 while the table cites v2, so I downloaded [v2](./papers/zo1-retrieval-not-pretraining-v2.pdf), extracted both texts and diffed them word by word.
+- **Learned**: v2 (2026-12-04) differs from v1 in 14 places and none is a number: the abstract drops "against every method with released code or weights", the code link moves from GitHub to Hugging Face, and the date line changes. The table omits a caveat the note already carries: the 0.756 headline uses plate identity as a batch covariate (controls-only arm 0.683), so the comparison with State is partly about who uses metadata better. Everything is still author-reported on a preprint.
+- **POC decision**: none new. E4.8 already tested this paper's central claim in my own harness, and the v2 change does not touch its numbers.
+- **Open questions**: does the Hugging Face repository (gated) open for review, so the 86/92 tally can be re-run on released per-line predictions?
+- **Next**: row 14 (scLDM, Palla et al., ICML/Bioinformatics 2026), which has no note.
+
 ## 2026-12-10: STATE, Predicting cellular responses with State (table row 12), abstract-level correction, no POC
 
 - **Did**: checked the Cell record in Europe PMC (Cell 189(19):5914-5931.e20, DOI 10.1016/j.cell.2026.07.052, PMID 42673963, first published 2026-08-31, 32 authors, not open access, no PMCID). The bioRxiv preprint exists (10.1101/2025.06.26.661135) but is not in PMC, and its page returned a Cloudflare challenge, which I did not work around. Updated the citation, author list and status of [the note](./02-paper-notes/state-arc.md) and added a verification note.
