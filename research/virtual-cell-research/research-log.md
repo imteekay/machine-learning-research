@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: CRADLE-VAE (table row 17b, the table's "Causal VAE"), read, no POC
+
+- **Did**: resolved the table's "Causal VAE" to CRADLE-VAE (AAAI 2025, 39(15):15445-15452, DOI 10.1609/aaai.v39i15.33695, seven authors) through the tracker's link, downloaded the 8-page PDF to the scratchpad, extracted it and read the introduction, method, experiments, ablation and conclusion. Wrote [the note](./02-paper-notes/cradle-vae.md), a README row and a ticked roadmap reading. The PDF was not saved (AAAI copyright); algorithms 2 and 3, the distribution figures and the t-SNE analysis were not read; code not opened.
+- **Learned**: the table's description (separates technical artifacts from perturbation signal) is right. Problems for the evidence: the QC-pass-rate metric uses the same MAD thresholds that define the artifact labels it trains on, so it is partly circular; baselines are VAE-family only (no mean or linear baseline), and sVAE+ scores about 0.02 ATE-rho on Norman, which looks like a misconfigured baseline; unseen-perturbation evidence exists only for Norman and Dixit combinations; the "counterfactual" is a latent-alignment loss, not an identified causal quantity. Reported margins on the multi-gene sets are large (Norman 0.712 vs 0.539), but smaller on single-gene sets (Replogle 0.719 vs 0.702).
+- **POC decision**: none warranted. H-a (does QC-failure rate depend on the perturbation, which would make a perturbation-independent artifact embedding remove real signal?) is cheap in principle but needs QC metrics per perturbation from a dataset I have not downloaded, and no pending decision depends on it.
+- **Open questions**: do released scripts reproduce the sVAE+ near-zero baseline? Does the 5-seed spread cover the Replogle margin?
+- **Next**: row 17c (Celcomen, Nature Communications 2026).
+
 ## 2026-12-10: CausalGRN (table row 17a), abstract only, no POC
 
 - **Did**: row 17 bundles three papers known to the table only through the Virtual Cell Lab tracker. I read the tracker's README (last checked 3 November 2026) to resolve them: "CausalGRN" is a bioRxiv preprint (10.64898/2025.12.30.692369), "Causal VAE" is **Cradle-VAE** (AAAI 2025), and "Causal Spatial Graph Model" is **Celcomen** (Nature Communications 2026). To keep one commit per paper, I am handling them as 17a, 17b and 17c. For 17a I got the abstract from the Europe PMC preprint record; the bioRxiv page is behind a Cloudflare challenge, which I did not work around. Wrote [an abstract-only note](./02-paper-notes/causalgrn.md), added a README row and an unticked roadmap reading. Checked only the code repository's public metadata.
