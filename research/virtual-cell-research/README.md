@@ -66,6 +66,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | [causalgrn.md](./02-paper-notes/causalgrn.md) | *CausalGRN: deciphering causal gene regulatory networks from single-cell CRISPR screens* (bioRxiv 2025, abstract only) | 4 |
 | [cradle-vae.md](./02-paper-notes/cradle-vae.md) | *CRADLE-VAE: Enhancing Single-Cell Gene Perturbation Modeling with Counterfactual Reasoning-based Artifact Disentanglement* (AAAI 2025) | 4 |
 | [celcomen.md](./02-paper-notes/celcomen.md) | *Celcomen: spatial causal disentanglement for single-cell and tissue perturbation modeling* (Nature Communications 2026) | 5, 4 |
+| [sccvae.md](./02-paper-notes/sccvae.md) | *Learning genetic perturbation effects with variational causal inference* (SCCVAE, PLOS Comput Biol 2026) | 4 |
 | [zo1-retrieval-not-pretraining.md](./02-paper-notes/zo1-retrieval-not-pretraining.md) | *Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction* (arXiv 2026) · [weights (gated)](https://huggingface.co/zolabs/zo1) | 2, 4, 6 |
 | [cellgemma.md](./02-paper-notes/cellgemma.md) | *Predicting Transcriptional Responses to Diverse Perturbations with CellGemma* (DeepMind preprint 2026) · [weights](https://huggingface.co/google/cellgemma-e4b) | 2, 4, 6 |
 | [virtues-m2.md](./02-paper-notes/virtues-m2.md) | *A multimodal foundation model for tissue proteomics and morphology in cancer* (arXiv 2026) · [code](https://github.com/bunnelab/virtues-m2) | 5 |

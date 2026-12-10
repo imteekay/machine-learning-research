@@ -607,6 +607,7 @@ Books, foundational papers and code to study for this phase: [Study Guide → Ph
 - [ ] [CausalGRN](https://doi.org/10.64898/2025.12.30.692369) (Yu et al., bioRxiv 2025): causal GRN from CRISPR screens, orientation by perturbation outcomes; abstract only, not ticked ([Notes](../02-paper-notes/causalgrn.md)).
 - [x] [CRADLE-VAE](https://doi.org/10.1609/aaai.v39i15.33695) (Baek et al., AAAI 2025): technical-artifact disentanglement in a perturbation VAE; main text read ([Notes](../02-paper-notes/cradle-vae.md)).
 - [x] [Celcomen](https://doi.org/10.1038/s41467-026-69856-5) (Megas et al., Nature Communications 2026): spatial intra- and inter-cellular gene-gene model with in silico knockouts; main text read, supplementary proofs not ([Notes](../02-paper-notes/celcomen.md)).
+- [x] [SCCVAE](https://doi.org/10.1371/journal.pcbi.1013194) (Liu, Zhang, Uhler, PLOS Comput Biol 2026): mechanistic SCM inside a VAE for unseen perturbations; main text read, S1 Text and tables not ([Notes](../02-paper-notes/sccvae.md)).
 
 Residual-over-mean-shift LLMs: ([Notes](../02-paper-notes/cellgemma.md))
 - [ ] [CellGemma report](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf) (2026-12 preprint): 32-setting benchmark with seven regimes, normalized recovery, ablations of the residual prior, STRING sentences and the asymmetric decoder; read the supplement for per-setting numbers ([Notes: CellGemma](../02-paper-notes/cellgemma.md))

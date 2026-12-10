@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: SCCVAE (table row 18a), read main text, no POC
+
+- **Did**: the table credits SCCVAE to the Tejada-Lapuerta review, which does not name it. Found the primary paper through Europe PMC (Liu, Zhang, Uhler; PLOS Comput Biol 2026, e1013194, DOI 10.1371/journal.pcbi.1013194, PMC12885384, open access) and read the main text from the XML. Wrote [the note](./02-paper-notes/sccvae.md), a README row and a roadmap reading. Did not read S1 Text, the tables or the figures, so the note quotes no numbers. Code not located.
+- **Learned**: a linear SCM on a 512-module latent space, with perturbations as shifts on those modules. Beats GEARS and control on most metrics; the authors report parity with the linear baseline on bulk metrics. Penetrance for each held-out perturbation is fitted to that perturbation's own bulk expression, so the "unseen perturbation" setting leaks a bulk measurement. The perturbation label is control-expression PCA, so co-expression is a confound for the "causal" benefit. The 279-perturbation subset is filtered to those separable from controls.
+- **POC decision**: none warranted; needs Replogle data and the authors' code, outside this loop's scope.
+- **Open questions**: does a linear model with a fitted scale close the gap? What does S1 Text Note A prove about identifiability? What do the tables report?
+- **Next**: scConCRL (primary paper not yet found), then AVICI / DCD-FG / Bicycle / Intersort.
+
 ## 2026-12-10: Celcomen (table row 17c, the table's "Causal Spatial Graph Model"), read, no POC
 
 - **Did**: resolved the table's label to Celcomen (Nature Communications 17(1):4126, 2026, DOI 10.1038/s41467-026-69856-5, open access, PMC13149852, seven authors). Downloaded the article XML to the scratchpad and read the Results, Discussion and the theory, simulation, interferon and in vivo methods myself. Wrote [the note](./02-paper-notes/celcomen.md), a README row and a ticked roadmap reading. Did not read the supplementary proofs, supplementary figures or the peer-review file; code not opened (the paper names a reproducibility repository without a URL in the text I read).
