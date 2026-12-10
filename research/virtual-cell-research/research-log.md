@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: scLDM, Scalable Single-Cell Gene Expression Generation (table row 14), partial read, no POC
+
+- **Did**: verified the PMLR record (ICML 2026, PMLR 306:95607-95648, published 2026-09-29, eight authors including P. Dibaeinia and A. Khan, code czi-ai/scldm). Downloaded the 42-page PDF to the scratchpad, extracted the text, and read the contribution list, Sections 4.1 to 4.3 with Tables 1 to 4, the limitations, the compute table and Appendix K.6 to K.7. Wrote [the note](./02-paper-notes/scldm-latent-diffusion.md) and added a README row and an unticked roadmap reading. The PDF was not saved (9.9 MB, license not verified). Method derivations and most appendices were not read; the code was not opened.
+- **Learned**: three table claims do not hold up against the paper. "`scLDM.CD4` tuned on about 14.5M CD4+ T cells": the string `scLDM.CD4` is absent, "14.5" is a GPU-hours figure (Tabula Muris, 8 x A100), and CD4 appears only as the CD4 Naive holdout; the related context paper uses scLDM on CD4+ T-cell Perturb-seq, which may be the real source. "ICML / Bioinformatics": the only Bioinformatics in the paper is the scDiffusion reference. "Single-species": the text does not say, and the datasets by name include a mouse atlas. On the perturbational datasets scLDM is competitive, not uniformly best: CellFlow has lower W2 and MMD² on both, and CPA matches its W2 on Replogle. No linear or mean baseline appears in the tables I read.
+- **POC decision**: none warranted. It needs the released model and a large data setup, and the roadmap's baseline question is already covered by E4.4 to E4.8.
+- **Open questions**: where does the `scLDM.CD4` and 14.5M figure come from (a CZI model card, the Dibaeinia paper, a Bioinformatics version)? What do the cell-eval values in Figure 16 show?
+- **Next**: row 15 (PerturbNet, Yu and Welch, Mol Syst Biol 2025), which has no note.
+
 ## 2026-12-10: Zo-1, arXiv 2612.04139 v2 (table row 13), version diff, no new POC
 
 - **Did**: audited the full-text [note](./02-paper-notes/zo1-retrieval-not-pretraining.md) against the table. The table's numbers (86 of 92 paired comparisons against State; 0.756 vs 0.597 pooled Pearson Δ on five held-out Tahoe lines) match the PDF text. Found that the note and saved PDF are v1 while the table cites v2, so I downloaded [v2](./papers/zo1-retrieval-not-pretraining-v2.pdf), extracted both texts and diffed them word by word.
