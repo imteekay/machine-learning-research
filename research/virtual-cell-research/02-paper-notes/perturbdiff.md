@@ -1,12 +1,12 @@
 # PerturbDiff: diffusion over distributions in Hilbert space
 
-> Yuan X, Liu X, Zhang YS, Zhang Z, Guo H, Tang J. *PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling*. arXiv:[2602.19685](https://arxiv.org/abs/2602.19685) (2026) · Code: [DeepGraphLearning/PerturbDiff](https://github.com/DeepGraphLearning/PerturbDiff) (announced)
+> Yuan X, Liu X, Zhang YS, Zhang Z, Guo H, Tang J. *PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling*. arXiv:[2602.19685](https://arxiv.org/abs/2602.19685) (v1 only, 2026-02-23) · published in the Proceedings of the 43rd International Conference on Machine Learning, PMLR 306:151890-151937 (ICML 2026; [PMLR index](https://proceedings.mlr.press/v306/), [PDF](https://raw.githubusercontent.com/mlresearch/v306/main/assets/yuan26d/yuan26d.pdf), 48 pages, not saved locally) · Code: [DeepGraphLearning/PerturbDiff](https://github.com/DeepGraphLearning/PerturbDiff) (MIT license; repository metadata checked 2026-12-10: created 2026-03-06, last push 2026-08-23; **contents not inspected, not run**)
 
 Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo; **(my take)** = my own inference, not the authors' claim. Updated from the arXiv HTML full text (main text; appendix tables C.3 not read).
 
 - **Roadmap phase(s)**: [Phase 4](../00-plan/roadmap.md#phase-4-perturbation-modeling-and-causal-prediction)
 - **Status**: read (arXiv HTML, first ~100k of 215k characters; appendix tables not read)
-- **Read on**: 2026-11-25
+- **Read on**: 2026-11-25; checked against the ICML proceedings PDF on 2026-12-10 (see the verification note at the end)
 
 ## 1. TL;DR
 
@@ -57,3 +57,11 @@ scDFM ([note](scdfm.md)), Squidiff ([note](squidiff.md)), CellOT.
 ## Resources
 
 - Project: https://katarinayuan.github.io/PerturbDiff-ProjectPage/
+
+## Verification note (2026-12-10)
+
+I extracted the text of the ICML 2026 proceedings PDF and checked the note against it. **(paper, proceedings version)**
+- **Confirmed**: the dataset table (PBMC 9.7M cells / 90 perturbations / 18 cell types / 12 batches; Tahoe100M 101.2M / 1,137 / 50 / 14; Replogle 0.6M / 2,023 / 4 / 56; CellxGene 60.9M pretraining cells), "nearly all metrics" on PBMC and Tahoe100M and "second best" on Replogle, win rates "above 96-100%" on DE-related metrics, and the overfitting of the largest model (239M parameters) at larger compute.
+- **Changed since the arXiv v1 abstract**: v1 says code and data "will be made publicly available"; the proceedings abstract says they "are publicly available". The repository now exists (MIT license), which supersedes the note's earlier "announced, not released". I did not open the repository, so I cannot say whether the released code reproduces the tables.
+- **Additional analyses in the proceedings appendix** (I did not check whether they were in v1, whose appendix I never read): seed-wise variability (App. D.2.9, Fig. 27), described as run "in the feasible setting" with the conclusion that qualitative trends are stable across seeds, with no numbers in the text I read; and an explicit Nyström kernel-mean-embedding variant (App. D.3) that "improves most Replogle metrics" and is kept as a diagnostic because it does not scale to Tahoe100M and PBMC. The seed result therefore supports ranking stability only in a reduced setting, not the size of the margins.
+- **Not read in detail**: the main results tables and the method derivations in the proceedings version.

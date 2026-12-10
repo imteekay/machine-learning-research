@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: PerturbDiff (table row 16), audit against the ICML proceedings, no POC
+
+- **Did**: confirmed the paper is in the ICML 2026 proceedings (PMLR 306:151890-151937, 48 pages) and that arXiv 2602.19685 has only v1 (2026-02-23). Downloaded the proceedings PDF to the scratchpad, extracted the text and checked the existing [note](./02-paper-notes/perturbdiff.md) against it. Checked the public metadata of the GitHub repository (existence, license, dates) via the API; did not open or run its contents.
+- **Learned**: the note's dataset sizes, "second best on Replogle" and "win rates above 96-100%" are confirmed. Two updates: the abstract moved from "will be made publicly available" (arXiv v1) to "are publicly available" (proceedings), and the repository now exists (MIT, created 2026-03-06, last push 2026-08-23), so "announced, not released" is superseded. The proceedings appendix has a seed-wise variability analysis (stable qualitative trends, only in a reduced setting, no numbers read) and a Nyström KME variant. The table's "awaiting broad cross-benchmark comparison" remains a fair caveat; I did not find an independent comparison.
+- **POC decision**: none warranted. Its claims are on large datasets (Tahoe100M 101M cells) that are out of scope for this repo's compute and data limits, and the question it raises (is the learned variance biological or batch?) needs the released code plus a design I have not worked out.
+- **Open questions**: do the released weights and scripts reproduce the Replogle second-place result? Is Fig. 27's seed spread small relative to the margins over STATE?
+- **Next**: row 17 (CausalGRN, Causal VAE, Causal Spatial Graph Model), tracked through the Virtual Cell Lab list rather than standalone links.
+
 ## 2026-12-10: PerturbNet (table row 15), read, no POC
 
 - **Did**: verified the record in Europe PMC (Mol Syst Biol 21(8):960-982, DOI 10.1038/s44320-025-00131-3, open access, PMC12322087, four authors). Downloaded the article XML to the scratchpad and read the Introduction, Results, Discussion and the key methods and tables myself. Wrote [the note](./02-paper-notes/perturbnet.md) with the results tables, added a README row and a ticked roadmap reading. The Appendix, Table 5, figures and the GATA1 analysis were not read in detail; code not opened.
