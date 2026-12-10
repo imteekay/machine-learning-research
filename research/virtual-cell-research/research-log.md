@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: STATE, Predicting cellular responses with State (table row 12), abstract-level correction, no POC
+
+- **Did**: checked the Cell record in Europe PMC (Cell 189(19):5914-5931.e20, DOI 10.1016/j.cell.2026.07.052, PMID 42673963, first published 2026-08-31, 32 authors, not open access, no PMCID). The bioRxiv preprint exists (10.1101/2025.06.26.661135) but is not in PMC, and its page returned a Cloudflare challenge, which I did not work around. Updated the citation, author list and status of [the note](./02-paper-notes/state-arc.md) and added a verification note.
+- **Learned**: the published abstract says discrimination improved by "more than 30%" on large datasets and mentions 167M observational cells. The note's earlier "~50% on Tahoe-100M, ~2x DE recovery" came from an Arc announcement about the preprint and does not match the published abstract, so it is now flagged as unverified preprint-era numbers. The table's ">100M perturbed cells" and its "concurrent audit found a low-rank attention bottleneck in the decoder" are not in the abstract and I found no source for the second; both are marked unverified. The note stays `skimmed`.
+- **POC decision**: none warranted. No methods or results were readable, and the question the note raises (does the DE advantage survive Systema-style residualization?) is already covered by E4.4 to E4.8 harnesses; a STATE run would need weights under a non-commercial license and a large download, which is out of scope.
+- **Open questions**: do the full-text numbers (30% vs 50%) differ between preprint and Cell, and why? Where is the low-rank bottleneck audit published?
+- **Next**: row 13 (Zo-1, arXiv:2612.04139v2), which has a full-text note and a saved PDF to audit.
+
 ## 2026-12-10: LCD-CLIPR, Latent causal diffusions (table row 11), read, no POC
 
 - **Did**: verified the PNAS record through Europe PMC (PNAS 123(41):e2602630123, open access, PMC13663777; six authors; a preprint is arXiv:2601.15341). Downloaded the article XML to the scratchpad, parsed it locally, and read the Results, Discussion and Materials and Methods myself instead of relying on a subagent's partly summarised read. Wrote [the note](./02-paper-notes/lcd-clipr-latent-causal-diffusions.md), a section in [perturbation-and-causality](./01-foundations/perturbation-and-causality.md), insight [I26](./01-foundations/insights-and-open-questions.md), a README row and a ticked roadmap reading. Did not open or run the code repository, and did not read the SI Appendix or the preprint.
