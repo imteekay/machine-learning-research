@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: Bunne et al. AIVC perspective (table row 1), audit only, no POC
+
+- **Did**: started the causal-FM / virtual-cell table loop (41 rows, one commit per row). Row 1 already has a full-text [note](./02-paper-notes/ai-virtual-cell-priorities.md) (status read, [PDF](./papers/how-to-build-the-virtual-cell-with-ai.pdf), arXiv 2409.11654). Checked the table's claims against it: AIVC as a multi-scale simulator, a conceptual agenda with no implemented model, and open needs in evaluation. All match the note; the table adds only a ResearchGate link, which is a mirror, not a new version.
+- **Learned**: nothing new; no note, foundations or roadmap edit needed. The table's row is a summary of evidence already recorded.
+- **POC decision**: none warranted. A perspective has no empirical claim to test, and the evaluation gap it names is already covered by E4.7 to E4.9.
+- **Open questions**: none new.
+- **Next**: row 2 (Rood, Hupalowska, Regev, Perturbation Cell and Tissue Atlas), which has an existing note to audit.
+
 ## 2026-12-09: NanoFold (arXiv 2612.09436), notes only, no POC
 
 - **Did**: verified the source (v1, 2026-12-06, CC BY 4.0) and read the arXiv HTML verbatim through Appendix A.1.2; Table 5 onward, Appendices A.2–A.6, Tables 7 and 9 were model-summarised only, and the saved PDF could not be text-extracted (no PDF tool installed). Wrote [the note](./02-paper-notes/nanofold.md), saved the [PDF](./papers/nanofold-reproducible-protein-structure-benchmarks.pdf), added insight [I24](./01-foundations/insights-and-open-questions.md), a README index row, a [datasets](./03-data/datasets.md) entry, a checklist bullet in [evaluation metrics](./01-foundations/evaluation-metrics-for-biology-models.md), and a design addition to E-eval-DNA in the [roadmap](./00-plan/roadmap.md). Inspected only the code README and the dataset card; ran no author code and downloaded no data.
