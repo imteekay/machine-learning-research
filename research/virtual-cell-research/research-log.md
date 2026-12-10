@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: Tejada-Lapuerta et al., causal ML for single-cell genomics (table row 4), full-text note, no POC
+
+- **Did**: verified arXiv 2310.14935 (title, six authors, v1 only, 2023-10-23, CC BY 4.0; no journal reference on the arXiv page). The web fetch returned the PDF as binary, so I extracted its text locally with `pypdf` in a throwaway scratchpad virtualenv and read the introduction, Box 1, the cellSCM assumption audit, the generalisation section and the conclusion. Wrote [the note](./02-paper-notes/causal-ml-single-cell-genomics.md), saved the [PDF](./papers/causal-ml-single-cell-genomics.pdf), added a section to [perturbation-and-causality](./01-foundations/perturbation-and-causality.md), insight [I25](./01-foundations/insights-and-open-questions.md), a README index row, and a ticked roadmap reading in Phase 4. Ran no author code (the linked Colab was not opened).
+- **Learned**: the paper's value is a checklist of what a causal perturbation model assumes and the point that a failure cannot be attributed to assumptions vs inference without simulations where the assumptions hold. Figures were not viewed (captions only) and the reference list was not checked. **Table discrepancy**: the table credits this review's page as the source for SCCVAE and scConCRL, but the text has no mention of either name (nor of DCD-FG, Bicycle, AVICI, GEARS or CPA). Rows 15 and 17 must be sourced from their own papers, not from this review.
+- **POC decision**: none warranted now. H-a (imperfect vs perfect interventions on abstract synthetic SCMs) is recorded in the note as untested; it overlaps the setup of E4.9 and no pending research decision depends on it. The stronger candidate remains the amortized-graph-inference test under latent confounding (rows 10 and 17).
+- **Open questions**: does a published version exist (the arXiv page lists none)? Which citations in the reference list correspond to SCCVAE and scConCRL?
+- **Next**: row 5 (Dimitrov et al., Nature Reviews Genetics 2026), which has an existing note to audit.
+
 ## 2026-12-10: Xing and Song, A world model of the virtual cell (table row 3), abstract-level upgrade, no POC
 
 - **Did**: looked up the table's PubMed ID 42753692 in Europe PMC. It matches the title and authors. Corrected the citation in [the note](./02-paper-notes/cell-world-models-perspectives.md) to Cell 189(19):5831-5844 (2026), doi 10.1016/j.cell.2026.08.042; the record shows no PMCID and no open access, so full text stays unread. Added the abstract's core claim (a VCWM models a persistent cellular state under interventions, unlike endpoint-specific predictors; it outlines architecture, data, training and evaluation principles) with its abstract-only tag.

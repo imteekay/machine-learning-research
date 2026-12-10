@@ -597,6 +597,7 @@ Train a joint RNA + ATAC model (start from scGPT or CLM-X, or a MultiVI baseline
 Books, foundational papers and code to study for this phase: [Study Guide → Phase 4](./study-guide.md#phase-4-perturbation-modeling-and-causal-prediction). ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - [x] [CELLens](https://arxiv.org/abs/2608.08430v1): human-guided graph and concept edits; separate simulated plausibility checks from independent evaluation ([Notes](../02-paper-notes/cellens.md)).
+- [x] [Causal machine learning for single-cell genomics](https://arxiv.org/abs/2310.14935v1) (Tejada-Lapuerta et al., arXiv 2023): the default cellSCM and the biological assumptions it breaks (latent variables, time, cycles, imperfect interventions); a checklist for what a causal perturbation model assumes ([Notes](../02-paper-notes/causal-ml-single-cell-genomics.md)).
 
 Residual-over-mean-shift LLMs: ([Notes](../02-paper-notes/cellgemma.md))
 - [ ] [CellGemma report](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf) (2026-12 preprint): 32-setting benchmark with seven regimes, normalized recovery, ablations of the residual prior, STRING sentences and the asymmetric decoder; read the supplement for per-setting numbers ([Notes: CellGemma](../02-paper-notes/cellgemma.md))

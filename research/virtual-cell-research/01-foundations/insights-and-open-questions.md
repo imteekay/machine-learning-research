@@ -302,6 +302,18 @@ Roadmap: [`../00-plan/roadmap.md`](../00-plan/roadmap.md) · Proposal: [`../00-p
 
 **Confidence.** Low to medium: partial read of one benchmark paper from another domain; the transfer to cells is my inference.
 
+### I25. A causal perturbation model's failure is ambiguous until you can test it where its assumptions hold
+
+**Intuition.** [Tejada-Lapuerta et al.](../02-paper-notes/causal-ml-single-cell-genomics.md) list what the default single-cell SCM assumes (acyclic, static, fully observed, perfect single-target interventions, independent mechanisms) and argue each fails in real cells. They add that a causal method failing in an unseen environment does not say whether the assumptions or the inference are at fault.
+
+**Why it matters.** It explains why a real-data comparison alone cannot tell us what to fix, and it motivates simulation arms with known assumptions beside real Perturb-seq arms. It pairs with [I23](#i23-model-counterfactuals-propose-graph-edits-independent-outcomes-test-them), where an abstract SCM test already separated predictive and structural outcomes.
+
+**Paper evidence.** Full text of arXiv v1 read via extracted PDF text (conclusion; Box 1; assumption sections; Fig. 2 caption). It is a perspective with one toy simulation, not a benchmark.
+
+**Experiment evidence.** None for the imperfect-intervention question (H-a in the note is untested). E4.9 tested a different question on abstract linear Gaussian DAGs.
+
+**Confidence.** Low to medium: one full-text perspective with no empirical benchmark, plus a related but not identical abstract experiment of mine.
+
 ---
 
 ## 2. Contradictions and tensions

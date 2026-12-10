@@ -358,6 +358,10 @@ World models and loop: [vcwm-three-gaps](../02-paper-notes/vcwm-three-gaps.md), 
 
 (note, secondary-source) [perturbation-cell-tissue-atlas](../02-paper-notes/perturbation-cell-tissue-atlas.md): proposes a Perturbation Cell and Tissue Atlas as the data basis for a causal foundation model. **Why it matters for the virtual cell**: observational atlases cannot teach interventions (E0.5, AUROC 0.53). Falsifiable: perturbation-pretrained models beat observational-pretrained at equal cell count.
 
+## What a causal perturbation model assumes (from the causal ML for single-cell genomics review)
+
+(note, full text) [causal-ml-single-cell-genomics](../02-paper-notes/causal-ml-single-cell-genomics.md): most causal single-cell methods rest on the "default cellSCM", an acyclic SCM over expression levels at acquisition time with perfect single-target interventions. The authors argue each part is biologically doubtful: no latent variables, no time, no cycles, knockouts that are partial or off-target, and independent mechanisms that hold for transcription and degradation rates but not for expression levels (their toy chain simulation, Fig. 2). **Why it matters for the virtual cell**: when a perturbation model fails on an unseen context, the cause may be a wrong assumption or a wrong inference procedure, and only simulations where the assumptions hold can separate the two. **(my take, untested)**: test imperfect-intervention variants against perfect-intervention ones on abstract synthetic SCMs before reading any real-data gain as causal.
+
 ## Does the delta gap hold for combinatorial perturbations? (E4.6)
 
 - **Metric**: on Norman 2019 K562 double perturbations, global expression Pearson is 0.986 to 0.998 for every method, including no change (0.990) and shuffled labels (0.986). Delta Pearson on the top-20 DE genes spreads the same methods from 0 to 0.98. This agrees with the [Delta Gap](../02-paper-notes/delta-gap-world-models.md) claim and E4.1's saturated-metric finding: global Pearson measures the cell's baseline state, not the perturbation.
