@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: Celcomen (table row 17c, the table's "Causal Spatial Graph Model"), read, no POC
+
+- **Did**: resolved the table's label to Celcomen (Nature Communications 17(1):4126, 2026, DOI 10.1038/s41467-026-69856-5, open access, PMC13149852, seven authors). Downloaded the article XML to the scratchpad and read the Results, Discussion and the theory, simulation, interferon and in vivo methods myself. Wrote [the note](./02-paper-notes/celcomen.md), a README row and a ticked roadmap reading. Did not read the supplementary proofs, supplementary figures or the peer-review file; code not opened (the paper names a reproducibility repository without a URL in the text I read).
+- **Learned**: the table's description (separates intra- from inter-cellular regulation and models spatial counterfactuals) matches the paper, but the evidence is thinner than the wording. The identifiability check regenerates data from the model's own generator; the Discussion concedes that observational data identify only the undirected skeleton (Markov equivalence class); causal sufficiency is assumed; "baseline" does not appear in the text; the in vivo comparison (Perturb-map Tgfbr2 and Jak2 knockout lesions, one random positive spot knocked out in silico per lesion) is scored against a shuffled-ranking null and over DEGs selected from the observed knockout itself. At Visium resolution it separates intra-spot from inter-spot regulation. The interferon knockout is one cell and a qualitative check.
+- **POC decision**: none warranted. The right independent test is a baseline comparison on the Perturb-map lesions, which E5.2 already covers on the dataset side; running Celcomen needs its code and the spatial data, which are not inspected here and are outside this repo's scoped compute.
+- **Open questions**: what are the per-lesion correlation values in Figs. 3c and 3e, and how many lesions? What does the Supplementary Note prove, and does it cover the real-data (non-self-generated) case?
+- **Next**: row 18 (SCCVAE and scConCRL), which the table sources to the Tejada-Lapuerta review, whose text names neither; I will look for the primary papers.
+
 ## 2026-12-10: CRADLE-VAE (table row 17b, the table's "Causal VAE"), read, no POC
 
 - **Did**: resolved the table's "Causal VAE" to CRADLE-VAE (AAAI 2025, 39(15):15445-15452, DOI 10.1609/aaai.v39i15.33695, seven authors) through the tracker's link, downloaded the 8-page PDF to the scratchpad, extracted it and read the introduction, method, experiments, ablation and conclusion. Wrote [the note](./02-paper-notes/cradle-vae.md), a README row and a ticked roadmap reading. The PDF was not saved (AAAI copyright); algorithms 2 and 3, the distribution figures and the t-SNE analysis were not read; code not opened.
