@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: CausalGRN (table row 17a), abstract only, no POC
+
+- **Did**: row 17 bundles three papers known to the table only through the Virtual Cell Lab tracker. I read the tracker's README (last checked 3 November 2026) to resolve them: "CausalGRN" is a bioRxiv preprint (10.64898/2025.12.30.692369), "Causal VAE" is **Cradle-VAE** (AAAI 2025), and "Causal Spatial Graph Model" is **Celcomen** (Nature Communications 2026). To keep one commit per paper, I am handling them as 17a, 17b and 17c. For 17a I got the abstract from the Europe PMC preprint record; the bioRxiv page is behind a Cloudflare challenge, which I did not work around. Wrote [an abstract-only note](./02-paper-notes/causalgrn.md), added a README row and an unticked roadmap reading. Checked only the code repository's public metadata.
+- **Learned**: the table's description (orients a skeleton with CRISPR effects) matches the abstract. Everything else it implies (results, baselines, datasets) is unverified. The table's generic labels "Causal VAE" and "Causal Spatial Graph Model" are the tracker's figure captions, not paper titles.
+- **POC decision**: none. No full text; nothing to design a test from.
+- **Open questions**: which baselines and datasets, and are observational and DE-based ranking baselines included? Needs the full text.
+- **Next**: row 17b (Cradle-VAE, AAAI 2025).
+
 ## 2026-12-10: PerturbDiff (table row 16), audit against the ICML proceedings, no POC
 
 - **Did**: confirmed the paper is in the ICML 2026 proceedings (PMLR 306:151890-151937, 48 pages) and that arXiv 2602.19685 has only v1 (2026-02-23). Downloaded the proceedings PDF to the scratchpad, extracted the text and checked the existing [note](./02-paper-notes/perturbdiff.md) against it. Checked the public metadata of the GitHub repository (existence, license, dates) via the API; did not open or run its contents.
