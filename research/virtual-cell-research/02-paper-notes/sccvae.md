@@ -24,7 +24,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo 
 
 ## 3. Data and splits
 
-- Replogle et al. essential-gene CRISPRi screens: K562 (m = 8,563 genes) and RPE1 (m = 8,749). Main analysis: K562 perturbations with at least 200 cells and a logistic-regression classifier score above 0.6 against controls, giving N = 279 perturbations. **(paper)** See [replogle](replogle.md).
+- Replogle et al. essential-gene CRISPRi screens: K562 (m = 8,563 genes) and RPE1 (m = 8,749). Main analysis: K562 perturbations with at least 200 cells and a logistic-regression classifier score above 0.6 against controls, giving N = 279 perturbations. **(paper)** See [replogle](replogle-2022-genome-scale-perturb-seq.md).
 - In-distribution: 70/10/20 cell split per perturbation. OOD: 20% of perturbations held out, five splits so every perturbation is tested once; hyperparameters chosen on a validation set per split. **(paper)**
 
 ## 4. Evaluation
@@ -57,7 +57,7 @@ Six metrics (MSE, Pearson of expression change, MMD, energy distance, fraction o
 
 ## 8. Related work
 
-[replogle](replogle.md), [deep-learning-vs-linear-baselines](deep-learning-vs-linear-baselines.md), [causal-ml-single-cell-genomics](causal-ml-single-cell-genomics.md), [lcd-clipr-latent-causal-diffusions](lcd-clipr-latent-causal-diffusions.md).
+[replogle](replogle-2022-genome-scale-perturb-seq.md), [deep-learning-vs-linear-baselines](deep-learning-vs-linear-baselines.md), [causal-ml-single-cell-genomics](causal-ml-single-cell-genomics.md), [lcd-clipr-latent-causal-diffusions](lcd-clipr-latent-causal-diffusions.md).
 
 ## Resources
 
