@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: Xing and Song, A world model of the virtual cell (table row 3), abstract-level upgrade, no POC
+
+- **Did**: looked up the table's PubMed ID 42753692 in Europe PMC. It matches the title and authors. Corrected the citation in [the note](./02-paper-notes/cell-world-models-perspectives.md) to Cell 189(19):5831-5844 (2026), doi 10.1016/j.cell.2026.08.042; the record shows no PMCID and no open access, so full text stays unread. Added the abstract's core claim (a VCWM models a persistent cellular state under interventions, unlike endpoint-specific predictors; it outlines architecture, data, training and evaluation principles) with its abstract-only tag.
+- **Learned**: the table's description is consistent with the abstract. The paper stays `skimmed`; the architecture and evaluation details are unverified, so [I-level](./01-foundations/insights-and-open-questions.md) claims resting on it stay Low and the roadmap reading is not ticked.
+- **POC decision**: none warranted. It is an agenda paper with no empirical claim; the testable version (multi-step vs one-step error) is already H-a under E6.4.
+- **Open questions**: what evaluation principles does it propose, and do they include held-out interventions?
+- **Next**: row 4 (Tejada-Lapuerta et al., causal ML for single-cell genomics), which has no note yet.
+
 ## 2026-12-10: Rood, Hupalowska, Regev Perturbation Cell and Tissue Atlas (table row 2), blocked on full text, no POC
 
 - **Did**: audited the existing [note](./02-paper-notes/perturbation-cell-tissue-atlas.md) (status skimmed, built from secondary summaries; verbatim abstract never read). Tried the primary sources: PubMed search returned a browser-verification page, the Cell full-text page returned 403, and the DOI resolver redirected to a publisher stub with no content. No PMCID was found, so PMC was not reached.

@@ -1,12 +1,12 @@
 # Cell perspectives: world models for biomedicine, and a world model of the virtual cell
 
-> *World models for biomedicine*. Cell 189(19):5845 (2026), doi 10.1016/j.cell.2026.08.032 · *A world model of the virtual cell*. Cell (2026) / ICML 2026 listing. Code: n/a
+> *World models for biomedicine*. Cell 189(19):5845 (2026), doi 10.1016/j.cell.2026.08.032 · *A world model of the virtual cell*. Xing EP, Song L. Cell 189(19):5831-5844 (2026), doi 10.1016/j.cell.2026.08.042, PMID 42753692 (Review; not open access, no PMCID) / ICML 2026 listing. Code: n/a
 
 Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo; **(my take)** = my own inference, not the authors' claim.
 
 - **Roadmap phase(s)**: [Phase 6](../00-plan/roadmap.md#phase-6-world-models-closed-loop-and-clinical-translation)
-- **Status**: skimmed (Cell pages returned 403; only secondary summaries and the ICML abstract of the second paper)
-- **Read on**: 2026-11-25
+- **Status**: skimmed (abstract only; Cell pages returned 403, so neither full text was read). Xing and Song: citation and abstract checked against the Europe PMC record on 2026-12-10. World models for biomedicine: secondary summaries only.
+- **Read on**: 2026-11-25; Xing and Song record re-checked 2026-12-10
 
 ## 1. TL;DR
 
@@ -29,7 +29,7 @@ Fragmented use of "world model" and "virtual cell" **(paper, secondary)**.
 
 ## 3. Method
 
-Perspectives; the second paper proposes an operational definition built on world-model architecture **(paper, abstract-only)**. No further detail.
+Perspectives; the second paper proposes an operational definition built on world-model architecture **(paper, abstract-only)**. Per the Europe PMC abstract, Xing and Song define a virtual cell world model (VCWM) as a model of a persistent cellular state that evolves under genetic, chemical and environmental interventions, in contrast to predictive foundation models built for specific endpoints, and they outline an architecture, a data framework, a training strategy and evaluation principles, with existing biological foundation models as possible building blocks **(paper, abstract-only; the details of each are not verified)**.
 
 ## 4. Data
 
