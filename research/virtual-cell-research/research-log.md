@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: CInA, Towards Causal Foundation Model (table row 9), main-text read, no POC
+
+- **Did**: verified the PMLR record (ICML 2024, 235:59042-59065, six authors; the table's title and venue are right). Extracted the PDF text locally and read the abstract, the duality derivation (Sections 3 to 4), the three experiment groups (Section 5) and the discussion; the appendices and proofs were not read. Wrote [the note](./02-paper-notes/cina-causal-inference-with-attention.md), saved the [PDF](./papers/cina-causal-foundation-model-duality.pdf), added a README row and a ticked roadmap reading. Did not open or run the causica code.
+- **Learned**: CInA is amortized ATE estimation under unconfoundedness on tabular data (ER-5000 synthetic graphs; Twins, IHDP, ACIC, LaLonde real data). The table's "zero-shot causal inference across out-of-distribution datasets" holds only within that scope, and the real-data zero-shot test rests on two multi-dataset benchmarks. The abstract's "matches or surpasses" is milder in the results text (loses on LaLonde PSID and Twins for some baselines). No latent-confounding case, so it does not cover the single-cell setting directly.
+- **POC decision**: none yet. The gap it exposes (amortized estimator trained on one SCM family, tested with added latent confounding) is recorded as H-a in the note and will be pre-registered once, together with rows 10 (TabPFN-CFM) and 17 (AVICI family), so it is one experiment instead of three.
+- **Open questions**: do the appendices (cross-domain generalization, App. H) show a failure under mechanism shift? Seeds and intervals are not visible in the text I read.
+- **Next**: row 10 (TabPFN-CFM, arXiv:2606.26467), which has no note; mappfn is a different paper.
+
 ## 2026-12-10: Ruan et al., A Survey of AI Virtual Cells (table row 8), partial read, no POC
 
 - **Did**: fetched the Preprints.org PDF (the fetch tool returned raw bytes; I extracted the text locally with `pypdf` from the harness-saved copy). Verified it is the right paper: posted 2026-11-09, v1, Review, not peer-reviewed, CC BY 4.0, DOI 10.20944/preprints202611.0779.v1, five authors (Ruan, He, Yang, Luo, Quan). Wrote [the note](./02-paper-notes/ai-virtual-cells-survey-ruan.md), saved the [PDF](./papers/ai-virtual-cells-survey-ruan.pdf), added a README row and an unticked roadmap reading. Read verbatim the abstract, introduction start, table captions, Sections 6.5 to 7.3, Section 9 and the conclusion; Sections 2 to 6.4 and the table contents were not read in detail.
