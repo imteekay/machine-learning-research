@@ -1,12 +1,12 @@
 # Interpretation, extrapolation and perturbation of single cells: a unifying ontology of causal and representation-learning methods
 
-> Dimitrov D, Schrod S, Rohbeck M, Stegle O. *Interpretation, extrapolation and perturbation of single cells*. Nature Reviews Genetics (2026). DOI: [10.1038/s41576-025-00920-4](https://doi.org/10.1038/s41576-025-00920-4) · Code: online companion resource (link in paper; not checked)
+> Dimitrov D, Schrod S, Rohbeck M, Stegle O. *Interpretation, extrapolation and perturbation of single cells*. Nature Reviews Genetics 27(5):349-370 (online 2026-01-02, print 2026-05; Review; PMID 41478891; not open access, no PMCID). DOI: [10.1038/s41576-025-00920-4](https://doi.org/10.1038/s41576-025-00920-4) · Code: online companion resource (link in paper; not checked)
 
 Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo; **(my take)** = my own inference, not the authors' claim.
 
 - **Roadmap phase(s)**: [Phase 0](../00-plan/roadmap.md#phase-0-foundations), [Phase 4](../00-plan/roadmap.md#phase-4-perturbation-modeling-and-causal-prediction)
-- **Status**: skimmed
-- **Read on**: 2026-11-25
+- **Status**: skimmed (abstract only; full text is behind a subscription and was not read). Citation and abstract re-checked against the Europe PMC record on 2026-12-10.
+- **Read on**: 2026-11-25; record re-checked 2026-12-10
 
 ## 1. TL;DR
 
@@ -59,3 +59,7 @@ Review; abstract-only.
 ## Resources
 
 - DOI: https://doi.org/10.1038/s41576-025-00920-4
+
+## Verification note (2026-12-10)
+
+The Europe PMC abstract confirms the organizing concepts above (representation learning, causal inference, mechanistic discovery, disentanglement, population tracing; grouped also by assumptions and downstream tasks; an online resource for technical detail). A claim sometimes attached to this review, that extrapolation requires capturing causal gene-gene relationships, is **not in the abstract** and I could not verify it, so treat it as unverified until the full text is read. **(paper, abstract-only)**

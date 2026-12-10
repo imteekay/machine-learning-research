@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: Dimitrov et al., Interpretation, extrapolation and perturbation of single cells (table row 5), abstract-level check, no POC
+
+- **Did**: checked the DOI in Europe PMC (PMID 41478891). Authors are Dimitrov, Schrod, Rohbeck and Stegle; online 2026-01-02, print Nature Reviews Genetics 27(5):349-370 (May 2026). Not open access and no PMCID, so the full text stays unread. Updated the citation and status in [the note](./02-paper-notes/interpretation-extrapolation-perturbation-review.md) and added a verification note.
+- **Learned**: the table's "Jan 2026" matches the online date. Its claim that extrapolation requires capturing causal gene-gene relationships is not in the abstract, so it is marked unverified rather than copied into the note as a finding. The review's taxonomy (representation learning, causal inference, mechanistic discovery, disentanglement, population tracing) is confirmed at abstract level.
+- **POC decision**: none warranted. It is a review with no new benchmark, and the abstract gives nothing testable beyond what E4.7 to E4.9 already cover.
+- **Open questions**: what does the review say about when extrapolation to unseen contexts is identifiable? Needs the full text.
+- **Next**: row 6 (Evaluating AI Virtual Cells as Causal World Models, OpenReview), which may overlap the existing vcwm-three-gaps note.
+
 ## 2026-12-10: Tejada-Lapuerta et al., causal ML for single-cell genomics (table row 4), full-text note, no POC
 
 - **Did**: verified arXiv 2310.14935 (title, six authors, v1 only, 2023-10-23, CC BY 4.0; no journal reference on the arXiv page). The web fetch returned the PDF as binary, so I extracted its text locally with `pypdf` in a throwaway scratchpad virtualenv and read the introduction, Box 1, the cellSCM assumption audit, the generalisation section and the conclusion. Wrote [the note](./02-paper-notes/causal-ml-single-cell-genomics.md), saved the [PDF](./papers/causal-ml-single-cell-genomics.pdf), added a section to [perturbation-and-causality](./01-foundations/perturbation-and-causality.md), insight [I25](./01-foundations/insights-and-open-questions.md), a README index row, and a ticked roadmap reading in Phase 4. Ran no author code (the linked Colab was not opened).
