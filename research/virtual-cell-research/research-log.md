@@ -16,6 +16,14 @@ Entry format:
 ---
 
 
+## 2026-12-10: TabPFN-CFM, A Causal Foundation Model for Structure and Outcome Prediction (table row 10), read, POC deferred
+
+- **Did**: verified arXiv 2606.26467 (v1 only, 2026-06-25, four authors, CC BY 4.0). The page says it is a workshop paper (ICML 2026 Workshop on Foundation Models for Structured Data), which the table did not mention. Extracted the PDF text locally and re-checked every table number a subagent reported against the PDF before using it. Wrote [the note](./02-paper-notes/tabpfn-cfm-causal-foundation-model.md), saved the [PDF](./papers/tabpfn-cfm-causal-foundation-model.pdf), added a README row and a ticked roadmap reading.
+- **Learned**: the abstract's "improved performance over structural and outcome baselines" is not uniform in the tables: AVICI beats it on ancestral AUROC on Amazon Sales (0.872 vs 0.701), Do-PFN edges it on Law School interventional MSE (0.900 vs 0.904), and baselines are better on Amazon observational MSE (0.001 vs 0.013). It reports no seeds or intervals. The prior has at most 35 nodes with one binary treatment, and no code URL is given. Appendices E, G, H and Tables 12 to 17 were not read in detail.
+- **POC decision**: deferred, not dropped. H-a (amortized estimator trained on one SCM family, tested with added latent confounding or a new function family) now has two source papers (CInA, TabPFN-CFM) and a third coming (AVICI, row 17). I will pre-register it once, after row 17, using my own small amortized estimator on abstract synthetic SCMs, since neither paper releases a usable model for this.
+- **Open questions**: what do Appendices F and H show about OOD limits? Is there a released codebase?
+- **Next**: row 11 (LCD-CLIPR, Lorch et al., PNAS 2026), which has no note.
+
 ## 2026-12-10: CInA, Towards Causal Foundation Model (table row 9), main-text read, no POC
 
 - **Did**: verified the PMLR record (ICML 2024, 235:59042-59065, six authors; the table's title and venue are right). Extracted the PDF text locally and read the abstract, the duality derivation (Sections 3 to 4), the three experiment groups (Section 5) and the discussion; the appendices and proofs were not read. Wrote [the note](./02-paper-notes/cina-causal-inference-with-attention.md), saved the [PDF](./papers/cina-causal-foundation-model-duality.pdf), added a README row and a ticked roadmap reading. Did not open or run the causica code.
