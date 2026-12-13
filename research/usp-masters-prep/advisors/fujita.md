@@ -1,7 +1,7 @@
 # André Fujita
 - Instituição / Departamento: IME-USP (departamento de Ciência da Computação/Estatística: não verificado; OpenAlex lista também Kyushu University como afiliação)
 - Laboratório: Group of Systems Biology and Systems Neuroscience, IME-USP (https://users.ime.usp.br/~fujita/index.html)
-- Links: Lattes (página de CV do lab, não aberta): https://www.ime.usp.br/~fujita/cv.html | Scholar: https://scholar.google.com/citations?user=R2gGcVYAAAAJ (não acessado; usei OpenAlex) | OpenAlex: https://openalex.org/A5067767544 | ORCID: https://orcid.org/0000-0002-7756-7051
+- Links: Lattes (página de CV do lab, não aberta): https://www.ime.usp.br/~fujita/cv.html | Scholar: https://scholar.google.com/citations?user=R2gGcVYAAAAJ (acessado via fetch automatizado: 201 entradas, 3.588 citações, h-index 33; ver análise abaixo) | OpenAlex: https://openalex.org/A5067767544 | ORCID: https://orcid.org/0000-0002-7756-7051
 
 ## Linha de pesquisa
 Conectividade em sistemas biológicos via dependência estatística e causalidade de Granger, para modelar redes regulatórias gênicas e redes cerebrais funcionais e sua alteração em doenças; e estatística em grafos (teoria e métodos para comparar grafos, densidade espectral, seleção de modelos). Aplicações em dados genômicos/transcriptômicos/proteômicos e fMRI/EEG (fonte: página do laboratório).
@@ -20,12 +20,33 @@ Fonte: OpenAlex (A5067767544), ordenado por citações; títulos conferidos. Um 
 | 2010 | Analyzing the connectivity between regions of interest: cluster Granger causality for fMRI | NeuroImage | Granger em fMRI | https://doi.org/10.1016/j.neuroimage.2010.05.022 |
 | 2023 | Spectral density-based clustering algorithms for complex networks | Frontiers in Neuroscience | Clusterização espectral de redes | https://doi.org/10.3389/fnins.2023.926321 |
 
+## Análise do Google Scholar (201 entradas)
+Fonte: perfil do Scholar via fetch automatizado. Baseada só em títulos, autores e periódicos; abstracts não lidos. Acentos se perderam na captura e a contagem (201) vem da paginação, não de conferência linha a linha. Há duplicatas (preprint + periódico).
+
+**Resultado principal:** nenhuma das 201 entradas menciona célula única, scRNA/scATAC-seq, foundation models ou Perturb-seq. A relação com a minha linha é metodológica (inferência causal de GRN e estatística para comparar redes), não de dados.
+
+| Tema | Paper (ano, citações) | Relevância |
+|---|---|---|
+| Inferência de GRN | Modeling gene expression regulatory networks with the sparse vector autoregressive model (2007, 215) | Mais citado dele em GRN |
+| | Time-varying modeling of GRNs using the wavelet dynamic VAR (2007, 100) | GRN variante no tempo |
+| | Modeling nonlinear GRNs from time series (2008) e Estimation of nonlinear GRNs via L1 regularized NVAR (2008) | GRN não linear |
+| | Identifying regulational alterations in GRNs by state space representation of VAR models... (BMC Genomics 2012) | Mudança de regulação entre condições |
+| | Granger causality in systems biology (2010, 38); Identification of Granger causality between gene sets (2010) | Base teórica |
+| | The impact of measurement errors in the identification of regulatory networks (BMC Bioinformatics 2009) | Ruído de medição |
+| Causalidade genótipo-fenótipo | Causal inference and structure learning of genotype-phenotype networks using genetic variation (2016, capítulo); A Comparative Study of Algorithms for Learning Causal Genotype-Phenotype Networks (Ribeiro, Soler, Fujita; ano não exibido) | Estrutura causal em biologia |
+| Comparar redes | BioNetStat (Front Genet 2019, 43); CoGA (PLoS One 2015, 27); A semi-parametric statistical test to compare complex networks (J Complex Networks 2020); Spectrum-based statistical methods for directed graphs with applications in biological data (2023) | Testes para dizer se duas redes diferem |
+| Dependência gene-gene | A comparative study of statistical methods used to identify dependencies between gene expression signals (Brief Bioinform, 198) | Medidas de associação |
+| Epigenética (colaborador) | Genome-wide promoter methylation profiling... melanoma progression (Clin Epigenetics 2022); Gene expression and promoter methylation of angiogenic... factors in melanoma (Mol Oncol 2019) | Metilação em bulk, não ATAC |
+| Deep learning/causal (fora da biologia) | Causality-inspired models for financial time series forecasting (2024); Macro-aware time series forecasting via hierarchical mixed-frequency attention (2026) | Atenção e causalidade, mas em finanças |
+
+**Direção recente:** o trabalho em GRN biológica concentra-se em 2007-2014, com BioNetStat (2019) e comparação de redes (2020, 2023) depois disso. De 2023 a 2026 predominam teoria espectral de grafos e hipergrafos, previsão financeira e coortes de saúde (Germina). Isso sugere que o interesse atual dele não está em GRN de célula única, ponto a esclarecer numa conversa.
+
 ## Relação com meu mestrado (virtual cell)
-**Afinidade: Média** — fortíssimo em causalidade (Granger) e inferência de GRNs, computacional; porém dados são microarray/bulk/fMRI, sem evidência encontrada de single-cell, ATAC, deep learning/foundation models ou Perturb-seq (a lista de publicações do site, até 2017, também não os cita). Ponte possível: avaliar se previsões de knockout de modelos fundacionais (com/sem contexto de ATAC) recuperam estrutura causal da GRN, usando testes estatísticos para comparar grafos inferidos e densidade espectral como métrica de similaridade de redes.
+**Afinidade: Média** — fortíssimo em causalidade (Granger), inferência de GRNs e estatística para comparar redes, tudo computacional; porém dados são microarray/bulk/fMRI, sem single-cell, ATAC, deep learning biológico ou Perturb-seq (confirmado pelos títulos das 201 entradas do Scholar, não por abstracts). Ponte possível (ideia minha, não publicada por ele): avaliar se previsões de knockout de modelos fundacionais (com/sem contexto de ATAC) recuperam a estrutura causal da GRN, usando os testes de comparação de redes dele (BioNetStat, teste semi-paramétrico) e densidade espectral como métrica de similaridade.
 
 ## Fontes e lacunas
-- Verificado: laboratório e linhas (página do lab); publicações (OpenAlex; página de publicações do lab para 2016-2017).
-- Não verificado: Lattes e Scholar (não abertos), departamento exato, vínculo ativo no programa, trabalhos recentes em single-cell. Nome confere com IME-USP.
+- Verificado: laboratório e linhas (página do lab); publicações (Google Scholar, 201 entradas, só títulos; OpenAlex para a tabela anterior).
+- Não verificado: Lattes, departamento exato, vínculo ativo no programa, abstracts, trabalhos recentes em single-cell. Nome confere com IME-USP.
 
 ## Contato (rascunho de e-mail)
 - Professor André Fujita

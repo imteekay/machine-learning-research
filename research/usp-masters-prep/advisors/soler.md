@@ -4,7 +4,7 @@
 - Links: Lattes não acessível (https://lattes.ime.usp.br/ime/membro-3829307320268904.html é possível página dela, não carregou, não verificado) | Scholar: https://scholar.google.com/citations?user=18csvFgAAAAJ (não acessado; usei OpenAlex) | OpenAlex: https://openalex.org/A5031035695 | ORCID: https://orcid.org/0000-0002-0179-8574
 
 ## Linha de pesquisa
-Estatística genética e genômica: herdabilidade, estrutura populacional/admixture, modelos para dados familiares e multivariados em coortes brasileiras (Baependi Heart Study), além de microbioma intestinal (16S) e genética do hospedeiro. Leciona "Introdução a Métodos Estatísticos para a Bioinformática" (IBI5086) no programa (fonte: slide de curso). A descrição de "aprendizado de estruturas causais" no rascunho original não foi confirmada em fonte.
+Estatística genética e genômica: herdabilidade, estrutura populacional/admixture, modelos para dados familiares e multivariados em coortes brasileiras (Baependi Heart Study), além de microbioma intestinal (16S) e genética do hospedeiro. Leciona "Introdução a Métodos Estatísticos para a Bioinformática" (IBI5086) no programa (fonte: slide de curso). "Aprendizado de estruturas causais" (rascunho original) tem apoio parcial: ela é coautora (com Ribeiro e Fujita) de *A Comparative Study of Algorithms for Learning Causal Genotype-Phenotype Networks*, visto no perfil do Scholar do Fujita (ano não exibido; só o título foi lido). É um paper, não uma linha comprovada.
 
 ## Papers principais
 Fonte: OpenAlex (A5031035695). O perfil é contaminado por homônimos (ex.: bovinos, odontologia, UTI) e foram excluídos; abaixo, só itens coerentes com o perfil (genética estatística); autoria dela confirmada por busca web apenas para Baependi 2008/2016 e iScience 2022.
@@ -16,6 +16,7 @@ Fonte: OpenAlex (A5031035695). O perfil é contaminado por homônimos (ex.: bovi
 | 2016 | Cohort profile: the Baependi Heart Study | BMJ Open | Perfil de coorte familiar admixed | https://doi.org/10.1136/bmjopen-2016-011598 |
 | 2022 | Longitudinal 16S rRNA gut microbiota data of infant triplets show partial susceptibility to host genetics | iScience | Microbioma e genética do hospedeiro | https://doi.org/10.1016/j.isci.2022.103861 |
 | 2024 | Genetic Ancestry and Self-Reported "Skin Color/Race" in the Urban Admixed Population of São Paulo City, Brazil | Genes | Ancestralidade genética (autoria não confirmada) | https://doi.org/10.3390/genes15070917 |
+| não exibido | A Comparative Study of Algorithms for Learning Causal Genotype-Phenotype Networks (Ribeiro, Soler, Fujita) | não exibido | Aprendizado de estrutura causal genótipo-fenótipo (fonte: Scholar do Fujita, só o título) | — |
 | 2003 | Strategy and model building in the fourth dimension: a null model for genotype x age interaction as a Gaussian stationary stochastic process | BMC Genetics | Modelagem estatística G×idade (autoria não confirmada) | https://doi.org/10.1186/1471-2156-4-s1-s34 |
 
 ## Relação com meu mestrado (virtual cell)
@@ -23,7 +24,8 @@ Fonte: OpenAlex (A5031035695). O perfil é contaminado por homônimos (ex.: bovi
 
 ## Fontes e lacunas
 - Verificado: docência no programa (slide IBI5086) e papers Baependi/iScience (busca web + OpenAlex).
-- Não verificado: Lattes, Scholar, laboratório, linha atual de causalidade, vínculo ativo no programa, autoria de itens marcados. O rascunho original dizia "Professor"; corrigido para Profa. nos metadados.
+- Parcialmente verificado: causalidade, via um paper coautorado com Fujita (só o título).
+- Não verificado: Lattes, Scholar dela, laboratório, linha atual de causalidade, vínculo ativo no programa, autoria de itens marcados. O rascunho original dizia "Professor"; corrigido para Profa. nos metadados.
 - Nome confere (Júlia Maria Pavan Soler, IME-USP).
 
 ## Contato (rascunho de e-mail)
