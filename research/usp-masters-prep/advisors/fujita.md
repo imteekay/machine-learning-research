@@ -1,3 +1,33 @@
+# André Fujita
+- Instituição / Departamento: IME-USP (departamento de Ciência da Computação/Estatística: não verificado; OpenAlex lista também Kyushu University como afiliação)
+- Laboratório: Group of Systems Biology and Systems Neuroscience, IME-USP (https://users.ime.usp.br/~fujita/index.html)
+- Links: Lattes (página de CV do lab, não aberta): https://www.ime.usp.br/~fujita/cv.html | Scholar: https://scholar.google.com/citations?user=R2gGcVYAAAAJ (não acessado; usei OpenAlex) | OpenAlex: https://openalex.org/A5067767544 | ORCID: https://orcid.org/0000-0002-7756-7051
+
+## Linha de pesquisa
+Conectividade em sistemas biológicos via dependência estatística e causalidade de Granger, para modelar redes regulatórias gênicas e redes cerebrais funcionais e sua alteração em doenças; e estatística em grafos (teoria e métodos para comparar grafos, densidade espectral, seleção de modelos). Aplicações em dados genômicos/transcriptômicos/proteômicos e fMRI/EEG (fonte: página do laboratório).
+
+## Papers principais
+Fonte: OpenAlex (A5067767544), ordenado por citações; títulos conferidos. Um artigo de 2024 de finanças/coorte aparece como recente mas é periférico.
+
+| Ano | Título | Periódico | Resumo/tópicos | Link |
+|---|---|---|---|---|
+| 2006 | Evaluating different methods of microarray data normalization | BMC Bioinformatics | Comparação de normalizações | https://doi.org/10.1186/1471-2105-7-469 |
+| 2007 | Modeling gene expression regulatory networks with the sparse vector autoregressive model | BMC Systems Biology | GRN por VAR esparso, causalidade de Granger | https://doi.org/10.1186/1752-0509-1-39 |
+| 2007 | Time-varying modeling of gene expression regulatory networks using the wavelet dynamic vector autoregressive method | Bioinformatics | GRNs variantes no tempo | https://doi.org/10.1093/bioinformatics/btm151 |
+| 2009 | Recursive regularization for inferring gene networks from time-course gene expression profiles | BMC Systems Biology | Inferência de GRN regularizada | https://doi.org/10.1186/1752-0509-3-41 |
+| 2012 | Discriminating Different Classes of Biological Networks by Analyzing the Graphs Spectra Distribution | PLoS ONE | Densidade espectral de grafos | https://doi.org/10.1371/journal.pone.0049949 |
+| 2013 | A comparative study of statistical methods used to identify dependencies between gene expression signals | Briefings in Bioinformatics | Dependência/associação em expressão | https://doi.org/10.1093/bib/bbt051 |
+| 2010 | Analyzing the connectivity between regions of interest: cluster Granger causality for fMRI | NeuroImage | Granger em fMRI | https://doi.org/10.1016/j.neuroimage.2010.05.022 |
+| 2023 | Spectral density-based clustering algorithms for complex networks | Frontiers in Neuroscience | Clusterização espectral de redes | https://doi.org/10.3389/fnins.2023.926321 |
+
+## Relação com meu mestrado (virtual cell)
+**Afinidade: Média** — fortíssimo em causalidade (Granger) e inferência de GRNs, computacional; porém dados são microarray/bulk/fMRI, sem evidência encontrada de single-cell, ATAC, deep learning/foundation models ou Perturb-seq (a lista de publicações do site, até 2017, também não os cita). Ponte possível: avaliar se previsões de knockout de modelos fundacionais (com/sem contexto de ATAC) recuperam estrutura causal da GRN, usando testes estatísticos para comparar grafos inferidos e densidade espectral como métrica de similaridade de redes.
+
+## Fontes e lacunas
+- Verificado: laboratório e linhas (página do lab); publicações (OpenAlex; página de publicações do lab para 2016-2017).
+- Não verificado: Lattes e Scholar (não abertos), departamento exato, vínculo ativo no programa, trabalhos recentes em single-cell. Nome confere com IME-USP.
+
+## Contato (rascunho de e-mail)
 - Professor André Fujita
 - Lab: https://users.ime.usp.br/~fujita/index.html
 - Google Scholar: https://scholar.google.com/citations?user=R2gGcVYAAAAJ
