@@ -39,6 +39,28 @@ Fonte: perfil do Scholar via fetch automatizado. Baseada só em títulos, autore
 | Epigenética (colaborador) | Genome-wide promoter methylation profiling... melanoma progression (Clin Epigenetics 2022); Gene expression and promoter methylation of angiogenic... factors in melanoma (Mol Oncol 2019) | Metilação em bulk, não ATAC |
 | Deep learning/causal (fora da biologia) | Causality-inspired models for financial time series forecasting (2024); Macro-aware time series forecasting via hierarchical mixed-frequency attention (2026) | Atenção e causalidade, mas em finanças |
 
+### Foco dos últimos 5 anos (2021 a 2026), por ML e biologia
+Baseado só nos títulos das ~60 entradas do período no Scholar (com duplicatas); classificação e contagens aproximadas, minhas. Em trabalhos colaborativos nem sempre se sabe o papel dele.
+
+**Mais ativo (volume e continuidade até 2026):**
+1. Estatística de grafos: densidade espectral, hipergrafos, grafos dirigidos, pacote StatGraph (coautores recorrentes: Guzman, Stadler).
+2. ML em séries temporais financeiras (2024 a 2026, com Oliveira e Cucuringu): modelos inspirados em causalidade, atenção hierárquica, robustez de vieses indutivos.
+3. Neurociência, fisiologia e coortes de saúde: conectividade cerebral, variabilidade da frequência cardíaca, choque séptico, coorte Germina.
+4. Oncologia clínica: sobrevida e estratificação em câncer de pulmão.
+5. Biologia molecular, em menor volume: redes de co-expressão no envelhecimento, metilação em melanoma (colaborador), DNA data storage.
+
+| | O que ele faz |
+|---|---|
+| **ML e estatística** | Estatística espectral de grafos e testes entre redes; previsão financeira com atenção e viés causal; modelos supervisionados de sobrevida e de estados cognitivos; clusterização por mistura com covariáveis; análise discriminante funcional |
+| **Biologia** | Transcriptoma de envelhecimento em tecidos humanos; câncer (pulmão, melanoma); cérebro e autismo; fisiologia do choque séptico; desenvolvimento infantil e microbioma (Germina) |
+
+**Como usa os dois:** a ponte é quase sempre rede como objeto estatístico, não deep learning.
+- Expressão e redes: *A combination of differential expression and network connectivity analyses identifies... RNA splicing and processing genes altered with age* (Aging, 2025; bioRxiv 2023).
+- Conectividade cerebral: *Granger causality among graphs...* (Entropy, 2021) e clusterização espectral de redes cerebrais (Front Neurosci, 2023).
+- Câncer: clusterização com covariáveis para estratificação (2023) e modelos de sobrevida.
+
+**Para a minha pesquisa:** nenhum trabalho de GRN de célula única, scATAC, foundation models biológicos ou Perturb-seq nesses 5 anos. Ele publica deep learning com viés causal, mas em finanças (*Causality-inspired models for financial time series forecasting*, 2024; *On the role of inductive biases in financial time series forecasting robustness*, 2026); robustez sob mudança de regime é parente de OOD, ponto de partida possível para a conversa (ou sinal de que o interesse em ML dele está fora da biologia).
+
 **Direção recente:** o trabalho em GRN biológica concentra-se em 2007-2014, com BioNetStat (2019) e comparação de redes (2020, 2023) depois disso. De 2023 a 2026 predominam teoria espectral de grafos e hipergrafos, previsão financeira e coortes de saúde (Germina). Isso sugere que o interesse atual dele não está em GRN de célula única, ponto a esclarecer numa conversa.
 
 ## Relação com meu mestrado (virtual cell)
