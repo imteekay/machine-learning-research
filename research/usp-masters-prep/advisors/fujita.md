@@ -48,7 +48,24 @@ Fonte: perfil do Scholar via fetch automatizado. Baseada só em títulos, autore
 - Verificado: laboratório e linhas (página do lab); publicações (Google Scholar, 201 entradas, só títulos; OpenAlex para a tabela anterior).
 - Não verificado: Lattes, departamento exato, vínculo ativo no programa, abstracts, trabalhos recentes em single-cell. Nome confere com IME-USP.
 
-## Contato (rascunho de e-mail)
+## Rascunho de e-mail
+
+> **Assunto:** Mestrado em Bioinformática (USP): inferência causal de redes regulatórias e modelos fundacionais
+>
+> Prezado Prof. André Fujita,
+>
+> Meu nome é Leandro [sobrenome]. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e participo do processo seletivo do Programa Interunidades em Bioinformática da USP (1º semestre de 2027). Escrevo para saber se o senhor tem interesse e disponibilidade para orientar novos alunos de mestrado neste ciclo.
+>
+> Meu interesse é em modelos de célula virtual que prevejam o efeito de perturbações. Li seu trabalho de inferência de redes regulatórias com VAR esparso (BMC Systems Biology, 2007) e seus testes estatísticos para comparar redes (por exemplo, BioNetStat, 2019). A pergunta que gostaria de explorar é: em simulações com GRN conhecida, modelos amortizados de inferência causal e modelos fundacionais recuperam a estrutura regulatória sob mudança de distribuição melhor do que métodos como VAR/Granger? A ideia é comparar com baselines estatísticos fortes, e um resultado nulo também seria informativo.
+>
+> Notei que suas publicações mais recentes se concentram em estatística de grafos. Gostaria de ouvir se esse recorte em biologia ainda faz sentido para o seu grupo.
+>
+> Teria 20 minutos para uma conversa, presencial ou online? Seguem meu [CV/Lattes] e [GitHub].
+>
+> Atenciosamente,
+> Leandro [sobrenome]
+
+## Contato (rascunho de e-mail, versão anterior)
 - Professor André Fujita
 - Lab: https://users.ime.usp.br/~fujita/index.html
 - Google Scholar: https://scholar.google.com/citations?user=R2gGcVYAAAAJ

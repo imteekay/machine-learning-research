@@ -28,7 +28,22 @@ Fonte: OpenAlex (A5031035695). O perfil é contaminado por homônimos (ex.: bovi
 - Não verificado: Lattes, Scholar dela, laboratório, linha atual de causalidade, vínculo ativo no programa, autoria de itens marcados. O rascunho original dizia "Professor"; corrigido para Profa. nos metadados.
 - Nome confere (Júlia Maria Pavan Soler, IME-USP).
 
-## Contato (rascunho de e-mail)
+## Rascunho de e-mail
+
+> **Assunto:** Mestrado em Bioinformática (USP): componentes de variância e generalização de modelos de perturbação celular
+>
+> Prezada Profa. Júlia Soler,
+>
+> Meu nome é Leandro [sobrenome]. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e participo do processo seletivo do Programa Interunidades em Bioinformática da USP (1º semestre de 2027). Escrevo para saber se a senhora tem disponibilidade para orientar, ou para discutir uma possível coorientação, neste ciclo.
+>
+> Meu tema é a previsão de como células respondem a perturbações genéticas e químicas em contextos novos, como doadores não vistos. O problema central é estatístico: há poucos doadores independentes, e milhares de células não substituem réplicas. Quero decompor a resposta em efeito conservado, interação contexto×intervenção e ruído de forma inferencial, por exemplo com modelos mistos e doador como efeito aleatório. Conheço seu trabalho de herdabilidade na coorte Baependi (BMC Medical Genetics, 2008) e o estudo comparativo de algoritmos para aprender redes causais genótipo-fenótipo, com Ribeiro e Fujita, e vejo ali uma base metodológica próxima.
+>
+> Poderíamos conversar por 20 minutos? Seguem meu [CV/Lattes] e [GitHub].
+>
+> Atenciosamente,
+> Leandro [sobrenome]
+
+## Contato (rascunho de e-mail, versão anterior)
 * Professor Júlia Maria Pavan Soler
 * Google Scholar: [https://scholar.google.com/citations?user=18csvFgAAAAJ](https://scholar.google.com/citations?user=18csvFgAAAAJ)
 
