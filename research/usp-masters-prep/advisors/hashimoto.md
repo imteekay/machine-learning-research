@@ -59,9 +59,31 @@ Fontes: página pessoal (lista "Selected recent publications", só 2023 a 2025) 
 
 **Posição no ranking:** abaixo de Fujita e Nakaya para essa tese. Pode ser coorientador ou colaborador para o lado mecanístico e oncológico, ou plano C.
 
+## Google Scholar: 2021 a 2026, por domínio
+Perfil: 161 entradas, 1.721 citações (597 desde 2021), h-index 21 (14 desde 2021). 42 entradas de 2021 em diante (2026: 8; 2025: 9; 2024: 7; 2023: 6; 2022: 11; 2021: 1). Descontando 3 duplicatas que o Scholar não uniu e 1 nota de jornal, restam cerca de 38 trabalhos distintos.
+
+| Domínio | Nº | O que é | Relação com meu tema |
+|---|---|---|---|
+| **Redes Booleanas em câncer** | ~13 | Modelos Booleanos de p53/PTEN, lncRNA (MALAT1, GAS5, XIST, ANRIL, DLX6-AS1), miR-34a/145/16, ferroptose, apoptose, piroptose, resistência a drogas em pulmão, mama e estômago. Primeiro autor quase sempre S. Gupta, com D. A. Silveira e J. C. M. Mombach | Média: GRN dinâmico com knockout exato, mas curado da literatura, sem dado de célula única |
+| **Modelos híbridos NN + ODE** | 2 | "Exploring identifiability in hybrid models of cell signaling pathways" (BSB 2023) e "Exploring Hybrid Modeling of Cell Signaling Pathways: Combining Neural Networks and ODEs to Tackle the Lack of Isolation Problem" (2025). Com R. N. Sousa e M. S. Reis | **Mais próximo do meu tema.** Identificabilidade é a versão matemática de "o dado permite recuperar o efeito causal?". Misto de rede neural e mecanismo é o mesmo problema de um modelo causal com prior biológico |
+| **Malária (Plasmodium)** | 4 | Redes de coexpressão de E1/E2/E3 (Heliyon 2025), vias de IP3, "Decoding ubiquitination..." (2023), indicador de cálcio GCaMP3. Com C. R. S. Garcia e L. H. Cano | Baixa: coexpressão em bulk, mas é a ponte de biologia experimental |
+| **Virologia + ML** | 3 | Predição de hospedeiro do SARS-CoV-2, uso de códons com ML, redes complexas e entropia em sequências | Baixa: ML em sequência, sem perturbação |
+| **Morfologia matemática e imagens** | ~13 | Árvores de componentes, transformadas de distância, filtros conexos treináveis em redes profundas ("A trainable connected filter preprocessing layer...", "Neural Disjunctive Normal Forms for Learning Exact Rank Filters", 2026) | Nenhuma como tema biológico. Interesse só como cultura: ele projeta camadas neurais com viés indutivo exato (lógica/morfologia), parente de arquiteturas com viés causal |
+| Outros | 2 | Desambiguação lexical, classificadores de segmentos | Nenhuma |
+
+**Leitura (minha, a confirmar):**
+- A produção biológica dele (cerca de 20 de 38) é quase toda **Boolean/redes pequenas, em bulk ou curadas**. Nenhum título menciona single-cell, perturbação em larga escala, foundation models, scATAC ou inferência causal formal. A busca anterior estava certa.
+- O ponto novo é o **modelo híbrido (rede neural + mecanismo) com identificabilidade**, com M. S. Reis (co-autor do artigo de morfologia a ML; não confirmei que é a mesma Reis do programa). Esse trabalho é o encaixe mais forte, porque junta ML, mecanismo e a pergunta "o que é identificável".
+- O lado de ML dele é de **imagens** (Boolean-lógica, morfologia), não de biologia. Ele usa as duas coisas em projetos separados, e só nos modelos híbridos e no deephash elas se encontram.
+- Ritmo: 2026 já tem 8 itens, 5 de imagens. A parte biológica depende muito de um colaborador (Gupta); não verifiquei o vínculo institucional dele.
+- 15 entradas do Scholar vieram sem ano e não foram classificadas (as de 2000 a 2010 parecem ser GRN/PBN clássico, como "Cell-Cycle Process and Regulatory Power of Canalizing Genes Modeled by Context-Sensitive Probabilistic Boolean Networks").
+
+**Efeito na classificação:** continua Baixa a Média. A ponte "modelos híbridos + identificabilidade" é um bom assunto para o e-mail, mais honesto que "foundation models".
+
 ## Fontes e lacunas
+- Scholar lido em dez/2026 (2 páginas, 161 entradas). Acentos perdidos na leitura; alguns locais de publicação não aparecem. A lista de 2021 em diante veio do texto literal.
 - Verificado (página pessoal, lida em dez/2026): cargo, credenciamento, linhas, projetos, 10 publicações recentes, alunos, links.
 - Do OpenAlex: papers clássicos de 2003/2004 e de 2022 a 2025 com DOI.
-- Não verificado: Lattes e Scholar (não abertos); lista completa de publicações; tópicos dos alunos; 2026; se a coorientação formal é permitida pelo programa.
+- Não verificado: Lattes (não aberto); lista completa de publicações; tópicos dos alunos; 2026; se a coorientação formal é permitida pelo programa.
 - Não achei na página: single-cell, causal, foundation models, perturbation, multi-omics, epigenética.
 - A página não deixa claro o papel dele no CCD IAMAI.
