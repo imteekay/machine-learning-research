@@ -537,6 +537,12 @@ Genomas SUS is a reference resource (and has no bulk access yet), so the metrics
 
 ---
 
+## Tognetti breast cancer signaling
+
+- **Source:** [Cell Systems paper](https://doi.org/10.1016/j.cels.2021.04.002) · [cytometry release](https://doi.org/10.17632/gvh2vtg86r.1) · [paper note](../02-paper-notes/tognetti-2021-breast-cancer-signaling.md).
+- **Readout:** single-cell protein and phosphorylation markers, sampled across a short time course under signaling perturbations. The panel covers 62 tumor and five non-tumor breast cell lines. Independent GDSC IC50 labels overlap 48 lines and are a different target; the PRIDE deposit contains separate baseline proteomics, not the perturbed cytometry time courses.
+- **Proposed use:** audit a manifest of line × condition × time × marker × replicate and find controls before planning a held-out-line protein trajectory benchmark. Treat sampled cells as snapshots, not longitudinal cell identities; split by line or treatment according to the claim. If using pretreatment profiles of target lines, provide the same profiles to all comparators. No download or manifest audit has been performed.
+
 ## Gaps for the Research Proposal
 
 The six datasets above give **reference, population-variant, regulatory, cell-state, and protein context**, but the [research proposal](../00-plan/research-proposal.md) also needs:

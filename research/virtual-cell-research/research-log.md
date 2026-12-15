@@ -15,6 +15,14 @@ Entry format:
 
 ---
 
+## 2026-12-15: Hybrid signaling models in breast cancer
+
+- **Did**: wrote separate notes for the [BSB chapter](./02-paper-notes/sousa-2023-hybrid-identifiability.md) (abstract only), [Sousa's thesis](./02-paper-notes/sousa-2025-hybrid-signaling-thesis.md) (targeted full-text read), and [Tognetti et al.](./02-paper-notes/tognetti-2021-breast-cancer-signaling.md) (main text and selected STAR Methods). Indexed the [cytometry dataset](./03-data/datasets.md#tognetti-breast-cancer-signaling) and recorded [I27](./01-foundations/insights-and-open-questions.md#i27-a-correct-trajectory-does-not-identify-the-missing-dynamics).
+- **Learned**: the thesis holds out treatments within AU565 and scores population-median trajectories. Tognetti holds out IC50 outcomes by line, but uses measured signaling features for those lines. Neither identifies the neural correction as a unique biological mechanism or measures transfer of unobserved signaling trajectories to a new line.
+- **POC decision**: deferred. A generic synthetic fit would overlap with the thesis and would not resolve the dataset-dependent transfer question. [E4.9](./04-experiments/E4.9-causal-graph-edit-validation/README.md) already illustrates that predictive and structural outcomes can diverge; it does not test the UDE. No dataset or author code was run.
+- **Open questions**: which markers, treated/control conditions and independent replicates overlap across lines? Which baseline profiles or initial conditions can a model legitimately receive for a held-out line?
+- **Next**: audit the public cytometry manifest for a shared time-course panel. If there is enough coverage, preregister a comparison of the hybrid, ODE-only, capacity-matched neural-only and mean-trajectory baselines, with equal inference inputs and a split by cell line.
+
 
 ## 2026-12-10: SCCVAE (table row 18a), read main text, no POC
 

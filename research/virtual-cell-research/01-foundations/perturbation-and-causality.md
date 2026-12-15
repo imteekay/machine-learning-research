@@ -196,6 +196,8 @@ Why linear and mean models are strong: the signal that is shared and low-dimensi
 
 **Selection and evaluation need not use the same evidence.** In [E4.9](../04-experiments/E4.9-causal-graph-edit-validation/README.md), observational likelihood ranked edits better than a small intervention validation panel on unseen intervention targets, despite holding the final measurement source fixed. Keep observational scoring as a baseline and use independent intervention outcomes to arbitrate. This result is synthetic and does not establish which selector wins in a cell model.
 
+**A hybrid dynamics model has two distinct targets.** An ODE plus neural correction can improve prediction while leaving the correction's biological meaning unresolved. In simulation, compare the learned correction with the known omitted contribution as well as scoring the trajectory; in real data, evaluate held-out outcomes and treat mechanism claims as hypotheses unless there is independent evidence. For destructive signaling time courses, the observed curve summarizes successive populations, not the evolution of individual cells. See the [Sousa thesis](../02-paper-notes/sousa-2025-hybrid-signaling-thesis.md) and [I27](./insights-and-open-questions.md#i27-a-correct-trajectory-does-not-identify-the-missing-dynamics).
+
 ---
 
 ## 12. Evaluation metrics and pitfalls

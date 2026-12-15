@@ -326,6 +326,18 @@ Roadmap: [`../00-plan/roadmap.md`](../00-plan/roadmap.md) · Proposal: [`../00-p
 
 **Confidence.** Low to medium: one full-text paper, with the guarantee and the simulation both under linear truth and the real-data check partly overlapping with DE.
 
+### I27. A correct trajectory does not identify the missing dynamics
+
+**Intuition.** An ODE plus a learned correction can fit the observed dynamics by compensating for a poor prior, missing inputs, or both. Observations of the sum do not uniquely assign contributions to either term unless additional measurements or constraints distinguish them.
+
+**Paper evidence.** The [Sousa thesis](../02-paper-notes/sousa-2025-hybrid-signaling-thesis.md) explicitly distinguishes prediction from recovery of unobserved inputs. It holds out treatments within AU565 and scores population-median time courses. [Tognetti et al.](../02-paper-notes/tognetti-2021-breast-cancer-signaling.md) instead holds out cell-line IC50 labels while using measured target-line signaling features. Neither test shows that the model predicts an unmeasured intervention response in a new line or uniquely recovers omitted interactions. The [2023 chapter](../02-paper-notes/sousa-2023-hybrid-identifiability.md) provides provisional synthetic motivation; only its abstract was available.
+
+**Experiment evidence.** No new run. In the related but distinct [E4.9](../04-experiments/E4.9-causal-graph-edit-validation/README.md), some edits improved predictive error while worsening structural recovery. That is an analogy from an abstract static graph, not validation of a signaling ODE.
+
+**Open question.** Do measured baseline inputs and a mechanistic prior improve prediction of held-out signaling trajectories over a mean trajectory and an equally informed neural-only model? First check that markers, treatments, time points and controls overlap across lines; otherwise the experiment cannot isolate transfer.
+
+**Confidence.** High for the distinction between the reported endpoints (convergent primary texts); low for the proposed transfer benefit (untested).
+
 ---
 
 ## 2. Contradictions and tensions
