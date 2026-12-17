@@ -15,6 +15,16 @@ Entry format:
 
 ---
 
+## 2026-12-17: X-Cell preprint (partial full text) and Xaira continual-learning blog
+
+- **Did**: updated the [X-Cell note](./02-paper-notes/x-cell.md) with the preprint HTML (about 80k of 281k characters read verbatim, the rest summarized or unread; PDF fetch failed). Wrote a [note on the PRM blog](./02-paper-notes/xaira-continual-learning-prm.md). Added [I28](./01-foundations/insights-and-open-questions.md#i28-no-forgetting-in-a-perturbation-model-needs-a-per-context-mean-shift-baseline-and-a-pretraining-retention-check), a README row and a roadmap annotation.
+- **Learned**: the abstract's "LLM-matching exponent" refers to the train-loss exponent (0.32); the test-loss exponent in the summary is 0.03 and DE-r plateaus near 0.31 (to verify in Supp. Table A4). The blog's 0.6% forgetting covers four staged lines only; pretraining retention dropped 0.679 to 0.120 unless protected, which raised staged forgetting to 18.9%.
+- **POC decision**: none. PRM has no code, and a generic synthetic continual-learning sim would not change a decision. The one decision-relevant check is a per-context mean-shift baseline for "forgetting".
+- **Open questions**: do the unread Methods and Supp. Table A4 confirm the scaling numbers? Which X-Cell size and checkpoint did PRM use?
+- **Next**: download the PDF manually and verify splits, metrics and Table A4. Roadmap reading stays unchecked. If the E4.7 harness can stage-train, scope the mean-shift forgetting baseline.
+
+---
+
 ## 2026-12-15: Hybrid signaling models in breast cancer
 
 - **Did**: wrote separate notes for the [BSB chapter](./02-paper-notes/sousa-2023-hybrid-identifiability.md) (abstract only), [Sousa's thesis](./02-paper-notes/sousa-2025-hybrid-signaling-thesis.md) (targeted full-text read), and [Tognetti et al.](./02-paper-notes/tognetti-2021-breast-cancer-signaling.md) (main text and selected STAR Methods). Indexed the [cytometry dataset](./03-data/datasets.md#tognetti-breast-cancer-signaling) and recorded [I27](./01-foundations/insights-and-open-questions.md#i27-a-correct-trajectory-does-not-identify-the-missing-dynamics).

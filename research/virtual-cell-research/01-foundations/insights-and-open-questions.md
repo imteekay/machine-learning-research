@@ -338,6 +338,18 @@ Roadmap: [`../00-plan/roadmap.md`](../00-plan/roadmap.md) · Proposal: [`../00-p
 
 **Confidence.** High for the distinction between the reported endpoints (convergent primary texts); low for the proposed transfer benefit (untested).
 
+### I28. "No forgetting" in a perturbation model needs a per-context mean-shift baseline and a pretraining-retention check
+
+**Intuition.** Pearson Δ on many perturbation sets is dominated by a shared, generic response (see I1 and E4.7). A model can keep that part while losing perturbation-specific structure, so a low forgetting rate on Pearson Δ may mostly mean the cheap component was kept. Separately, protecting new contexts and protecting the original pretraining distribution compete.
+
+**Paper evidence.** The [Xaira PRM blog](../02-paper-notes/xaira-continual-learning-prm.md) (not peer-reviewed; text only) reports 0.6% forgetting over four staged lines vs ~69% for full fine-tuning, but a drop from 0.679 to 0.120 on held-out pretraining data, and 18.9% forgetting when pretraining is protected. Baselines start from different checkpoints. The [X-Cell preprint](../02-paper-notes/x-cell.md) (partly read) reports test-loss scaling exponent 0.03 against train-loss 0.32, a related warning that headline training curves overstate held-out gains.
+
+**Experiment evidence.** None for continual learning. The mean-shift ladder in E4.7 shows the metric concern for static splits only.
+
+**Open question.** Does the 0.6% figure survive a per-context mean-shift baseline and a residualised metric, and is the pretraining loss intrinsic to the method?
+
+**Confidence.** Low: one non-peer-reviewed vendor report, figures not inspected, no code.
+
 ---
 
 ## 2. Contradictions and tensions
