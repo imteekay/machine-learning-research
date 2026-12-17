@@ -53,7 +53,7 @@ PBMC cytokine atlas (90 cytokines, 12 donors, 16 types), Tahoe-100M (50 cell lin
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: a candidate backbone for E4.3 (distributional) and E4.1 RNA-only arm. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: a candidate backbone for E4.3 (distributional) and E4.1 RNA-only arm. **(my take)**
 - Hypotheses worth testing (each could become an experiment in `../04-experiments/`): (1) *H*: SCALE beats STATE on held-out cell lines in Replogle-Nadig on E-distance; falsified otherwise. (2) *H*: its advantage depends on cell-line effect size (stratify).
 
 ## 8. Related work

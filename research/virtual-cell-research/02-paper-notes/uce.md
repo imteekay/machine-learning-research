@@ -47,7 +47,7 @@ Emergent behaviour: developmental lineages, embedding of species not in training
 
 ## 7. Relevance to my research
 
-- Relation to [proposal](../00-plan/research-proposal.md): UCE is one of the three models in **E2.1**. Its cross-species design supports translating mouse perturbation knowledge to human.
+- Relation to [proposal](../00-plan/proposals/research-proposal.md): UCE is one of the three models in **E2.1**. Its cross-species design supports translating mouse perturbation knowledge to human.
 - Hypotheses:
   - H-U1 (**E2.1**): UCE zero-shot beats PCA on rare-cell-type macro-F1 in a tissue under-represented in IMA. Null: no gain beyond bootstrap CI.
   - H-U2: kNN transfer of mouse perturbation signatures into human cells in UCE space predicts human knockout direction (sign agreement on top DE genes) better than ortholog-mapped gene space. Null: no improvement.

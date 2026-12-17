@@ -47,7 +47,7 @@ Cell-Eval suite (DE overlap, perturbation discrimination, Pearson Δ); compared 
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: the strongest RNA-only baseline for E4.1; STATE's 'context' is only the control-cell set, so H1 is precisely 'STATE + ATAC > STATE'. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: the strongest RNA-only baseline for E4.1; STATE's 'context' is only the control-cell set, so H1 is precisely 'STATE + ATAC > STATE'. **(my take)**
 - Hypotheses worth testing (each could become an experiment in `../04-experiments/`): (1) *H*: adding ATAC-derived embeddings to ST's control-set tokens lowers E-distance on held-out contexts in Perturb-multiome; falsified if paired Wilcoxon p > 0.05. (2) *H*: STATE's DE-recovery advantage drops by >50% after removing the average perturbation effect (E4.4).
 
 ## 8. Related work

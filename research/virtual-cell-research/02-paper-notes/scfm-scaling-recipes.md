@@ -47,7 +47,7 @@ Abstract-only.
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: it defines the regime in which "more data" is a valid alternative explanation for any context gain in E4.1.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: it defines the regime in which "more data" is a valid alternative explanation for any context gain in E4.1.
 - Hypotheses worth testing:
   - **Control for E4.1**: H: the ATAC-context gain is larger than the gain from doubling RNA-only training cells. Null: doubling data matches it.
   - **Loss vs downstream decoupling**: H: on a mini scFM, pretraining loss keeps falling with data while E2.1 annotation F1 plateaus. Null: both follow the same curve.

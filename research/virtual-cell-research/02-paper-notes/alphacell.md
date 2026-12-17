@@ -47,7 +47,7 @@ No metrics, baselines or datasets visible. Needs full text.
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): candidate dynamics module; contrasts with stochastic generators.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): candidate dynamics module; contrasts with stochastic generators.
 - Hypotheses worth testing:
   - **H-a (E6.4)**: deterministic OT-flow rollouts lose distributional spread over k steps relative to stochastic models (E-distance and variance ratio). Null: equal.
 

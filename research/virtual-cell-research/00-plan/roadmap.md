@@ -1,6 +1,6 @@
 # Virtual Cell Roadmap ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
-A Master's → PhD roadmap for building a **multi-omic, context-aware virtual cell** and taking it to **healthcare and medicine**. It complements the [Multiomics Virtual Cell research proposal](./research-proposal.md). Papers come from the original proposal resources and from a curated subset of [Awesome Foundation Model Single Cell](https://github.com/OmicsML/awesome-foundation-model-single-cell-papers). For the books, foundational papers and codebases behind each concept, see the [Virtual Cell Study Guide](./study-guide.md). ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+A Master's → PhD roadmap for building a **multi-omic, context-aware virtual cell** and taking it to **healthcare and medicine**. It complements the [Multiomics Virtual Cell research proposal](./proposals/research-proposal.md). Papers come from the original proposal resources and from a curated subset of [Awesome Foundation Model Single Cell](https://github.com/OmicsML/awesome-foundation-model-single-cell-papers). For the books, foundational papers and codebases behind each concept, see the [Virtual Cell Study Guide](./study-guide.md). ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 ## Table of Contents ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
@@ -1075,7 +1075,7 @@ These run through every phase. Revisit them at each exit check. ([Notes](../02-p
 
 ## Appendix A: Original Resources ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
-Moved from the [research proposal](./research-proposal.md). Each item is also placed in the phase where it fits. ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
+Moved from the [research proposal](./proposals/research-proposal.md). Each item is also placed in the phase where it fits. ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
 - [ ] [Awesome Foundation Model Single Cell](https://github.com/OmicsML/awesome-foundation-model-single-cell-papers) ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))
  ([Notes](../02-paper-notes/awesome-fm-single-cell-list.md))

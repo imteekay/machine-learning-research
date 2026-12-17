@@ -47,7 +47,7 @@ Qualitative headline only (Nature page behind redirect): improvements on small t
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: it defines the regime where pretrained context should help. That is relevant for small perturbation datasets in E4.1.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: it defines the regime where pretrained context should help. That is relevant for small perturbation datasets in E4.1.
 - Hypotheses worth testing:
   - **E2.2**: H: the fine-tuned FM's gain over a linear baseline is positive at ≤ 1k labeled cells and within CI at ≥ 10k. Null: no regime with a gain.
   - **Pathway masking for perturbation (E4.1)**: H: an encoder pretrained with gene-programme masking transfers better to unseen knockouts than random masking. Null: no difference.

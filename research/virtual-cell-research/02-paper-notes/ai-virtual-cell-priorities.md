@@ -60,7 +60,7 @@ No results. Evaluation recommendations **(paper)**:
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses:
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses:
   - Master's H: the RNA+ATAC model is a *manipulator* whose input UR includes chromatin context. The manifesto's "generalize to unseen cell types" test is exactly the E4.1 unseen-context split.
   - PhD H: the multicellular scale is where the spatial world model sits (Phase 5, E5.2).
   - The lab-in-the-loop and uncertainty points map to E6.3.

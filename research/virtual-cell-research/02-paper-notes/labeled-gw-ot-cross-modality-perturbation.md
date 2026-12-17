@@ -53,7 +53,7 @@ T cells under TCR activation, 11 kinase inhibitors at several doses; paired RNA 
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: E3.2 lists "labeled GW-OT" as one arm. For the Master's, the labels could be perturbation *or* cell type when transferring ATAC to Perturb-seq. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: E3.2 lists "labeled GW-OT" as one arm. For the Master's, the labels could be perturbation *or* cell type when transferring ATAC to Perturb-seq. **(my take)**
 - Hypotheses worth testing:
   - **H-lgw1** (E3.2): on 10x Multiome with pairing hidden, cell-type-labeled GW beats unlabeled GW and scCLIP on FOSCTTM *within* cell types. *Null*: gain disappears within types (labels just solve the easy part).
   - **H-lgw2** (E3.3 enabler): ATAC imputed via labeled GW onto Perturb-seq control cells predicts knockout response heterogeneity as well as measured ATAC in Perturb-multiome. *Null*: partial R² drops to ~0.

@@ -54,7 +54,7 @@ PBMC-10k (10x Multiome, 9,631 cells, human), Chen-2019 (mouse cortex SHARE-seq/s
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): choose the Phase 3 integration baseline from GLUE/scJoint, then test the scFM variant; use the paper's biological-fidelity metric families rather than accuracy alone.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): choose the Phase 3 integration baseline from GLUE/scJoint, then test the scFM variant; use the paper's biological-fidelity metric families rather than accuracy alone.
 - Hypotheses worth testing:
   - **H1 (E3.2)**: on PBMC-10k Multiome, scGPT-scVI (FM embeddings through an scVI adapter) beats scVI-on-HVGs for rare cell types (under 2% of cells) only, and ties otherwise. Null: no rare-type advantage.
   - **H2**: marker-gene JSI between integration methods is high (above 0.8) for well-separated types (NK) but, scored against CellMarker 2.0 recall, the consensus method is not the best; i.e. consensus is not truth. Null: consensus rank equals recall rank.

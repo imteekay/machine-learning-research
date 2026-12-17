@@ -47,7 +47,7 @@ PRiMeFlow: Srivatsan20 MMD 0.13 vs CPA 2.4 and Linear 2.2; DEG recall 0.26 vs 0.
 
 ## 7. Relevance to my research
 
-- Proposal link: the [research proposal](../00-plan/research-proposal.md) H1 needs a distribution-aware target; these are two candidate heads on top of an RNA+ATAC encoder (E4.1, E4.3).
+- Proposal link: the [research proposal](../00-plan/proposals/research-proposal.md) H1 needs a distribution-aware target; these are two candidate heads on top of an RNA+ATAC encoder (E4.1, E4.3).
 - Hypotheses worth testing:
   - E4.3: on a dataset with a known responder/non-responder split, a flow model recovers the responder fraction within 5 points while a copula population model does not (falsified if the copula matches).
   - Population-level parameter prediction is more robust than per-cell prediction when cells per condition < 50 (falsified if the gap does not grow as cells are subsampled).

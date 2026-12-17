@@ -59,7 +59,7 @@ Seurat v4 BMMC AvgBIO 0.60. Wilcoxon + FDR significant for ARI and AvgBIO on BMM
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: methodological warning for the Master's: compare RNA-only vs RNA+ATAC (E4.1) under *equal* tuning budgets, otherwise the "context" effect could be a tuning effect. Also relevant to E2.2 (does fine-tuning close the gap). **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: methodological warning for the Master's: compare RNA-only vs RNA+ATAC (E4.1) under *equal* tuning budgets, otherwise the "context" effect could be a tuning effect. Also relevant to E2.2 (does fine-tuning close the gap). **(my take)**
 - Hypotheses worth testing:
   - **H-hpo1** (E2.1/E2.2): the gap between scGPT and PCA/scVI embeddings shrinks by >50% when both receive the same HPO budget. *Null*: the gap is unchanged by equal tuning.
   - **H-hpo2** (E4.1 control): the ATAC-vs-RNA-only difference keeps its sign across the top-5 HPO configs of each arm. *Null*: the sign flips, i.e. the effect is tuning-sensitive.

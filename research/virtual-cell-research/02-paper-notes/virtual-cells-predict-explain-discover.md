@@ -58,7 +58,7 @@ No experiments. Benchmark recommendations **(paper)**: cover functional response
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses:
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses:
   - The Master's hypothesis is an "explain" claim as much as a "predict" claim: ATAC should help *because* it encodes accessible regulatory DNA. E4.2 (where the context helps) is the explanation test.
   - The PhD hypothesis targets Level 3 (spatially organized systems).
   - Principle 1 sets how to define targets in E4.1 and E4.4: predict delta vs matched controls, and report scores after removing the average perturbation response.

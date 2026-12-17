@@ -5,7 +5,7 @@
 - **Master's (years 1–2)**: adding epigenetic context (scATAC-seq) to single-cell foundation models reduces out-of-distribution error when predicting knockout responses, compared with RNA-only models.
 - **PhD (years 3–7)**: a spatially aware generative model beats isolated-cell models at predicting perturbation responses, especially at tissue borders.
 
-Details are in the [research proposal](./00-plan/research-proposal.md).
+Details are in the [research proposal](./00-plan/proposals/research-proposal.md).
 
 ## Folder Layout
 
@@ -28,7 +28,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 
 | File | Purpose |
 | --- | --- |
-| [research-proposal.md](./00-plan/research-proposal.md) | Motivation, plus the Master's and PhD goals, hypotheses, metrics and data |
+| [research-proposal.md](./00-plan/proposals/research-proposal.md) | Motivation, plus the Master's and PhD goals, hypotheses, metrics and data |
 | [roadmap.md](./00-plan/roadmap.md) | Phases 0–6 with concepts, readings, milestones, falsifiable experiments (EX.Y) and exit checks |
 | [study-guide.md](./00-plan/study-guide.md) | For each roadmap phase: books, foundational papers and codebases to study |
 
@@ -108,7 +108,7 @@ PDFs without a note yet:
 
 ## Suggested Reading Order
 
-1. [research-proposal.md](./00-plan/research-proposal.md): the goal
+1. [research-proposal.md](./00-plan/proposals/research-proposal.md): the goal
 2. [virtual-cell-foundation.md](./01-foundations/virtual-cell-foundation.md): the core concept
 3. [roadmap.md](./00-plan/roadmap.md): North Star, Concept Dependency Map, Hypothesis Ladder
 4. Work through each roadmap phase together with the matching [study-guide.md](./00-plan/study-guide.md) section

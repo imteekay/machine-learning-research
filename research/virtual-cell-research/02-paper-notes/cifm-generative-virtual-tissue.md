@@ -47,7 +47,7 @@ Abstract-only: >10^6 in-silico perturbations analyzed. Baselines, metrics and an
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): template for the proposal's "design perturbations in tissue" end goal.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): template for the proposal's "design perturbations in tissue" end goal.
 - Hypotheses worth testing:
   - **H-a (E5.2)**: CIFM-style GNN predictions of first-ring neighbor response beat a k-hop mean on Perturb-map held-out patches. Null: tie (cf. SpatialProp).
   - **H-b (E6.3)**: using its uncertainty to prioritize combinations finds hits in fewer rounds than random selection, in a retrospective simulation.

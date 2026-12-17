@@ -47,7 +47,7 @@ Review; abstract-only for any comparative tables.
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: the Master's plan asks for a transformer mapping RNA and ATAC into a shared latent space. Adding ATAC means choosing a token for peaks (peak, gene-linked activity score, or motif), which this review's framing helps compare.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: the Master's plan asks for a transformer mapping RNA and ATAC into a shared latent space. Adding ATAC means choosing a token for peaks (peak, gene-linked activity score, or motif), which this review's framing helps compare.
 - Hypotheses worth testing:
   - **H-TOK-1**: with data and compute fixed, rank tokenization vs binned values vs continuous embeddings change E2.1 (cell-type kNN accuracy vs PCA) by less than the CI. If true, tokenization is not the bottleneck.
   - **H-TOK-2**: for ATAC, gene-level activity tokens give smaller E4.1 gains than peak-level tokens, because peak-level keeps distal regulatory information. Links to E3.1.

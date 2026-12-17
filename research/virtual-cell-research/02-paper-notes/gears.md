@@ -49,7 +49,7 @@ Perturb-seq data from Dixit 2016, Adamson 2016, Norman 2019 (131 two-gene pertur
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: GEARS is RNA-only with a *static* gene graph, so it cannot represent cell-type-specific regulation. The Master's H predicts that replacing/augmenting GEARS's graph with ATAC-derived, cell-type-specific peak-gene links reduces OOD error, exactly E4.1/E4.2. It is also the E0.4 "minimal virtual cell" yardstick. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: GEARS is RNA-only with a *static* gene graph, so it cannot represent cell-type-specific regulation. The Master's H predicts that replacing/augmenting GEARS's graph with ATAC-derived, cell-type-specific peak-gene links reduces OOD error, exactly E4.1/E4.2. It is also the E0.4 "minimal virtual cell" yardstick. **(my take)**
 - Hypotheses worth testing:
   - **H-gears1** (E4.1/E4.2): GEARS with a cell-type-specific gene graph built from multiome peak-gene links beats GEARS with the co-expression graph on unseen knockouts, with gains concentrated on TF perturbations. *Null*: no difference, or gains not concentrated.
   - **H-gears2** (E4.4): GEARS's advantage over the perturbation-mean baseline vanishes after Systema correction. *Null*: advantage survives.

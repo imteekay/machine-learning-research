@@ -47,7 +47,7 @@ No experiments. Abstract-only.
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: background for the Phase 2 rung of the hypothesis ladder ("pretrained scFM embeddings carry information beyond PCA").
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: background for the Phase 2 rung of the hypothesis ladder ("pretrained scFM embeddings carry information beyond PCA").
 - Hypotheses worth testing: none new; the open question it frames is the one E2.1 and E2.2 already test (do scFM embeddings beat PCA zero-shot, and does fine-tuning close the gap at small data sizes?).
 
 ## 8. Related work

@@ -1,6 +1,6 @@
 # Orientadores do Bioinfo-USP × meu mestrado (virtual cell)
 
-Linha de referência: `research/virtual-cell-research/00-plan/research-proposal.md` (scATAC-seq + foundation models de célula única, predição OOD de knockouts).
+Linha de referência: `research/virtual-cell-research/00-plan/proposals/research-proposal.md` (scATAC-seq + foundation models de célula única, predição OOD de knockouts).
 
 **Estado: 39 perfis.** Removidos os 4 com afinidade Nenhuma (Buckeridge, Grant, Franco, Baldini). Faltam 5, do lote A: Brentani, Yamamoto, Cabral Marques, Arruda Neto e Koide.
 

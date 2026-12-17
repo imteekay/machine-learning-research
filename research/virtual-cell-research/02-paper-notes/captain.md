@@ -49,7 +49,7 @@ Tasks: protein imputation and expansion, annotation, batch integration; applicat
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: a direct analogue of "add a second modality to scGPT" (Master's step 2). If protein co-training improves RNA embeddings, it is evidence that co-assay pretraining (RNA+ATAC in my case) shapes the shared latent space beyond what RNA alone gives, supporting the Master's H. Relevant to E2.1 (embeddings vs PCA) and E3.2 (cross-modal matching). **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: a direct analogue of "add a second modality to scGPT" (Master's step 2). If protein co-training improves RNA embeddings, it is evidence that co-assay pretraining (RNA+ATAC in my case) shapes the shared latent space beyond what RNA alone gives, supporting the Master's H. Relevant to E2.1 (embeddings vs PCA) and E3.2 (cross-modal matching). **(my take)**
 - Hypotheses worth testing:
   - **H-cap1**: CAPTAIN RNA-only embeddings beat scGPT embeddings on a protein-informed task (e.g., T-cell activation state) at equal fine-tuning budget. *Null*: no difference beyond seed variance.
   - **H-cap2** (transfer to my thesis): pretraining signal from a second modality helps most on fine states (activation, exhaustion) and least on lineage. Same stratified design as E3.1, with protein instead of ATAC.

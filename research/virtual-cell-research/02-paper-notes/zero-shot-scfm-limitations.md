@@ -49,7 +49,7 @@ Five human datasets: Pancreas, PBMC 12k, PBMC 95k, Immune, Tabula Sapiens; some 
 
 ## 7. Relevance to my research
 
-- Relation to [proposal](../00-plan/research-proposal.md): justifies always reporting PCA/linear baselines (Master's metrics) and fine-tuning over frozen embeddings.
+- Relation to [proposal](../00-plan/proposals/research-proposal.md): justifies always reporting PCA/linear baselines (Master's metrics) and fine-tuning over frozen embeddings.
 - Hypotheses:
   - H-ZS1 (**E2.1**): rerun this protocol on UCE/TranscriptFormer: they still lose to HVG+scVI on AvgBio. Null: they win beyond CI.
   - H-ZS2 (**E2.2**): the FM-vs-baseline gap closes only at ≤1k labels after fine-tuning. Null: no crossover.

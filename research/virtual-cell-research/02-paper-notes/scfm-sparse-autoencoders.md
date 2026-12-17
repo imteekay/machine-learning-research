@@ -48,7 +48,7 @@ See TL;DR. The baseline is SVD, not PCA + an SAE on raw expression. Whether FM-S
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: this is close to a pre-registration of **E2.3**, and paper (1) reports the expected null on regulation.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: this is close to a pre-registration of **E2.3**, and paper (1) reports the expected null on regulation.
 - Hypotheses worth testing:
   - **E2.3 (as written)**: H: FM-SAE features align with Hallmark pathways better than PCA, and do not recover TF→target edges better than co-expression. Add the control: SAE on raw expression.
   - **Steering vs Systema (E4.4)**: H: after removing the generic perturbation response, drug-feature steering keeps drug-specific signal (correlation with true drug-specific Δ above a shuffled-feature control). Null: the residual matches the shuffled control.

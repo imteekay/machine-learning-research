@@ -62,7 +62,7 @@ Baselines **(my take)**: alternatives are mostly other classifiers (e.g. on coun
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: listed as a foundational model in the Master's plan. It is RNA-only; its in silico deletion is the obvious RNA-only baseline for E4.1. Its rank encoding up-weights TFs, which overlaps with what ATAC is supposed to add, so it is a stronger control than it looks.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: listed as a foundational model in the Master's plan. It is RNA-only; its in silico deletion is the obvious RNA-only baseline for E4.1. Its rank encoding up-weights TFs, which overlaps with what ATAC is supposed to add, so it is a stronger control than it looks.
 - Hypotheses worth testing:
   - **H-GF-1 (deletion vs real knockouts, E0.2/E4.1)**: for single-gene knockouts in Replogle 2022, the cosine shift from in silico deletion correlates with the measured E-distance of the real knockout (Spearman > 0.3). *Null*: no better than ranking by baseline expression level of the gene.
   - **H-GF-2 (does ATAC add beyond rank encoding?)**: adding ATAC context to a Geneformer-embedding model still reduces unseen-knockout error in E4.1. If not, rank encoding already captures most regulatory signal.

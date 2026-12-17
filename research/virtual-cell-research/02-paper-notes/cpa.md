@@ -49,7 +49,7 @@ R2 between predicted and observed means and variances, on all genes and on the t
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: CPA's covariate embedding is where "cell context" enters. The Master's H says a learned cell-type ID is not enough and measured chromatin should replace/augment it. CPA is therefore the natural architecture for the E4.1 ablation: same model, covariate = cell-type one-hot vs ATAC embedding. Builds on [scGen](scgen.md) / E4.5. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: CPA's covariate embedding is where "cell context" enters. The Master's H says a learned cell-type ID is not enough and measured chromatin should replace/augment it. CPA is therefore the natural architecture for the E4.1 ablation: same model, covariate = cell-type one-hot vs ATAC embedding. Builds on [scGen](scgen.md) / E4.5. **(my take)**
 - Hypotheses worth testing:
   - **H-cpa1** (E4.1): replacing CPA's cell-type covariate embedding with an ATAC-derived embedding lowers E-distance on unseen-cell-type splits. *Null*: no difference beyond CI.
   - **H-cpa2** (E4.4): CPA's basal latent still predicts the perturbation label above chance (leakage), and leakage correlates with error on held-out combinations. *Null*: classifier at chance.

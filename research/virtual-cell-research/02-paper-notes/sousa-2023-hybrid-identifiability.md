@@ -37,7 +37,7 @@ The abstract reports preliminary recovery of missing communication, without nume
 
 ## 7. Relevance to my research
 
-This motivates the synthetic control in the [causal proposal](../00-plan/causal-research-proposal.md), not a claim about identification in cancer. No separate POC: the later thesis already expands the synthetic setup, and repo [E4.9](../04-experiments/E4.9-causal-graph-edit-validation/README.md) already illustrates that prediction and structural recovery can disagree. Neither substitutes for a direct correction-recovery test if that becomes a thesis endpoint. **(my take)**
+This motivates the synthetic control in the [causal proposal](../00-plan/proposals/causal-research-proposal.md), not a claim about identification in cancer. No separate POC: the later thesis already expands the synthetic setup, and repo [E4.9](../04-experiments/E4.9-causal-graph-edit-validation/README.md) already illustrates that prediction and structural recovery can disagree. Neither substitutes for a direct correction-recovery test if that becomes a thesis endpoint. **(my take)**
 
 ## 8. Related work
 

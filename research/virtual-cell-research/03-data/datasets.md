@@ -545,7 +545,7 @@ Genomas SUS is a reference resource (and has no bulk access yet), so the metrics
 
 ## Gaps for the Research Proposal
 
-The six datasets above give **reference, population-variant, regulatory, cell-state, and protein context**, but the [research proposal](../00-plan/research-proposal.md) also needs:
+The six datasets above give **reference, population-variant, regulatory, cell-state, and protein context**, but the [research proposal](../00-plan/proposals/research-proposal.md) also needs:
 
 | Need | Candidate datasets |
 | :--- | :--- |

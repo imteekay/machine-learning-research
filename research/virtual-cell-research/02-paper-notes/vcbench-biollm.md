@@ -47,7 +47,7 @@ VCBench has five scored dimensions: A perturbation (PRR, DES, MAE), B cross-spec
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: the contamination point bears on any OOD claim in E4.1 and E5.3. "Unseen" cells must not be in pretraining.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: the contamination point bears on any OOD claim in E4.1 and E5.3. "Unseen" cells must not be in pretraining.
 - Hypotheses worth testing:
   - **E2.1 via VCBench embeddings**: rerun E2.1 on the released embeddings. H: no FM beats the linear baseline on the tissue least represented in pretraining. Null: FMs win.
   - **Contamination check**: H: E2.1 scFM gains are larger on datasets that appear in CELLxGENE (likely in pretraining) than on post-cutoff datasets. Null: equal gains.

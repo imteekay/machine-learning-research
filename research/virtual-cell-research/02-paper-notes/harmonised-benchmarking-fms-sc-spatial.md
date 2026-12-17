@@ -53,7 +53,7 @@ Prior evaluations cover one model, one modality or one task (perturbation, label
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: supports the premise that the generative and spatial modules need different representations rather than one generic encoder, and that perturbation evaluation must use delta metrics.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: supports the premise that the generative and spatial modules need different representations rather than one generic encoder, and that perturbation evaluation must use delta metrics.
 - Hypotheses worth testing:
   1. On Norman and Adamson, an additive/mean-delta baseline reaches within 0.05 of GenePT-w on Pearson Delta DE. Falsified if the gap is larger. Public data, GEARS preprocessing; metrics via [perteval-scfm](perteval-scfm.md) conventions.
   2. On ATAA/HS/BMMC (CELLxGENE), HVG+PCA with Leiden matched to label count scores within 0.05 ARI of CellPLM and scGPT-spatial zero-shot. Falsified if FMs beat PCA by more than that on HS (fine states).

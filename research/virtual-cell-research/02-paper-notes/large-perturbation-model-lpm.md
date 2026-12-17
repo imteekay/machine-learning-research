@@ -48,7 +48,7 @@ Replogle K562 (310,385 cells; 2,056 perturbations) and RPE1 (247,914 cells; 2,39
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: directly motivates H1: replacing LPM's context ID with an ATAC-derived feature vector is a concrete way to make it work for unseen contexts. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: directly motivates H1: replacing LPM's context ID with an ATAC-derived feature vector is a concrete way to make it work for unseen contexts. **(my take)**
 - Hypotheses worth testing (each could become an experiment in `../04-experiments/`): (1) *H*: an LPM whose context token is replaced by an ATAC (or control-RNA) embedding matches LPM in-vocabulary and beats the mean baseline out-of-vocabulary; falsified if OOD error ≥ mean baseline. (2) *H*: LPM's learned context embeddings are predictable from pseudobulk ATAC (R² > 0.5).
 
 ## 8. Related work

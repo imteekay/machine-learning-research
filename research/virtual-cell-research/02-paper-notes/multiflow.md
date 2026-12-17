@@ -49,7 +49,7 @@ Generation: OpenProblems multiome (69,249 cells, 22 types, 13,431 genes, 36,553 
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: directly on H1 and E4.1; read full text first and extract its splits. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: directly on H1 and E4.1; read full text first and extract its splits. **(my take)**
 - Hypotheses worth testing (each could become an experiment in `../04-experiments/`): (1) *H*: an RNA-only MultiFlow ablation is significantly worse on unseen contexts (E4.1 design); falsified if equal. (2) *H*: MultiFlow's gain concentrates in TF/chromatin-regulator knockouts (E4.2). (3) *H*: with imputed ATAC (E3.2) it retains ≥50% of the gain.
 
 ## 8. Related work

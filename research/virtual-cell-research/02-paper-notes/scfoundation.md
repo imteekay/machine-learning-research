@@ -48,7 +48,7 @@ Tasks listed: gene expression enhancement, tissue drug response, single-cell dru
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: the Master's H1 needs an RNA backbone; scFoundation is a candidate frozen/fine-tuned RNA encoder for the RNA-only arm of **E4.1**. Its depth conditioning matters for E4.4 (shortcut checks): depth is a known confounder of knockdown efficiency.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: the Master's H1 needs an RNA backbone; scFoundation is a candidate frozen/fine-tuned RNA encoder for the RNA-only arm of **E4.1**. Its depth conditioning matters for E4.4 (shortcut checks): depth is a known confounder of knockdown efficiency.
 - Hypotheses worth testing:
   - H-sF1: in **E2.1**, scFoundation embeddings beat HVG+PCA on cell-type macro-F1 only on low-depth cells (bottom depth quartile). Null: no depth-dependent gap.
   - H-sF2: "read-depth enhancement" of shallow cells improves E-distance of perturbation predictions in **E4.1** vs. using raw counts. Null: no change beyond CI.

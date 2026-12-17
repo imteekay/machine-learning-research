@@ -47,7 +47,7 @@ Abstract-only: DE recovery (probably AUPRC-like) vs "existing models"; baseline 
 
 ## 7. Relevance to my research
 
-- Proposal link: gives a DE-based metric and loss for the [research proposal](../00-plan/research-proposal.md) H1 evaluation.
+- Proposal link: gives a DE-based metric and loss for the [research proposal](../00-plan/proposals/research-proposal.md) H1 evaluation.
 - Hypotheses worth testing:
   - E4.4: perturbation inference accuracy falls to near chance when the target gene is masked from the input (falsified if it stays high).
   - E0/E4: a DE-weighted loss in the RNA+ATAC model raises DE-AUPRC more than MSE-trained models (falsified if gain < noise across seeds).

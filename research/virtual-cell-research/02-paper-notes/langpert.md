@@ -47,7 +47,7 @@ Abstract-only. Later MechPert (arXiv 2602.13791) cites it as an LLM-neighbor bas
 
 ## 7. Relevance to my research
 
-- Proposal link: a strong cheap baseline to beat for the [research proposal](../00-plan/research-proposal.md) H1 on unseen knockouts.
+- Proposal link: a strong cheap baseline to beat for the [research proposal](../00-plan/proposals/research-proposal.md) H1 on unseen knockouts.
 - Hypotheses worth testing:
   - E4.4: DepMap-coessentiality kNN matches LLM kNN (falsified if LLM leads by >3 points).
   - E4.1: kNN over ATAC-regulatory-similarity neighbors beats LLM neighbors for TFs (falsified otherwise).

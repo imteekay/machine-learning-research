@@ -47,7 +47,7 @@ Wins over scGPT/Geneformer on four task families. **(preprint)** Numbers, mean b
 
 ## 7. Relevance to my research
 
-- Relation to [proposal](../00-plan/research-proposal.md): direct competitor to H1's mechanism; informs **E4.1**/**E4.2** design.
+- Relation to [proposal](../00-plan/proposals/research-proposal.md): direct competitor to H1's mechanism; informs **E4.1**/**E4.2** design.
 - Hypotheses:
   - H-RF1: on unseen knockouts, RegFormer with the true GRN beats the same model with a degree-preserving shuffled GRN. Null: no difference.
   - H-RF2 (**E4.1**): cell-type-specific ATAC-derived GRNs outperform static priors as the RegFormer hierarchy. Null: no gain.

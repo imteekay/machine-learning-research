@@ -43,7 +43,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: (my take) Candidate cis-regulatory prior for context-dependent response in [virtual-cells-need-context](virtual-cells-need-context.md).
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: (my take) Candidate cis-regulatory prior for context-dependent response in [virtual-cells-need-context](virtual-cells-need-context.md).
 - Hypotheses worth testing:
   1. Does Decima's per-pseudobulk prediction for TF genes predict which genes respond to that TF's CRISPRi in Perturb-seq (public K562/RPE1)? Falsified if predicted motif-attribution targets are no more enriched among DE genes than a random-gene control.
   2. Use Decima predictions as extra gene features in a linear perturbation baseline: falsified if Pearson-delta on held-out perturbations does not improve over the baseline without them.

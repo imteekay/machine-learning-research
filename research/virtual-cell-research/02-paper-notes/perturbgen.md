@@ -47,7 +47,7 @@ Metrics are pathway-level directional agreement vs empirical permutation nulls, 
 
 ## 7. Relevance to my research
 
-- Proposal link: extends the [research proposal](../00-plan/research-proposal.md) H1 from "response now" to "response over time"; relevant to the tissue-world-model story and to E4.4 (shortcut check).
+- Proposal link: extends the [research proposal](../00-plan/proposals/research-proposal.md) H1 from "response now" to "response over time"; relevant to the tissue-world-model story and to E4.4 (shortcut check).
 - Hypotheses worth testing:
   - E4.4: a "predict source-state mean + context shift" baseline reaches >=90% of PerturbGen's pathway direction accuracy (falsified if gap >10 points).
   - Adding ATAC-derived GRN context improves held-out-TF-KO balanced accuracy over RNA-only (E4.1 variant).

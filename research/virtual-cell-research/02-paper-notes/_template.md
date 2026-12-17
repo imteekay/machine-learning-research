@@ -38,7 +38,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses:
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses:
 - Hypotheses worth testing (each could become an experiment in `../04-experiments/`):
 
 ## 8. Related work

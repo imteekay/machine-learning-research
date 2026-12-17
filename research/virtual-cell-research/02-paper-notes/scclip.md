@@ -49,7 +49,7 @@ Integration and cross-modal transfer metrics vs. other methods; numbers abstract
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: E3.2 explicitly lists "scCLIP-style contrastive" as one arm. It is also the likely ATAC-imputation module feeding E4.1. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: E3.2 explicitly lists "scCLIP-style contrastive" as one arm. It is also the likely ATAC-imputation module feeding E4.1. **(my take)**
 - Hypotheses worth testing:
   - **H-clip1** (E3.2): scCLIP-style matching beats gene-activity kNN on FOSCTTM on held-out multiome cells. *Null*: no better.
   - **H-clip2**: imputed ATAC from a contrastive model carries less regulatory information than measured ATAC: in E3.1, the TF-specific gain shrinks when measured ATAC is replaced with scCLIP-retrieved ATAC. *Null*: same gain, meaning imputation is good enough for E4.1.

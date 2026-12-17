@@ -51,7 +51,7 @@ Running scFMs is hard (inconsistent code, dependencies, missing fine-tuning pipe
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: gives a template for the evaluation harness I need (containerised, AnnData interface) and independent evidence that FM embeddings add little over PCA in several regimes.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: gives a template for the evaluation harness I need (containerised, AnnData interface) and independent evidence that FM embeddings add little over PCA in several regimes.
 - Hypotheses worth testing:
   1. On the public Norman data, after replicating the additive baseline, no FM (scGPT, Geneformer, UCE embeddings through a shared GEARS head) beats it on Pearson Delta DE by more than 0.03. Falsified otherwise.
   2. In 5-shot annotation on PBMC and Tabula Sapiens subsets, raw log-expression logistic regression is within 1 point of macro F1 of UCE and scGPT embeddings. Falsified if the gap exceeds 3 points.

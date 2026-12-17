@@ -47,7 +47,7 @@ Baselines: scGen, GEARS, PRNet. Squidiff predicted endothelial cells inside mura
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: relevant to E4.5 (latent arithmetic) and the PhD spatial/tissue hypothesis. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: relevant to E4.5 (latent arithmetic) and the PhD spatial/tissue hypothesis. **(my take)**
 - Hypotheses worth testing (each could become an experiment in `../04-experiments/`): (1) *H*: on Kang IFN-β (E4.5 split), Squidiff beats mini scGen on residual Pearson; falsified if not. (2) *H*: its transient-state advantage disappears versus a trajectory-interpolation baseline.
 
 ## 8. Related work

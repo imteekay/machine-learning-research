@@ -48,7 +48,7 @@ MIST, assembled from 74 sources: about 25.9M cell-gene pairs (MIST-C), 2M niche-
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: relevant to the generative-plus-spatial module and to the question of whether cross-modality (image, expression) conditioning helps.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: relevant to the generative-plus-spatial module and to the question of whether cross-modality (image, expression) conditioning helps.
 - Hypotheses worth testing:
   1. OT weak-pair quality: on a public Xenium breast section, pair control and target cells by Sinkhorn on PCA vs by random pairing within the same niche, train the same small flow-matching head, and compare KS on CellProfiler-style features. Falsified if random pairing is within 0.02 KS of OT pairing.
   2. Does expression conditioning help morphology prediction at all? Ridge regression from top-50 PCs to morphology features vs the full model on HEST-Bench breast. Falsified if ridge reaches 90% of the model's Pearson.

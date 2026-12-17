@@ -47,7 +47,7 @@ Genecorpus-104M: ~104M human single-cell transcriptomes across more tissues and 
 
 ## 7. Relevance to my research
 
-- Relation to [proposal](../00-plan/research-proposal.md): candidate backbone in **E2.1/E2.2**; quantization relevant to **E6.1** deployment.
+- Relation to [proposal](../00-plan/proposals/research-proposal.md): candidate backbone in **E2.1/E2.2**; quantization relevant to **E6.1** deployment.
 - Hypotheses:
   - H-GV1 (**E2.2**): 4-bit quantized V2 fine-tuned with LoRA matches full-precision macro-F1 within CI at ≤1k labels. Null: significant drop.
   - H-GV2 (**E2.1**): V2-316M zero-shot beats V1 but not HVG+PCA. Null: beats PCA.

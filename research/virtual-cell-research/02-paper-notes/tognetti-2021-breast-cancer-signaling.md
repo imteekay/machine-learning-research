@@ -40,7 +40,7 @@ Mass cytometry covers 62 breast cancer lines and five non-tumor breast lines, 34
 
 ## 7. Relevance to my research
 
-Use the [dataset entry](../03-data/datasets.md#tognetti-breast-cancer-signaling) to scope a possible protein-level extension to the [causal proposal](../00-plan/causal-research-proposal.md). First inventory pretreatment inputs and matched conditions across lines. A new experiment would predict held-out trajectory changes; reproducing the paper's IC50 task would answer a different question. **(my take)**
+Use the [dataset entry](../03-data/datasets.md#tognetti-breast-cancer-signaling) to scope a possible protein-level extension to the [causal proposal](../00-plan/proposals/causal-research-proposal.md). First inventory pretreatment inputs and matched conditions across lines. A new experiment would predict held-out trajectory changes; reproducing the paper's IC50 task would answer a different question. **(my take)**
 
 ## 8. Related work
 

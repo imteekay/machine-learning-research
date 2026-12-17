@@ -47,7 +47,7 @@ GRN inference: superior to SOTA on authors' atlas-level benchmarks; zero-shot de
 
 ## 7. Relevance to my research
 
-- Relation to [proposal](../00-plan/research-proposal.md): the proposal lists GRNs as a required concept; scPRINT is the natural FM baseline for **E2.3** (TF→target recovery) and contrasts with ATAC-derived regulatory info in **E3.1**/**E3.3**.
+- Relation to [proposal](../00-plan/proposals/research-proposal.md): the proposal lists GRNs as a required concept; scPRINT is the natural FM baseline for **E2.3** (TF→target recovery) and contrasts with ATAC-derived regulatory info in **E3.1**/**E3.3**.
 - Hypotheses:
   - H-SP1 (**E2.3**): scPRINT attention edges beat co-expression on CollecTRI AUPRC but not on edges validated by knockout effects in Perturb-seq (**E0.2** targets). Null: no difference in either.
   - H-SP2: an scPRINT GRN prior plus ATAC peak-gene links beats either alone for predicting which genes move after a TF knockout (**E3.3**/**E4.2**). Null: no additive gain.

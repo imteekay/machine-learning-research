@@ -56,7 +56,7 @@ scFM papers usually compare against weak baselines such as raw HVG + PCA. This p
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: it supports the "context, not scale" framing. If identity is mostly linear in well-normalized expression, the gain for the virtual cell must come from extra context (ATAC, niche), not from bigger expression-only pretraining. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: it supports the "context, not scale" framing. If identity is mostly linear in well-normalized expression, the gain for the virtual cell must come from extra context (ATAC, niche), not from bigger expression-only pretraining. **(my take)**
 - Hypotheses worth testing:
   - **E2.1 upgrade**: replace the HVG + PCA baseline with scTOP + whitened PCA + LR. H: the scGPT/Geneformer/UCE advantage in E2.1 shrinks to within CI. Null: the FM still wins by a CI-separated margin.
   - **E2.2**: H: the fine-tuning advantage only appears at ≤ 1k labels *if* the baseline is scTOP rather than raw PCA. Null: it disappears at all label sizes.

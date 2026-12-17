@@ -53,7 +53,7 @@ Norman (CRISPRa K562, ~100 single, 124 dual; 5,029 genes, top 1,000 evaluated, 4
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: named in E4.3 design as the flow-matching candidate. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: named in E4.3 design as the flow-matching candidate. **(my take)**
 - Hypotheses worth testing (each could become an experiment in `../04-experiments/`): (1) *H* (E4.3): scDFM recovers responder fractions within CI on Tahoe dose series where CPA does not; falsified if both miss. (2) *H*: removing the MMD term hurts E-distance but not MSE.
 
 ## 8. Related work

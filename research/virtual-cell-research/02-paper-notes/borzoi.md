@@ -42,7 +42,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: (my take) It is the cis prior that could be combined with a cell-state model (see [decima](decima.md), [scooby](scooby.md), [alphagenome](alphagenome.md)).
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: (my take) It is the cis prior that could be combined with a cell-state model (see [decima](decima.md), [scooby](scooby.md), [alphagenome](alphagenome.md)).
 - Hypotheses worth testing:
   1. Zero-shot Borzoi variant-effect scores on public fine-mapped GTEx/OneK1K eQTLs: falsified if effect-size Spearman does not exceed a distance-to-TSS baseline within held-out chromosomes.
   2. Borzoi tissue-delta predictions vs. Perturb-seq/CRISPRi knockdown of a TF binding site on K562 public data: falsified if sign agreement is at chance.

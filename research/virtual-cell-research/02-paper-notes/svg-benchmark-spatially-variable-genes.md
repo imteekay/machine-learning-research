@@ -46,7 +46,7 @@ No ground truth exists in real tissue, and earlier simulations used predefined c
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): E5.1/E5.4 (spatial context, masked-spot prediction) need a spatial-signal baseline; Moran's I is cheap, and the calibration protocol (shuffle spots, K-S distance) is a template for null tests of any spatial model score.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): E5.1/E5.4 (spatial context, masked-spot prediction) need a spatial-signal baseline; Moran's I is cheap, and the calibration protocol (shuffle spots, K-S distance) is a template for null tests of any spatial model score.
 - Hypotheses worth testing (public: DLPFC Visium, 12 samples):
   - **H1**: Moran's I computed on a kNN spatial graph for 2,000 top-scoring genes yields higher Leiden ARI on DLPFC than HVGs in at least 9 of 12 samples. Null: under 7 of 12.
   - **H2 (null test for spatial embeddings)**: for Novae or Nicheformer embeddings of DLPFC, the Moran's I of embedding dimensions drops to the shuffled-spot null level when spot coordinates are permuted; if it does not drop, the embedding's spatial structure comes from expression alone. Null: remains above the shuffled null.

@@ -1,6 +1,6 @@
 # Biology of the Cell for ML Researchers
 
-The biology that the paper notes in `../02-paper-notes/` take for granted, written for someone who knows ML but not biology. It complements, and does not repeat, [virtual-cell-foundation.md](./virtual-cell-foundation.md) (AIVC, UR/VI framing, zero-shot toy example) and [multi-omics-integration.md](./multi-omics-integration.md) (integration methods). The research goal is in [research-proposal.md](../00-plan/research-proposal.md); the phase plan is in [roadmap.md](../00-plan/roadmap.md).
+The biology that the paper notes in `../02-paper-notes/` take for granted, written for someone who knows ML but not biology. It complements, and does not repeat, [virtual-cell-foundation.md](./virtual-cell-foundation.md) (AIVC, UR/VI framing, zero-shot toy example) and [multi-omics-integration.md](./multi-omics-integration.md) (integration methods). The research goal is in [research-proposal.md](../00-plan/proposals/research-proposal.md); the phase plan is in [roadmap.md](../00-plan/roadmap.md).
 
 Conventions used here:
 

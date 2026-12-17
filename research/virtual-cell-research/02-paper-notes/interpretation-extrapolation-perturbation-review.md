@@ -47,7 +47,7 @@ Review; abstract-only.
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: "extrapolation" is the core of both hypotheses. The Master's claim is that ATAC context reduces extrapolation error to unseen knockouts and contexts (E4.1); the PhD claim is extrapolation to unseen niches (E5.3).
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: "extrapolation" is the core of both hypotheses. The Master's claim is that ATAC context reduces extrapolation error to unseen knockouts and contexts (E4.1); the PhD claim is extrapolation to unseen niches (E5.3).
 - Hypotheses worth testing:
   - **H-EXT-1 (additivity)**: the scGen-style assumption that a perturbation is a shared latent shift holds for some cell-type pairs and fails for others; failure correlates with chromatin-accessibility distance between types. Uses E4.5 + ATAC, and is a mechanism for why E4.1 might work.
   - **H-EXT-2 (split difficulty)**: error grows with distance between test and train contexts (in expression or ATAC space). If error is flat with distance, the model is predicting a generic response (check with E4.4).

@@ -50,7 +50,7 @@ Nine spatial datasets. Global gradients (7): reference is a 1-D axis, usually GA
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): E5.1 (niche context) needs a negative control, and this paper supplies a metric plus a clear "baseline wins" outcome to expect. Cross-link to [SAEs on scFMs](./scfm-sparse-autoencoders.md), which asks the same concept-validity question for regulation.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): E5.1 (niche context) needs a negative control, and this paper supplies a metric plus a clear "baseline wins" outcome to expect. Cross-link to [SAEs on scFMs](./scfm-sparse-autoencoders.md), which asks the same concept-validity question for regulation.
 - Hypotheses worth testing:
   - **H1 (E5.1 control)**: Novae embeddings with spatial coordinates (graph edges) permuted within tissue lose most of their global-gradient |rho| (drop above 0.3), while the gene-SAE baseline does not change. Null: the drop is under 0.1, i.e. Novae's gradient signal is expression-driven.
   - **H2 (selection-effect null)**: max |rho| of the SAE feature set against a randomly permuted DAM score is within 0.1 of the observed value for Nicheformer and scGPT-Spatial. If so, their local results are not distinguishable from noise.

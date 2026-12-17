@@ -48,7 +48,7 @@ Most FMs are non-spatial, and spatial ones are heavy and often evaluated only by
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: a cheap test bed for whether spatial context adds predictive information about a spot's expression beyond its own other genes (the niche-conditioning premise of the spatial module).
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: a cheap test bed for whether spatial context adds predictive information about a spot's expression beyond its own other genes (the niche-conditioning premise of the spatial module).
 - Hypotheses worth testing:
   1. Neighbour-mean ridge baseline: for HEST Visium samples, predict 30% masked genes from the spot's own remaining genes plus the mean of 14 neighbours with ridge. Falsified if it reaches within 0.02 R2 of the GCN (0.256) or beats it.
   2. Spatial context ablation: same GCN with neighbours shuffled across the tissue. Falsified if masked-gene R2 drops by less than 10% relative, meaning neighbours add little.

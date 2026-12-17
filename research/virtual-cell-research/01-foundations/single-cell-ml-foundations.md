@@ -219,7 +219,7 @@ Intuition
 
 ## 14. Falsifiable experiments tied to the roadmap
 
-Roadmap IDs from `../00-plan/roadmap.md`; thesis hypotheses from `../00-plan/research-proposal.md` (H1: ATAC context reduces OOD error for unseen knockouts).
+Roadmap IDs from `../00-plan/roadmap.md`; thesis hypotheses from `../00-plan/proposals/research-proposal.md` (H1: ATAC context reduces OOD error for unseen knockouts).
 
 | ID | Question from this file | Prediction that could fail | Decision rule |
 |---|---|---|---|

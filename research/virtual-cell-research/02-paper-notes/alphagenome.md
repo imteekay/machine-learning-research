@@ -41,7 +41,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: (my take) Upstream sequence prior; test whether it adds anything beyond expression-space virtual-cell models.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: (my take) Upstream sequence prior; test whether it adds anything beyond expression-space virtual-cell models.
 - Hypotheses worth testing:
   1. Score promoter/enhancer CRISPRi-tiling data (public Gasperini/Fulco K562 screens) with AlphaGenome vs Borzoi: falsified if AUPRC for enhancer-gene links is not higher than Borzoi's and an ABC-score baseline.
   2. Use AlphaGenome DNase/RNA deltas for SNVs in a K562 MPRA: falsified if it does not beat a k-mer baseline in Spearman.

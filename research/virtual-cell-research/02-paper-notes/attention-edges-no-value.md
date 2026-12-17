@@ -52,7 +52,7 @@ Tabula Sapiens, DLPFC, Replogle CRISPRi (K562, RPE1), Adamson CRISPRa, Shifrut T
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: any interpretability claim for the thesis model must clear gene-level baselines. It is also a template for E4.4-style shortcut checks.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: any interpretability claim for the thesis model must clear gene-level baselines. It is also a template for E4.4-style shortcut checks.
 - Hypotheses worth testing:
   - **E0.2 extension**: H: predicting a TF knockout's DE targets from DoRothEA edges adds AUROC over gene-level features (mean, variance, dropout). Null: no increment, as the paper found for attention.
   - **E4.2**: H: ATAC peak–gene links add incremental AUROC for DE-target prediction over gene-level features, unlike attention. Null: about zero increment. This is a direct test of "context adds causal information".

@@ -47,7 +47,7 @@ MAP baselines: CRISP, chemCPA, PRnet, trainMean, STATE. AetherCell: TranSiGen, P
 
 ## 7. Relevance to my research
 
-- Proposal link: the [research proposal](../00-plan/research-proposal.md)'s "virtually inject a drug" application needs drug conditioning; chromatin context is a missing axis in both.
+- Proposal link: the [research proposal](../00-plan/proposals/research-proposal.md)'s "virtually inject a drug" application needs drug conditioning; chromatin context is a missing axis in both.
 - Hypotheses worth testing:
   - E4.1 extension: ATAC context improves unseen-drug prediction in cell lines with distinct accessibility (falsified if gain equals RNA-only).
   - A trainMean + similar-drug kNN baseline reaches within 3 points of MAP on unprofiled drugs (falsified if MAP leads by more).

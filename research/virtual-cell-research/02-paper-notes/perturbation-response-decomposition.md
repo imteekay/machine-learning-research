@@ -47,7 +47,7 @@ Baselines: scGPT, MORPH, STATE, raw DepMap Ridge, additive models (Add+Resid, SA
 
 ## 7. Relevance to my research
 
-- Proposal link: the [research proposal](../00-plan/research-proposal.md) H1 claims ATAC context reduces OOD error; the interaction term (23.5%) is exactly where cell-specific chromatin should help.
+- Proposal link: the [research proposal](../00-plan/proposals/research-proposal.md) H1 claims ATAC context reduces OOD error; the interaction term (23.5%) is exactly where cell-specific chromatin should help.
 - Hypotheses worth testing:
   - E4.2: ATAC features (per cell line) explain a larger share of the interaction component than RNA-only context (falsified if the extra variance explained < 2 points).
   - E4.4: report all models on the template-removed target; a model's gain should survive removal of the global template.

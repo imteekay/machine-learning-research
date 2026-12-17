@@ -49,7 +49,7 @@ Qualitative: score trajectories across scenarios/integration levels. Batch ASW f
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: E1.1 and E2.5 both rank integrations/embeddings; their metric must not be silhouette-only.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: E1.1 and E2.5 both rank integrations/embeddings; their metric must not be silhouette-only.
 - Hypotheses worth testing:
   - **H1 (extends E1.1)**: on a public multi-site atlas (HLCA subset or NeurIPS BMMC), the rank order of 5 integrators (PCA, Harmony, scVI, scANVI, scPoli) by Batch ASW differs from the order by CiLISI, and the CiLISI order matches held-out-study cell-type label-transfer accuracy better (Spearman). Null: both orderings track label transfer equally.
   - **H2 (extends E2.5)**: Batch ASW of zero-shot scFM embeddings (Geneformer, scGPT) is within 0.05 of scVI while CiLISI separates them by more than 0.2. Null: the two metrics give the same gap.

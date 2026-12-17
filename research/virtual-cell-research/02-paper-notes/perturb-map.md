@@ -47,7 +47,7 @@ Abstract-only: per-KO effects on growth and immune composition; Tgfbr2 case stud
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): ground truth for the bystander/patch-and-border tasks.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): ground truth for the bystander/patch-and-border tasks.
 - Hypotheses worth testing:
   - **H-a (E5.2)**: with whole lesions held out, a spatial model predicts the first-ring neighbor response better than an isolated-cell model; effect shrinks beyond ~N um. Null: no ring effect.
   - **H-b**: a SpatialProp-trained-on-observational-data model, zero-shot on Perturb-map, predicts the sign of the TGFb-axis changes better than chance.

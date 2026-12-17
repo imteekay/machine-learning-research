@@ -49,7 +49,7 @@ Scsim simulations (about 1,000 genes x 5,000 cells); Alzheimer's entorhinal cort
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: the Master's E-distance metric compares distributions; CINEMA-OT gives per-cell matches so I can ask *which* cells respond. E3.3 needs per-cell response to regress on baseline motif accessibility; CINEMA-OT matching is a principled way to get it. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: the Master's E-distance metric compares distributions; CINEMA-OT gives per-cell matches so I can ask *which* cells respond. E3.3 needs per-cell response to regress on baseline motif accessibility; CINEMA-OT matching is a principled way to get it. **(my take)**
 - Hypotheses worth testing:
   - **H-cin1** (E3.3): per-cell CINEMA-OT effects for a TF knockout correlate with the cell's baseline motif accessibility (from matched control ATAC) more than effects from random matching. *Null*: equal partial R².
   - **H-cin2** (E4.3): training a distributional model on CINEMA-OT pairs instead of unpaired distributions improves responder/non-responder recovery (bimodality of predicted effect). *Null*: no change.

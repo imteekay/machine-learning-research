@@ -39,7 +39,7 @@ Abstract-only: not retrieved. GitHub README (code) lists only analysis scripts: 
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): protein layer for the multi-modal generative module; supports the "RNA is not enough" argument.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): protein layer for the multi-modal generative module; supports the "RNA is not enough" argument.
 - Hypotheses worth testing:
   - **H-a (E3.x/E4.x)**: RNA-predicted drug responses correlate poorly with measured protein responses for post-transcriptionally regulated proteins; a protein-trained model closes the gap. Null: same.
   - **H-b**: leave-one-compound-out performance is within CI of a mean baseline.

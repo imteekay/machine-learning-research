@@ -4,7 +4,7 @@
 
 Conventions used in this note:
 - **(paper)** = stated in the paper; **(code)** = read from the GitHub repo; **(my take)** = my own inference/suggestion, not a claim of the authors.
-- Builds on [Virtual Cell Foundation](../01-foundations/virtual-cell-foundation.md) (UR + Virtual Instruments framing) and feeds the PhD part of the [research proposal](../00-plan/research-proposal.md) (tissue-level world model).
+- Builds on [Virtual Cell Foundation](../01-foundations/virtual-cell-foundation.md) (UR + Virtual Instruments framing) and feeds the PhD part of the [research proposal](../00-plan/proposals/research-proposal.md) (tissue-level world model).
 
 ---
 

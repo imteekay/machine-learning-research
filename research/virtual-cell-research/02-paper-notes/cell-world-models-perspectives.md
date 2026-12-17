@@ -47,7 +47,7 @@ None retrieved. Not empirical.
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): framing and citations for the tissue world model.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): framing and citations for the tissue world model.
 - Hypotheses worth testing:
   - **H-a (E6.4)**: models satisfying the "simulate under intervention" definition show lower multi-step error than one-step predictors; else the definition adds no predictive content.
 

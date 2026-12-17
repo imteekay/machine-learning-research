@@ -47,7 +47,7 @@ abstract-only: no numbers recorded; strength of baselines (additive model, linea
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: orthogonal to H1 (no context) but its basal/salient split is a template for adding ATAC to the basal part in E4.1. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: orthogonal to H1 (no context) but its basal/salient split is a template for adding ATAC to the basal part in E4.1. **(my take)**
 - Hypotheses worth testing (each could become an experiment in `../04-experiments/`): (1) *H*: scLAMBDA's gain over the additive model is concentrated in epistatic pairs; falsified if gains are uniform or absent there. (2) *H*: conditioning the basal latent on ATAC improves combination prediction in Perturb-multiome.
 
 ## 8. Related work

@@ -47,7 +47,7 @@ Numbers above plus **(paper)**: Weinreb W2 d4 1.5133 vs scratch 1.6387, PI-SDE 1
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): evidence that dynamics pretraining helps perturbation prediction; named in E6.4.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): evidence that dynamics pretraining helps perturbation prediction; named in E6.4.
 - Hypotheses worth testing:
   - **H-a (E6.4)**: Chreode applied recursively has higher horizon-k error than a latent-space rollout (CellOS-style). Null: equal.
   - **H-b (E4.x)**: Chreode embeddings in GEARS beat a PCA-embedding GEARS on Norman; else the gain is just a better embedding.

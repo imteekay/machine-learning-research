@@ -49,7 +49,7 @@ Unconditional: 629,701 PBS control PBMCs (PARSE), 2.6M cells from eight CELLxGEN
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): candidate generative module of the 3-module design (cited there).
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): candidate generative module of the 3-module design (cited there).
 - Hypotheses worth testing:
   - **H-a (E4.x)**: on held-out cell-type x perturbation cells, diffusion sampling beats mean-shift baselines on distributional E-distance but not on mean-level Pearson-delta.
   - **H-b (E6.4)**: applying it recursively over time compounds error like other one-step models.

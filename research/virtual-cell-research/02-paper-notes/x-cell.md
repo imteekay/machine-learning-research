@@ -47,7 +47,7 @@ Pearson Δ 0.51 (iPSC held-out); scaling curves; T-cell validation. The project 
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: if scale alone closes the OOD-context gap, H1's argument for explicit epigenetic context weakens; X-Cell is the 'scale' arm of 'context vs scale'. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: if scale alone closes the OOD-context gap, H1's argument for explicit epigenetic context weakens; X-Cell is the 'scale' arm of 'context vs scale'. **(my take)**
 - Hypotheses worth testing (each could become an experiment in `../04-experiments/`): (1) *H*: X-Cell-Mini + ATAC context beats X-Cell-Mini alone on held-out contexts; falsified if no gain. (2) *H*: residual Pearson (Systema) saturates at much smaller model size than raw loss.
 
 ## 8. Related work

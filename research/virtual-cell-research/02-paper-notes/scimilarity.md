@@ -47,7 +47,7 @@ Case study: fibrosis-associated macrophages across diseases; experimental valida
 
 ## 7. Relevance to my research
 
-- Relation to [proposal](../00-plan/research-proposal.md): enables choosing perturbation contexts that resemble patient cells (Phase 4→6), and is a donor-identifiability concern for **E1.3**.
+- Relation to [proposal](../00-plan/proposals/research-proposal.md): enables choosing perturbation contexts that resemble patient cells (Phase 4→6), and is a donor-identifiability concern for **E1.3**.
 - Hypotheses:
   - H-SC1: perturbation responses measured in the in vitro system ranked most similar by SCimilarity transfer to patient-like cells better (lower E-distance in **E4.1**-style evaluation) than in a random/lower-ranked cell line. Null: no rank-dependence.
   - H-SC2 (**E1.3**): SCimilarity nearest neighbours re-identify the donor above chance across studies. Null: chance-level.

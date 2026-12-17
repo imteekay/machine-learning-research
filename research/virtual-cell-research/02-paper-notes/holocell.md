@@ -56,7 +56,7 @@ Human-Multi-Omics-Corpus (HMOC-468M): ~67.9M transcriptomes, 11.4M epigenomes, 3
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: it tests the "scale" side of "context not scale". If HoloCell's ATAC conditioning does not reduce OOD perturbation error, that weakens the Master's H at scale; if it does, my contribution must be a cleaner causal evaluation (E4.1, E4.4). Its unpaired alignment is a candidate module for E3.2. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: it tests the "scale" side of "context not scale". If HoloCell's ATAC conditioning does not reduce OOD perturbation error, that weakens the Master's H at scale; if it does, my contribution must be a cleaner causal evaluation (E4.1, E4.4). Its unpaired alignment is a candidate module for E3.2. **(my take)**
 - Hypotheses worth testing:
   - **H-holo1**: HoloCell RNA-conditioned-on-ATAC predictions improve more for TF-driven, cell-type-specific genes than housekeeping genes (E3.1 design applied to a pretrained model). *Null*: uniform gain.
   - **H-holo2**: zeroing accessibility at a TF's motif sites in HoloCell input shifts predicted RNA of that TF's known targets (E0.2-style target sets) more than random gene sets. *Null*: no target enrichment.

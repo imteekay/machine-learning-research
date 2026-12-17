@@ -49,7 +49,7 @@ See the research summary. Quantitative scIB values are in Fig. 2b and Supplement
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): Phase 2 backbone choice. Always report batch metrics for zero-shot embeddings and a batch-centered variant; the batch tokens in [Nicheformer](./nicheformer.md) did not rescue it here.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): Phase 2 backbone choice. Always report batch metrics for zero-shot embeddings and a batch-centered variant; the batch tokens in [Nicheformer](./nicheformer.md) did not rescue it here.
 - Hypotheses worth testing (extend [E2.1](../04-experiments/E2.1-mini-scgpt-vs-pca/README.md) and E2.5):
   - **H1**: per-batch mean-centering closes at least half of the batch-probe-accuracy gap between zero-shot scGPT/Geneformer embeddings and scVI on the HLCA assay-batch pair, but does not close it. Null: centering closes it fully or not at all.
   - **H2 (composition control)**: centering within cell type (using labels) recovers more cell-type alignment than global per-batch centering. Null: no difference, which would say composition is not the issue.

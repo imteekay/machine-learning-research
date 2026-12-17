@@ -47,7 +47,7 @@ Abstract-only. Qualitative findings as in the TL;DR. Whether PCA/HVG baselines a
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: supports evaluating context models per task and per stratum (E4.2) rather than by one aggregate.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: supports evaluating context models per task and per stratum (E4.2) rather than by one aggregate.
 - Hypotheses worth testing:
   - **E2.1 robustness arm**: H: the scFM advantage over PCA (if any) shrinks under class imbalance and gene-panel subsampling (e.g., restricting to a 500-gene targeted panel as in spatial data). Null: rankings are stable.
   - **E5.3 link**: H: rank stability across gene-panel subsampling predicts which embedding transfers to spatial (Xenium-like) panels. Null: no relation.

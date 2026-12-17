@@ -47,7 +47,7 @@ Eleven datasets, about 13 million cells: nine transcriptomic (Replogle, Nakatake
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): E0.2 (TF-knockout targets), E0.5 (co-expression vs intervention) and E2.3 (scFM SAE: pathways vs regulation). geneRNIB provides a ready scorer and controls.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): E0.2 (TF-knockout targets), E0.5 (co-expression vs intervention) and E2.3 (scFM SAE: pathways vs regulation). geneRNIB provides a ready scorer and controls.
 - Hypotheses worth testing (public: Replogle K562 essential, Norman):
   - **H1 (E0.5)**: on Replogle K562, a plain Pearson-correlation GRN scores within 10% of GRNBoost2 on the TF-recovery metric, and a scGPT attention-derived GRN scores below Pearson. Null: the FM network beats Pearson by more than 10%.
   - **H2 (density confound)**: matching edge counts (top-k equal across methods) removes Pearson's regression advantage. Null: advantage remains, so it is not density.

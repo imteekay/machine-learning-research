@@ -53,7 +53,7 @@ Preprint: 31 cancer types, 18,227 patient-level bulk samples, 239,797 single cel
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: the Master's model predicts RNA (+ATAC); scTranslator is an off-the-shelf decoder that would let E4.1 outputs be read at the protein level, which is what a drug-discovery use case needs. It is also an analogue of the E3.2 "impute the missing modality" module, but for protein. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: the Master's model predicts RNA (+ATAC); scTranslator is an off-the-shelf decoder that would let E4.1 outputs be read at the protein level, which is what a drug-discovery use case needs. It is also an analogue of the E3.2 "impute the missing modality" module, but for protein. **(my take)**
 - Hypotheses worth testing:
   - **H-sct1**: scTranslator's protein predictions beat a cell-type-mean baseline *within* cell types (Pearson on residuals). *Null*: within-type correlation ≈ 0, i.e. it is a classifier in disguise. Design: CITE-seq PBMC, stratify by annotation.
   - **H-sct2**: feeding RNA predicted by an E4.1 model through scTranslator yields protein fold-changes that agree in sign with measured ECCITE-seq/Perturb-CITE-seq protein changes above chance. *Null*: sign agreement ≈ 50%.

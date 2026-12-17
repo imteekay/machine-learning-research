@@ -47,7 +47,7 @@ Abstract-only; no numbers or baselines list. Perturbation-response baselines (me
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): JEPA candidate for the latent dynamics module.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): JEPA candidate for the latent dynamics module.
 - Hypotheses worth testing:
   - **H-a (E6.4)**: latent rollouts keep lower E-distance at horizon k than recursive one-step generation on time-course perturbation data. Null: equal.
   - **H-b**: removing LLM-JEPA alignment does not change perturbation-response error (scale, not objective, drives gains).

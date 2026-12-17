@@ -85,7 +85,7 @@ Pretrained backbones are the best DNA encoders for sequence-to-label tasks (matc
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: supports the "controls first" stance used in perturbation evals ([PerturBench](./perturbench.md), [Systema](./systema.md)) and extends it to sequence models: trivial baselines + entity-grouped splits + seed noise.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: supports the "controls first" stance used in perturbation evals ([PerturBench](./perturbench.md), [Systema](./systema.md)) and extends it to sequence models: trivial baselines + entity-grouped splits + seed noise.
 - Hypotheses worth testing:
   - **H**: on a DNA-sequence task, a k-mer / GC / random-init baseline is within seed noise of a pretrained gLM on at least one standard task. (Proposed in the roadmap under [Evaluation Science](../00-plan/roadmap.md#evaluation-science).)
   - **H**: reported gLM ranks change when the layer or probe is chosen on validation instead of test.

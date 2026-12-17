@@ -43,7 +43,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: (my take) Tests whether sequence-conditioned cell-state models help predict unseen-context response; complements [perturb-multiome](perturb-multiome.md) and [epiagent](epiagent.md).
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: (my take) Tests whether sequence-conditioned cell-state models help predict unseen-context response; complements [perturb-multiome](perturb-multiome.md) and [epiagent](epiagent.md).
 - Hypotheses worth testing:
   1. On public 10x PBMC multiome, compare scooby-style in silico TF-motif deletion scores against a TF CRISPRi Perturb-seq effect (Replogle K562 essential TFs): falsified if rank correlation is not above a TF-expression-only baseline.
   2. Leave-one-lineage-out on NeurIPS bone marrow: falsified if held-out-lineage Pearson drops below the 100-NN pseudobulk baseline.

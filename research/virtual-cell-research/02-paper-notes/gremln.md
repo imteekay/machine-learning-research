@@ -41,7 +41,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: (my take) Tests whether network priors help generalization to unseen perturbations.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: (my take) Tests whether network priors help generalization to unseen perturbations.
 - Hypotheses worth testing:
   1. Ablate the GRN (random graph with matched degree) when fine-tuning on Norman or Replogle data: falsified if Pearson-delta is unchanged.
   2. Compare ARACNe edges to public ChIP-seq/CRISPRi-derived TF targets: falsified if precision is not above co-expression-only edges.

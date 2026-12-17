@@ -47,7 +47,7 @@ Metrics: normalized MSE and 1-PCC on the top 20 DEGs. Headline: about half the e
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: relevant to the *unseen knockout* split of E4.1 and to E4.4 (shortcut check); it has no context input, so it cannot address unseen cell contexts. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: relevant to the *unseen knockout* split of E4.1 and to E4.4 (shortcut check); it has no context input, so it cannot address unseen cell contexts. **(my take)**
 - Hypotheses worth testing (each could become an experiment in `../04-experiments/`): (1) *H*: ridge(GenePT) is within 10% of Scouter's error on Norman; falsified if Scouter is clearly better. (2) *H*: Scouter's advantage shrinks after Systema-style residualization (E4.4).
 
 ## 8. Related work

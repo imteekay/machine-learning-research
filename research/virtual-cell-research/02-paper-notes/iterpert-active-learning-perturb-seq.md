@@ -46,7 +46,7 @@ K562 CRISPRi Perturb-seq, 2,058 essential-gene perturbations; random 205-perturb
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: it is the cheapest form of the closed-loop idea (model chooses experiments), and a direct test of whether priors from other modalities carry information about perturbation similarity.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: it is the cheapest form of the closed-loop idea (model chooses experiments), and a direct test of whether priors from other modalities carry information about perturbation similarity.
 - Hypotheses worth testing:
   1. On the public K562 essential screen, random selection with a mean-delta predictor vs IterPert-style selection with GEARS: falsified if mean-delta plus random sampling after 500 perturbations reaches within 5% of GEARS-IterPert MSE on top-20 DE genes.
   2. Prior ablation with free priors only (ESM-2, node2vec/STRING, co-expression): falsified if the fused free priors do not beat random selection by at least 20% in round-1 MSE.

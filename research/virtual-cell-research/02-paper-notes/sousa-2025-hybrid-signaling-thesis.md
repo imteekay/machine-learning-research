@@ -40,7 +40,7 @@ The thesis progresses from a synthetic network, to synthetic observations from a
 
 ## 7. Relevance to my research
 
-The narrow extension is to audit the panel for matching markers, treatments, time points and independent replicates across lines. If coverage is adequate, compare the hybrid with simpler baselines on held-out lines under the same information rules. Evaluate the pathway time course directly, not sensitivity or RNA prediction. This would complement, not replace, the [proposal's CD4+ donor test](../00-plan/causal-research-proposal.md). **(my take)**
+The narrow extension is to audit the panel for matching markers, treatments, time points and independent replicates across lines. If coverage is adequate, compare the hybrid with simpler baselines on held-out lines under the same information rules. Evaluate the pathway time course directly, not sensitivity or RNA prediction. This would complement, not replace, the [proposal's CD4+ donor test](../00-plan/proposals/causal-research-proposal.md). **(my take)**
 
 ## 8. Related work
 

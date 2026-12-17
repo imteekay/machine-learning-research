@@ -47,7 +47,7 @@ Cell type classification cross-species (up to 685 My distance), zero-shot human 
 
 ## 7. Relevance to my research
 
-- Relation to [proposal](../00-plan/research-proposal.md): candidate backbone for cross-species transfer in Phase 4/6; zero-shot disease detection connects to **E6.1** (clinical value).
+- Relation to [proposal](../00-plan/proposals/research-proposal.md): candidate backbone for cross-species transfer in Phase 4/6; zero-shot disease detection connects to **E6.1** (clinical value).
 - Hypotheses:
   - H-TF1: TranscriptFormer's log-likelihood of a cell flags disease states (AUROC) better than a PCA-reconstruction-error baseline on a held-out human cohort with donor split. Null: no difference.
   - H-TF2: adding mouse Perturb-seq data, via TranscriptFormer's shared space, reduces error on held-out human knockouts in **E4.1**-style splits. Null: no gain vs human-only training.

@@ -47,7 +47,7 @@ Baselines: Mean, Linear, CPA, STATE, CellFlow, Squidiff; metrics via Cell-Eval (
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: connects to H1: if ATAC explains hidden variation, PerturbDiff's sample spread should shrink when conditioned on it. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: connects to H1: if ATAC explains hidden variation, PerturbDiff's sample spread should shrink when conditioned on it. **(my take)**
 - Hypotheses worth testing (each could become an experiment in `../04-experiments/`): (1) *H*: conditioning on ATAC reduces PerturbDiff's predictive variance across replicate-like contexts; falsified if unchanged. (2) *H* (E4.3): it beats scDFM on E-distance for heterogeneous responses.
 
 ## 8. Related work

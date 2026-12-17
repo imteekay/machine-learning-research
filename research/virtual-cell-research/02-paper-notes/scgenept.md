@@ -47,7 +47,7 @@ abstract-only: reports gains over scGPT without language embeddings; no headline
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: a direct competitor to H1: if text priors already close the OOD gap for unseen knockouts, the ATAC contribution in E4.1 must be shown *on top of* text embeddings, not instead. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: a direct competitor to H1: if text priors already close the OOD gap for unseen knockouts, the ATAC contribution in E4.1 must be shown *on top of* text embeddings, not instead. **(my take)**
 - Hypotheses worth testing (each could become an experiment in `../04-experiments/`): (1) *H*: in E4.1, adding GenePT embeddings to the RNA-only arm shrinks but does not eliminate the ATAC gain; falsified if RNA+text ≈ RNA+text+ATAC. (2) *H*: the text benefit decays with gene annotation depth (stratify by PubMed count, as in E4.2); falsified if the gain is flat.
 
 ## 8. Related work

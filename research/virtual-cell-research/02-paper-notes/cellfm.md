@@ -53,7 +53,7 @@ About 102.3M human cells from 19,914 samples (GEO, ENA, GSA, ImmPort), 46.3M fro
 
 ## 7. Relevance to my research
 
-- Relation to [proposal](../00-plan/research-proposal.md): informs **E1.2** (curation vs size) and the RNA-only arm of **E4.1**.
+- Relation to [proposal](../00-plan/proposals/research-proposal.md): informs **E1.2** (curation vs size) and the RNA-only arm of **E4.1**.
 - Hypotheses:
   - H-CF1 (**E1.2**/**E2.2**): at matched compute, a model trained on a curated 10M subset matches CellFM on annotation macro-F1. Null: CellFM wins beyond CI.
   - H-CF2 (**E4.4**): CellFM's perturbation advantage vanishes after Systema correction for systematic variation. Null: advantage persists.

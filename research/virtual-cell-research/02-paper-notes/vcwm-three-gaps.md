@@ -47,7 +47,7 @@ Qualitative gap demonstrations only, per abstract; numbers not retrieved.
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): the PhD's tissue world model must pass these gaps; frames E6.4.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): the PhD's tissue world model must pass these gaps; frames E6.4.
 - Hypotheses worth testing:
   - **H-a (E6.4)**: iterating a one-step endpoint predictor k times loses closure (error grows super-linearly) while a latent JEPA-style rollout does not. Null: equal compounding.
   - **H-b**: FM embeddings add no future-fate signal beyond PCA on time-course data (linear probe of clonal fate).

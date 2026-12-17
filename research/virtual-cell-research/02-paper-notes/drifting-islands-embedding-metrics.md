@@ -52,7 +52,7 @@ scIB bio-conservation rewards the most granular label partition, so an embedding
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: Evaluation Science track. Any "context helps" claim judged by embedding metrics needs a metric that cannot be gamed by supervision.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: Evaluation Science track. Any "context helps" claim judged by embedding metrics needs a metric that cannot be gamed by supervision.
 - Hypotheses worth testing:
   - **E1.1 add-on**: report scGraph next to scIB. H: scANVI/scPoli (label-using) rank higher than scVI on scIB but not on scGraph on a dataset where batches are developmental stages or donors with biology. Null: both rank the same.
   - **E2.1 add-on**: H: an Islander-style 3-layer MLP trained on coarse labels (no holdout) beats every zero-shot scFM on scIB bio-conservation (saturation check). Null: the scFMs still win.

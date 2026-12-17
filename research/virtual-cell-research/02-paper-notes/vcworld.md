@@ -47,7 +47,7 @@ Baselines: GAT, scVI, CPA, STATE, random. Average DE F1: VCWorld 0.63, GAT 0.49,
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): candidate prior/mechanism module; ties to the AI-agents track.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): candidate prior/mechanism module; ties to the AI-agents track.
 - Hypotheses worth testing:
   - **H-a (E4.x)**: on post-cutoff perturbations, VCWorld's advantage over a mean/linear baseline vanishes (contamination test). Null: advantage persists.
   - **H-b (E6.4)**: stepwise cascade order matches immediate-early before late programs on time-course data.

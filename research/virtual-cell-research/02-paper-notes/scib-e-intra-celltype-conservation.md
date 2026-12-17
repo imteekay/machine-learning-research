@@ -44,7 +44,7 @@ Immune cells, pancreas, NeurIPS 2021 BMMC (benchmarking); Human Lung Cell Atlas 
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: E1.1 (integration without erasing disease). scIB-E's intra-type category is the right metric family, and the PCR-comparison and Jaccard indices are cheap to add.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: E1.1 (integration without erasing disease). scIB-E's intra-type category is the right metric family, and the PCR-comparison and Jaccard indices are cheap to add.
 - Hypotheses worth testing (public data: HLCA core or a COVID/IFN PBMC dataset):
   - **H1**: as supervised-contrastive weight rises (0, 10, 50, 100), within-cell-type separability of disease vs healthy cells (AUROC of a logistic probe inside the cell type) falls monotonically, while scIB total rises. Null: probe AUROC is flat.
   - **H2**: the PCR comparison-batch index tracks the within-type disease AUROC (Spearman above 0.6) across the 16 methods. Null: no correlation, which would say PCR comparison is not a disease-signal proxy.

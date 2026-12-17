@@ -49,7 +49,7 @@ Review; abstract-only.
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: the Master's metric is E-distance between predicted and observed populations, which is a natural fit for FM. A flow conditioned on RNA+ATAC is one candidate architecture for E4.1.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: the Master's metric is E-distance between predicted and observed populations, which is a natural fit for FM. A flow conditioned on RNA+ATAC is one candidate architecture for E4.1.
 - Hypotheses worth testing:
   - **H-FM-1 (distributional value, E4.3)**: on a dataset with known responder heterogeneity (e.g. variable knockdown efficiency), a conditional FM model gets lower E-distance than a mean-shift baseline, while MSE on the mean is equal. *Null*: E-distance also equal.
   - **H-FM-2 (context as condition)**: adding ATAC-derived context to the FM condition lowers E-distance on unseen cell contexts. This is E4.1 with a distributional model.

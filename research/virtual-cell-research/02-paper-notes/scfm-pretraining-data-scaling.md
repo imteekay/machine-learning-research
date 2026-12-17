@@ -47,7 +47,7 @@ A 22.2M-cell pretraining corpus (source not confirmed, likely CELLxGENE-derived)
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: strong support for "context, not scale". It also supports E1.2 (curation over size).
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: strong support for "context, not scale". It also supports E1.2 (curation over size).
 - Hypotheses worth testing:
   - **E1.2**: H: a uniformly processed 1M-cell subset matches a heterogeneous 10M set on unseen-donor annotation. Null: more data wins by a CI-separated margin.
   - **Task-dependent plateau**: H: the plateau point (cells at which gain < CI) is *later* for perturbation tasks than for annotation. Null: same plateau point. A cheap version: pretrain a mini model on 10k/100k/1M cells and evaluate both task types.

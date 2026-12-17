@@ -51,7 +51,7 @@ Nine spatial datasets, mostly mouse brain (MERFISH, ISS, STARmap) plus one human
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): direct precedent for the spatial module and the "propagation" hypothesis; its tie with the k-hop mean is the bar to beat.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): direct precedent for the spatial module and the "propagation" hypothesis; its tie with the k-hop mean is the bar to beat.
 - Hypotheses worth testing:
   - **H-a (E5.1/E5.2)**: on Perturb-map lesions, a k-hop mean baseline matches SpatialProp on first-ring neighbors; a model with directional/signaling kernels beats both. Null: no gain.
   - **H-b (E5.2)**: SpatialProp's CES gain vanishes when evaluated on held-out *tissue types* (E5.3), indicating niche memorization.

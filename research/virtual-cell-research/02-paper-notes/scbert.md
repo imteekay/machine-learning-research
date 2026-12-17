@@ -56,7 +56,7 @@ Abstract-only for numbers: I could not access the full text (Nature paywall; bio
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: scBERT is listed as a foundational model in the Master's plan. It is a candidate backbone for the Phase 2 rung (do scFM embeddings beat PCA?), but its coarse binning makes it a poor fit for predicting subtle knockout effects in E4.1.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: scBERT is listed as a foundational model in the Master's plan. It is a candidate backbone for the Phase 2 rung (do scFM embeddings beat PCA?), but its coarse binning makes it a poor fit for predicting subtle knockout effects in E4.1.
 - Hypotheses worth testing:
   - **H-SCB-1 (E2.1/E2.2)**: fine-tuned scBERT beats PCA + logistic regression on annotation only when labeled cells per class are below ~100; with more labels the gap is within seed variance.
   - **H-SCB-2 (binning cost)**: re-encoding a perturbation dataset with 7 bins and then measuring how many known DE genes still differ between control and knockout cells. If many effects vanish after binning, binned-token models cannot represent them (relevant for backbone choice in E4.1).

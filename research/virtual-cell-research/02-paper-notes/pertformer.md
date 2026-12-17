@@ -49,7 +49,7 @@ Headline relative gains 20.9-480.2%; baselines, metrics and splits abstract-only
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: a candidate test of the Master's H at scale. If PertFormer with chromatin input beats its RNA-only ablation on OOD knockouts, H is supported by someone else's model and my work should focus on mechanism (E4.2) and shortcut checks (E4.4). If it does not beat the mean baseline, that motivates E4.1's careful baselines. **(my take)**
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: a candidate test of the Master's H at scale. If PertFormer with chromatin input beats its RNA-only ablation on OOD knockouts, H is supported by someone else's model and my work should focus on mechanism (E4.2) and shortcut checks (E4.4). If it does not beat the mean baseline, that motivates E4.1's careful baselines. **(my take)**
 - Hypotheses worth testing:
   - **H-pf1** (E4.4): PertFormer's zero-shot predictions on Norman/Replogle unseen knockouts do not beat a perturbation-mean baseline after Systema correction. *Null (for my H)*: it beats it by > CI.
   - **H-pf2** (E4.1 ablation): dropping the ATAC input from PertFormer increases OOD error. *Null*: no change.

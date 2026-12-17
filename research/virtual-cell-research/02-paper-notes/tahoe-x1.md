@@ -47,7 +47,7 @@ DepMap essentiality, MSigDB Hallmark recovery, and perturbation tasks. **(second
 
 ## 7. Relevance to my research
 
-- Relation to [proposal](../00-plan/research-proposal.md): a bridge between Phase 2 and **E4.1**; answers whether perturbation pretraining beats adding ATAC context.
+- Relation to [proposal](../00-plan/proposals/research-proposal.md): a bridge between Phase 2 and **E4.1**; answers whether perturbation pretraining beats adding ATAC context.
 - Hypotheses:
   - H-TX1 (**E4.1**): Tahoe-x1 embeddings reduce error on unseen genetic knockouts (Replogle) vs observational-only FM of similar size. Null: no gain (drug pretraining doesn't transfer to CRISPR).
   - H-TX2 (**E4.4**): Tahoe-x1's perturbation advantage on unseen cell lines disappears against a "mean response of the drug" baseline. Null: advantage persists.

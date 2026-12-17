@@ -51,7 +51,7 @@ Replogle: 2,023 genetic perturbations across K562, RPE1, Jurkat, HepG2; 2,000 HV
 
 ## 7. Relevance to my research
 
-- Proposal link: a cheap post-hoc step on the [research proposal](../00-plan/research-proposal.md) H1 model to optimize DE-AUPRC or distributional metrics.
+- Proposal link: a cheap post-hoc step on the [research proposal](../00-plan/proposals/research-proposal.md) H1 model to optimize DE-AUPRC or distributional metrics.
 - Hypotheses worth testing:
   - E4.3: RL with a responder-fraction reward improves responder recovery without lowering Pearson delta (falsified if it degrades >2 points).
   - E4.4: reward-optimized models do not improve against a mean baseline when the reward is systematic-variation-controlled.

@@ -53,7 +53,7 @@ Review; no new results. It relays small-scale comparisons (e.g. CellOracle over 
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: its call for multi-omic perturbation data and causal ML is exactly the Master's setup (Perturb-multiome, E3.3, E4.1). Its spatial direction is the PhD setup (Perturb-map, E5.2).
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: its call for multi-omic perturbation data and causal ML is exactly the Master's setup (Perturb-multiome, E3.3, E4.1). Its spatial direction is the PhD setup (Perturb-map, E5.2).
 - Hypotheses worth testing:
   - **H-MR-1 (GRN prior vs ATAC)**: a GRN-informed model whose prior comes from cell-type-specific ATAC peak-gene links beats the same model with a generic (non-cell-type) GRN prior on unseen knockouts. This separates "any network prior helps" from "context-specific chromatin helps" (E4.1/E4.2).
 

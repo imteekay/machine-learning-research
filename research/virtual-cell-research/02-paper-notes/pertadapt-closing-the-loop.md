@@ -47,7 +47,7 @@ Baselines: scGPT, GeneCompass, scFoundation, AIDO.Cell (native FT), GEARS, PCA-l
 
 ## 7. Relevance to my research
 
-- Proposal link: the adapter pattern is the natural place to inject ATAC context for the [research proposal](../00-plan/research-proposal.md) H1 (E4.1): a second frozen encoder feeding the same masked attention.
+- Proposal link: the adapter pattern is the natural place to inject ATAC context for the [research proposal](../00-plan/proposals/research-proposal.md) H1 (E4.1): a second frozen encoder feeding the same masked attention.
 - Hypotheses worth testing:
   - E4.1: an adapter masked by ATAC peak-gene links beats the GO mask on unseen knockouts (falsified if GO mask >= ATAC mask).
   - E2-style: PertAdapt backbone ablation (frozen vs random init) shows pretraining matters (falsified if random init within 3%).

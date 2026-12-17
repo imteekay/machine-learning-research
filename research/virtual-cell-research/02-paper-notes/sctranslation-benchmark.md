@@ -52,7 +52,7 @@ Eight datasets: GSE126074 adult cortex SNARE-seq (10,309 cells), GSE126074 P0 co
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): E3.2/E3.3/E3.4 (RNA↔ATAC) need an evaluation that cannot be satisfied by cell-type means.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): E3.2/E3.3/E3.4 (RNA↔ATAC) need an evaluation that cannot be satisfied by cell-type means.
 - Hypotheses worth testing:
   - **H1 (E3.4)**: on the PBMC 10x Multiome set, predicted RNA→ATAC from the best scTranslation method does not beat the cell-type-mean accessibility profile on within-cell-type per-cell correlation. Null: it beats it by more than 0.05 PCC.
   - **H2 (donor holdout)**: on CITE-seq BMMC (12 donors), donor-held-out PCC is more than 0.1 lower than stratified-CV PCC for the best model. Null: within 0.02.

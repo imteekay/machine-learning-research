@@ -47,7 +47,7 @@ Abstract-only. The direction is that the FMs score below Seurat v5. I could not 
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: it directly motivates the "context, not scale" hypothesis and Master's H1 (E4.1).
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: it directly motivates the "context, not scale" hypothesis and Master's H1 (E4.1).
 - Hypotheses worth testing:
   - **Noise-robustness sub-experiment for E2.1**: corrupt counts by binomial thinning (depth 100% → 10%) instead of Gaussian noise. H: FM annotation accuracy degrades *faster* than Seurat/PCA. Null: equal slopes.
   - **E3.1 link**: H: adding ATAC to a classifier flattens the degradation curve under RNA thinning more than doubling the RNA pretraining data does.

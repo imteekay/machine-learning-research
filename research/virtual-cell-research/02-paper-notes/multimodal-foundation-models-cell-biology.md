@@ -49,7 +49,7 @@ Perspective, no experiments. Abstract-only for any evaluation recommendations.
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md) hypotheses: the Master's hypothesis is a narrow, testable version of this vision: does adding ATAC to an RNA model reduce OOD perturbation error (E4.1)? Phase 3 (E3.1, E3.2) checks the preconditions: that ATAC carries regulatory information not in RNA, and that cells can be matched across modalities.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md) hypotheses: the Master's hypothesis is a narrow, testable version of this vision: does adding ATAC to an RNA model reduce OOD perturbation error (E4.1)? Phase 3 (E3.1, E3.2) checks the preconditions: that ATAC carries regulatory information not in RNA, and that cells can be matched across modalities.
 - Hypotheses worth testing:
   - **H-MM-1 (paired vs unpaired)**: an RNA+ATAC model pretrained on paired Multiome cells beats one aligned on unpaired RNA and ATAC data in E4.1. *Null*: no difference, which would mean unpaired atlases are enough.
   - **H-MM-2 (cross-modal transfer)**: pretraining with ATAC, then fine-tuning and testing on RNA only, still lowers unseen-knockout error compared with RNA-only pretraining. If yes, ATAC acts as a training signal even where it is not measured.

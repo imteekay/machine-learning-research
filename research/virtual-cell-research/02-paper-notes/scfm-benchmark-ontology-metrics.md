@@ -55,7 +55,7 @@ Integration: Pancreas, Immune (human), HLCA core, Tabula Sapiens (24 tissues, 15
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): Phase 2 backbone selection and the Evaluation Science track. A frozen-embedding, ontology-aware evaluation is cheap and does not need fine-tuning.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): Phase 2 backbone selection and the Evaluation Science track. A frozen-embedding, ontology-aware evaluation is cheap and does not need fine-tuning.
 - Hypotheses worth testing:
   - **H1 (E2.1)**: on HLCA, PCA of 2,000 HVGs ranks within the top 2 of 5 methods on scIB but below scVI and a pretrained scFM on scGraph-OntoRWR. Null: the same order on both.
   - **H2**: the LCAD of a kNN classifier on frozen embeddings correlates with cross-dataset label-transfer accuracy (HLCA to Tabula Sapiens subset) at Spearman above 0.7 across at least 6 embeddings, higher than accuracy does. Null: no gain over accuracy.

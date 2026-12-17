@@ -68,7 +68,7 @@ Data-bias discussion: batch correction can remove biological signal; replicates 
 
 ## 7. Relevance to my research
 
-- How it relates to the [research proposal](../00-plan/research-proposal.md): it supplies the vocabulary (graph-based model vs interventional model, perfect vs imperfect interventions) for the causal framing of the Master's perturbation model and for [E4.9](../04-experiments/E4.9-causal-graph-edit-validation/README.md)-style tests.
+- How it relates to the [research proposal](../00-plan/proposals/research-proposal.md): it supplies the vocabulary (graph-based model vs interventional model, perfect vs imperfect interventions) for the causal framing of the Master's perturbation model and for [E4.9](../04-experiments/E4.9-causal-graph-edit-validation/README.md)-style tests.
 - Hypotheses worth testing **(my take, untested)**:
   - **H-a**: on abstract synthetic SCMs where the knockout is imperfect (partial removal plus off-target edges), a method that assumes perfect interventions loses accuracy on unseen-target effects that an imperfect-intervention variant keeps. Null: no difference. A test would use only simulated data, so it needs no biological inputs.
   - **H-b**: sparse-shift capacity (limit on how many mechanisms change per environment) improves transfer to unseen environments only when the true shift is sparse; otherwise it hurts.

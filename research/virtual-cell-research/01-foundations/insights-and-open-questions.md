@@ -9,7 +9,7 @@
 >
 > Numbers are quoted only where a note or write-up states them. "Toy" means my own small-scale reproduction (synthetic or small public data); it validates a harness, not a paper.
 
-Roadmap: [`../00-plan/roadmap.md`](../00-plan/roadmap.md) · Proposal: [`../00-plan/research-proposal.md`](../00-plan/research-proposal.md)
+Roadmap: [`../00-plan/roadmap.md`](../00-plan/roadmap.md) · Proposal: [`../00-plan/proposals/research-proposal.md`](../00-plan/proposals/research-proposal.md)
 
 ## Contents
 
@@ -504,7 +504,7 @@ Pre-existing files:
 | [computational-oncology.md](computational-oncology.md) | Essential oncology biology and computational methods. |
 | [protein-localization-latent-representation.md](protein-localization-latent-representation.md) | Latent representations of protein localisation. |
 
-Related material outside this folder: [`../00-plan/roadmap.md`](../00-plan/roadmap.md), [`../00-plan/research-proposal.md`](../00-plan/research-proposal.md), [`../00-plan/study-guide.md`](../00-plan/study-guide.md), [`../02-paper-notes/`](../02-paper-notes/), [`../04-experiments/`](../04-experiments/), [`../research-log.md`](../research-log.md).
+Related material outside this folder: [`../00-plan/roadmap.md`](../00-plan/roadmap.md), [`../00-plan/proposals/research-proposal.md`](../00-plan/proposals/research-proposal.md), [`../00-plan/study-guide.md`](../00-plan/study-guide.md), [`../02-paper-notes/`](../02-paper-notes/), [`../04-experiments/`](../04-experiments/), [`../research-log.md`](../research-log.md).
 
 ## Data, not architecture, as the bottleneck (from the "data problem" note)
 

@@ -47,7 +47,7 @@ Baselines: CellFlow, scGPT, GEARS, chemCPA, CondOT, BioLord, mean/zero/identity.
 
 ## 7. Relevance to my research
 
-- Proposal link: the [research proposal](../00-plan/research-proposal.md)'s drug-discovery claim needs cell death/abundance as an output, not just expression.
+- Proposal link: the [research proposal](../00-plan/proposals/research-proposal.md)'s drug-discovery claim needs cell death/abundance as an output, not just expression.
 - Hypotheses worth testing:
   - E4.3: on sciPlex3, adding a growth head improves responder-fraction estimates over a balanced flow (falsified if equal).
   - Adding ATAC context improves growth-rate prediction for unseen cell lines (falsified if no gain).
