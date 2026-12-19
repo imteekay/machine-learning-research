@@ -8,8 +8,8 @@ Cross-paper insights from the 39 notes in [02-paper-notes](../02-paper-notes/) (
 
 | # | Insight | Evidence | Confidence | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | In-batch negatives over-penalize popular items; subtracting log-frequency (logQ) corrects it and beat plain softmax at every temperature offline | (paper) [Yi 2019](../02-paper-notes/yi-2019-sampling-bias-two-tower.md) | High (offline), Low (online: +0.37% vs +0.20%, no CI) | No ablation separating correction from normalization/temperature |
-| 2 | In geo-grouped batches the correction frequency must be conditional on the batch grouping | (my take) from Yi + [E7.0](../04-experiments/E7.0-mini-recsys-poc.md) | Medium | Untested |
+| 1 | In-batch negatives over-penalize popular items; subtracting log-frequency (logQ) corrects it and beat plain softmax at every temperature offline. **Toy check ([E3.3](../04-experiments/E3.3-logq-two-tower/README.md)): logQ restores the interaction distribution, it does not raise tail recall (tail recall fell 0.126→0.002 while overall recall rose); it is not a popularity-debiasing knob** | (paper) [Yi 2019](../02-paper-notes/yi-2019-sampling-bias-two-tower.md) | High (offline), Low (online: +0.37% vs +0.20%, no CI) | No ablation separating correction from normalization/temperature |
+| 2 | In geo-grouped batches the correction frequency should match the batch's sampling distribution | (my take) from Yi; tested in [E3.3](../04-experiments/E3.3-logq-two-tower/README.md) | Low | Toy: batch-conditional fixed cross-city ranking but was 9.6% worse in-city; hypothesis as pre-registered rejected |
 | 3 | Random negatives beat non-click impression negatives; hard negatives help only in small doses (≤2 per positive online, ranks 101–500) | (paper) [Facebook EBR](../02-paper-notes/ebr-facebook-search.md) | High | Matches the negatives story in the [two-tower primer](./contrastive-two-tower-primer.md) |
 | 4 | None of HNSW, ScaNN or Faiss tests metadata filtering; a selective city filter is a likely recall failure for post-filtered graph/IVF search | (paper) no filtering in [hnsw](../02-paper-notes/hnsw.md), [scann](../02-paper-notes/scann.md), [faiss-gpu](../02-paper-notes/faiss-gpu.md); (my take) failure mode | High (absence), Medium (failure) | Per-city shards or exact search may suffice at city scale |
 | 5 | Tuned baselines shrink "feature interaction" gains to ~0.002 AUC; DLRM's contribution is systems, not accuracy; none of the three compares to GBDT | (paper) [dcn-v2](../02-paper-notes/dcn-v2.md), [deepfm](../02-paper-notes/deepfm.md), [dlrm](../02-paper-notes/dlrm.md) | Medium (read via HTML) | Reinforces roadmap E4: GBDT must be the bar |
@@ -44,16 +44,16 @@ Cross-paper insights from the 39 notes in [02-paper-notes](../02-paper-notes/) (
 9. Does explicit exploration matter for retiring, scarce listings under delayed rewards, or does exploit-only come within a point of Thompson (as in the ads simulator)? (20)
 10. MMoE/PLE: are gains parameter-matched and tuned against shared-bottom? (**not answerable** without full text)
 
-## POC gate decisions (stage 3)
+## POC gate decisions (stage 3) and outcomes
 
-Checked against E7.0 (toy synthetic stack; tested geo, attention-vs-mean, city batches, search head, multiplier). No `04-experiments/README.md` or `LEARNINGS.md` exists yet, and the roadmap IDs are unreserved for new E-numbers beyond those in the roadmap. **No experiment has been pre-registered or run in this pass.** The candidates below pass the "falsifiable gap" test; running them spends compute and time, so they wait for confirmation. Ordered by value, at most one per phase, untested domain first (per saved research preference):
+Following your request to prototype the candidates cheaply to learn the architecture, five were built as numpy learning prototypes (PyTorch is broken locally). Each README was pre-registered before the run; see [04-experiments/README.md](../04-experiments/README.md) and [LEARNINGS.md](../04-experiments/LEARNINGS.md). All are synthetic-data evidence with limits on transfer.
 
-| Rank | Phase | Candidate | Gap not covered by E7.0 | Decision it would change |
-| --- | --- | --- | --- | --- |
-| 1 | 9 | Abstract simulator with non-replenishing listings and a top-K ranking intervention: compare customer-side, listing-side, geo-cluster, interleaving and CUPED-adjusted estimators on bias and RMSE vs the known effect (use the roadmap's E9.x slot) | Untested domain (evaluation); no real data needed | Which online design to trust in later phases |
-| 2 | 3 | logQ ablation, per-city vs global p_j under city-grouped batches, on a bigger public dataset | E7.0 tested city batches only, not logQ | Phase 3 loss |
-| 3 | 4 | DCN V2 vs MLP vs DLRM-style vs tuned GBDT on Expedia or a Criteo subset, temporal split | Untested domain; roadmap E4 slot | Tower/ranker architecture |
-| 4 | 8 | MMR vs DPP vs multiplier, with PRM-style feature-parity control | E7.0 tested only the multiplier | Phase 8 policy |
-| 5 | 11 | Retiring arms, delayed rewards, shared demand: TS vs UCB vs exploit-only | Untested domain | Whether Phase 11 needs explicit exploration |
+| Phase | Experiment | Outcome |
+| --- | --- | --- |
+| 9 | [E9.1](../04-experiments/E9.1-interference-sim/README.md) | Customer-side biased under scarcity; listing-side strongly biased in demand regime; CUPED did not help; interleaving measures preference |
+| 3 | [E3.3](../04-experiments/E3.3-logq-two-tower/README.md) | All three hypotheses rejected: logQ is sampling-bias correction, not debiasing |
+| 4 | [E4.1](../04-experiments/E4.1-crosses-vs-gbdt/README.md) | MLP ≈ DCN-V2; tuned GBDT with gap features is the bar |
+| 8 | [E8.2](../04-experiments/E8.2-diversity-rerankers/README.md) | Not supported overall; re-rankers depend on similarity quality and satiation |
+| 11 | [E11.1](../04-experiments/E11.1-exploration-bandits/README.md) | Thompson and a cold-start prior beat greedy under churn; replay error ~ sqrt(K) |
 
-No POC for ANN filtering, generative recommenders, MMoE/PLE or streaming freshness: the first is cheap to defer, the second needs real dense histories, the third lacks full text, the fourth does not change a decision yet.
+Not built: ANN filtering, generative recommenders, MMoE/PLE, streaming freshness (see earlier reasons), PRM feature-parity control.

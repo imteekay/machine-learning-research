@@ -1,0 +1,54 @@
+strength 0 seed 0 done (22s)
+strength 0 seed 1 done (41s)
+strength 0 seed 2 done (65s)
+strength 0 seed 3 done (85s)
+strength 0 seed 4 done (102s)
+strength 0 seed 5 done (116s)
+strength 1 seed 0 done (132s)
+strength 1 seed 1 done (147s)
+strength 1 seed 2 done (167s)
+strength 1 seed 3 done (181s)
+strength 1 seed 4 done (194s)
+strength 1 seed 5 done (206s)
+strength 2 seed 0 done (219s)
+strength 2 seed 1 done (233s)
+strength 2 seed 2 done (248s)
+strength 2 seed 3 done (262s)
+strength 2 seed 4 done (276s)
+strength 2 seed 5 done (295s)
+
+NDCG@5 mean+-std over seeds
+strength 0.0 pos_rate 0.155
+  LR           NDCG 0.5628 +- 0.0102  AUC 0.6952 +- 0.0043
+  MLP          NDCG 0.5519 +- 0.0094  AUC 0.6859 +- 0.0073
+  MLP+bucket   NDCG 0.5222 +- 0.0163  AUC 0.6591 +- 0.0160
+  DCN-full     NDCG 0.5499 +- 0.0127  AUC 0.6808 +- 0.0121
+  DCN-lowrank  NDCG 0.5546 +- 0.0128  AUC 0.6877 +- 0.0099
+  DLRM         NDCG 0.5067 +- 0.0098  AUC 0.6471 +- 0.0120
+  HGB-raw      NDCG 0.5569 +- 0.0102  AUC 0.6906 +- 0.0055
+  HGB+gap      NDCG 0.5609 +- 0.0070  AUC 0.6904 +- 0.0059
+strength 1.0 pos_rate 0.196
+  LR           NDCG 0.5527 +- 0.0053  AUC 0.6742 +- 0.0052
+  MLP          NDCG 0.6948 +- 0.0086  AUC 0.7913 +- 0.0051
+  MLP+bucket   NDCG 0.6453 +- 0.0035  AUC 0.7504 +- 0.0052
+  DCN-full     NDCG 0.6865 +- 0.0103  AUC 0.7844 +- 0.0049
+  DCN-lowrank  NDCG 0.6940 +- 0.0069  AUC 0.7915 +- 0.0056
+  DLRM         NDCG 0.6640 +- 0.0114  AUC 0.7663 +- 0.0152
+  HGB-raw      NDCG 0.6747 +- 0.0145  AUC 0.7739 +- 0.0086
+  HGB+gap      NDCG 0.7000 +- 0.0089  AUC 0.7944 +- 0.0039
+strength 2.0 pos_rate 0.273
+  LR           NDCG 0.5596 +- 0.0067  AUC 0.6479 +- 0.0075
+  MLP          NDCG 0.8427 +- 0.0095  AUC 0.8851 +- 0.0048
+  MLP+bucket   NDCG 0.8036 +- 0.0088  AUC 0.8544 +- 0.0064
+  DCN-full     NDCG 0.8413 +- 0.0084  AUC 0.8837 +- 0.0036
+  DCN-lowrank  NDCG 0.8463 +- 0.0086  AUC 0.8873 +- 0.0040
+  DLRM         NDCG 0.8255 +- 0.0068  AUC 0.8724 +- 0.0047
+  HGB-raw      NDCG 0.8248 +- 0.0059  AUC 0.8727 +- 0.0052
+  HGB+gap      NDCG 0.8480 +- 0.0081  AUC 0.8905 +- 0.0032
+R1_pass True
+R2_pass False
+R3_pass True
+R4_verdict H2 rejected
+R5_pass False
+best_dcn_by_val {'0.0': 'DCN-lowrank', '1.0': 'DCN-lowrank', '2.0': 'DCN-lowrank'}
+elapsed 295s -> results/results.json

@@ -1,0 +1,260 @@
+{
+ "best_tau": {
+  "none/random": 0.2,
+  "global/random": 0.2,
+  "stream/random": 0.2,
+  "none/grouped": 0.2,
+  "global/grouped": 0.2,
+  "cond/grouped": 0.2,
+  "stream/grouped": 0.2
+ },
+ "tune": {
+  "none/random": {
+   "0.2": 0.06403250665545747
+  },
+  "global/random": {
+   "0.2": 0.26677875858203726
+  },
+  "stream/random": {
+   "0.2": 0.2700014011489421
+  },
+  "none/grouped": {
+   "0.2": 0.012189995796553174
+  },
+  "global/grouped": {
+   "0.2": 0.10354490682359535
+  },
+  "cond/grouped": {
+   "0.2": 0.26271542664985287
+  },
+  "stream/grouped": {
+   "0.2": 0.06655457475129606
+  }
+ },
+ "seeds": [
+  0,
+  1
+ ],
+ "arms": {
+  "none/random": [
+   {
+    "recall": 0.07386681589255736,
+    "ndcg": 0.026115201956411108,
+    "tail_recall": 0.08311205523101434,
+    "head_recall": 0.06713097310891855,
+    "incity_recall": 0.08876933422999328,
+    "incity_ndcg": 0.03138390443584845,
+    "coverage": 0.9755,
+    "pop_lift": 0.53886484375,
+    "n_eval_events": 8935.0
+   },
+   {
+    "recall": 0.07509881422924901,
+    "ndcg": 0.027765584637553103,
+    "tail_recall": 0.08846761453396525,
+    "head_recall": 0.0655367231638418,
+    "incity_recall": 0.09059602649006622,
+    "incity_ndcg": 0.033495758354839804,
+    "coverage": 0.971,
+    "pop_lift": 0.550721875,
+    "n_eval_events": 9108.0
+   }
+  ],
+  "global/random": [
+   {
+    "recall": 0.2489087856743145,
+    "ndcg": 0.11193253843131798,
+    "tail_recall": 0.0,
+    "head_recall": 0.4302573031534146,
+    "incity_recall": 0.3061197041022192,
+    "incity_ndcg": 0.13736855155466748,
+    "coverage": 0.139,
+    "pop_lift": 10.24556640625,
+    "n_eval_events": 8935.0
+   },
+   {
+    "recall": 0.25999121651295565,
+    "ndcg": 0.11629488454486246,
+    "tail_recall": 0.0,
+    "head_recall": 0.44595103578154427,
+    "incity_recall": 0.3184105960264901,
+    "incity_ndcg": 0.14198188761456948,
+    "coverage": 0.139,
+    "pop_lift": 9.04334453125,
+    "n_eval_events": 9108.0
+   }
+  ],
+  "stream/random": [
+   {
+    "recall": 0.2606603245663123,
+    "ndcg": 0.11497337031095156,
+    "tail_recall": 0.0007966011683483802,
+    "head_recall": 0.4499903269491198,
+    "incity_recall": 0.31418964357767315,
+    "incity_ndcg": 0.13846283735698403,
+    "coverage": 0.2125,
+    "pop_lift": 5.59003828125,
+    "n_eval_events": 8935.0
+   },
+   {
+    "recall": 0.26811594202898553,
+    "ndcg": 0.11516296732634056,
+    "tail_recall": 0.003686150605581885,
+    "head_recall": 0.45725047080979286,
+    "incity_recall": 0.3233112582781457,
+    "incity_ndcg": 0.13894885068829788,
+    "coverage": 0.232,
+    "pop_lift": 5.21865078125,
+    "n_eval_events": 9108.0
+   }
+  ],
+  "none/grouped": [
+   {
+    "recall": 0.02025741466144376,
+    "ndcg": 0.007261294620185038,
+    "tail_recall": 0.02177376526818906,
+    "head_recall": 0.019152640742890307,
+    "incity_recall": 0.09509078681909885,
+    "incity_ndcg": 0.033695691492708374,
+    "coverage": 0.796,
+    "pop_lift": 1.1915,
+    "n_eval_events": 8935.0
+   },
+   {
+    "recall": 0.017237593324549848,
+    "ndcg": 0.0057041241005544715,
+    "tail_recall": 0.02132701421800948,
+    "head_recall": 0.01431261770244821,
+    "incity_recall": 0.08662251655629138,
+    "incity_ndcg": 0.029976973660544044,
+    "coverage": 0.7475,
+    "pop_lift": 1.085296875,
+    "n_eval_events": 9108.0
+   }
+  ],
+  "global/grouped": [
+   {
+    "recall": 0.10184667039731393,
+    "ndcg": 0.03582373320394377,
+    "tail_recall": 0.0,
+    "head_recall": 0.17604952602050686,
+    "incity_recall": 0.32131809011432416,
+    "incity_ndcg": 0.14449347789356978,
+    "coverage": 0.1085,
+    "pop_lift": 21.30692890625,
+    "n_eval_events": 8935.0
+   },
+   {
+    "recall": 0.09288537549407115,
+    "ndcg": 0.03304979754109857,
+    "tail_recall": 0.0,
+    "head_recall": 0.15932203389830507,
+    "incity_recall": 0.33549668874172184,
+    "incity_ndcg": 0.14939495030984298,
+    "coverage": 0.1025,
+    "pop_lift": 20.87430859375,
+    "n_eval_events": 9108.0
+   }
+  ],
+  "cond/grouped": [
+   {
+    "recall": 0.246782316731953,
+    "ndcg": 0.11081134159264773,
+    "tail_recall": 0.0015932023366967605,
+    "head_recall": 0.4254207777132908,
+    "incity_recall": 0.3113651647612643,
+    "incity_ndcg": 0.13931233545205918,
+    "coverage": 0.212,
+    "pop_lift": 8.54024296875,
+    "n_eval_events": 8935.0
+   },
+   {
+    "recall": 0.2549407114624506,
+    "ndcg": 0.11317357837345991,
+    "tail_recall": 0.000526592943654555,
+    "head_recall": 0.4369114877589454,
+    "incity_recall": 0.3252980132450331,
+    "incity_ndcg": 0.14362241834397865,
+    "coverage": 0.2195,
+    "pop_lift": 8.9449140625,
+    "n_eval_events": 9108.0
+   }
+  ],
+  "stream/grouped": [
+   {
+    "recall": 0.0659205372132065,
+    "ndcg": 0.024511988686710895,
+    "tail_recall": 0.0007966011683483802,
+    "head_recall": 0.11336815631650222,
+    "incity_recall": 0.27841291190316075,
+    "incity_ndcg": 0.11982066852336681,
+    "coverage": 0.3865,
+    "pop_lift": 10.8636640625,
+    "n_eval_events": 8935.0
+   },
+   {
+    "recall": 0.06829161176987264,
+    "ndcg": 0.024419331215389372,
+    "tail_recall": 0.001579778830963665,
+    "head_recall": 0.1160075329566855,
+    "incity_recall": 0.29615894039735097,
+    "incity_ndcg": 0.1264386065578253,
+    "coverage": 0.327,
+    "pop_lift": 12.17120625,
+    "n_eval_events": 9108.0
+   }
+  ]
+ },
+ "baselines": {
+  "0": {
+   "pop/global": {
+    "recall": 0.10587576944599889,
+    "ndcg": 0.04119648311286479,
+    "tail_recall": 0.0,
+    "head_recall": 0.18301412265428516,
+    "incity_recall": 0.2983187626092804,
+    "incity_ndcg": 0.1305279436560173,
+    "coverage": 0.015,
+    "pop_lift": 25.71231953125,
+    "n_eval_events": 8935.0
+   },
+   "pop/home-city": {
+    "recall": 0.24991606043648573,
+    "ndcg": 0.10914307690344238,
+    "tail_recall": 0.0,
+    "head_recall": 0.4319984523118592,
+    "incity_recall": 0.3003362474781439,
+    "incity_ndcg": 0.13116252752283222,
+    "coverage": 0.089,
+    "pop_lift": 6.0825921875,
+    "n_eval_events": 8935.0
+   }
+  },
+  "1": {
+   "pop/global": {
+    "recall": 0.1067193675889328,
+    "ndcg": 0.04055187665013362,
+    "tail_recall": 0.0,
+    "head_recall": 0.18305084745762712,
+    "incity_recall": 0.30940397350993376,
+    "incity_ndcg": 0.13457802150894482,
+    "coverage": 0.0145,
+    "pop_lift": 25.7148921875,
+    "n_eval_events": 9108.0
+   },
+   "pop/home-city": {
+    "recall": 0.2574659639877031,
+    "ndcg": 0.11193716418769269,
+    "tail_recall": 0.0,
+    "head_recall": 0.4416195856873823,
+    "incity_recall": 0.31059602649006623,
+    "incity_ndcg": 0.13503625051940463,
+    "coverage": 0.0915,
+    "pop_lift": 6.14001875,
+    "n_eval_events": 9108.0
+   }
+  }
+ },
+ "elapsed_s": 11.599128723144531,
+ "quick": true
+}

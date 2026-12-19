@@ -98,6 +98,13 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | Experiment | Question | Verdict |
 | --- | --- | --- |
 | [E7.0](./04-experiments/E7.0-mini-recsys-poc.md) | Does a toy rebuild of a geo → sequential two-tower → search head → policy stack reproduce its design claims on synthetic data? | Search head beats GBDT and the policy trade-off holds; geo, sequence and city-batch ablations did **not** help at toy scale |
+| [E3.3](./04-experiments/E3.3-logq-two-tower/README.md) | Does logQ boost the tail under city-grouped batches? | Rejected: logQ restores the interaction distribution, not exposure (toy) |
+| [E4.1](./04-experiments/E4.1-crosses-vs-gbdt/README.md) | Do DCN V2 / DLRM crosses beat an MLP and close the gap to GBDT? | DCN ≈ MLP; GBDT with gap features is the bar (toy) |
+| [E8.2](./04-experiments/E8.2-diversity-rerankers/README.md) | Which re-ranker wins on ground-truth slate utility? | Not supported overall; depends on similarity and satiation (toy) |
+| [E9.1](./04-experiments/E9.1-interference-sim/README.md) | Which A/B design recovers the true global effect under shared inventory? | Customer-side biased under scarcity; CUPED no help (toy) |
+| [E11.1](./04-experiments/E11.1-exploration-bandits/README.md) | Does exploration pay off for retiring, cold-start listings? | Thompson + cold-start prior beat greedy; replay error ~ sqrt(K) (toy) |
+
+Index and learnings: [04-experiments/README.md](./04-experiments/README.md), [LEARNINGS.md](./04-experiments/LEARNINGS.md). All five are synthetic learning prototypes.
 
 ## Suggested Reading Order
 

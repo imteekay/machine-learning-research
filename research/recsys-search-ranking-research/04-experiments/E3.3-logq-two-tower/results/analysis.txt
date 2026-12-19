@@ -1,0 +1,26 @@
+/Users/leandro.kinoshita/projects/machine-learning-research/research/recsys-search-ranking-research/04-experiments/E3.3-logq-two-tower/analyze.py:15: RuntimeWarning: divide by zero encountered in scalar divide
+  rel = d.mean() / col(b, m).mean()
+/Users/leandro.kinoshita/projects/machine-learning-research/research/recsys-search-ranking-research/04-experiments/E3.3-logq-two-tower/analyze.py:16: RuntimeWarning: divide by zero encountered in scalar divide
+  return rel, (d.mean() - h) / col(b, m).mean(), (d.mean() + h) / col(b, m).mean()
+best tau {'none/random': 0.2, 'global/random': 0.2, 'stream/random': 0.2, 'none/grouped': 0.5, 'global/grouped': 0.5, 'cond/grouped': 0.5, 'stream/grouped': 0.5}
+arm                      recall           ndcg  incity_recall    tail_recall    head_recall       coverage       pop_lift
+none/random       0.1031+-0.0041  0.0376+-0.0016  0.1240+-0.0052  0.1257+-0.0062  0.0867+-0.0032  0.9856+-0.0004  0.5138+-0.0075
+global/random     0.2817+-0.0042  0.1286+-0.0015  0.3442+-0.0060  0.0020+-0.0014  0.4835+-0.0050  0.2268+-0.0136  9.4679+-0.4012
+stream/random     0.2901+-0.0052  0.1289+-0.0022  0.3492+-0.0077  0.0131+-0.0020  0.4899+-0.0079  0.3430+-0.0098  4.8198+-0.0534
+none/grouped      0.0253+-0.0011  0.0093+-0.0009  0.1203+-0.0070  0.0326+-0.0027  0.0200+-0.0030  0.9998+-0.0004  0.9209+-0.0562
+global/grouped    0.1052+-0.0022  0.0389+-0.0009  0.3327+-0.0062  0.0000+-0.0000  0.1811+-0.0040  0.0617+-0.0052  24.3579+-0.2533
+cond/grouped      0.1755+-0.0062  0.0843+-0.0022  0.3008+-0.0060  0.0011+-0.0004  0.3013+-0.0100  0.1311+-0.0070  7.2950+-0.5075
+stream/grouped    0.0857+-0.0033  0.0315+-0.0013  0.3506+-0.0072  0.0002+-0.0001  0.1474+-0.0058  0.1995+-0.0152  14.1447+-0.5900
+pop/global        0.1042          0.0403          0.3005          0.0000          0.1794          0.0148          25.5854        
+pop/home-city     0.2507          0.1092          0.3016          0.0000          0.4316          0.0909          6.1286        
+
+H1 (global/random vs none/random), relative diff [95% CI]
+  tail_recall -0.984 [-1.044, -0.925]
+  coverage -0.770 [-0.787, -0.753]
+  head_recall +4.578 [+4.478, +4.679]
+  recall +1.733 [+1.645, +1.821]
+H2 (cond/grouped vs global/grouped)
+  incity_recall -0.096 [-0.115, -0.077]
+  tail_recall +inf [+inf, +inf]
+  recall +0.669 [+0.595, +0.742]
+H3 stream/random vs global/random tail_recall rel diff +5.696

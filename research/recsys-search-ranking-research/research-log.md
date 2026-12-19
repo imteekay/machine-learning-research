@@ -15,6 +15,13 @@ Entry format:
 
 ---
 
+## 2026-12-19: Five learning prototypes (E3.3, E4.1, E8.2, E9.1, E11.1)
+
+- **Did**: built numpy-only prototypes (PyTorch broken locally) of the five ranked POC candidates, each pre-registered, with hand-checked gradients or invariant tests, 5+ seeds or 100–200 replications. Total compute about 12 min. Index: [04-experiments/README.md](./04-experiments/README.md); findings: [LEARNINGS.md](./04-experiments/LEARNINGS.md).
+- **Learned**: logQ is a sampling-bias correction, not tail debiasing (E3.3, corrects my earlier reading); a plain MLP matched DCN-V2 and GBDT with gap features is the bar (E4.1); re-rankers depend on similarity quality and satiation (E8.2); user-side A/B is biased under scarce shared inventory and CUPED cannot fix it (E9.1); a cold-start prior mattered more than the bandit rule (E11.1).
+- **Open questions**: tempered logQ and Zipf sweep; contextual-greedy control; PRM feature-parity control; better numeric embeddings for DCN; do any of these survive real data?
+- **Next**: re-read skimmed notes after `brew install poppler`; pick one prototype to rerun on real data (Expedia for E4.1, or a public popularity-skewed set for E3.3).
+
 ## 2026-12-19: Architecture pass: source repo → primer, 39 paper notes, POC gate
 
 - **Did**: read the 6-part [ML-Interview-Prep recsys design guide](https://github.com/jyotipmahes/ML-Interview-Prep/tree/main/System_Design/01_Recommendation_Systems) (partly verbatim, partly summarized by the fetch tool; secondary source) and wrote [industrial-recsys-architecture.md](./01-foundations/industrial-recsys-architecture.md). Ran 13 topic agents, each choosing the top 3 papers, downloading PDFs to `papers/` (37 saved) and writing notes (39). Created [insights-and-open-questions.md](./01-foundations/insights-and-open-questions.md); updated README index, study guide, roadmap pointer and dataset catalogue.
