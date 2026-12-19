@@ -5,6 +5,7 @@ Linha de referência: `research/virtual-cell-research/00-plan/proposals/research
 **Estado: 39 perfis.** Removidos os 4 com afinidade Nenhuma (Buckeridge, Grant, Franco, Baldini). Faltam 5, do lote A: Brentani, Yamamoto, Cabral Marques, Arruda Neto e Koide.
 
 **Leia antes de usar:**
+
 - A lista de 48 nomes veio de um resumo gerado por modelo da página do programa, não do texto literal. Nomes e unidades precisam ser conferidos na página oficial.
 - Lattes não foi aberto em nenhum perfil e Google Scholar não foi usado. Os papers vêm principalmente do OpenAlex (por citações), e os resumos de uma linha foram inferidos dos títulos.
 - Nenhum perfil confirma que a pessoa é orientador ativo e credenciado no programa.
@@ -68,8 +69,6 @@ Linha de referência: `research/virtual-cell-research/00-plan/proposals/research
 ## Alinhamento com a proposta multimodal de diagnóstico (cfDNA / biópsia líquida)
 
 Referência: `research/virtual-cell-research/00-plan/proposals/multimodal-diagnostic-proposal.md`.
-
-Todos os julgamentos abaixo baseiam-se em títulos, resumos e páginas públicas lidas anteriormente (perfis do Scholar para Fujita e Hashimoto; nível OpenAlex para os demais). **Nenhum dos orientadores perfilados lista trabalho em cfDNA ou biópsia líquida nas fontes lidas.** Páginas do Lattes não foram abertas. Portanto, a abordagem deve focar no *que eles pesquisam* (avaliação, generalização, causalidade, oncologia computacional), não em "sua área é biópsia líquida". Apenas um orientador pode ser formal; se o programa aceita coorientador formal não foi verificado (confirmar na secretaria). Credenciamento, vagas e disponibilidade para 2027 precisam ser confirmados antes de qualquer compromisso.
 
 | Orientador | O que enfatizar | Experimentos conectados | Pergunta para levar | O que não prometer ou afirmar |
 |---|---|---|---|---|
