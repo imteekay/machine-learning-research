@@ -99,6 +99,7 @@ PDFs without a note yet:
 | File | Purpose |
 | --- | --- |
 | [datasets.md](./03-data/datasets.md) | ENCODE, CELLxGENE, GENCODE, Ensembl, OpenCell and Genomas SUS: how they fit together, plus gaps for the proposal |
+| [onco-360-foundation.md](./03-data/onco-360-foundation.md) | Evaluation of the Onco-360 Brazilian cancer epidemiology dataset (not multi-omic): what it can and cannot do, problems, targets, plan |
 
 ### 04-experiments: Experiments
 
