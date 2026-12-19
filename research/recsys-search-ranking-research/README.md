@@ -36,14 +36,56 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | File | Purpose | Roadmap phase |
 | --- | --- | --- |
 | [recsys-funnel-and-metrics.md](./01-foundations/recsys-funnel-and-metrics.md) | Retrieval → ranking → policy, implicit feedback, offline metrics, splits and leakage | 0, 2, 9 |
+| [industrial-recsys-architecture.md](./01-foundations/industrial-recsys-architecture.md) | Stage-by-stage design principles of a multi-stage stack (secondary-source structure, paper-checked) | 3, 4, 5, 7–10, 12 |
+| [insights-and-open-questions.md](./01-foundations/insights-and-open-questions.md) | Cross-paper insights with confidence, open questions, POC gate decisions | all |
 | [contrastive-two-tower-primer.md](./01-foundations/contrastive-two-tower-primer.md) | Two towers, InfoNCE, temperature, negatives, false-negative masking, collapse | 3, 5, 7 |
 | [marketplace-recsys.md](./01-foundations/marketplace-recsys.md) | Two-sided markets: perishable inventory, congestion, demand balancing, interference in A/B tests | 8, 9 |
 
 ### 02-paper-notes: Paper deep dives
 
-| Note | Paper | Roadmap phase |
-| --- | --- | --- |
-| — | *(none yet: start with the ★ papers in [Roadmap Appendix A](./00-plan/roadmap.md#appendix-a-must-read-papers-in-order))* | — |
+39 notes from the architecture pass (2026-12-19), grouped by first roadmap phase. **read** = full text seen, but check each note: many were read as extracted text without viewing figures; **skimmed** = partial text or HTML only; **skimmed (abstract only)** = no full text accessible, no local PDF. See [insights-and-open-questions.md](./01-foundations/insights-and-open-questions.md).
+
+| Note | Paper | Status | Phase |
+| --- | --- | --- | --- |
+| [covington-2016-youtube-dnn](./02-paper-notes/covington-2016-youtube-dnn.md) | Covington 2016: YouTube two-stage DNN (candidate generation as extreme classification + watch-time ranking) | read | 3 |
+| [ebr-facebook-search](./02-paper-notes/ebr-facebook-search.md) | Huang 2020: Embedding-based Retrieval in Facebook Search (unified embedding, hard mining, hybrid ANN) | read | 3 |
+| [faiss-gpu](./02-paper-notes/faiss-gpu.md) | Faiss GPU: billion-scale similarity search with GPUs | read | 3 |
+| [hnsw](./02-paper-notes/hnsw.md) | HNSW: Hierarchical Navigable Small World graphs for approximate nearest neighbor search | read | 3 |
+| [mind](./02-paper-notes/mind.md) | MIND: multi-interest user vectors via capsule dynamic routing | skimmed | 3 |
+| [pinnersage](./02-paper-notes/pinnersage.md) | PinnerSage: several medoid embeddings per user for retrieval | skimmed | 3 |
+| [pinsage](./02-paper-notes/pinsage.md) | PinSage: random-walk graph convolutions for web-scale item embeddings | skimmed | 3 |
+| [scann](./02-paper-notes/scann.md) | ScaNN: anisotropic (score-aware) vector quantization for maximum inner product search | read | 3 |
+| [yi-2019-sampling-bias-two-tower](./02-paper-notes/yi-2019-sampling-bias-two-tower.md) | Yi 2019: logQ-corrected in-batch softmax for two-tower retrieval with streaming frequency estimation | read | 3 |
+| [dcn-v2](./02-paper-notes/dcn-v2.md) | DCN V2: explicit low-rank cross layers, with tuned baselines | skimmed | 4 |
+| [deepfm](./02-paper-notes/deepfm.md) | DeepFM: shared-embedding FM plus DNN for CTR | skimmed | 4 |
+| [dlrm](./02-paper-notes/dlrm.md) | DLRM: Meta's reference embedding + dot-interaction recommender and its parallelism | skimmed | 4 |
+| [practical-lessons-facebook-ads](./02-paper-notes/practical-lessons-facebook-ads.md) | Practical Lessons (Facebook): GBDT leaves + online LR for ad CTR | read | 4 |
+| [qr-trick-compositional-embeddings](./02-paper-notes/qr-trick-compositional-embeddings.md) | QR trick: compositional embeddings from complementary partitions | read | 4 |
+| [din](./02-paper-notes/din.md) | DIN: target-aware attention over user behaviors for CTR | read | 5 |
+| [sasrec](./02-paper-notes/sasrec.md) | SASRec: self-attention for next-item sequential recommendation | read | 5 |
+| [sim](./02-paper-notes/sim.md) | SIM: search-based lifelong user interest modeling for CTR | read | 5 |
+| [esmm](./02-paper-notes/esmm.md) | ESMM: Entire Space Multi-Task Model for post-click conversion | read | 7 |
+| [mmoe](./02-paper-notes/mmoe.md) | MMoE: Multi-gate Mixture-of-Experts for multi-task learning | skimmed (abstract only) | 7 |
+| [ple](./02-paper-notes/ple.md) | PLE: Progressive Layered Extraction for multi-task recommendation | skimmed (abstract only) | 7 |
+| [yang-es-dfm](./02-paper-notes/yang-es-dfm.md) | ES-DFM: delayed-feedback CVR with elapsed-time sampling and importance weights | read | 7 |
+| [calibrated-recs](./02-paper-notes/calibrated-recs.md) | Calibrated Recs: KL-divergence calibration metric plus greedy submodular re-rank | skimmed | 8 |
+| [fast-greedy-dpp](./02-paper-notes/fast-greedy-dpp.md) | Fast Greedy DPP: O(N^2 M) exact greedy MAP inference for diverse top-N lists | read | 8 |
+| [prm](./02-paper-notes/prm.md) | PRM: Transformer re-ranker over the whole list with a pre-trained personalized vector | read | 8 |
+| [agarwal-position-bias-harvesting](./02-paper-notes/agarwal-position-bias-harvesting.md) | Intervention Harvesting: position-bias propensities from logs of multiple rankers | read | 9 |
+| [chapelle-interleaving](./02-paper-notes/chapelle-interleaving.md) | Chapelle et al.: large-scale validation of interleaved search evaluation | skimmed | 9 |
+| [cuped](./02-paper-notes/cuped.md) | CUPED: variance reduction for online A/B tests using pre-experiment data | read | 9 |
+| [joachims-propensity-svmrank](./02-paper-notes/joachims-propensity-svmrank.md) | Propensity SVM-Rank: unbiased learning-to-rank from position-biased clicks via IPS | read | 9 |
+| [johari-two-sided-experiments](./02-paper-notes/johari-two-sided-experiments.md) | Johari et al.: bias of customer-side vs listing-side vs two-sided randomization | read | 9 |
+| [cold-pre-ranking](./02-paper-notes/cold-pre-ranking.md) | COLD: compute-cost-aware, fully online deep pre-ranking | read | 10 |
+| [hidden-technical-debt](./02-paper-notes/hidden-technical-debt.md) | Hidden Technical Debt in ML Systems: a perspective on ML-specific maintenance cost | read | 10 |
+| [ml-test-score](./02-paper-notes/ml-test-score.md) | ML Test Score: a 28-test rubric for ML production readiness | read | 10 |
+| [monolith](./02-paper-notes/monolith.md) | Monolith: collisionless embedding table plus minute-level online training | read | 10 |
+| [dropoutnet](./02-paper-notes/dropoutnet.md) | DropoutNet: input dropout on preference embeddings to handle cold start | read | 11 |
+| [linucb](./02-paper-notes/linucb.md) | LinUCB: contextual-bandit news recommendation with unbiased offline replay | read | 11 |
+| [thompson-sampling-empirical](./02-paper-notes/thompson-sampling-empirical.md) | Thompson sampling: empirical evaluation on simulation, ads and news | read | 11 |
+| [hstu](./02-paper-notes/hstu.md) | HSTU: trillion-parameter sequential transducers for generative recommendation | skimmed | 12 |
+| [onerec](./02-paper-notes/onerec.md) | OneRec: single generative model replacing the retrieve-then-rank cascade | skimmed | 12 |
+| [tiger](./02-paper-notes/tiger.md) | TIGER: generative retrieval with semantic IDs | skimmed | 12 |
 
 ### 03-data: Datasets
 

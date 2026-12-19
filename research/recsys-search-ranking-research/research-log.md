@@ -15,6 +15,14 @@ Entry format:
 
 ---
 
+## 2026-12-19: Architecture pass: source repo → primer, 39 paper notes, POC gate
+
+- **Did**: read the 6-part [ML-Interview-Prep recsys design guide](https://github.com/jyotipmahes/ML-Interview-Prep/tree/main/System_Design/01_Recommendation_Systems) (partly verbatim, partly summarized by the fetch tool; secondary source) and wrote [industrial-recsys-architecture.md](./01-foundations/industrial-recsys-architecture.md). Ran 13 topic agents, each choosing the top 3 papers, downloading PDFs to `papers/` (37 saved) and writing notes (39). Created [insights-and-open-questions.md](./01-foundations/insights-and-open-questions.md); updated README index, study guide, roadmap pointer and dataset catalogue.
+- **Learned**: the repeated weakness across papers is evaluation hygiene: sampled negatives, random splits, untuned baselines, circular offline metrics, and online gains without CIs. Specific: tuned DCN V2 beats a tuned MLP by only ~0.002 AUC; no ANN paper tests metadata filtering; CUPED cuts variance but not bias; PRM's gain is mostly a user vector. Details and confidence in the insights file.
+- **Open questions**: see the ten in the insights file. Zhao 2019 position tower, MMoE and PLE are unread (no open full text).
+- **Evidence limits**: no PDF renderer (poppler) was installed, so agents read extracted text or ar5iv HTML; figures were not viewed. Statuses are per note: `read`, `skimmed`, `skimmed (abstract only)`. Venues/DOIs written from memory are flagged in the notes. Roadmap checkboxes were not ticked. No experiment was pre-registered or run.
+- **Next**: install poppler (`brew install poppler`) and re-read figures for the notes marked skimmed; decide which of the five ranked POC candidates to pre-register (rank 1: the Phase 9 non-replenishing-inventory simulator); add `04-experiments/README.md` and `LEARNINGS.md`.
+
 ## 2026-11-23: E7.0 mini-recsys PoC (whole stack on synthetic data)
 
 - **Did**: built [`mini-recsys`](./04-experiments/mini-recsys/), a from-scratch toy of a modern housing discovery stack (multi-res geo-embeddings, a shared house encoder with zero-init gated photos, an attention user tower, InfoNCE with city-grouped batches, a multi-target search head and a demand-balancing policy) on a simulated 3-city marketplace. Ran 5 variants + 3 baselines × 3 seeds. Write-up: [E7.0](./04-experiments/E7.0-mini-recsys-poc.md).

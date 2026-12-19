@@ -53,6 +53,23 @@ Public datasets for the [roadmap](../00-plan/roadmap.md), what each is good for,
 
 - **Why**: logged under both uniform-random and Bernoulli Thompson sampling policies, with propensities. This is the standard for off-policy evaluation.
 
+## Additional datasets from the paper notes (architecture pass, 2026-12-19)
+
+Access terms not verified for gated sets; check licenses before use.
+
+| Dataset | Domain | Used by | Access | Best for (phase) |
+| --- | --- | --- | --- | --- |
+| Ali-CCP (Tianchi, 1% Taobao sample, ~84M impressions) | Ads CTR/CVR | [esmm](../02-paper-notes/esmm.md) | Tianchi, terms unverified | 7 |
+| Criteo conversion logs (60 days, 15.9M) | Delayed conversions | [yang-es-dfm](../02-paper-notes/yang-es-dfm.md) | public, author-hosted copy | 7, 10 |
+| Yahoo! Today Module R6 | News bandit logs | [linucb](../02-paper-notes/linucb.md) | Webscope, application required | 11 |
+| Yahoo! Learning to Rank Challenge set 1 | Web search LTR | [joachims](../02-paper-notes/joachims-propensity-svmrank.md), [prm](../02-paper-notes/prm.md) | Webscope, request-gated | 2, 8, 9 |
+| CiteULike (Wang & Blei) | Cold-start items | [dropoutnet](../02-paper-notes/dropoutnet.md) | public | 11 |
+| RecSys Challenge 2017 (XING jobs) | Job recs, cold start | [dropoutnet](../02-paper-notes/dropoutnet.md) | via challenge, terms unverified | 11 |
+| SIFT1M/1B, GloVe, DEEP1B (ANN-Benchmarks) | Vectors | [hnsw](../02-paper-notes/hnsw.md), [scann](../02-paper-notes/scann.md), [faiss-gpu](../02-paper-notes/faiss-gpu.md) | public | 3, 10 |
+| Criteo Ad Kaggle (~45M rows), MovieLens-1M/20M/25M, Amazon Reviews | CTR / recsys | dcn-v2, deepfm, dlrm, qr-trick, hstu, tiger, sasrec, monolith | public | 4, 5, 12 |
+
+Proprietary only (do not expect access): Pinterest, Alibaba/Tmall/Taobao industrial, Facebook, YouTube, Kuaishou, ByteDance, Bing, arXiv-search logs.
+
 ## Split recipes
 
 | Recipe | When | How |

@@ -801,3 +801,24 @@ Roadmap: [Phase 12](./roadmap.md#phase-12-frontier-generative-and-llm-based-reco
 | RankGPT / RankZephyr | `castorini/rank_llm` |
 | ColBERT | `stanford-futuredata/ColBERT` |
 | Twitter's full system | `twitter/the-algorithm` |
+
+## Appendix: Architecture-Pass Sources (2026-12-19)
+
+Added from [ML-Interview-Prep, System_Design/01_Recommendation_Systems](https://github.com/jyotipmahes/ML-Interview-Prep/tree/main/System_Design/01_Recommendation_Systems) (6 parts: retrieval, ranking/features, sequential + debiasing, re-ranking, generative + MLOps + experimentation, industry teardowns). It is a **secondary source (blog)**: use it as a map, verify numbers in the papers. Its Part 6 (company teardowns of Pinterest, LinkedIn, TikTok, YouTube, a delivery marketplace; capacity math; failure matrix) has no paper notes, treat it as reading for [Phase 10](./roadmap.md#phase-10-production-recommender-systems).
+
+Primer: [industrial-recsys-architecture.md](../01-foundations/industrial-recsys-architecture.md). Paper notes per phase (all in [02-paper-notes](../02-paper-notes/)):
+
+| Phase | Notes |
+| --- | --- |
+| 2, 4, 10 | practical-lessons-facebook-ads, cold-pre-ranking, qr-trick-compositional-embeddings |
+| 3 | yi-2019-sampling-bias-two-tower, covington-2016-youtube-dnn, ebr-facebook-search, hnsw, scann, faiss-gpu, pinsage, pinnersage, mind |
+| 4 | dcn-v2, deepfm, dlrm |
+| 5 | sasrec, din, sim |
+| 7 | esmm, mmoe (abstract only), ple (abstract only), yang-es-dfm |
+| 8 | prm, fast-greedy-dpp, calibrated-recs |
+| 9 | joachims-propensity-svmrank, agarwal-position-bias-harvesting, cuped, johari-two-sided-experiments, chapelle-interleaving |
+| 10 | monolith, hidden-technical-debt, ml-test-score |
+| 11 | linucb, thompson-sampling-empirical, dropoutnet |
+| 12 | hstu, tiger, onerec |
+
+Not obtained: Zhao et al. 2019 (*Recommending What Video to Watch Next*, shallow position tower) had no accessible full text; the TFX KDD paper was only reachable as an ACM HTML page.

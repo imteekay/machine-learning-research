@@ -944,6 +944,10 @@ Location (3), perishable inventory (8), interference (9), personas (8, 9). Keep 
 | 28 | Chen et al. 2019, *Top-K Off-Policy Correction for REINFORCE* | 11 |
 | 29 | Rajput et al. 2023, *TIGER* | 12 |
 
+### Notes added in the architecture pass (2026-12-19)
+
+Paper notes now exist for 39 papers, listed by phase in the [study guide appendix](./study-guide.md#appendix-architecture-pass-sources-2026-12-19) and the [README index](../README.md#02-paper-notes-paper-deep-dives). Reading checkboxes above stay **unchecked**: most notes were read as extracted text without viewing figures, and MMoE/PLE are abstract-only. Check a box only after re-reading the PDF yourself. Candidate experiments and the POC gate are in [insights-and-open-questions.md](../01-foundations/insights-and-open-questions.md#poc-gate-decisions-stage-3).
+
 ## Appendix B: Datasets Cheat-Table
 
 | Dataset | Type | Phases |
