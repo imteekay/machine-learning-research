@@ -28,6 +28,22 @@ Fonte: OpenAlex (A5031035695). O perfil é contaminado por homônimos (ex.: bovi
 - Não verificado: Lattes, Scholar dela, laboratório, linha atual de causalidade, vínculo ativo no programa, autoria de itens marcados. O rascunho original dizia "Professor"; corrigido para Profa. nos metadados.
 - Nome confere (Júlia Maria Pavan Soler, IME-USP).
 
+## Rascunho de e-mail (proposta multimodal de diagnóstico)
+
+> **Assunto:** Mestrado em Bioinformática (USP) — Efeitos de centro/lote e ancestralidade em modelos de detecção precoce de câncer
+>
+> Prezada Profa. Júlia Soler,
+>
+> Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e estou me preparando para ingressar no Programa Interunidades em Bioinformática da USP (2027). Escrevo para saber se a senhora teria disponibilidade para uma conversa sobre possível coorientação ou colaboração metodológica neste ciclo.
+>
+> Conheço seu trabalho em genética estatística, modelos mistos e estrutura populacional brasileira (como no Baependi Heart Study e em estudos de ancestralidade em São Paulo). Estou estruturando um projeto de mestrado sobre **avaliação rigorosa e interpretabilidade de modelos multimodais para detecção precoce de câncer em sangue (cfDNA)**. Um dos maiores desafios estatísticos da área é que o número de pacientes e centros independentes é pequeno, e efeitos de lote, centro e população confundem fortemente o sinal tumoral. Gostaria muito de discutir como modelar efeitos de centro/lote via modelos mistos e componentes de variância, além de avaliar desvios ligados à ancestralidade brasileira (usando referências como o ABraOM).
+>
+> Teria 20 minutos para uma conversa, presencial no IME ou online? Seguem meu [CV/Lattes] e [GitHub].
+>
+> Muito obrigado pela atenção,
+> Leandro Kinoshita
+
+
 ## Rascunho de e-mail
 
 > **Assunto:** Mestrado em Bioinformática (USP): componentes de variância e generalização de modelos de perturbação celular

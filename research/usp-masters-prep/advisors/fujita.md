@@ -70,6 +70,24 @@ Baseado só nos títulos das ~60 entradas do período no Scholar (com duplicatas
 - Verificado: laboratório e linhas (página do lab); publicações (Google Scholar, 201 entradas, só títulos; OpenAlex para a tabela anterior).
 - Não verificado: Lattes, departamento exato, vínculo ativo no programa, abstracts, trabalhos recentes em single-cell. Nome confere com IME-USP.
 
+## Rascunho de e-mail (proposta multimodal de diagnóstico)
+
+> **Assunto:** Mestrado em Bioinformática (USP) — Sinal biológico vs. confundidores em modelos multimodais de detecção precoce de câncer
+>
+> Prezado Prof. André Fujita,
+>
+> Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e estou me preparando para ingressar no Programa Interunidades em Bioinformática da USP (2027). Escrevo para saber se o senhor terá disponibilidade para orientar novos alunos de mestrado neste ciclo.
+>
+> Acompanho seu trabalho em rigor estatístico, inferência causal em sistemas biológicos e, mais recentemente, robustez e vieses indutivos causais em modelos de *deep learning*. Meu interesse no mestrado é investigar **se modelos multimodais de detecção precoce de câncer em sangue (cfDNA) realmente aprendem biologia tumoral ou se apoiam em atalhos de lote, centro e idade**. A ideia é estruturar o problema em duas frentes complementares: (1) simulações controladas com sinal tumoral plantado e efeito de lote invertido no teste, para calibrar limites de detecção e métodos de auditoria; e (2) testes de intervenção causal em representações internas (além de simples decodificação) em coortes públicas retidas, sempre comparando com *baselines* estatísticos fortes.
+>
+> Notei que parte importante das suas publicações recentes está em estatística de grafos e séries temporais; gostaria muito de ouvir se esse recorte em rigor estatístico e causalidade aplicada a dados biomédicos faz sentido para o seu grupo hoje.
+>
+> Teria 20 minutos para uma conversa, presencial no IME ou online? Seguem meu [CV/Lattes] e [GitHub].
+>
+> Muito obrigado pela atenção,
+> Leandro Kinoshita
+
+
 ## Rascunho de e-mail
 
 > **Assunto:** Mestrado em Bioinformática (USP): inferência causal de redes regulatórias e modelos fundacionais

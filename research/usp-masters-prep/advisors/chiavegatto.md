@@ -26,3 +26,21 @@ Seleção por citações e relevância recente (OpenAlex). Resumos inferidos dos
 - Verificado: nome, unidade (FSP-USP, Epidemiologia) e laboratório (BV FAPESP 65310; busca web). Publicações via OpenAlex (A5032516872).
 - Lattes não acessível; Scholar não aberto; URL do LABDAPS não aberta (vinda de snippet). Cargo de chefe de departamento vem da BV (data não verificada).
 - Resumos: não verificado (baseados nos títulos). Se há interesse/atividade em ômicos: não verificado.
+
+## Rascunho de e-mail (proposta multimodal de diagnóstico)
+
+> **Assunto:** Mestrado em Bioinformática (USP) — Generalização entre coortes e dataset shift em detecção precoce de câncer
+>
+> Prezado Prof. Alexandre Chiavegatto Filho,
+>
+> Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e estou me preparando para ingressar no Programa Interunidades em Bioinformática da USP (2027). Escrevo para saber se o senhor teria interesse e disponibilidade para orientar (ou coorientar) um projeto de mestrado neste ciclo.
+>
+> Acompanho o trabalho do LABDAPS em *machine learning* aplicado à saúde, em particular sua revisão sistemática de 2025 sobre detecção e mitigação de *dataset shift* e os estudos em coortes multicêntricas. Meu interesse no mestrado é investigar **generalização fora da distribuição e confiabilidade clínica em modelos multimodais para detecção precoce de câncer em sangue (cfDNA)**. Na literatura atual, muitos modelos reportam AUCs altíssimos em validação interna que caem drasticamente entre centros. Quero estruturar um protocolo rigoroso de avaliação entre coortes (com calibração, PPV em prevalência real e controles de *confounders*), além de uma análise no contexto brasileiro (Painel-Oncologia/SUS) para avaliar como disparidades regionais de estadiamento e dados faltantes afetam o valor clínico desse tipo de triagem.
+>
+> Sei que o foco principal do laboratório são dados clínicos e epidemiológicos, e não ômicos — justamente por isso vejo grande valor na sua visão metodológica sobre *dataset shift*, calibração e tradução clínica. Estou aberto a adaptar o recorte para onde houver maior sinergia com o grupo.
+>
+> Teria 20 minutos para uma conversa, online ou na FSP, para avaliarmos se há alinhamento? Seguem meu [CV/Lattes] e [GitHub].
+>
+> Muito obrigado pela atenção,
+> Leandro Kinoshita
+

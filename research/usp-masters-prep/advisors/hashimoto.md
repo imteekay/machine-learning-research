@@ -103,3 +103,21 @@ Perfil: 161 entradas, 1.721 citações (597 desde 2021), h-index 21 (14 desde 20
 - Do OpenAlex: papers clássicos de 2003/2004 e de 2022 a 2025 com DOI.
 - Verificação dirigida em dez/2026: página pessoal, espelho institucional do Lattes, FAPESP, registros USP, textos e suplementos indicados nos resumos. Onde só consultei o resumo ou um registro institucional, a nota indica esse limite.
 - Não verificado: bibliografia completa, resultados públicos atribuíveis ao DeepHash ou ao Módulo 5 do INCT-OPTIT, vagas e condições de orientação para 2027.
+
+## Rascunho de e-mail (proposta multimodal de diagnóstico)
+
+> **Assunto:** Mestrado em Bioinformática (USP) — IA interpretável para detecção precoce de câncer (cfDNA) e oncologia de precisão
+>
+> Prezado Prof. Ronaldo Hashimoto,
+>
+> Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e estou me preparando para ingressar no Programa Interunidades em Bioinformática da USP (2027). Escrevo para saber se o senhor terá disponibilidade para orientar novos alunos de mestrado neste ciclo.
+>
+> Acompanho seu trabalho na interseção entre IA, biologia de sistemas e oncologia — especialmente sua co-coordenação do Módulo 5 do INCT-OPTIT (IA para diagnóstico e predição) e os trabalhos com modelos híbridos e identificabilidade em vias de sinalização (como a tese do Sousa, 2025). Tenho grande interesse em pesquisar **modelos multimodais para detecção precoce de câncer a partir de dados sanguíneos (cfDNA)** com foco em dois gargalos que hoje limitam o uso clínico: (1) validação rigorosa entre coortes com controle de *confounders* (centro, lote, idade) e (2) **interpretabilidade causal** — testar se as representações internas do modelo realmente usam biologia tumoral ou apenas atalhos estatísticos, começando por simulações com verdade conhecida.
+>
+> A base inicial do projeto roda em dados públicos abertos, e estou totalmente aberto a ajustar o recorte para o que fizer mais sentido para a agenda do seu grupo (e, se houver sinergia, do INCT-OPTIT).
+>
+> Teria 20 minutos para uma conversa, presencial no IME ou online, para eu ouvir sua visão sobre um possível alinhamento? Seguem meu [CV/Lattes] e [GitHub].
+>
+> Muito obrigado pela atenção,
+> Leandro Kinoshita
+
