@@ -713,6 +713,7 @@
 - [65 Machine Learning Interview Questions](https://github.com/andrewekhalel/MLQuestions)
 - [Data Science Interview Questions Answers](https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers)
 - [Machine Learning Interviews](https://github.com/khangich/machine-learning-interview)
+- [ML Interview Prep (incl. ML System Design guides)](https://github.com/jyotipmahes/ML-Interview-Prep)
 - [Crushing your interviews for Data Science and Machine Learning Engineering roles](https://building.nubank.com.br/crushing-your-interviews-for-data-science-and-machine-learning-engineering-roles-8-practical-tips)
 - [Becoming an MLE at FAANG: What you need to know to know about MLE roles and interviews at Google, Meta, and other top companies](https://interviewing.io/blog/becoming-an-mle-at-faang-what-you-need-to-know)
 - [How To Become an ML Engineer in 2024](https://www.youtube.com/watch?v=b7fe72GuFZk)
