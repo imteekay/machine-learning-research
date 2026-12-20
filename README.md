@@ -128,6 +128,7 @@
 - [Probability Bootcamp](https://www.youtube.com/playlist?list=PLMrJAkhIeNNR3sNYvfgiKgcStwuPSts9V)
 - [[Book Notebooks] Probabilidade e Estatística: teoria, simulação e dados](https://github.com/prof-francisco-rodrigues/livro-prob-est)
 - [[Book] Probabilidade e Estatística: teoria, simulação e dados](https://loja.uiclap.com/titulo/ua158988)
+- [[Book] Design of Experiments: From Data to Models to Decisions](https://zavalab.gitbook.io/doe)
 
 ### Calculus
 
@@ -372,6 +373,7 @@
 - [[Book] How to Scale Your Model](https://jax-ml.github.io/scaling-book)
 - [[Course] CME 295 - Transformers & Large Language Models](https://cme295.stanford.edu)
 - [[Course] Foundation models and generative AI](https://www.youtube.com/playlist?list=PLXV9Vh2jYcjbnv67sXNDJiO8MWLA3ZJKR)
+- [[Article] Weight-Space Lab](https://antonrd.github.io/weight-space-lab)
 
 ### Generative AI
 
@@ -430,6 +432,8 @@
 - [Data and resource needs for machine learning in genomics](https://www.youtube.com/watch?v=kjQ-8LFkeaA&ab_channel=NationalHumanGenomeResearchInstitute)
 - [Machine Learning para Predições em Saúde](https://www.youtube.com/playlist?list=PLpvV74h3lihLdYrlnhlx_phy4pFZeZsKx)
 - [Inteligência Artificial em Saúde](https://www.youtube.com/playlist?list=PLAudUnJeNg4tvUFZ8tXQDoAkFAASQzOHm)
+- [[Book] Inteligência artificial, saúde e decisão — LABDAPS/USP](https://labdaps.fsp.usp.br/livro)
+- [[Course] Artificial Intelligence in Medicine II — Harvard (Zitnik)](https://zitniklab.hms.harvard.edu/AIM2)
 - [[Course] Collaborative Data Science for Healthcare](https://www.edx.org/learn/data-science/massachusetts-institute-of-technology-collaborative-data-science-for-healthcare)
 - [[Course] Data Analytics and Visualization in Health Care](https://www.edx.org/learn/data-analysis/rochester-institute-of-technology-data-analytics-and-visualization-in-health-care)
 - [[Course] Introduction to Applied Biostatistics: Statistics for Medical Research](https://www.edx.org/learn/biostatistics/osaka-university-introduction-to-applied-biostatistics-statistics-for-medical-research)
@@ -506,6 +510,8 @@
 - [Accelerating drug discovery with AI](https://www.youtube.com/watch?v=-hl0jpwWbV4)
 - [Intro to ML in Drug Discovery: Principles & Applications](https://www.youtube.com/watch?v=j-oLfEm7xD8)
 - [Introduction to AI in Drug Discovery](https://www.youtube.com/watch?v=7NgPGh0E0XE)
+- [[Video] Why AI Labs Could Become Drug Companies](https://www.youtube.com/watch?v=MlasZDbo5YQ)
+- [[Video] Can AI agents discover the next drugs? — Nicole Fitzgerald](https://www.youtube.com/watch?v=FlN6x-zdGE8)
 - [AlphaFold3: A foundation model for biology](https://harrisbio.substack.com/p/alphafold3-a-foundation-model-for)
 - [[Paper] Deep Learning for Drug Discovery and Cancer Research: Automated Analysis of Vascularization Images](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7904235)
 - [[Paper] Deep learning in drug discovery: an integrative review and future challenges](https://github.com/imteekay/machine-learning-research/blob/master/papers/deep-learning-in-drug-discovery-an-integrative-review-and-future-challenges/paper.pdf)
@@ -568,6 +574,11 @@
 - [[Video] AlphaFold 3 deep dive](https://www.youtube.com/watch?v=Or3iq4_9-wA)
 - [[Video] AlphaFold - Veritasium](https://www.youtube.com/watch?v=P_fHJIYENdI)
 - [[Article] How to Build the AI Virtual Cell](https://aimm.epfl.ch/blog/how-to-build-the-ai-virtual-cell)
+- [[Article] Scientists Are Pursuing the Dream of a "Virtual Cell" — TIME](https://time.com/article/2026/11/20/scientists-are-pursuing-the-dream-of-a-virtual-cell)
+- [[Article] Frontier models fold proteins with recall, not reasoning](https://www.lesswrong.com/posts/u28kGyDTnA8kGvpjW/frontier-models-fold-proteins-with-recall-not-reasoning)
+- [[Video] When Do Biological Reasoning Models Use Their Inputs? — Ada Fang](https://www.youtube.com/watch?v=Ghe8qlSt6xE)
+- [[Course] GenAI for Biology — MIT (Berger, Alm)](https://bergerlabmit.github.io/GenAI4Bio/calendar.html)
+- [[Article] wilstc on X](https://x.com/wilstc/status/2130833458947907718)
 - [[Paper] Open-source protein structure AI aims to match AlphaFold](https://www.nature.com/articles/d41586-025-03546-y)
 - [[Video] Behind the scenes at Isomorphic Labs](https://vimeo.com/1127619333/2a63980585)
 - [[Paper] Causal Inference for Computational Biology](https://summit.sfu.ca/_flysystem/fedora/2023-05/etd22427.pdf)
@@ -684,6 +695,7 @@
 - [[Book] Computational Protein Design](https://www.goodreads.com/book/show/31237121-computational-protein-design)
 - [[Article] How anyone can teach themselves bioengineering](https://kakama-content-sharing.notion.site/How-anyone-can-teach-themselves-bioengineering-how-I-did-it-too-7a256c2aa5704e87bd5985cad1fed4ce)
 - [[Course] Introduction to Bioinformatics and Computational Biology — Harvard](https://liulab-dfci.github.io/bioinfo-combio/)
+- [[Article] What is bioinformatics?](https://www.nataliegill.io/writing/2026-11-what-is-bioinformatics)
 
 ### Precision Health
 
@@ -769,6 +781,7 @@
 - [[Article] On research taste](https://kejunying.com/blog/research-taste)
 - [[Article] Zen and the Art of AI Research](https://substack.com/home/post/p-202209611)
 - [[Video] if you want good taste, you have to eat](https://www.youtube.com/watch?v=F4igbiu9eR8)
+- [[Article] jiayi_pirate on X](https://x.com/jiayi_pirate/status/2130556643448594613)
 
 ## Projects
 
