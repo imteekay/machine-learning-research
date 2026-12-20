@@ -201,35 +201,35 @@ Items 1 to 4: [Lambert's post](https://www.interconnects.ai/p/advice-for-new-peo
 
 ## Sources
 
-- [John Schulman, *An Opinionated Guide to ML Research](https://joschu.net/blog/opinionated-guide-ml-research.html)*
-- [Omar Khattab, *On Impactful AI Research](https://github.com/okhat/blog/blob/main/2024.09.impact.md)*
+- [John Schulman, An Opinionated Guide to ML Research](https://joschu.net/blog/opinionated-guide-ml-research.html)
+- [Omar Khattab, On Impactful AI Research](https://github.com/okhat/blog/blob/main/2024.09.impact.md)
 - [Michael A. Nielsen, *Principles of Effective Research* (PDF)](https://aykuterdem.github.io/resources/principles-of-effective-research.pdf)
-- [Nathan Lambert, *Advice for new people in ML](https://www.interconnects.ai/p/advice-for-new-people-in-ml)*
+- [Nathan Lambert, Advice for new people in ML](https://www.interconnects.ai/p/advice-for-new-people-in-ml)
 - [Nathan Lambert, *Advice for New in ML* (guide with advice from 11 researchers)](https://natolambert.com/guides/new-in-ml)
 - [S. Keshav, *How to Read a Paper* (PDF)](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf)
-- [Richard Hamming, *You and Your Research](http://www.cs.virginia.edu/~robins/YouAndYourResearch.html)*
+- [Richard Hamming, You and Your Research](http://www.cs.virginia.edu/~robins/YouAndYourResearch.html)
 - [David Patterson, *How to Have a Bad Career in Research/Academia* (PDF)](https://people.eecs.berkeley.edu/~pattrsn/talks/research.pdf)
-- [Andrej Karpathy, *A Survival Guide to a PhD](http://karpathy.github.io/2016/09/07/phd)*
-- [Kejun Ying, *On research taste](https://kejunying.com/blog/research-taste)*
-- [Sakana AI, *An Unofficial Guide to Prepare for a Research Position Application](https://pub.sakana.ai/Unofficial_Guide)*
-- [Matt Might, *10 Easy Ways to Fail a Ph.D.](http://matt.might.net/articles/ways-to-fail-a-phd)*
-- [Matt Welsh, *Do You Need a PhD?](http://matt-welsh.blogspot.my/2012/03/do-you-need-phd.html)* and *[Software Is Not Science](http://matt-welsh.blogspot.my/2011/11/software-is-not-science.html)*
-- [John Regehr, *The PhD Grind, and Why Research Isn't Like Sex](https://blog.regehr.org/archives/743)*
-- [Jiasi Shen, *How I transformed into a senior PhD student](https://blog.shenjiasi.com/20190527.html)*
-- [H. T. Kung, *Useful Thoughts About Research](http://www.eecs.harvard.edu/htk/phdadvice)*
-- [Markus Jakobsson, *Advice for Students and Junior Researchers](http://www.markus-jakobsson.com/advice-for-students-and-junior-researchers)*
-- [Stephen Stearns, *Some Modest Advice for Graduate Students](http://stearnslab.yale.edu/some-modest-advice-graduate-students)*
-- [Ronald Azuma, *So long, and thanks for the Ph.D.!](http://www.cs.unc.edu/~azuma/hitch4.html)*
+- [Andrej Karpathy, A Survival Guide to a PhD](http://karpathy.github.io/2016/09/07/phd)
+- [Kejun Ying, On research taste](https://kejunying.com/blog/research-taste)
+- [Sakana AI, An Unofficial Guide to Prepare for a Research Position Application](https://pub.sakana.ai/Unofficial_Guide)
+- [Matt Might, 10 Easy Ways to Fail a Ph.D.](http://matt.might.net/articles/ways-to-fail-a-phd)
+- [Matt Welsh, Do You Need a PhD?](http://matt-welsh.blogspot.my/2012/03/do-you-need-phd.html) and *[Software Is Not Science](http://matt-welsh.blogspot.my/2011/11/software-is-not-science.html)*
+- [John Regehr, The PhD Grind, and Why Research Isn't Like Sex](https://blog.regehr.org/archives/743)
+- [Jiasi Shen, How I transformed into a senior PhD student](https://blog.shenjiasi.com/20190527.html)
+- [H. T. Kung, Useful Thoughts About Research](http://www.eecs.harvard.edu/htk/phdadvice)
+- [Markus Jakobsson, Advice for Students and Junior Researchers](http://www.markus-jakobsson.com/advice-for-students-and-junior-researchers)
+- [Stephen Stearns, Some Modest Advice for Graduate Students](http://stearnslab.yale.edu/some-modest-advice-graduate-students)
+- [Ronald Azuma, So long, and thanks for the Ph.D.!](http://www.cs.unc.edu/~azuma/hitch4.html)
 - Jean Yang: *[Some Notes on Picking Grad Schools/Advisors](http://jxyzabc.blogspot.my/2009/02/some-notes-on-picking-grad.html)*, plus posts on the PhD experience ([life of an academic](http://jxyzabc.blogspot.my/2012/02/life-of-academic-explained.html)).
-- [Henning Schulzrinne, *Writing Technical Articles](http://www.cs.columbia.edu/~hgs/etc/writing-style.html)*; [Tao Xie, *Coping with sloppiness in writing*](http://asegrp.blogspot.my/2011/06/coping-with-issues-of-sloppiness-and.html)
+- [Henning Schulzrinne, Writing Technical Articles](http://www.cs.columbia.edu/~hgs/etc/writing-style.html); [Tao Xie, *Coping with sloppiness in writing*](http://asegrp.blogspot.my/2011/06/coping-with-issues-of-sloppiness-and.html)
 - [S. Keshav and Y. Ganjali, *How to Read a Paper Using AI* (blog)](https://svr-sk818-web.cl.cam.ac.uk/keshav/blog/posts/2026-12-04-how-to-read-a-paper-using-ai.html) and [PDF, local copy](../papers/how-to-read-papers-using-ai/Reading_Paper_Using_AI.pdf)
-- [Shomir Wilson, *Failure](https://shomir.net/failure.html)*
-- [Partha Ranganathan, *Five things my PhD taught me that I still use every day](https://www.linkedin.com/pulse/five-things-my-phd-taught-me-i-still-use-every-day-partha-ranganathan-bq5pc)*
-- [Nuno Lopes, *"PhD-level" AI is real. That's exactly why you still need the PhDs](https://www.linkedin.com/pulse/phd-level-ai-real-thats-exactly-why-you-still-need-phds-nuno-lopes-2b5ue/)*
-- [Wouter Mol, *How to be a scientist in the age of AI](https://woutermol.com/writings/2026/11/science_with_ai/)*
-- [Saeideh Bakhshi, *A Letter to My Junior Researcher Self](https://saeidehbakhshi.substack.com/p/a-letter-to-my-junior-researcher)*
+- [Shomir Wilson, Failure](https://shomir.net/failure.html)
+- [Partha Ranganathan, Five things my PhD taught me that I still use every day](https://www.linkedin.com/pulse/five-things-my-phd-taught-me-i-still-use-every-day-partha-ranganathan-bq5pc)
+- [Nuno Lopes, "PhD-level" AI is real. That's exactly why you still need the PhDs](https://www.linkedin.com/pulse/phd-level-ai-real-thats-exactly-why-you-still-need-phds-nuno-lopes-2b5ue/)
+- [Wouter Mol, How to be a scientist in the age of AI](https://woutermol.com/writings/2026/11/science_with_ai/)
+- [Saeideh Bakhshi, A Letter to My Junior Researcher Self](https://saeidehbakhshi.substack.com/p/a-letter-to-my-junior-researcher)
 - [Yoonseok Yang, X post on becoming an AI research scientist as a freshman](https://x.com/yoonseok_yang/status/2087337554723193224)
-- [Peter Klein, *How to Read an Academic Article](https://organizationsandmarkets.com/2010/08/31/how-to-read-an-academic-article)*; [Michael Bernstein, *Should I Read Papers?*](http://michaelrbernste.in/2014/10/21/should-i-read-papers.html); [U Toronto, *The Literature Review](http://www.writing.utoronto.ca/advice/specific-types-of-writing/literature-review)*
+- [Peter Klein, How to Read an Academic Article](https://organizationsandmarkets.com/2010/08/31/how-to-read-an-academic-article); [Michael Bernstein, *Should I Read Papers?*](http://michaelrbernste.in/2014/10/21/should-i-read-papers.html); [U Toronto, The Literature Review](http://www.writing.utoronto.ca/advice/specific-types-of-writing/literature-review)
 - [Philip Guo, *Advice for Early-stage PhD Students* (summary by Hongtao Hao)](https://hongtaoh.com/en/2021/09/22/philip-guo-phd-advice)
 - [John H. Cochrane, *Writing Tips for Ph.D. Students* (PDF)](https://static1.squarespace.com/static/5e6033a4ea02d801f37e15bb/t/5eda74919c44fa5f87452697/1591374993570/phd_paper_writing.pdf)
 - [Fei-Fei Li, *De-mystifying Good Research and Good Papers*](http://qinhongwei.com/2015/03/25/Fei-fei-Li-s-advice/)
