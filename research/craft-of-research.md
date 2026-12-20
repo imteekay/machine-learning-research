@@ -205,7 +205,6 @@ Items 1 to 4: [Lambert's post](https://www.interconnects.ai/p/advice-for-new-peo
 - [Michael A. Nielsen, *Principles of Effective Research* (PDF)](https://aykuterdem.github.io/resources/principles-of-effective-research.pdf)
 - [Nathan Lambert, *Advice for new people in ML](https://www.interconnects.ai/p/advice-for-new-people-in-ml)*
 - [Nathan Lambert, *Advice for New in ML* (guide with advice from 11 researchers)](https://natolambert.com/guides/new-in-ml)
-
 - [S. Keshav, *How to Read a Paper* (PDF)](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf)
 - [Richard Hamming, *You and Your Research](http://www.cs.virginia.edu/~robins/YouAndYourResearch.html)*
 - [David Patterson, *How to Have a Bad Career in Research/Academia* (PDF)](https://people.eecs.berkeley.edu/~pattrsn/talks/research.pdf)
@@ -221,14 +220,14 @@ Items 1 to 4: [Lambert's post](https://www.interconnects.ai/p/advice-for-new-peo
 - [Stephen Stearns, *Some Modest Advice for Graduate Students](http://stearnslab.yale.edu/some-modest-advice-graduate-students)*
 - [Ronald Azuma, *So long, and thanks for the Ph.D.!](http://www.cs.unc.edu/~azuma/hitch4.html)*
 - Jean Yang: *[Some Notes on Picking Grad Schools/Advisors](http://jxyzabc.blogspot.my/2009/02/some-notes-on-picking-grad.html)*, plus posts on the PhD experience ([life of an academic](http://jxyzabc.blogspot.my/2012/02/life-of-academic-explained.html)).
-- [Henning Schulzrinne, *Writing Technical Articles](http://www.cs.columbia.edu/~hgs/etc/writing-style.html)*; [Tao Xie, *Coping with sloppiness in writing](http://asegrp.blogspot.my/2011/06/coping-with-issues-of-sloppiness-and.html)*
+- [Henning Schulzrinne, *Writing Technical Articles](http://www.cs.columbia.edu/~hgs/etc/writing-style.html)*; [Tao Xie, *Coping with sloppiness in writing*](http://asegrp.blogspot.my/2011/06/coping-with-issues-of-sloppiness-and.html)
 - [S. Keshav and Y. Ganjali, *How to Read a Paper Using AI* (blog)](https://svr-sk818-web.cl.cam.ac.uk/keshav/blog/posts/2026-12-04-how-to-read-a-paper-using-ai.html) and [PDF, local copy](../papers/how-to-read-papers-using-ai/Reading_Paper_Using_AI.pdf)
-- [Shomir Wilson, *Failure*](https://shomir.net/failure.html)
-- [Partha Ranganathan, *Five things my PhD taught me that I still use every day*](https://www.linkedin.com/pulse/five-things-my-phd-taught-me-i-still-use-every-day-partha-ranganathan-bq5pc)
-- [Nuno Lopes, *"PhD-level" AI is real. That's exactly why you still need the PhDs*](https://www.linkedin.com/pulse/phd-level-ai-real-thats-exactly-why-you-still-need-phds-nuno-lopes-2b5ue/)
-- [Wouter Mol, *How to be a scientist in the age of AI*](https://woutermol.com/writings/2026/11/science_with_ai/)
-- [Saeideh Bakhshi, *A Letter to My Junior Researcher Self*](https://saeidehbakhshi.substack.com/p/a-letter-to-my-junior-researcher)
-- [Yoonseok Yang, X post on becoming an AI research scientist as a freshman](https://x.com/yoonseok_yang/status/2087337554723193224) (text supplied by the user, since X blocked automated fetching)
-- [Peter Klein, *How to Read an Academic Article](https://organizationsandmarkets.com/2010/08/31/how-to-read-an-academic-article)*; [Michael Bernstein, *Should I Read Papers?](http://michaelrbernste.in/2014/10/21/should-i-read-papers.html)*; [U Toronto, *The Literature Review](http://www.writing.utoronto.ca/advice/specific-types-of-writing/literature-review)*
+- [Shomir Wilson, *Failure](https://shomir.net/failure.html)*
+- [Partha Ranganathan, *Five things my PhD taught me that I still use every day](https://www.linkedin.com/pulse/five-things-my-phd-taught-me-i-still-use-every-day-partha-ranganathan-bq5pc)*
+- [Nuno Lopes, *"PhD-level" AI is real. That's exactly why you still need the PhDs](https://www.linkedin.com/pulse/phd-level-ai-real-thats-exactly-why-you-still-need-phds-nuno-lopes-2b5ue/)*
+- [Wouter Mol, *How to be a scientist in the age of AI](https://woutermol.com/writings/2026/11/science_with_ai/)*
+- [Saeideh Bakhshi, *A Letter to My Junior Researcher Self](https://saeidehbakhshi.substack.com/p/a-letter-to-my-junior-researcher)*
+- [Yoonseok Yang, X post on becoming an AI research scientist as a freshman](https://x.com/yoonseok_yang/status/2087337554723193224)
+- [Peter Klein, *How to Read an Academic Article](https://organizationsandmarkets.com/2010/08/31/how-to-read-an-academic-article)*; [Michael Bernstein, *Should I Read Papers?*](http://michaelrbernste.in/2014/10/21/should-i-read-papers.html); [U Toronto, *The Literature Review](http://www.writing.utoronto.ca/advice/specific-types-of-writing/literature-review)*
 
-Pending review: several README links could not be read when this guide was updated (dead, paywalled, or blocked): Guo's early-stage PhD advice, the UCSD advice page, Cochrane's writing tips, the Adobe abstract guide, Ashby's *How to Write a Paper*, *Poster Perfect*, *The Elements of Style*, the Elsevier manuscript guide, the "14 Essential PhD Questions" article, and the "de-mystifying good research" notes. Admissions-only pages were skipped as out of scope.
+Pending review: several README links could not be read when this guide was updated (dead, paywalled, or blocked): Guo's early-stage PhD advice, the UCSD advice page, Cochrane's writing tips, the Adobe abstract guide, Ashby's *How to Write a Paper*, *Poster Perfect*, *The Elements of Style*, the Elsevier manuscript guide, the "14 Essential PhD Questions" article, and the "de-mystifying good research" notes.
