@@ -350,6 +350,20 @@ Roadmap: [`../00-plan/roadmap.md`](../00-plan/roadmap.md) · Proposal: [`../00-p
 
 **Confidence.** Low: one non-peer-reviewed vendor report, figures not inspected, no code.
 
+### I29. Aggregate geometric accuracy hides domain-validity failures, and inference-time steering only guarantees the constraints you encode
+
+**Intuition.** In biomolecular cofolding, models that score near state of the art on lDDT and DockQ still fail basic physical checks on 42–73% of top-1 poses (steric clashes, wrong chirality, overlapping chains). Inference-time constraint steering (Feynman–Kac resampling + flat-bottom potentials) fixes those exact checks without retraining, but scoring it on the same checks partly tests optimizer compliance rather than unmodeled physics. Separately, distribution shift hurts *interactions* (interfaces under a TM < 0.5 structural split) far more than individual entities (monomer folding).
+
+**Why it matters.** As an open-source molecular primitive, [Boltz-1](../02-paper-notes/boltz-1.md) (MIT) enables reproducible protein–ligand and protein–protein structural analysis for the "Explain" layer of a virtual cell, without solving cell-state perturbation transport. Methodologically, it reinforces [I11](#i11-distributional-generative-models-need-distributional-metrics-and-may-not-beat-a-mean-shift-on-mean-metrics) and [I24](#i24-benchmark-design-is-part-of-the-result-split-by-similarity-component-report-a-budget-normalised-curve-and-show-seed-noise): generative models need explicit validity checks beyond headline accuracy, and interaction-level OOD splits are much stricter than entity-level or sequence-similarity splits.
+
+**Paper evidence.** Full text of [Boltz-1](../02-paper-notes/boltz-1.md) (*Nature Methods*, 2026) read via open-access HTML (PDF saved; Supplementary Algorithms 1–5 and code not inspected). PoseBusters physical validity: Chai-1 ~27%, Boltz-1 43%, AlphaFold3 ~58%, Boltz-1x (steered) 97%, while intraprotein lDDT stays 0.85 (vs AF3 0.87) and ligand–protein lDDT 0.65–0.66 (vs AF3 0.69). Extended Data Fig. 1–2 show the largest drop on TM < 0.5 splits is at protein–protein and ligand–protein interfaces.
+
+**Experiment evidence.** None (structural biology is outside this repo's single-cell POC scope; no POC warranted).
+
+**Open question.** Do steered poses (Boltz-1x) remain physically valid under *unchecked* downstream physics (molecular dynamics, free-energy calculations), and when does 3D structural information improve unseen-drug cellular perturbation prediction over SMILES/MoA baselines?
+
+**Confidence.** Medium for the structural-biology finding (one peer-reviewed full-text paper, though architectural ablations were only run at small scale and PoseBusters checks mirror the steering potentials); Low for any direct transfer to single-cell perturbation models (analogy only).
+
 ---
 
 ## 2. Contradictions and tensions

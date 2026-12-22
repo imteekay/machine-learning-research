@@ -15,6 +15,16 @@ Entry format:
 
 ---
 
+## 2026-12-22: Boltz-1 (Nature Methods 2026), full text read, no POC
+
+- **Did**: downloaded the open-access PDF ([`boltz-1-democratizing-biomolecular-interaction-modeling.pdf`](./papers/boltz-1-democratizing-biomolecular-interaction-modeling.pdf)) and read the full text of Wohlwend, Corso, Passaro et al. (*Nature Methods*, 2026-12-21, DOI `10.1038/s41592-026-03389-z`) from the publisher HTML. Wrote [the paper note](./02-paper-notes/boltz-1.md), recorded [I29](./01-foundations/insights-and-open-questions.md#i29-aggregate-geometric-accuracy-hides-domain-validity-failures-and-inference-time-steering-only-guarantees-the-constraints-you-encode), updated [`virtual-cell-foundation.md`](./01-foundations/virtual-cell-foundation.md) and added a row to [`README.md`](./README.md). Supplementary Algorithms 1–5 and the GitHub repo (`v1.0.0`, MIT) were not inspected.
+- **Learned**: Boltz-1 reaches near-AlphaFold3 cofolding accuracy at ~1/4 the training compute (128 A100s × 20 days; intraprotein lDDT 0.85 vs 0.87, ligand–protein lDDT 0.66 vs 0.69), while base cofolding models fail PoseBusters physical checks on 42–73% of top-1 poses (Boltz-1 43%, Chai-1 ~27%, AF3 ~58%). Inference-time Feynman–Kac steering + gradient guidance (Boltz-1x) raises physical validity to 97% with minimal lDDT change, though the validity suite mirrors the steering potentials; unified pocket conditioning adds +6.6 ligand–protein lDDT points (0.515 → 0.581, 0.59 with steering). Under structural novelty (Foldseek TM < 0.5), accuracy drops most sharply on intermolecular interfaces rather than monomers. The AR antiandrogen resistance case study is hypothesis-generating only (misses the F877L conformational change; W742L–bicalutamide predates the 2021-09-30 cutoff).
+- **POC decision**: none warranted. Boltz-1 is a 128-A100 3D biomolecular structure model, and Boltz-steering enforces atomic geometry constraints; neither tests a falsifiable decision gap in the Master's/PhD single-cell multi-omic or spatial perturbation roadmap.
+- **Open questions**: do Boltz-1x poses stay physically sound under unchecked downstream physics (MD, FEP)? In a later drug-perturbation phase, would frozen Boltz-1/Boltz-2 binding features beat SMILES/MoA baselines on unseen compounds?
+- **Next**: continue with the active single-cell perturbation / roadmap priorities; revisit Boltz-1/Boltz-2 only if a drug-response experiment needs an open structural verifier or binding-feature arm.
+
+---
+
 ## 2026-12-17: X-Cell preprint (partial full text) and Xaira continual-learning blog
 
 - **Did**: updated the [X-Cell note](./02-paper-notes/x-cell.md) with the preprint HTML (about 80k of 281k characters read verbatim, the rest summarized or unread; PDF fetch failed). Wrote a [note on the PRM blog](./02-paper-notes/xaira-continual-learning-prm.md). Added [I28](./01-foundations/insights-and-open-questions.md#i28-no-forgetting-in-a-perturbation-model-needs-a-per-context-mean-shift-baseline-and-a-pretraining-retention-check), a README row and a roadmap annotation.
