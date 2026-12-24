@@ -33,13 +33,19 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | File | Purpose | Roadmap phase |
 | --- | --- | --- |
 | [healthcare-ml-foundation.md](./01-foundations/healthcare-ml-foundation.md) | Clinical scales (cell to health system), imaging/EHR/SUS modalities, modeling paradigms, failure modes checklist, and four-rung ladder | 0, 1, all |
-| [insights-and-open-questions.md](./01-foundations/insights-and-open-questions.md) | Cross-paper synthesis with High/Medium/Low confidence rubric (`I1`–`I6`), active tensions, ranked experiment queue, and verify-first papers | all |
+| [insights-and-open-questions.md](./01-foundations/insights-and-open-questions.md) | Cross-paper synthesis with High/Medium/Low confidence rubric (`I1`–`I7`), active tensions, ranked experiment queue, and verify-first papers | all |
 
 ### 02-paper-notes: Paper deep dives
 
 | Note | Paper | Roadmap phase |
 | --- | --- | --- |
 | [capabilities-of-gemini-4-in-medicine.md](./02-paper-notes/capabilities-of-gemini-4-in-medicine.md) | *Capabilities of Gemini 4 in Medicine* (Google DeepMind et al., Dec 2026) · [PDF](./papers/capabilities-of-gemini-4-in-medicine.pdf) | 4, 5, 6 |
+| [psychiatric-intake-rl-simulation.md](./02-paper-notes/psychiatric-intake-rl-simulation.md) | *Training language models in simulation for psychiatric intake* (arXiv 2610.40476, preprint; skimmed) · [PDF](./papers/arxiv-2610.40476.pdf) | 5, 6 |
+| [residencyrl.md](./02-paper-notes/residencyrl.md) | *ResidencyRL: Reinforcement Learning in Simulated Clinical Environments* (arXiv 2608.07418 v2, preprint; skimmed) · [PDF](./papers/arxiv-2608.07418.pdf) | 5 |
+| [amie-video-realtime-consultations.md](./02-paper-notes/amie-video-realtime-consultations.md) | *Towards Expert-level Medical AI for Real-time Video Consultations* (arXiv 2608.09861, preprint; skimmed) · [PDF](./papers/arxiv-2608.09861.pdf) | 4, 5 |
+| [gemma-4-technical-report.md](./02-paper-notes/gemma-4-technical-report.md) | *Gemma 4 Technical Report* (arXiv 2607.02770, general-purpose; skimmed) · [PDF](./papers/arxiv-2607.02770.pdf) | 4 |
+| [medgemma-nature-medicine-supplement.md](./02-paper-notes/medgemma-nature-medicine-supplement.md) | Supplement to *An open vision-language model for diverse medical applications* (Nature Medicine 2026; main article not read) · [PDF](./papers/medgemma-nature-medicine-2026-supplementary.pdf) | 4 |
+| [personal-health-agent.md](./02-paper-notes/personal-health-agent.md) | *The Anatomy of a Personal Health Agent* (arXiv 2508.20148 v2; abstract and introduction only, PDF not kept) | 5 |
 
 Template: [`02-paper-notes/_template.md`](./02-paper-notes/_template.md)
 

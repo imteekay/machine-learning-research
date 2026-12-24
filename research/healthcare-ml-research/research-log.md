@@ -16,6 +16,16 @@ Entry format:
 
 ---
 
+## 2026-12-24: Six clinical-AI sources filed under healthcare-ml-research (skimmed), no POC
+
+- **Did**: you asked to process six sources with the virtual-cell workflow. After reading them, none concerns virtual cells, single-cell data or perturbation biology, so I filed them here instead of in `virtual-cell-research/`. Added [Samuel Schmidgall](https://samuelschmidgall.github.io) to the People list in the root `README.md`. Downloaded five arXiv PDFs and the Nature Medicine supplement into [`papers/`](./papers/) (a sixth, 2508.20148, was 94 MB, so I extracted its text and did not keep it). Wrote six notes ([psychiatric intake](./02-paper-notes/psychiatric-intake-rl-simulation.md), [ResidencyRL](./02-paper-notes/residencyrl.md), [AMIE Video](./02-paper-notes/amie-video-realtime-consultations.md), [Gemma 4](./02-paper-notes/gemma-4-technical-report.md), [MedGemma supplement](./02-paper-notes/medgemma-nature-medicine-supplement.md), [Personal Health Agent](./02-paper-notes/personal-health-agent.md)), insight [I7](./01-foundations/insights-and-open-questions.md), README rows and roadmap readings (left unchecked, since all are skimmed).
+- **Learned**: the three Google RL and video papers report gains over the base model or PCPs using simulated patients, actors and LLM autoraters; none uses real patients. Abstract numbers only; methods, appendices and the full results were not read. AMIE Video's abstract says 30 PCPs while its Methods say 10. The supplement's only tables I read (Table 9) are single-run with no uncertainty.
+- **POC decision**: none warranted for any of the six: proprietary Gemini-scale systems or general-purpose models, no released code or data, and no falsifiable gap I can test with data on hand. The nearer test is roadmap E4.1 (grading-sensitivity audit).
+- **Open questions**: do the RL-in-simulation gains survive an out-of-family judge and a strong prompted baseline? Is the PCP count in AMIE Video 10 or 30?
+- **Next**: read the results sections of ResidencyRL and the psychiatric paper in full if either becomes central; read the MedGemma main article for the claims the supplement supports.
+
+---
+
 ## 2026-12-24: Initialize `healthcare-ml-research/` hub and full-text read of *Capabilities of Gemini 4 in Medicine*
 
 - **Did**:

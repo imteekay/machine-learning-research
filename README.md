@@ -828,6 +828,7 @@
 - [Simon Willison](https://simonwillison.net)
 - [Hamel Husain](https://hamel.dev)
 - [Philipp Schmid](https://www.philschmid.de)
+- [Samuel Schmidgall](https://samuelschmidgall.github.io)
 - [Eugene Yan](https://eugeneyan.com/writing)
 - [Chip Huyen](https://huyenchip.com/blog)
 - [Chenru Duan](https://www.crduan.com)

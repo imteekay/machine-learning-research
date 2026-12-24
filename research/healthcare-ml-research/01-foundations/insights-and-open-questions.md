@@ -93,6 +93,23 @@ Roadmap: [`../00-plan/roadmap.md`](../00-plan/roadmap.md) · Research Charter: [
 
 ---
 
+### I7. RL in simulation for clinical dialogue: gains are measured against an evaluator from the same family, so they are Rung 2 evidence
+
+**Intuition.** Two 2026 Google papers train a Gemini model with multi-turn GRPO against LLM-simulated patients and score it with an LLM autorater: [psychiatric intake](../02-paper-notes/psychiatric-intake-rl-simulation.md) and [ResidencyRL](../02-paper-notes/residencyrl.md). Both report gains over the untrained base model, with a smaller human or out-of-family check. A third system, [AMIE (Video)](../02-paper-notes/amie-video-realtime-consultations.md), is evaluated in an actor-based OSCE.
+
+**Evidence.**
+- Psychiatry (arXiv 2610.40476, abstract): 76.7% of 60 matched pairs preferred, under-triage 12.9% vs 30.5%, but comprehensive appropriate treatment in only 46.7% of human-evaluated encounters and a critical question omitted in 60.6% of simulated intakes. Comparator: the base model only.
+- ResidencyRL (arXiv 2608.07418, abstract): adversarial diagnostic accuracy 88.0% vs 81.0%, side-by-side clinician preference 87.6%. Directional, not necessarily significant, gains on external benchmarks (summary, unverified).
+- AMIE (Video) (arXiv 2608.09861): rubric 83% vs 68% for PCPs by video; the abstract says 30 PCPs while the Methods say 10 (unresolved inconsistency).
+
+**Why it matters.** Simulator, reward and automated judge sharing a model family make improvements partly self-referential; real patients, strong prompted baselines and an external judge are the missing rungs (see [I3](#i3-evaluation-protocol-artifacts-lengthturn-penalties-refusals-cache-assumptions-and-leakage-can-invert-model-rankings-by-more) on protocol artifacts).
+
+**Open question.** Do the gains survive an out-of-family autorater and a strong prompted frontier baseline?
+
+**Confidence: Low to Medium**: three preprints, all from one group, abstracts and headline numbers read, methods and appendices not; no independent replication.
+
+---
+
 ## 2. Contradictions and tensions
 
 1. **Generalist frontier APIs vs. locally trained EHR / compact open specialists**:
