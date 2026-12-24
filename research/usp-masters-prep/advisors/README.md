@@ -16,53 +16,53 @@ Linha de referência: `research/virtual-cell-research/00-plan/proposals/research
 | Professor | Unidade | Por quê | Perfil |
 | --- | --- | --- | --- |
 | André Fujita | IME-USP | Causalidade (Granger), inferência de GRN, estatística de grafos; dados bulk/fMRI | [fujita](fujita.md) |
-| Helder Nakaya | FCF-USP | Biologia de sistemas computacional, vacinologia, bolsas de célula única/espacial | [nakaya](nakaya.md) |
-| Pedro Galante | Sírio-Libanês | Transcriptômica computacional, regulação, link epigenético | [galante](galante.md) |
-| Israel Tojal da Silva | A.C.Camargo | Lab computacional, estado de cromatina, deep learning em imagens | [tojal-silva](tojal-silva.md) |
-| Eduardo Reis | IQ-USP | Epigenética (metilação, histonas), lncRNA; dados bulk | [reis](reis.md) |
-| João Carlos Setubal | IQ-USP | Bioinformática 100% computacional, ferramenta de rede neural (vHULK) | [setubal](setubal.md) |
+| Helder Nakaya | FCF-USP | Biologia de sistemas computacional, vacinologia, bolsas de célula única/espacial | [nakaya](co-advisors/nakaya.md) |
+| Pedro Galante | Sírio-Libanês | Transcriptômica computacional, regulação, link epigenético | [galante](co-advisors/galante.md) |
+| Israel Tojal da Silva | A.C.Camargo | Lab computacional, estado de cromatina, deep learning em imagens | [tojal-silva](co-advisors/tojal-silva.md) |
+| Eduardo Reis | IQ-USP | Epigenética (metilação, histonas), lncRNA; dados bulk | [reis](others/reis.md) |
+| João Carlos Setubal | IQ-USP | Bioinformática 100% computacional, ferramenta de rede neural (vHULK) | [setubal](co-advisors/setubal.md) |
 
 ## Baixa a Média
 
 | Professor | Unidade | Por quê | Perfil |
 | --- | --- | --- | --- |
-| Sergio Verjovski-Almeida | Butantan | lncRNA, epigenética de histonas, perturbação e co-expressão; sem célula única | [verjovski-almeida](verjovski-almeida.md) |
+| Sergio Verjovski-Almeida | Butantan | lncRNA, epigenética de histonas, perturbação e co-expressão; sem célula única | [verjovski-almeida](others/verjovski-almeida.md) |
 
 ## Afinidade Baixa
 
 | Professor | Unidade | Foco | Perfil |
 | --- | --- | --- | --- |
 | Ronaldo Hashimoto | IME-USP | Redes booleanas de GRN (tema central, mas sem célula única) | [hashimoto](hashimoto.md) |
-| Rodrigo Corder (Malavazi) | ICB-USP | Modelagem matemática de epidemias | [corder](corder.md) |
+| Rodrigo Corder (Malavazi) | ICB-USP | Modelagem matemática de epidemias | [corder](others/corder.md) |
 | Alexandre Chiavegatto Filho | FSP-USP | ML em dados clínicos; revisão de dataset shift | [chiavegatto](chiavegatto.md) |
-| Julia Soler | IME-USP | Genética estatística de populações | [soler](soler.md) |
-| Alan Durham | IME-USP | Pipelines de bioinformática de sequências | [durham](durham.md) |
-| João Eduardo Ferreira | IME-USP | Bancos de dados, LLMs | [ferreira-joao](ferreira-joao.md) |
-| Alex Lima | Butantan | Vigilância genômica | [lima](lima.md) |
-| Anne Mascarenhas | Butantan | IA em genômica microbiana | [mascarenhas](mascarenhas.md) |
-| Gabriela Persinoti | CNPEM | Multi-ômica de enzimas/fungos | [persinotti](persinotti.md) |
-| João Marcelo Alves | ICB-USP | Genômica comparativa de parasitas | [alves](alves.md) |
-| Robson de Souza | ICB-USP | Evolução de proteínas | [souza-robson](souza-robson.md) |
-| Carlos Menck | ICB-USP | Reparo de DNA | [menck](menck.md) |
-| Marie-Anne Van Sluys | IB-USP | Elementos de transposição | [van-sluys](van-sluys.md) |
-| Maria Dulcetti Vibranovski | IB-USP | Genômica evolutiva da gametogênese | [vibranovski](vibranovski.md) |
-| Michel Naslavsky | IB-USP | Genômica populacional humana | [naslavsky](naslavsky.md) |
-| Tábita Hünemeier | IB-USP | Genômica de populações | [hunemeier](hunemeier.md) |
-| Luciana Haddad | IB-USP | Regulação pós-transcricional (bancada) | [haddad](haddad.md) |
-| Glaucia Souza | IQ-USP | Genômica de plantas | [souza-glaucia](souza-glaucia.md) |
-| Guilherme Arantes | IQ-USP | Simulação molecular | [arantes](arantes.md) |
-| Ricardo Giordano | IQ-USP | Phage display | [giordano](giordano.md) |
-| Glaucio Ferreira | FCF-USP (a confirmar) | Descoberta computacional de fármacos | [ferreira-glaucio](ferreira-glaucio.md) |
-| Alessandro Nascimento | IFSC-USP | Biologia estrutural | [nascimento](nascimento.md) |
-| Silvana Giuliatti | FMRP-USP | Bioinformática estrutural | [giuliatti](giuliatti.md) |
-| Wilson da Silva Junior | FMRP-USP | Genômica de câncer (bulk) | [silva-junior](silva-junior.md) |
-| Daniel Tiezzi | FMRP-USP | Oncologia clínica | [tiezzi](tiezzi.md) |
-| Fernando Barroso da Silva | FCFRP-USP | Biofísica molecular | [silva-fernando](silva-fernando.md) |
-| João Paulo Ximenez | FCFRP-USP | Farmacometria | [ximenez](ximenez.md) |
-| Christian Hoffmann | FCF-USP | Microbioma e dieta | [hoffmann](hoffmann.md) |
-| Douglas Domingues | ESALQ-USP | Genômica de plantas | [domingues](domingues.md) |
-| Ricardo Carvalho | UNIFESP | Epidemiologia molecular viral | [carvalho](carvalho.md) |
-| Marcelo Briones | UNIFESP | Genômica evolutiva de patógenos | [briones](briones.md) |
+| Julia Soler | IME-USP | Genética estatística de populações | [soler](co-advisors/soler.md) |
+| Alan Durham | IME-USP | Pipelines de bioinformática de sequências | [durham](others/durham.md) |
+| João Eduardo Ferreira | IME-USP | Bancos de dados, LLMs | [ferreira-joao](others/ferreira-joao.md) |
+| Alex Lima | Butantan | Vigilância genômica | [lima](others/lima.md) |
+| Anne Mascarenhas | Butantan | IA em genômica microbiana | [mascarenhas](others/mascarenhas.md) |
+| Gabriela Persinoti | CNPEM | Multi-ômica de enzimas/fungos | [persinotti](others/persinotti.md) |
+| João Marcelo Alves | ICB-USP | Genômica comparativa de parasitas | [alves](others/alves.md) |
+| Robson de Souza | ICB-USP | Evolução de proteínas | [souza-robson](others/souza-robson.md) |
+| Carlos Menck | ICB-USP | Reparo de DNA | [menck](others/menck.md) |
+| Marie-Anne Van Sluys | IB-USP | Elementos de transposição | [van-sluys](others/van-sluys.md) |
+| Maria Dulcetti Vibranovski | IB-USP | Genômica evolutiva da gametogênese | [vibranovski](others/vibranovski.md) |
+| Michel Naslavsky | IB-USP | Genômica populacional humana | [naslavsky](co-advisors/naslavsky.md) |
+| Tábita Hünemeier | IB-USP | Genômica de populações | [hunemeier](co-advisors/hunemeier.md) |
+| Luciana Haddad | IB-USP | Regulação pós-transcricional (bancada) | [haddad](others/haddad.md) |
+| Glaucia Souza | IQ-USP | Genômica de plantas | [souza-glaucia](others/souza-glaucia.md) |
+| Guilherme Arantes | IQ-USP | Simulação molecular | [arantes](others/arantes.md) |
+| Ricardo Giordano | IQ-USP | Phage display | [giordano](others/giordano.md) |
+| Glaucio Ferreira | FCF-USP (a confirmar) | Descoberta computacional de fármacos | [ferreira-glaucio](others/ferreira-glaucio.md) |
+| Alessandro Nascimento | IFSC-USP | Biologia estrutural | [nascimento](others/nascimento.md) |
+| Silvana Giuliatti | FMRP-USP | Bioinformática estrutural | [giuliatti](others/giuliatti.md) |
+| Wilson da Silva Junior | FMRP-USP | Genômica de câncer (bulk) | [silva-junior](others/silva-junior.md) |
+| Daniel Tiezzi | FMRP-USP | Oncologia clínica | [tiezzi](others/tiezzi.md) |
+| Fernando Barroso da Silva | FCFRP-USP | Biofísica molecular | [silva-fernando](others/silva-fernando.md) |
+| João Paulo Ximenez | FCFRP-USP | Farmacometria | [ximenez](others/ximenez.md) |
+| Christian Hoffmann | FCF-USP | Microbioma e dieta | [hoffmann](others/hoffmann.md) |
+| Douglas Domingues | ESALQ-USP | Genômica de plantas | [domingues](others/domingues.md) |
+| Ricardo Carvalho | UNIFESP | Epidemiologia molecular viral | [carvalho](others/carvalho.md) |
+| Marcelo Briones | UNIFESP | Genômica evolutiva de patógenos | [briones](others/briones.md) |
 
 ---
 
@@ -75,15 +75,15 @@ Referência: `research/virtual-cell-research/00-plan/proposals/multimodal-diagno
 | **[Hashimoto](hashimoto.md)** (IME-USP) | IA para detecção precoce de câncer em sangue; avaliação fora da coorte com controle de *confounders*; interpretabilidade do que o modelo usa. Co-coordena o Módulo 5 (diagnóstico e predição por IA) do INCT-OPTIT (oncologia de precisão), lidera o projeto DeepHash (deep learning e grafos para interações em vias de câncer, no Santos Dumont) e publica modelos híbridos NN + ODE com identificabilidade | E3, E4 (interesse dele em modelos lógicos/extraíveis pode apoiar interpretabilidade), E0 (simulação com verdade conhecida), E7 (rede INCT como possível ponte para coorte clínica) | Um projeto de IA para detecção em dados sanguíneos caberia no Módulo 5, e a rede INCT poderia abrir acesso a uma coorte parceira ou revisor clínico? | Que a tese é sobre redes Booleanas ou imagens (métodos dele); que uma coorte já está garantida |
 | **[Chiavegatto](chiavegatto.md)** (FSP-USP) | *Dataset shift* e generalização entre centros e populações, calibração e *fairness*. O grupo tem revisão de 2025 sobre detecção/mitigação de *dataset shift* e trabalhos com coortes multicêntricas | E1, E5 (*leave-one-cohort* e *leave-one-cancer-type-out*), E8 (desvio regional e estágio faltante no SUS), calibração e PPV em prevalência real | Avaliação entre coortes de um modelo clínico de detecção, mais a análise regional brasileira (E8), é um bom problema para o lab mesmo sem ômicos? | Que modelagem ômica é especialidade do lab (ele trabalha principalmente com dados clínicos tabulares) |
 | **[Fujita](fujita.md)** (IME-USP) | Rigor estatístico e causalidade: o teste de atalhos (o modelo usa o tumor ou o *confounder*?), simulação com verdade conhecida (E0), testes de comparação de redes para composições de *features* e seu trabalho em redes causais genótipo-fenótipo com Soler | E0, E4 (testes de intervenção e *confounders*), E1 (estrutura de confundimento) | A questão "sinal tumoral vs. *confounder*" pode ser enquadrada como problema de identificação e intervenção, e ele poderia orientar em E0 e E4? | Que o trabalho recente dele é em cfDNA ou *foundation models* (é estatística de grafos e ML em finanças) |
-| **[Soler](soler.md)** (IME-USP) | Modelos mistos e componentes de variância com poucas amostras e efeitos de centro; colaboração com Fujita em redes causais genótipo-fenótipo | E1 (lote e centro como efeitos aleatórios), E3 (variância entre coortes) | Ela orientaria/colaboraria em um tratamento por modelos mistos para efeitos de centro e lote? | Componente de deep learning (nada encontrado no histórico dela) |
+| **[Soler](co-advisors/soler.md)** (IME-USP) | Modelos mistos e componentes de variância com poucas amostras e efeitos de centro; colaboração com Fujita em redes causais genótipo-fenótipo | E1 (lote e centro como efeitos aleatórios), E3 (variância entre coortes) | Ela orientaria/colaboraria em um tratamento por modelos mistos para efeitos de centro e lote? | Componente de deep learning (nada encontrado no histórico dela) |
 
 **Colaboradores por necessidade (a explorar; nenhum verificado quanto a interesse):**
 
 | Necessidade | Candidatos | Evidência |
 |---|---|---|
-| Coorte clínica, revisão biológica | [Galante](galante.md) (Sírio-Libanês) e [Tojal da Silva](tojal-silva.md) (A.C.Camargo): genômica do câncer dentro de hospitais oncológicos; [Nakaya](nakaya.md) (imunologia de sistemas) | Nível de perfil; acesso a coorte é hipótese |
-| Ancestralidade brasileira e *background* germinativo (checagem de desvio em E5) | [Naslavsky](naslavsky.md) e [Hünemeier](hunemeier.md) (IB-USP), grupos do ABraOM e genômica de populações | Nível de perfil |
-| Módulo de modelo de sequência (E2) | [Setubal](setubal.md) (IQ-USP), que usa redes neurais para genomas (predição de hospedeiro de fagos) | Genômica microbiana, não cfDNA humano |
+| Coorte clínica, revisão biológica | [Galante](co-advisors/galante.md) (Sírio-Libanês) e [Tojal da Silva](co-advisors/tojal-silva.md) (A.C.Camargo): genômica do câncer dentro de hospitais oncológicos; [Nakaya](co-advisors/nakaya.md) (imunologia de sistemas) | Nível de perfil; acesso a coorte é hipótese |
+| Ancestralidade brasileira e *background* germinativo (checagem de desvio em E5) | [Naslavsky](co-advisors/naslavsky.md) e [Hünemeier](co-advisors/hunemeier.md) (IB-USP), grupos do ABraOM e genômica de populações | Nível de perfil |
+| Módulo de modelo de sequência (E2) | [Setubal](co-advisors/setubal.md) (IQ-USP), que usa redes neurais para genomas (predição de hospedeiro de fagos) | Genômica microbiana, não cfDNA humano |
 
 **Sequenciamento sugerido para as conversas (a confirmar):**
 
