@@ -48,7 +48,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | [spatial-proteomics-and-multimodal-tissue-models.md](./01-foundations/spatial-proteomics-and-multimodal-tissue-models.md) | Multiplex imaging, DINO/iBOT pretraining, marker-panel tokens, early fusion, frozen-encoder evaluation (C-index, ABMIL) | 5 |
 | [multimodal-and-spatial.md](./01-foundations/multimodal-and-spatial.md) | Multimodal, spatial and histology modelling | 3, 5, 6 |
 | [human-genetics-and-variant-effects.md](./01-foundations/human-genetics-and-variant-effects.md) | Allele classes, NMD and compensation, constraint, splicing factors, saturation mutagenesis, paralogs, position effects, hotspots, tandem repeats: variants vs. knockouts (from six AJHG 2026 papers) | 3, 4, 6 |
-| [insights-and-open-questions.md](./01-foundations/insights-and-open-questions.md) | Cross-paper synthesis: insights I1-I18, tensions, ranked experiments | all |
+| [insights-and-open-questions.md](./01-foundations/insights-and-open-questions.md) | Cross-paper synthesis: insights I1-I30, tensions, ranked experiments | all |
 
 ### 02-paper-notes: Paper deep dives
 
@@ -59,6 +59,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | [tognetti-2021-breast-cancer-signaling.md](./02-paper-notes/tognetti-2021-breast-cancer-signaling.md) | *Deciphering the signaling network of breast cancer improves drug sensitivity prediction* (Cell Systems 2021) | 4 |
 | [boltz-1.md](./02-paper-notes/boltz-1.md) | *Boltz-1: democratizing biomolecular interaction modeling* (Nature Methods 2026, open access) · [code](https://github.com/jwohlwend/boltz/releases/tag/v1.0.0) | Molecular layer (0, 4/6) |
 | [nanofold.md](./02-paper-notes/nanofold.md) | *NanoFold: Designing Reproducible Protein Structure Benchmarks through Principled Sampling* (arXiv 2026, NeurIPS E&D) · [code](https://github.com/ChrisHayduk/nanoFold-Competition) · [data](https://huggingface.co/datasets/ChrisHayduk/nanofold-public) | Evaluation Science |
+| [clamp-mechanistic-probe-scfm.md](./02-paper-notes/clamp-mechanistic-probe-scfm.md) | *A Mechanistic Probe of Regulatory Structure in Single-Cell Foundation Models* (CLAMP; ICLR 2027 submission, anonymous, not peer-reviewed) · code not released | 2, 4 |
 | [cellens.md](./02-paper-notes/cellens.md) | *Human-Guided Causal Knowledge Injection for Virtual Cells* (arXiv 2026) · [E4.9](./04-experiments/E4.9-causal-graph-edit-validation/README.md) | 4 |
 | [causal-ml-single-cell-genomics.md](./02-paper-notes/causal-ml-single-cell-genomics.md) | *Causal machine learning for single-cell genomics* (arXiv 2310.14935 v1, 2023) | 4 |
 | [ai-virtual-cells-survey-ruan.md](./02-paper-notes/ai-virtual-cells-survey-ruan.md) | *A Survey of AI Virtual Cells* (Preprints.org 2026, not peer-reviewed) | 4, 6 |

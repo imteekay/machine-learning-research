@@ -366,6 +366,22 @@ Roadmap: [`../00-plan/roadmap.md`](../00-plan/roadmap.md) · Proposal: [`../00-p
 
 ---
 
+### I30. A frozen scFM embedding may carry the shared perturbation response but lose the regulator-specific part, and a probe has to be fit-free of the downstream predictor
+
+**Intuition.** Perturbation benchmarks confound the encoder with the head trained on top of it. CLAMP fits one mechanistic network through a frozen encoder and scores it in gene space. Across four scFMs and four Perturb-seq datasets, the networks recover less than a 512-d random projection in all but 3 of 36 comparisons. The deficit concentrates in what distinguishes one regulator from another: a 64-d random projection with SGI 0.20 still picks the right intervention 48% of the time on Norman, while scFMs with higher SGI (0.27-0.35) stay at or below 30%.
+
+**Why it matters.** A correlation on the response can be won by the response all perturbations share (see [I2](#i2-the-systematic-variation-shortcut-inflates-perturbation-metrics), [I17](#i17-models-recover-the-cross-line-average-and-over-call-de-genes-the-line-specific-response-is-the-missing-piece)). Any adapter built on a frozen scFM inherits whatever the encoder dropped, so report retrieval or a mean-subtracted metric next to correlation, and include PCA and random projections of equal width as baselines.
+
+**Paper evidence.** [CLAMP](../02-paper-notes/clamp-mechanistic-probe-scfm.md) (ICLR 2027 submission, anonymous, not peer-reviewed; main text and Appendices A, B and K read). Table 1 on Norman: Identity SGI 0.72 / DGI 0.78 / Top-1 0.63, PCA 0.63 / 0.71 / 0.59, random projection (512) 0.46 / 0.55 / 0.54, scFMs SGI 0.15-0.35 and Top-1 0.13-0.30; random-weight and shuffled-label controls near 0. Separable interventions: 8.4 in gene space vs 2.4-4.5 at scFM outputs, already reduced at the first block. Structural check: 4 of 6 K562-validated TFs recovered through Identity, about 2-3 through scGPT, scPRINT and Stack-Large, 1 through Tahoe-x1.
+
+**Experiment evidence.** None in this repo. No POC was run (needs ~500 H200 GPU-hours of scFM fits, code unreleased). Consistent in direction with [E0.5](../04-experiments/E0.5-coexpression-vs-intervention/README.md) and [E2.3](../04-experiments/E2.3-scfm-sae-pathways-vs-regulation/README.md), which are different measurements.
+
+**Open question.** Is the lost specificity a property of the encoder, or of the synthetic count-edited inputs and the fixed Hill model the probe uses? Does an intervention-contrastive pretraining objective restore it, as the authors suggest but did not test?
+
+**Confidence.** Low to Medium: one unreviewed preprint with unreleased code, four encoders, and a probe whose scores mix encoder, edit procedure and mechanistic family. Treat the direction (scFMs trail simple projections on specificity) as consistent with [I6](#i6-attention-is-not-a-grn-edges-add-little-over-gene-level-features) and [I1](#i1-every-claim-needs-a-baseline-that-cannot-learn-the-thing-you-claim), not as a mechanism.
+
+---
+
 ## 2. Contradictions and tensions
 
 | # | Tension | Side A (notes) | Side B (notes) | Experiment that would resolve it |

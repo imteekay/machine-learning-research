@@ -15,6 +15,16 @@ Entry format:
 
 ---
 
+## 2026-12-24: CLAMP, a mechanistic probe of regulatory structure in scFMs (ICLR 2027 submission), no POC
+
+- **Did**: OpenReview blocked automated fetches (browser check, not bypassed), so the PDF was saved manually to [`papers/`](./papers/a-mechanistic-probe-of-regulatory-structure-in-single-cell-foundation-models.pdf). Extracted its text locally and read the main text plus Appendices A, B and K (the other appendices, including J, M and N, were not read). Wrote [the paper note](./02-paper-notes/clamp-mechanistic-probe-scfm.md), added [I30](./01-foundations/insights-and-open-questions.md), a line in [`single-cell-ml-foundations.md`](./01-foundations/single-cell-ml-foundations.md), a README row and a Phase 2 roadmap reading marked done.
+- **Learned**: the paper reports (Table 1, Norman) that Identity recovers SGI 0.72 / DGI 0.78 (oracle 0.83 / 0.90), while the four scFMs reach SGI 0.15-0.35 and Top-1 0.13-0.30, below a 512-d random projection in all but 3 of 36 comparisons. A 64-d random projection scores SGI 0.20 but Top-1 0.48. Regulator-specific effective dimensionality is 2.4-4.5 at scFM outputs vs 8.4 in gene space, already reduced at the first block. All numbers are author-reported. The source is anonymous, unreviewed, with code unreleased.
+- **POC decision**: none warranted. Replicating it needs the four scFM checkpoints and about 500 H200 GPU-hours (Appendix K). A cheap simulation would be built to produce the asymmetry and could not change a research decision. Existing runs ([E0.5](./04-experiments/E0.5-coexpression-vs-intervention/README.md), [E2.3](./04-experiments/E2.3-scfm-sae-pathways-vs-regulation/README.md), [E4.7](./04-experiments/E4.7-mean-shift-split-ladder/README.md)) already cover the "simple baseline vs foundation model" question at the scale I can run.
+- **Open questions**: is the lost specificity in the encoder or in the synthetic count-edited inputs? Does an intervention-contrastive objective restore it? Does Top-1 retrieval after mean subtraction separate frozen-feature regressors from PCA in my own Norman runs?
+- **Next**: when the code is released, check whether a small encoder can be probed on CPU. Otherwise add a mean-subtracted retrieval metric to the next perturbation experiment, as a cheap borrowed readout.
+
+---
+
 ## 2026-12-22: Boltz-1 (Nature Methods 2026), full text read, no POC
 
 - **Did**: downloaded the open-access PDF ([`boltz-1-democratizing-biomolecular-interaction-modeling.pdf`](./papers/boltz-1-democratizing-biomolecular-interaction-modeling.pdf)) and read the full text of Wohlwend, Corso, Passaro et al. (*Nature Methods*, 2026-12-21, DOI `10.1038/s41592-026-03389-z`) from the publisher HTML. Wrote [the paper note](./02-paper-notes/boltz-1.md), recorded [I29](./01-foundations/insights-and-open-questions.md#i29-aggregate-geometric-accuracy-hides-domain-validity-failures-and-inference-time-steering-only-guarantees-the-constraints-you-encode), updated [`virtual-cell-foundation.md`](./01-foundations/virtual-cell-foundation.md) and added a row to [`README.md`](./README.md). Supplementary Algorithms 1–5 and the GitHub repo (`v1.0.0`, MIT) were not inspected.
