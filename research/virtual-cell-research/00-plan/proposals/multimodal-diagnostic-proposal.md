@@ -248,7 +248,7 @@ Searched 2026-12-17; sources as read by the searching agents, several only at se
 
 ## Timeline within the 48-month ceiling
 
-Rules from `usp-masters-prep/requirements.md`: deposit within 48 months, no extension; qualification registration within 15 months and exam within 90 days; English proficiency within 21 months; 96 credits. Target defense around month 36 (to confirm; 48 is the ceiling, not the plan).
+Rules from `usp-masters/prep/application/requirements.md`: deposit within 48 months, no extension; qualification registration within 15 months and exam within 90 days; English proficiency within 21 months; 96 credits. Target defense around month 36 (to confirm; 48 is the ceiling, not the plan).
 
 | Months | Work | Deliverable |
 |---|---|---|
