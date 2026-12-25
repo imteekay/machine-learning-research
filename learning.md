@@ -1,5 +1,7 @@
 # Learning
 
+A fuller treatment, with examples and a daily routine for research: [research/learning/effective-learning.md](research/learning/effective-learning.md) and [research/craft-of-research/practicing-research.md](research/craft-of-research/practicing-research.md).
+
 ## Cognitive Mechanics: Active Retrieval, Automaticity, and Layering
 
 Learning: Transfer data from working memory -> long-term memory

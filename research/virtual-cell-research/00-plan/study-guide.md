@@ -2,6 +2,8 @@
 
 The companion to the [Virtual Cell Roadmap](./roadmap.md). The roadmap says *what* to learn and *why*. This guide says *where the fundamental principles live*: the books that teach them, the foundational papers underneath the roadmap papers, and the codebases and architectures where you can read (and break) the principle in working code.
 
+To make this stick, practice each phase with the [Practice Guide](./practice-guide.md).
+
 Every section links back to its roadmap phase. Repositories, file paths, DOIs and arXiv IDs were checked on 2026-10-30. Repos move, so if a file path breaks, search the repo for the class or function name.
 
 ## Table of Contents

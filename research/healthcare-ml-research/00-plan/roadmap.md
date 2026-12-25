@@ -1,5 +1,7 @@
 # Healthcare Machine Learning Roadmap
 
+Practice each phase with the [Practice Guide](./practice-guide.md): recall questions, drills, exit tests.
+
 A phased roadmap for **healthcare machine learning**, focused on moving medicine forward across multiple research avenues — with **generalist multimodal medical foundation models** as an anchor track alongside medical imaging, longitudinal EHR modeling, clinical agents, and real-world clinical validation. It complements the [Research Charter](./research-proposal.md) and pairs with the [Healthcare ML Study Guide](./study-guide.md).
 
 This initial version (v1) is curated deliberately from **resources and links already in this repository** ([`README.md`](../../../README.md), [`learning-path.md`](../../../learning-path.md), [`papers/`](../../../papers/), [`courses/ai-for-medicine/`](../../../courses/ai-for-medicine/), and [`research/`](../../README.md)), plus the anchor paper [Capabilities of Gemini 4 in Medicine](../02-paper-notes/capabilities-of-gemini-4-in-medicine.md).

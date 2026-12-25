@@ -27,6 +27,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | [research-proposal.md](./00-plan/research-proposal.md) | Multi-avenue Research Charter (Tracks A–D + Cross-Cutting), working hypotheses H1–H5, four-rung evaluation ladder, and bridge to `virtual-cell-research` |
 | [roadmap.md](./00-plan/roadmap.md) | Phases 0–6 + Cross-Cutting Tracks with concepts, readings mined from the repo, milestones, falsifiable experiments (`EX.Y`), and exit checks |
 | [study-guide.md](./00-plan/study-guide.md) | 6-step clinical codebase study protocol, study order at a glance, and per-phase books, courses, papers, and local repos/notebooks |
+| [practice-guide.md](./00-plan/practice-guide.md) | How to practice each phase: recall questions, from-memory drills, exit tests, tracker |
 
 ### 01-foundations: Primers and synthesis
 

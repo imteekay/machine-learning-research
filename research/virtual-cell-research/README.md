@@ -31,6 +31,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | [research-proposal.md](./00-plan/proposals/research-proposal.md) | Motivation, plus the Master's and PhD goals, hypotheses, metrics and data |
 | [roadmap.md](./00-plan/roadmap.md) | Phases 0–6 with concepts, readings, milestones, falsifiable experiments (EX.Y) and exit checks |
 | [study-guide.md](./00-plan/study-guide.md) | For each roadmap phase: books, foundational papers and codebases to study |
+| [practice-guide.md](./00-plan/practice-guide.md) | How to practice each phase: recall questions, from-memory drills, exit tests, tracker |
 
 ### 01-foundations: Background knowledge
 

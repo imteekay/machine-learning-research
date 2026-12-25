@@ -22,7 +22,10 @@
 
 ### Crafting Research
 
-- [The Craft of ML Research](craft-of-research.md)
+- [The Craft of ML Research](craft-of-research/the-craft-of-ml-research.md)
+- [Practicing Research: daily practice and measurement](craft-of-research/practicing-research.md)
+- [Effective learning](learning/effective-learning.md)
+- [Memory systems and card craft](learning/memory-systems-and-card-craft.md)
 - [How to Read a Paper](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf)
 - [On research taste](https://kejunying.com/blog/research-taste)
 - [An Unofficial Guide to Prepare for a Research Position Application](https://pub.sakana.ai/Unofficial_Guide)

@@ -1,5 +1,7 @@
 # Recommender Systems & Search (Re)Ranking Roadmap
 
+Practice each phase with the [Practice Guide](./practice-guide.md): recall questions, drills, exit tests.
+
 A step-by-step roadmap to **learn and master recommender systems and search ranking/re-ranking**, from classic collaborative filtering to sequential, multimodal, multi-task and marketplace-aware systems. It complements the [research proposal](./research-proposal.md). For the books, foundational papers, engineering blogs and codebases behind each concept, see the [Study Guide](./study-guide.md).
 
 The running example is a **two-sided housing marketplace** (rent and sale). Every phase answers one concrete difficulty of that domain (see the proposal's motivation table).

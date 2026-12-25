@@ -2,6 +2,8 @@
 
 The companion to the [Roadmap](./roadmap.md). The roadmap says *what* to learn and *why*. This guide says *where the principles live*: the books and courses that teach them, the foundational papers underneath the roadmap papers, the **engineering blogs** where companies explain how they ship them, and the **codebases** where you can read (and break) them in working code.
 
+To make this stick, practice each phase with the [Practice Guide](./practice-guide.md).
+
 Every section links back to its roadmap phase. Resources are cited as *title, authors/company, venue/year*. Links are given only for stable pages (arXiv, DOI, official sites). For blog posts, search the title on the company's engineering blog. Repos move, so if a file path breaks, search the repo for the class or function name.
 
 ## Table of Contents
