@@ -24,6 +24,7 @@
 
 - [The Craft of ML Research](craft-of-research/the-craft-of-ml-research.md)
 - [Practicing Research: daily practice and measurement](craft-of-research/practicing-research.md)
+- [Foundations track: biology, statistics and ML for the cfDNA thesis](foundations/README.md)
 - [Effective learning](learning/effective-learning.md)
 - [Memory systems and card craft](learning/memory-systems-and-card-craft.md)
 - [How to Read a Paper](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf)

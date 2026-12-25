@@ -18,6 +18,8 @@ The [roadmap](./roadmap.md) says what to learn and the [study guide](./study-gui
 
 ## How to use this guide
 
+This guide practices the **research** thread. The knowledge underneath it (biology, statistics, ML) is built in the separate [foundations track](../../foundations/README.md), with [biology](../../foundations/biology.md) and [ML and statistics](../../foundations/ml-and-statistics.md) nodes that each end in a mastery test and a bridge task back to this guide. If a recall question here feels like memorizing results you cannot yet reason about, the matching foundations node is the fix, not more drills here.
+
 Per phase you get five parts:
 
 1. **Prerequisites**: what must be solid first. Test them cold before starting (insight 2).
