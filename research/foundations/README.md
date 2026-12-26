@@ -25,15 +25,15 @@ Method: take each part of the proposal, write what you must be able to *do* to r
 | --- | --- | --- |
 | **E0** planted tumor signal in healthy cfDNA | Simulate methylation and fragment-length data at a known tumor fraction; reason about detection limits; build a batch effect that reverses | B2, B3, B4, M1, M3, M5 |
 | **E1** random vs cross-cohort validation | Split by patient and cohort; run batch-, center- and age-only controls; report sensitivity at fixed specificity with honest intervals | B4, M1, M2, M3 |
-| **E2** sequence encoders | Explain what a DNA language model sees in a 100-200 bp fragment; build the strong hand-crafted baselines; use multiple-instance learning | B2, B3, B4, M4, M6 |
-| **E3** fusion across views | Build stacking and concatenation correctly (no leakage); know what cfRNA and protein measure and how they differ from cfDNA | B6, B7, M4 |
-| **E4** interpretability | Probe, use sparse autoencoders, intervene; know the biology the probes target (nucleosomes, motifs, tissue-of-origin methylation) | B3, B4, B8, M7 |
-| **E5** transfer across cancer types and centers | Know why cancers differ and which signals should be shared; know ancestry and population structure | B1, B5, M3 |
-| **E6** single-cell bridge | Know cell types of blood and tissues, methylation atlases, deconvolution | B8, B6, M5 |
-| **E7/E8** clinical and Brazil | PPV at screening prevalence; staging; public-health data | B5, M2 |
+| **E2** fusion across views | Build stacking and concatenation correctly (no leakage); know what cfRNA and protein measure and how they differ from cfDNA | B6, B7, M4 |
+| **E3** interpretability | Probe, use sparse autoencoders, intervene; know the biology the probes target (nucleosomes, motifs, tissue-of-origin methylation) | B3, B4, B8, M7 |
+| **E4** transfer across cancer types and centers | Know why cancers differ and which signals should be shared; know ancestry and population structure | B1, B5, M3 |
+| **C1** Brazilian context (descriptive) and **FW1** clinical partner | PPV at screening prevalence; staging; public-health data | B5, M2 |
+| **FW2** sequence encoders (future) | Explain what a DNA language model sees in a 100-200 bp fragment; build the strong hand-crafted baselines; use multiple-instance learning | B2, B3, B4, M4, M6 |
+| **FW3** single-cell bridge (future) | Know cell types of blood and tissues, methylation atlases, deconvolution | B8, B6, M5 |
 | Reading the 40+ paper notes | Parse every term in a methods section | all |
 
-Reading of the table: B0 to B4 and M1 to M3 are on the **critical path** for E0/E1 (months 1 to 12 in the proposal). B5 to B7, M4, M5 come before E3. M6 and M7 come before E2/E4. B8 comes before E6. This ordering is the schedule below.
+Reading of the table: B0 to B4 and M1 to M3 are on the **critical path** for E0/E1 (months 1 to 12 in the proposal). B5 to B7, M4, M5 come before E2. M6 and M7 come before FW2/E3. B8 comes before FW3. This ordering is the schedule below.
 
 ## How the order was chosen
 
