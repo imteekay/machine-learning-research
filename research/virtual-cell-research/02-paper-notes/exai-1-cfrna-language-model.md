@@ -65,11 +65,11 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
 - **E1**: shows a small abundance model with CI-reported metrics, and the cohort/biofluid shift (0.74 to 0.56) that holdout tests must expose.
-- **E5**: the plasma to serum transfer is a concrete transfer test; the proposal should hold out supplier/site.
-- **E2**: weak evidence that RNA-FM sequence initialisation of abundance features matters; test with a random-initialisation ablation.
-- **E3**: the special-token design (assay version, biofluid) is a template for conditioning on batch/modality metadata.
+- **E4**: the plasma to serum transfer is a concrete transfer test; the proposal should hold out supplier/site.
+- **FW2**: weak evidence that RNA-FM sequence initialisation of abundance features matters; test with a random-initialisation ablation.
+- **E2**: the special-token design (assay version, biofluid) is a template for conditioning on batch/modality metadata.
 - **E0**: its augmentation gain is a synthetic-mixture-like question; informs mixture design.
-- E4, E6: little. **(my take)**
+- E3, FW3: little. **(my take)**
 
 ## 8. Related work
 

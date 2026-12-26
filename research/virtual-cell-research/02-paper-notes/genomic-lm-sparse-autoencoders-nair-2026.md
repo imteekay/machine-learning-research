@@ -11,7 +11,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 ## 1. TL;DR
 
 - **What**: (paper) A systematic SAE study on Evo 2 (7B, embeddings from six layers) with a benchmark of 55 human genomic concepts, genome-tailored metrics, a feature-atlas method (Tanimoto + node2vec), and a small variant case study on lupus.
-- **Why it matters for the virtual cell**: (my take) It is the closest existing protocol to the E4 plan: SAE features evaluated by concept-annotation F1/AUPRC against raw-embedding probes.
+- **Why it matters for the virtual cell**: (my take) It is the closest existing protocol to the E3 plan: SAE features evaluated by concept-annotation F1/AUPRC against raw-embedding probes.
 - **Main claim**: (paper) SAE features beat single raw-embedding dimensions in 42 of 55 concepts (76%), 26 of them with modified F1 above 0.7; interpretability peaks in intermediate layers and depends on SAE training data (evolutionary proximity, context length).
 
 ## Research summary
@@ -56,8 +56,8 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 
 Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
-- **E4 (interpretability)**: direct template for step (2) of the interpretability protocol: concept-annotation F1 per feature, layer sweep, SAE-versus-embedding probe comparison, and the annotation suite (GENCODE, ENCODE cCREs, JASPAR) that can be reused for cfDNA fragment features. Add what it lacks: ablation/steering and confounder tests.
-- **E2 (sequence encoder)**: informs layer choice (intermediate; layers 12-26 held most concepts) and shows that raw embeddings are nearly as good for several concepts, so a frozen embedding plus linear head is a fair baseline.
+- **E3 (interpretability)**: direct template for step (2) of the interpretability protocol: concept-annotation F1 per feature, layer sweep, SAE-versus-embedding probe comparison, and the annotation suite (GENCODE, ENCODE cCREs, JASPAR) that can be reused for cfDNA fragment features. Add what it lacks: ablation/steering and confounder tests.
+- **FW2 (sequence encoder)**: informs layer choice (intermediate; layers 12-26 held most concepts) and shows that raw embeddings are nearly as good for several concepts, so a frozen embedding plus linear head is a fair baseline.
 - **Compute for a Master's student** (paper + code): Evo 2 7B embedding extraction on one H100 (the README recommends H100 or H200); SAEs trained on one GPU with jobs spread over 2 H100s. The SAE itself is small (4,096 x 16,384 weights, about 67M parameters per matrix, my arithmetic), so the cost is embedding extraction, not SAE training; training on 5 M bp of embeddings was feasible for the authors. An Apptainer image for Evo 2 is on Zenodo (https://zenodo.org/records/15194473). I could not verify the runtime or whether this fits a 24 GB GPU.
 - **Licence**: repo licence is CC BY-NC 4.0 (README), non-commercial; Evo 2 itself is Apache-2.0 (see [evo2.md](evo2.md)); the benchmark datasets keep their own licences, which I did not check.
 - **Caveat**: the repo is described as anonymised code for the ICML poster; I did not run it.

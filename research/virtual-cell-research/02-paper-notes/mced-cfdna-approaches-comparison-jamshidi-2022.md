@@ -71,10 +71,10 @@ Baselines: the clinical-only classifier (3%) is a sanity floor; there is no exte
 Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
 - **E1**: gives the template for a single-modality benchmark on shared samples with a fixed-specificity metric, and shows that a "clinical only" floor and a CH-aware baseline belong in the table. Random CV caveat applies.
-- **E3**: evidence that methylation, SNV-WBC and SCNA detect largely the **same** cancers but have **different false positives**: fusion helps specificity more than sensitivity. Testable hypothesis for E3.
+- **E2**: evidence that methylation, SNV-WBC and SCNA detect largely the **same** cancers but have **different false positives**: fusion helps specificity more than sensitivity. Testable hypothesis for E2.
 - **E0**: cTAF/LOD is a ready-made axis for mixtures: plot detection probability against planted tumour fraction. Their finding that cTAF explains 72% of the score variance gives a concrete expected value to reproduce.
-- **E4**: CH (WBC-derived variants making up 97% of non-cancer SNVs) is a built-in shortcut/confounder to probe.
-- **E5, E2, E6**: not directly informed (no cross-centre or sequence-model analysis).
+- **E3**: CH (WBC-derived variants making up 97% of non-cancer SNVs) is a built-in shortcut/confounder to probe.
+- **E4, FW2, FW3**: not directly informed (no cross-centre or sequence-model analysis).
 
 ## 8. Related work
 

@@ -68,10 +68,10 @@ Validation design: random assignment of participants to training/validation in b
 Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
 - **E1**: provides the **target numbers** (sensitivity at 98-99.5% specificity, by stage) to report against; but the data are not public, so E1 cannot reuse them. Our report format should copy the sensitivity-at-fixed-specificity by stage table.
-- **E5**: the site-omission post hoc analysis is the nearest thing to a centre-holdout here and it is weak; a strict centre holdout is a gap my work can fill.
-- **E4**: origin classification confusion (HPV cancers) is a concrete failure mode for interpretability probes.
-- **E3**: they use fixed-panel methylation only; no fusion.
-- **E0, E2, E6**: not directly informed.
+- **E4**: the site-omission post hoc analysis is the nearest thing to a centre-holdout here and it is weak; a strict centre holdout is a gap my work can fill.
+- **E3**: origin classification confusion (HPV cancers) is a concrete failure mode for interpretability probes.
+- **E2**: they use fixed-panel methylation only; no fusion.
+- **E0, FW2, FW3**: not directly informed.
 
 ## 8. Related work
 

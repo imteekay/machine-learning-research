@@ -56,9 +56,9 @@ Multi-cancer early detection and localization from a single low-cost plasma assa
 See the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
 - **E1 (single-modality benchmark / cohort holdout)**: gives the per-feature AUC table to reproduce (EM 0.90 down to SHORT 0.71) and shows what a random-split "validation" looks like, which E1 should replace with center holdout.
-- **E3 (fusion)**: best published example in this set of late fusion (stacking) beating early fusion (concatenation) by 0.05 AUC; a direct baseline for learned fusion.
-- **E4 (interpretability)**: uses GNNExplainer on the TOO net; feature-group ablation via 511 combinations is a ready-made ablation design.
-- **E5 (transfer across types/centers)**: only same-site random split, so it motivates E5 rather than answering it.
+- **E2 (fusion)**: best published example in this set of late fusion (stacking) beating early fusion (concatenation) by 0.05 AUC; a direct baseline for learned fusion.
+- **E3 (interpretability)**: uses GNNExplainer on the TOO net; feature-group ablation via 511 combinations is a ready-made ablation design.
+- **E4 (transfer across types/centers)**: only same-site random split, so it motivates E4 rather than answering it.
 - **E0 (mixtures)**: no dilution experiments in what I read.
 
 ## 8. Related work

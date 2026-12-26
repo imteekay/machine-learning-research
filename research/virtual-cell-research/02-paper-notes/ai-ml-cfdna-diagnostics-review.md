@@ -38,11 +38,11 @@ k-fold CV is standard but blocked CV should be considered for dependent samples;
 
 Proposal: [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 - **E1**: checklist for leakage-free pipelines (feature selection inside folds; locked validation set; blocked CV).
-- **E2 (sequence encoder)**: cites a cfDNA read language model (ACID, per a search snippet, not read) and notes transformers need huge sample sizes: supports testing against small-cohort classical baselines.
-- **E3**: notes the lack of head-to-head comparisons; fusion experiments should include them.
-- **E5**: multicenter trials and batch effects frame the transfer experiment.
-- **E4**: stresses biological validation of ML conclusions.
-- E0, E6: nothing verified.
+- **FW2 (sequence encoder)**: cites a cfDNA read language model (ACID, per a search snippet, not read) and notes transformers need huge sample sizes: supports testing against small-cohort classical baselines.
+- **E2**: notes the lack of head-to-head comparisons; fusion experiments should include them.
+- **E4**: multicenter trials and batch effects frame the transfer experiment.
+- **E3**: stresses biological validation of ML conclusions.
+- E0, FW3: nothing verified.
 
 ## 8. Related work
 

@@ -38,7 +38,7 @@ Drop variables with over 10% missing; kNN imputation; extremely randomized trees
 ## 6. Critical analysis
 
 - Limitations (paper): only 2,923 proteins and 325 metabolites; omics layers were not combined; UKB is not representative of other populations; unequal sample sizes by cancer.
-- Weaknesses I see (my take): (a) the title says "multiomics" but layers were tested separately, so it says nothing about fusion (relevant to E3); (b) the healthy-control comparison inflates AUC; the non-cancer control drops proteomics to 0.58, which matters more for a diagnostic claim; (c) pre-diagnostic blood is mixed with prevalent cases at baseline, so time-to-diagnosis effects are not handled in what I read; (d) single hold-out split, no external cohort; (e) the tumour-tissue AUC near 1 compares tumour with normal tissue, a much easier task than blood screening.
+- Weaknesses I see (my take): (a) the title says "multiomics" but layers were tested separately, so it says nothing about fusion (relevant to E2); (b) the healthy-control comparison inflates AUC; the non-cancer control drops proteomics to 0.58, which matters more for a diagnostic claim; (c) pre-diagnostic blood is mixed with prevalent cases at baseline, so time-to-diagnosis effects are not handled in what I read; (d) single hold-out split, no external cohort; (e) the tumour-tissue AUC near 1 compares tumour with normal tissue, a much easier task than blood screening.
 - What would change my mind: a fused model (protein + clinical + PRS) beating clinical alone by a margin outside split-to-split variation.
 
 ## 7. Relevance to the multimodal diagnostic proposal
@@ -46,9 +46,9 @@ Drop variables with over 10% missing; kNN imputation; extremely randomized trees
 See [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
 - **E1**: mandates a clinical-variable baseline and a non-cancer (not only healthy) control arm in the single-modality benchmark.
-- **E3**: the paper explicitly did not test layer combinations, so fusion value remains open; the fusion experiment must beat clinical-only, not just single omics.
-- **E5**: per-cancer variation (0.56 to 0.97) is a prior that transfer across cancer types will be uneven, favouring blood-adjacent cancers.
-- **E0, E2, E4, E6**: not informed. Access is via a UK Biobank application, so it is a practical constraint for any reuse.
+- **E2**: the paper explicitly did not test layer combinations, so fusion value remains open; the fusion experiment must beat clinical-only, not just single omics.
+- **E4**: per-cancer variation (0.56 to 0.97) is a prior that transfer across cancer types will be uneven, favouring blood-adjacent cancers.
+- **E0, FW2, E3, FW3**: not informed. Access is via a UK Biobank application, so it is a practical constraint for any reuse.
 - Hypothesis: H: in UKB, a fusion of proteomics + clinical beats clinical alone by at least 0.03 pan-cancer AUC vs non-cancer controls. Null: under 0.01.
 
 ## 8. Related work

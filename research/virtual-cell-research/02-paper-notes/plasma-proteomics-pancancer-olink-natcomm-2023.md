@@ -49,9 +49,9 @@ Blood proteome signatures were only studied one cancer at a time. This study pro
 See [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
 - **E1 (single-modality benchmark / cohort holdout)**: the plasma-protein baseline (glmnet on NPX) and an obvious target for a cohort-holdout split (U-CAN vs another centre). Public normalized data (BioStudies S-BSST935) make this runnable without a data access application for the cancer side.
-- **E3 (fusion)**: a protein modality to fuse with sequence-derived features; gain over protein-only must beat this strong linear baseline.
-- **E5 (transfer across cancer types/centers)**: the paper itself lists lack of independent cohorts as its main gap.
-- **E0 (mixtures)**: not informed. **E2, E4, E6**: not informed directly.
+- **E2 (fusion)**: a protein modality to fuse with sequence-derived features; gain over protein-only must beat this strong linear baseline.
+- **E4 (transfer across cancer types/centers)**: the paper itself lists lack of independent cohorts as its main gap.
+- **E0 (mixtures)**: not informed. **FW2, E3, FW3**: not informed directly.
 - Hypothesis: H: a glmnet on the public U-CAN data loses at least 0.05 AUC when tested on a different centre's Olink Explore data (e.g. the [MEDECA/ALLVOS cohorts](plasma-protein-nonspecific-symptoms-cancer.md), which are not public). Null: loss under 0.02.
 
 ## 8. Related work

@@ -11,7 +11,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 ## 1. TL;DR
 
 - **What**: a probing benchmark of frozen embeddings from 40 genomic foundation models on 100 tasks in 13 categories. **(paper)**
-- **Why it matters**: it tells us which DNA encoder to pick for E2 and warns against trusting one aggregate leaderboard. **(my take)**
+- **Why it matters**: it tells us which DNA encoder to pick for FW2 and warns against trusting one aggregate leaderboard. **(my take)**
 - **Main claim**: aggregate rankings are unstable across categories; scale gives modest, inconsistent gains; architecture and pretraining-data alignment often matter more. **(paper)**
 
 ## 2. Problem it solves
@@ -46,9 +46,9 @@ Frozen embeddings, mean pooling, logistic regression (max_iter 1000; MLP probe c
 
 See [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
-- **E2 (sequence encoder)**: main use. Pick the encoder per task category rather than by size; include a small encoder baseline; report few-shot curves; MCC macro-averaged.
-- **E4**: nothing on interpretability. **E1, E3, E5**: no cohort or cancer data, so only the protocol lessons (category-aware reporting, rank instability) transfer.
-- **E0, E6**: not informed.
+- **FW2 (sequence encoder)**: main use. Pick the encoder per task category rather than by size; include a small encoder baseline; report few-shot curves; MCC macro-averaged.
+- **E3**: nothing on interpretability. **E1, E2, E4**: no cohort or cancer data, so only the protocol lessons (category-aware reporting, rank instability) transfer.
+- **E0, FW3**: not informed.
 - Hypothesis: H: in the proposal's cfDNA/sequence task, an 86M encoder is within 0.03 MCC of a 500M+ model under linear probing. Null: the larger model wins by more than 0.05.
 
 ## 8. Related work

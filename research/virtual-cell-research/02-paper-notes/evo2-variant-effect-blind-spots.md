@@ -55,8 +55,8 @@ All (paper):
 
 Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
-- **E2 (sequence encoder on cfDNA fragments)**: it supports adding a context-invariance control: embed the same fragment with different (including shuffled or permuted) flanking context and check that the embedding or prediction barely moves. If cfDNA fragments are embedded with a window of reference flank, results could depend on that choice. Also shows that likelihood-based scoring is a weak proxy for function; E2 uses embeddings, not likelihoods, so the paper does not directly refute the plan. (my take)
-- **E4 (interpretability)**: a template for causal "null manipulation" tests (a change that biology says should not matter) that belong in the proposal's confounder and intervention stages.
+- **FW2 (sequence encoder on cfDNA fragments)**: it supports adding a context-invariance control: embed the same fragment with different (including shuffled or permuted) flanking context and check that the embedding or prediction barely moves. If cfDNA fragments are embedded with a window of reference flank, results could depend on that choice. Also shows that likelihood-based scoring is a weak proxy for function; FW2 uses embeddings, not likelihoods, so the paper does not directly refute the plan. (my take)
+- **E3 (interpretability)**: a template for causal "null manipulation" tests (a change that biology says should not matter) that belong in the proposal's confounder and intervention stages.
 - **Compute**: the authors used the NVIDIA-hosted 40B API, which avoids local hardware but sends sequences to a third party; for patient-derived cfDNA this is a governance issue (see [evo2.md](evo2.md)). No code released that I saw.
 
 ## 8. Related work

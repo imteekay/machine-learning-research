@@ -11,7 +11,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 ## 1. TL;DR
 
 - **What**: a linear (elastic net / logistic) classifier on knowledge-selected features: within-sample contrasts of fragmentomics between recurrently amplified and deleted regions (Progenetix) from LPWGS, plus cancer-vs-plasma DMRs from cfMeDIP-seq. **(paper)**
-- **Why it matters**: it tests whether prior knowledge (recurrent CNA regions, DMRs) improves cross-cohort generalization and low tumor fraction, which is E5/E6-like logic. **(my take)**
+- **Why it matters**: it tests whether prior knowledge (recurrent CNA regions, DMRs) improves cross-cohort generalization and low tumor fraction, which is E4/FW3-like logic. **(my take)**
 - **Main claim**: higher AUC than IchorCNA, Griffin and DELFI in matched and cross-cohort settings; signal down to tumor fraction 1e-5 in an in vitro melanoma dilution. **(paper)**
 
 ## 2. Problem it solves
@@ -56,9 +56,9 @@ Low-tumor-fraction detection and batch/cohort generalization of cfDNA classifier
 See the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
 - **E0 (mixtures)**: strongest precedent here; in silico admixtures down to 1e-6 and an in vitro dilution to 1e-5, with exclusion of source pairs to avoid leakage. Copy that design.
-- **E6 (single-cell/biological priors)**: "knowledge-informed" feature selection (Progenetix regions, DMRs) is a prior-injection baseline that a learned prior must beat.
-- **E5 (transfer)**: cross-cohort results (win on melanoma, loss on CRC) are a calibrated expectation for transfer.
-- **E3 (fusion)**: +0.06 mean AUC from adding methylation (Baca) is a fusion effect size, with a linear fusion baseline.
+- **FW3 (single-cell/biological priors)**: "knowledge-informed" feature selection (Progenetix regions, DMRs) is a prior-injection baseline that a learned prior must beat.
+- **E4 (transfer)**: cross-cohort results (win on melanoma, loss on CRC) are a calibrated expectation for transfer.
+- **E2 (fusion)**: +0.06 mean AUC from adding methylation (Baca) is a fusion effect size, with a linear fusion baseline.
 - **E1**: matched vs cross-cohort contrast mirrors the holdout design.
 
 ## 8. Related work

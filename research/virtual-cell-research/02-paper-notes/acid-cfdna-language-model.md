@@ -51,11 +51,11 @@ End-to-end cancer detection from raw reads without feature engineering (size pro
 
 See the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
-- **E2 (sequence encoder)**: direct precedent and baseline; also the cautionary tale: any read-level encoder must be tested with cohort holdout and read-count scaling (10k-20k reads plateau).
+- **FW2 (sequence encoder)**: direct precedent and baseline; also the cautionary tale: any read-level encoder must be tested with cohort holdout and read-count scaling (10k-20k reads plateau).
 - **E1**: its random 50/50 split vs held-out cohort is exactly the contrast E1 should quantify using the same public data (EGAS00001003409, PRJNA574555, PRJNA360288).
-- **E4 (interpretability)**: no attribution analysis read; raw-read models need a batch-leakage probe before any biological interpretation.
-- **E5**: cross-dataset transfer was not tested; open question.
-- **E3**: unimodal; could be one branch of a fusion model.
+- **E3 (interpretability)**: no attribution analysis read; raw-read models need a batch-leakage probe before any biological interpretation.
+- **E4**: cross-dataset transfer was not tested; open question.
+- **E2**: unimodal; could be one branch of a fusion model.
 
 ## 8. Related work
 

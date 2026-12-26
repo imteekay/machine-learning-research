@@ -36,7 +36,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 
 ## 4. Data
 
-(paper) OpenGenome2 (over 8.8T nucleotides; non-redundant curated sequences; the only human genome in it is the reference genome). Hosted as `arcinstitute/opengenome2` on Hugging Face (model card). Not a new dataset for this repo, but relevant for the E2 contamination check: pretraining saw the human reference genome and no human variants or cfDNA. **(my take)**
+(paper) OpenGenome2 (over 8.8T nucleotides; non-redundant curated sequences; the only human genome in it is the reference genome). Hosted as `arcinstitute/opengenome2` on Hugging Face (model card). Not a new dataset for this repo, but relevant for the FW2 contamination check: pretraining saw the human reference genome and no human variants or cfDNA. **(my take)**
 
 ## 5. Evaluation and results
 
@@ -58,14 +58,14 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 
 Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
-- **E2 (sequence encoder on cfDNA fragments)**: Evo 2 is the primary open-weight candidate but not a cheap one. Practical points for a Master's student with limited compute:
+- **FW2 (sequence encoder on cfDNA fragments)**: Evo 2 is the primary open-weight candidate but not a cheap one. Practical points for a Master's student with limited compute:
   - **License**: code Apache-2.0 (repo LICENSE read: Apache-2.0 with some bundled third-party notices); HF model card for `evo2_7b` states Apache-2.0. I did not check the licence on each of the other checkpoints individually.
   - **7B hardware** (code): runs in bfloat16 on any supported GPU without Transformer Engine ("light install"); Linux with CUDA 12.1+ (WSL2 limited), Python 3.11/3.12. The README gives no VRAM figure. Rough estimate (my take): 6.5B parameters in bf16 is about 13 GB of weights, so a 24 GB card is plausible for short sequences but I have not tested it.
   - **1B base, 40B, 20B**: the README says these require FP8 via Transformer Engine on an NVIDIA Hopper GPU; the 40B needs multiple H100s. So the "small" model is not easier to run on an Ampere/consumer card than the 7B according to the README. (code)
   - **Hosted alternative**: NVIDIA NIM / build.nvidia.com hosted API for the 40B (needs an API key). Sending cfDNA-derived sequences to a third-party endpoint is a data-governance question to settle first; public cohort data would be less sensitive than patient data. **(my take)**
   - Nair et al. ran Evo 2 7B on one H100 for embeddings.
   - Decision: use `evo2_7b` with intermediate layers (around block 20-28 per the layer scans above, to be re-tuned on cfDNA), compare against a smaller open model from "Alternatives" below, and run both under identical MIL heads.
-- **E4 (interpretability)**: the layer-26 BatchTopK SAE recipe (1B tokens, 50/50 eukaryote/prokaryote) is the starting point; see Nair et al. for the quantitative recipe and a released human SAE. Features must still pass the proposal's claim rule (annotation + intervention + confounder test), which Evo 2's paper does not test.
+- **E3 (interpretability)**: the layer-26 BatchTopK SAE recipe (1B tokens, 50/50 eukaryote/prokaryote) is the starting point; see Nair et al. for the quantitative recipe and a released human SAE. Features must still pass the proposal's claim rule (annotation + intervention + confounder test), which Evo 2's paper does not test.
 - **Pretraining overlap**: only the human reference genome is in OpenGenome2; cfDNA reads from healthy individuals are not, but reference-genome overlap is complete for any aligned fragment. **(my take)**
 
 ## Alternatives (open-weight DNA models for fragment embeddings)

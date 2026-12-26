@@ -48,9 +48,9 @@ Patients with vague symptoms (fatigue, weight loss, unexplained pain) go through
 See [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
 - **E1**: a template for cohort holdout (train centre A, test centre B) with pre-analytic differences, and for choosing a symptomatic-control design instead of healthy controls.
-- **E5**: informs transfer across centres (AUC held at 0.82 across hospitals), but not across cancer types (no per-type results).
-- **E3**: the protein arm for fusion; the benchmark to beat is lasso on 29 proteins plus clinical variables.
-- **E0, E2, E4, E6**: not informed. Access is by data agreement, so it is not usable for open benchmarking.
+- **E4**: informs transfer across centres (AUC held at 0.82 across hospitals), but not across cancer types (no per-type results).
+- **E2**: the protein arm for fusion; the benchmark to beat is lasso on 29 proteins plus clinical variables.
+- **E0, FW2, E3, FW3**: not informed. Access is by data agreement, so it is not usable for open benchmarking.
 - Hypothesis: H: adding age/sex/routine labs to the 29-protein model raises AUC by less than 0.03 in ALLVOS. Null: it raises it by 0.05 or more (proteins add little).
 
 ## 8. Related work

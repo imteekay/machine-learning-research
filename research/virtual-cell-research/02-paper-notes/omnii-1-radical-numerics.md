@@ -11,7 +11,7 @@ Conventions: **(paper)** = stated in the post; **(code)** = read from the repo; 
 ## 1. TL;DR
 
 - **What**: A "multimodal genome language model" pretrained natively on 28 modalities (DNA, RNA, protein, chromatin accessibility, TF binding, histone marks, methylation, splicing, expression, conditioned on cell type/tissue) with "trillions of tokens"; access by waitlist. **(paper)**
-- **Why it matters**: If real, it is the single-model version of E2 + E6 (sequence plus multiomic tracks), and the Diagnostics post is a direct cfDNA use case. **(my take)**
+- **Why it matters**: If real, it is the single-model version of FW2 + FW3 (sequence plus multiomic tracks), and the Diagnostics post is a direct cfDNA use case. **(my take)**
 - **Main claim**: SOTA on regulatory-track and variant-effect benchmarks; cfDNA diagnostics gains at 98% specificity; transfer to modalities absent in pretraining (5hmC). Evidence: blog text and figures; no paper. **(paper)**
 
 ## Exactly what is claimed (main post)
@@ -48,10 +48,10 @@ Not disclosed. /tech says only "shared representation space", "multi-scale archi
 
 Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
-- **E2 and E6**: the claim that sequence + multiomic pretraining helps cfDNA is a hypothesis to test with open models (e.g., Borzoi-type or HyenaDNA features), not something to rely on.
-- **E1/E5**: the Diagnostics claims have no cohort holdout; do not use as a benchmark target.
-- **E3**: per-modality tokens in one shared model is a fusion design reference; undocumented.
-- E0, E4: little. **(my take)**
+- **FW2 and FW3**: the claim that sequence + multiomic pretraining helps cfDNA is a hypothesis to test with open models (e.g., Borzoi-type or HyenaDNA features), not something to rely on.
+- **E1/E4**: the Diagnostics claims have no cohort holdout; do not use as a benchmark target.
+- **E2**: per-modality tokens in one shared model is a fusion design reference; undocumented.
+- E0, E3: little. **(my take)**
 
 ## 8. Related work
 

@@ -42,10 +42,10 @@ The user-supplied URL (72092) is Listing A, whose abstract matches "extreme-scal
 Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
 - **E0 (mixtures)**: contrived test sets and witness-rate dilution map directly onto the mixture design; ask for the same detection-vs-witness-rate curve.
-- **E2 (sequence encoder)**: it is a test of a DNA FM embedding (HyenaDNA) in a supervised clinical task.
-- **E3 (fusion)**: multi-modal fragment features pooled by attention is a fusion design.
-- **E4 (interpretability)**: attention weights as fragment-level evidence.
-- **E1**: warns that a held-out cohort design is needed. E5, E6: little. **(my take)**
+- **FW2 (sequence encoder)**: it is a test of a DNA FM embedding (HyenaDNA) in a supervised clinical task.
+- **E2 (fusion)**: multi-modal fragment features pooled by attention is a fusion design.
+- **E3 (interpretability)**: attention weights as fragment-level evidence.
+- **E1**: warns that a held-out cohort design is needed. E4, FW3: little. **(my take)**
 
 ## 8. Related work
 

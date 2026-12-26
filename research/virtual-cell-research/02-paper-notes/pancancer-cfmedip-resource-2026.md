@@ -13,7 +13,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 ## 1. TL;DR
 
 - **What**: a harmonised compendium of 1,074 cfMeDIP-seq profiles from nine studies (11 cancer types, Li-Fraumeni syndrome (LFS) carriers, healthy controls) plus 220 validation samples, reprocessed with one pipeline (MEDIPIPE), with methylation (DMRs) and fragmentomic (5' end motifs, fragment ratios, insert size, nucleosome distances) features. **(paper)**
-- **Why it matters**: it is the largest multi-study public-ish cfMeDIP collection and includes an independent validation cohort, so it can support cohort-holdout benchmarks (E1/E5). **(my take)**
+- **Why it matters**: it is the largest multi-study public-ish cfMeDIP collection and includes an independent validation cohort, so it can support cohort-holdout benchmarks (E1/E4). **(my take)**
 - **Main claim**: 14,202 pan-cancer DMRs; combining methylation and fragmentome features improves detection and classification, and holds up in independent samples including three cancer types absent from the primary set. **(paper)**
 
 ## 2. Problem it solves
@@ -74,12 +74,12 @@ Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-di
 **Candidate-dataset verdict**: partly usable. The processed DMR/BED/source data on Zenodo are open (non-commercial licence of the article; check the Zenodo record's licence). The sample-level raw data are controlled (EGA via UHN DAC) or on-request, so an E1 benchmark on the actual samples needs a data access agreement, and any use with Brazilian partners needs a legal check. **(my take)**
 
 - **E1**: the best fit. Leave-one-study-out is possible in principle (nine studies plus INSPIRE/HCC validation) and the primary-vs-validation methylation gap (0.986 to 0.674) is evidence for the proposal's claim that random CV overstates performance.
-- **E5**: transfer across cancer types and centres: validation included three cancer types absent from the primary set; study-confounded design means careful holdout is needed.
-- **E3**: methylation plus fragment ratios beat methylation alone in validation (0.954 vs 0.674): a within-assay fusion precedent.
-- **E4**: a shortcut test is warranted given the study/cancer-type confounding, PBL contamination and age/sex gaps.
+- **E4**: transfer across cancer types and centres: validation included three cancer types absent from the primary set; study-confounded design means careful holdout is needed.
+- **E2**: methylation plus fragment ratios beat methylation alone in validation (0.954 vs 0.674): a within-assay fusion precedent.
+- **E3**: a shortcut test is warranted given the study/cancer-type confounding, PBL contamination and age/sex gaps.
 - **E0**: usable as a real-background source for spike-in mixtures only if raw counts are accessed.
-- **E2**: cfMeDIP gives bin-level counts, not sequence-resolution methylation; a sequence encoder would use the DMR/bin sequence only. **(my take)**
-- **E6**: not directly informed.
+- **FW2**: cfMeDIP gives bin-level counts, not sequence-resolution methylation; a sequence encoder would use the DMR/bin sequence only. **(my take)**
+- **FW3**: not directly informed.
 
 ## 8. Related work
 

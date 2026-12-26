@@ -44,8 +44,8 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 
 Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
-- **E4 (interpretability)**: a low-compute pilot. HyenaDNA-small-32k (BSD-3-Clause per HF card; T4 suggested for inference) plus a layer-wise SAE lets the student debug the full probe/SAE/annotation pipeline before paying for Evo 2. The motif-plus-PWM-scan control above is a cheap addition.
-- **E2 (sequence encoder)**: it shows a small model suffices for motif-level features, which suggests including a small model as the cheap arm of E2. It says nothing about cfDNA fragments.
+- **E3 (interpretability)**: a low-compute pilot. HyenaDNA-small-32k (BSD-3-Clause per HF card; T4 suggested for inference) plus a layer-wise SAE lets the student debug the full probe/SAE/annotation pipeline before paying for Evo 2. The motif-plus-PWM-scan control above is a cheap addition.
+- **FW2 (sequence encoder)**: it shows a small model suffices for motif-level features, which suggests including a small model as the cheap arm of FW2. It says nothing about cfDNA fragments.
 - Hardware stated in the paper: none; my estimate for the SAE is a single consumer GPU or even CPU, not verified.
 
 ## 8. Related work

@@ -55,9 +55,9 @@ See the section below.
 
 Proposal: [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 - **E1 (single-modality benchmark / cohort holdout)**: DELFI-style fragment-length bin features with a GBM are the natural fragmentomics baseline to reproduce; use the scripts as reference. Check whether to hold out by site.
-- **E3 (fusion)**: the abstract's 91% when combined with mutation analysis is a prior that fusion adds sensitivity. **(paper)**
-- **E5 (transfer across cancer types/centers)**: the per-cancer sensitivity spread (57% to >99%) shows cancer-type heterogeneity.
-- Little for E0, E2, E4, E6 from what I read.
+- **E2 (fusion)**: the abstract's 91% when combined with mutation analysis is a prior that fusion adds sensitivity. **(paper)**
+- **E4 (transfer across cancer types/centers)**: the per-cancer sensitivity spread (57% to >99%) shows cancer-type heterogeneity.
+- Little for E0, FW2, E3, FW3 from what I read.
 
 ## 8. Related work
 

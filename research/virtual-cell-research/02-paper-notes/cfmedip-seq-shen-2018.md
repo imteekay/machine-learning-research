@@ -50,8 +50,8 @@ Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-di
 
 - **E0 (mixtures)**: the HCT116-into-MM.1S dilution series is a precedent for planted-signal tests; the spike-in design can be reused. **(my take)**
 - **E1 (single-modality benchmark, cohort holdout)**: this is the origin assay for the public cfMeDIP data; its patient data are controlled, so E1 depends on the EGA-deposited later datasets.
-- **E2 (sequence encoder)**: cfMeDIP gives enrichment counts, not per-CpG states, which constrains what a sequence encoder can see.
-- **E3, E4, E5, E6**: not directly informed.
+- **FW2 (sequence encoder)**: cfMeDIP gives enrichment counts, not per-CpG states, which constrains what a sequence encoder can see.
+- **E2, E3, E4, FW3**: not directly informed.
 
 ## 8. Related work
 

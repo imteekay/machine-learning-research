@@ -11,7 +11,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 ## 1. TL;DR
 
 - **What**: An annotation-free transformer encoder (about 2.5B parameters) pretrained on 10 billion raw 150 bp RNA-seq reads, then fine-tuned with an attention-pooled MLP head to classify cancer vs healthy from cfRNA / platelet RNA. **(paper)**
-- **Why it matters**: It is the most extreme version of "skip alignment and annotation, feed raw reads to a sequence FM", which is exactly the E2 question. It also shows how thin the public cfRNA labels are. **(my take)**
+- **Why it matters**: It is the most extreme version of "skip alignment and annotation, feed raw reads to a sequence FM", which is exactly the FW2 question. It also shows how thin the public cfRNA labels are. **(my take)**
 - **Main claim**: Early-stage plasma AUROC of 89.7% (CRC), 88.6% (LUAD), 88.2% (ESCA), 90.7% (STAD); platelet AUROC up to 99.45% (pancreatic) and 99.04% (glioblastoma); 30% of top features from unannotated regions. **(paper)**
 
 ## Research summary
@@ -75,10 +75,10 @@ Annotation-dependent cfRNA pipelines lose reads from unannotated regions (intron
 Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
 - **E1 (single-modality benchmark / cohort holdout)**: directly informs; it is the cautionary example that random CV on one GEO series is not enough. Require leave-one-cohort-out.
-- **E2 (sequence encoder)**: informs the read-level raw-sequence option and the contrastive-overlap pretraining; test it against a counts baseline.
-- **E5 (transfer across cancer types/centers)**: the paper claims but does not show cross-cohort generalization.
-- **E4 (interpretability)**: the "unannotated features" claim is a falsifiable target.
-- E0, E3, E6: little. **(my take)**
+- **FW2 (sequence encoder)**: informs the read-level raw-sequence option and the contrastive-overlap pretraining; test it against a counts baseline.
+- **E4 (transfer across cancer types/centers)**: the paper claims but does not show cross-cohort generalization.
+- **E3 (interpretability)**: the "unannotated features" claim is a falsifiable target.
+- E0, E2, FW3: little. **(my take)**
 
 ## 7. Relevance to my research
 

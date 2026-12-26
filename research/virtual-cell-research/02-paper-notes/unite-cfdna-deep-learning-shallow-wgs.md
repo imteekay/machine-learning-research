@@ -46,9 +46,9 @@ Abstract-level only: bin-fragment-length matrices at 0.1x; XGB vs CNN compared a
 See the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
 
 - **E1 (single-modality benchmark/holdout)**: gives a target number (31% stage I-II at 95% specificity, 0.1x) for a fragmentomics-only model.
-- **E2 (sequence encoder)**: CNN < XGB on stage I-II supports requiring a strong GBM baseline for any learned encoder.
-- **E3 (fusion)**: its own next step is adding methylation, which is the proposal's fusion question.
-- **E5**: multi-source 26-type data is the kind of cohort for transfer tests, pending data access.
+- **FW2 (sequence encoder)**: CNN < XGB on stage I-II supports requiring a strong GBM baseline for any learned encoder.
+- **E2 (fusion)**: its own next step is adding methylation, which is the proposal's fusion question.
+- **E4**: multi-source 26-type data is the kind of cohort for transfer tests, pending data access.
 
 ## 8. Related work
 
