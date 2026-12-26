@@ -22,6 +22,9 @@ Seleção por citações e recência (OpenAlex). Resumos inferidos dos títulos.
 ## Relação com meu mestrado (virtual cell)
 **Afinidade: Média** — Critérios atendidos: trabalho computacional/transcriptômico, regulação gênica (splicing, miRNA, elementos transponíveis) e conexão epigenética (SERBP1). Faltam: foco explícito em single-cell, foundation models e perturbação/causalidade (nenhum paper encontrado nesses temas). Uma busca OpenAlex retornou um paper de 2024 sobre elementos transponíveis (título truncado; ATAC apareceu no abstract), não verificado. Ponte possível: usar dados de câncer (CRISPR/RNAi + ATAC/RNA) para testar se contexto de cromatina de TEs e regulação pós-transcricional melhora predição de resposta a knockout fora da distribuição. Mestrandos aparecem no grupo (3 listados), orientação de mestrado em tese é plausível; credenciamento no programa USP Interunidades: não verificado.
 
+## Afinidade (tese de diagnóstico)
+**Média (hipótese): possível ponte para o Trilho 2 (FW1).** Genômica computacional do câncer dentro de um hospital oncológico. Se o Sírio-Libanês tem plasma coletado ou cfDNA já sequenciado, e se há interesse em colaborar, **não está verificado**. A pergunta certa é o que já está sequenciado ou digitalizado, não coleta nova.
+
 ## Fontes e lacunas
 - Verificado: nome e unidade (BV FAPESP 17208 é de fato o Galante, instituição Hospital Sírio-Libanês); lab e linhas (site do lab); publicações (OpenAlex A5067274615, ORCID). Mismatch: nenhum nome divergente.
 - Lattes e Scholar não acessíveis/não encontrados. Página Members do lab não aberta.

@@ -21,6 +21,9 @@ Genética e genômica do câncer, doenças genéticas, regulação por RNA, cél
 ## Relação com meu mestrado (virtual cell)
 **Afinidade: Baixa a Média (classifico Baixa)** — Genômica/transcriptômica de câncer com NGS incluindo ChIP-seq e metilação (epigenômica, critério parcial) e regulação por RNA, em grande parte bulk e aplicada/clínica; sem single-cell, foundation models, perturbação/causalidade ou GRNs explícitas nas fontes vistas. Ponte possível (se houver interesse): co-orientação/acesso a dados de câncer (câncer-stem cells, RNA-seq/ChIP-seq) como domínio de validação de GRNs; muito especulativo.
 
+## Afinidade (tese de diagnóstico)
+**Baixa a média.** Genômica de câncer com metilação em dados bulk e proximidade clínica (FMRP). Sem cfDNA verificado. Seria no máximo revisão biológica ou ponte clínica; não verificado.
+
 ## Fontes e lacunas
 - Verificado: cargos e linhas (CV em ctcusp.org, de 2018); papers (OpenAlex).
 - Lattes não acessível. Scholar não consultado; usado OpenAlex.

@@ -22,6 +22,9 @@ Fonte: OpenAlex; títulos conferidos.
 ## Relação com meu mestrado (virtual cell)
 **Afinidade: Média** — Cobre epigenômica (metilação, histonas, promotores), transcriptoma e co-expressão/regulação gênica, ou seja, a biologia de GRNs e contexto epigenético; é trabalho com forte análise computacional. Lacunas: nas fontes consultadas, os dados são bulk (não single-cell/ATAC), sem deep learning/modelos de fundação nem perturbação/causalidade. Ponte possível: usar os dados epigenômicos/transcriptômicos dele de progressão de melanoma como validação biológica de features de cromatina (promotores metilados, marcas de histona) para o contexto epigenético do modelo, ou avaliar se o contexto de ATAC/cromatina prediz melhor genes regulados por metilação sob perturbação.
 
+## Afinidade (tese de diagnóstico)
+**Média, como possível coorientador biológico.** Epigenética e metilação do DNA em câncer, mas em dados bulk; útil para a leitura biológica das probes de E3 (regiões hipometiladas do tumor, origem tecidual). Sem cfDNA nem deep learning nas fontes. Leitura de fontes públicas; interesse não verificado. Procurar só depois de ter um orientador principal.
+
 ## Fontes e lacunas
 - Verificado: unidade e departamento (OpenAlex raw affiliations); papers (OpenAlex).
 - Lattes não acessível; Google Scholar não consultado.

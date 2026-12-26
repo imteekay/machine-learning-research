@@ -21,6 +21,9 @@ Oncologia mamária e ginecológica, clínico-translacional (tópicos OpenAlex: t
 ## Relação com meu mestrado (virtual cell)
 **Afinidade: Nenhuma a Baixa (classifico Baixa)** — Perfil clínico-translacional em oncologia; contribuição computacional (meta-análise de transcriptoma) pontual; sem single-cell, ATAC, deep learning, perturbação ou GRNs. Sem ponte clara; no máximo fonte de questões biológicas/coortes clínicas.
 
+## Afinidade (tese de diagnóstico)
+**Baixa; possível parceiro clínico (hipótese).** Oncologia clínica na FMRP. Não há evidência de cfDNA, plasma biobancado ou interesse; seria uma pergunta para a conversa, não uma premissa.
+
 ## Fontes e lacunas
 - Verificado: perfil e papers (OpenAlex, 175 obras, 7.105 cit.); atuação docente (busca web, nota de disciplina).
 - Lattes não acessível; Scholar não consultado (usado OpenAlex). Laboratório e linha oficial: não verificado. Afiliação ao programa de bioinformática: não verificada.

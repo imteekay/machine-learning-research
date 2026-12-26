@@ -22,6 +22,9 @@ Seleção por citações e recência (OpenAlex), com posição de autoria quando
 ## Relação com meu mestrado (virtual cell)
 **Afinidade: Média** — Atende: laboratório computacional de bioinformática, genômica/epigenômica (estados de cromatina, cromatina de ordem superior), deep learning (patologia), e interesse em regulação. Falta evidência de single-cell/multiome, foundation models de células ou Perturb-seq/causalidade (não encontrados). Ponte possível: integrar acessibilidade de cromatina (ATAC/multiome) como contexto em modelo de predição de resposta a perturbação, aproveitando a experiência do grupo com dados de cromatina e regulação transcricional; possível papel de co-orientação com outro docente em ML/causalidade.
 
+## Afinidade (tese de diagnóstico)
+**Média (hipótese): possível ponte para o Trilho 2 (FW1).** Laboratório computacional no A.C.Camargo, com deep learning em lâminas H&E e genômica do câncer. Biobanco de plasma, cfDNA já sequenciado e interesse em colaborar: **não verificados**. Dados clínicos (prontuário, exames) só como baseline clínico; imagem fica fora do escopo da tese.
+
 ## Fontes e lacunas
 - Verificado: nome, instituição e laboratório (página AC Camargo, acessada). Publicações e posições de autoria: OpenAlex (A5036545708).
 - **Sobre as suspeitas da extração:** a BV FAPESP 17208 é de Galante (correto); a BV 676961 é de Gabriel Arantes Galvão Dias dos Santos (Sírio-Libanês), **não** do Tojal da Silva nem do Galante. Não encontrei BV FAPESP do Tojal da Silva por busca. O Lattes 0025397757669178 tem formato válido e é o link oficial da página AC Camargo; a página não carregou (resultado de busca vazio), então não está confirmado qual CV abre.

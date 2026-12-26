@@ -66,11 +66,14 @@ Baseado só nos títulos das ~60 entradas do período no Scholar (com duplicatas
 ## Relação com meu mestrado (virtual cell)
 **Afinidade: Média** — fortíssimo em causalidade (Granger), inferência de GRNs e estatística para comparar redes, tudo computacional; porém dados são microarray/bulk/fMRI, sem single-cell, ATAC, deep learning biológico ou Perturb-seq (confirmado pelos títulos das 201 entradas do Scholar, não por abstracts). Ponte possível (ideia minha, não publicada por ele): avaliar se previsões de knockout de modelos fundacionais (com/sem contexto de ATAC) recuperam a estrutura causal da GRN, usando os testes de comparação de redes dele (BioNetStat, teste semi-paramétrico) e densidade espectral como métrica de similaridade.
 
+## Afinidade (tese de diagnóstico)
+**Média a alta para E0 e E3.** A pergunta "o modelo usa o tumor ou o confundidor?" é de identificação e intervenção; E0 (sinal plantado com lote invertido) é uma simulação com verdade conhecida, e os testes para comparar redes servem para comparar composições de *features*. Não há cfDNA nem *foundation models* nos perfis dele; o trabalho recente é em estatística de grafos e séries financeiras. Leitura de fontes públicas; interesse e disponibilidade não verificados.
+
 ## Fontes e lacunas
 - Verificado: laboratório e linhas (página do lab); publicações (Google Scholar, 201 entradas, só títulos; OpenAlex para a tabela anterior).
 - Não verificado: Lattes, departamento exato, vínculo ativo no programa, abstracts, trabalhos recentes em single-cell. Nome confere com IME-USP.
 
-## Rascunho de e-mail (proposta multimodal de diagnóstico)
+## Rascunho de e-mail (tese de diagnóstico; derivar da mensagem-base do [README](README.md))
 
 > **Assunto:** Mestrado em Bioinformática (USP) — Sinal biológico vs. confundidores em modelos multimodais de detecção precoce de câncer
 >
@@ -78,23 +81,22 @@ Baseado só nos títulos das ~60 entradas do período no Scholar (com duplicatas
 >
 > Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e estou me preparando para ingressar no Programa Interunidades em Bioinformática da USP (2027). Escrevo para saber se o senhor terá disponibilidade para orientar novos alunos de mestrado neste ciclo.
 >
-> Acompanho seu trabalho em rigor estatístico, inferência causal em sistemas biológicos e, mais recentemente, robustez e vieses indutivos causais em modelos de *deep learning*. Meu interesse no mestrado é investigar **se modelos multimodais de detecção precoce de câncer em sangue (cfDNA) realmente aprendem biologia tumoral ou se apoiam em atalhos de lote, centro e idade**. A ideia é estruturar o problema em duas frentes complementares: (1) simulações controladas com sinal tumoral plantado e efeito de lote invertido no teste, para calibrar limites de detecção e métodos de auditoria; e (2) testes de intervenção causal em representações internas (além de simples decodificação) em coortes públicas retidas, sempre comparando com *baselines* estatísticos fortes.
+> Acompanho seu trabalho em rigor estatístico e inferência causal em sistemas biológicos. Meu interesse é investigar, em detecção precoce de câncer a partir de DNA livre no sangue (cfDNA), **se modelos multimodais aprendem biologia tumoral ou se apoiam em atalhos de lote, centro e idade**, e se fusão neural e encoders congelados agregam algo além de baselines clássicos e da fração tumoral no regime de poucos pacientes. O projeto tem duas frentes: (1) simulações com sinal tumoral plantado e efeito de lote invertido no teste, para calibrar limites de detecção e auditorias; e (2) testes de intervenção nas representações internas (além de decodificação) em coortes públicas retidas.
 >
-> Notei que parte importante das suas publicações recentes está em estatística de grafos e séries temporais; gostaria muito de ouvir se esse recorte em rigor estatístico e causalidade aplicada a dados biomédicos faz sentido para o seu grupo hoje.
+> O núcleo roda em dados públicos; um parceiro hospitalar seria opcional. Notei que suas publicações recentes concentram-se em estatística de grafos e séries temporais, e gostaria de ouvir se esse recorte em rigor estatístico e causalidade aplicada a dados biomédicos faz sentido para o seu grupo hoje, e se o senhor conhece colaboradores com dados de cfDNA.
 >
 > Teria 20 minutos para uma conversa, presencial no IME ou online? Seguem meu [CV/Lattes] e [GitHub].
 >
 > Muito obrigado pela atenção,
 > Leandro Kinoshita
 
-
-## Rascunho de e-mail
+## Rascunho de e-mail (linha alternativa: virtual cell e GRN)
 
 > **Assunto:** Mestrado em Bioinformática (USP): inferência causal de redes regulatórias e modelos fundacionais
 >
 > Prezado Prof. André Fujita,
 >
-> Meu nome é Leandro [sobrenome]. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e participo do processo seletivo do Programa Interunidades em Bioinformática da USP (1º semestre de 2027). Escrevo para saber se o senhor tem interesse e disponibilidade para orientar novos alunos de mestrado neste ciclo.
+> Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e participo do processo seletivo do Programa Interunidades em Bioinformática da USP (1º semestre de 2027). Escrevo para saber se o senhor tem interesse e disponibilidade para orientar novos alunos de mestrado neste ciclo.
 >
 > Meu interesse é em modelos de célula virtual que prevejam o efeito de perturbações. Li seu trabalho de inferência de redes regulatórias com VAR esparso (BMC Systems Biology, 2007) e seus testes estatísticos para comparar redes (por exemplo, BioNetStat, 2019). A pergunta que gostaria de explorar é: em simulações com GRN conhecida, modelos amortizados de inferência causal e modelos fundacionais recuperam a estrutura regulatória sob mudança de distribuição melhor do que métodos como VAR/Granger? A ideia é comparar com baselines estatísticos fortes, e um resultado nulo também seria informativo.
 >
@@ -103,45 +105,4 @@ Baseado só nos títulos das ~60 entradas do período no Scholar (com duplicatas
 > Teria 20 minutos para uma conversa, presencial ou online? Seguem meu [CV/Lattes] e [GitHub].
 >
 > Atenciosamente,
-> Leandro [sobrenome]
-
-## Contato (rascunho de e-mail, versão anterior)
-- Professor André Fujita
-- Lab: https://users.ime.usp.br/~fujita/index.html
-- Google Scholar: https://scholar.google.com/citations?user=R2gGcVYAAAAJ
-
-### 1. Como alinhar seu tema ao perfil de pesquisa do Prof. André Fujita
-
-Pelo histórico de publicações e perfil no IME-USP, a base forte do trabalho do André Fujita envolve:
-
-* **Estatística em redes / complex networks:** densidade espectral de grafos, testes estatísticos não-paramétricos e semi-paramétricos para comparar redes, estruturas dirigidas e modelos de grafos.
-* **Inferência causal e dinâmica de sistemas:** causalidade de Granger, modelos autorregressivos esparsos/dinâmicos e inferência de redes regulatórias / conectividade a partir de dados biológicos e de neuroimagem.
-* **Estatística computacional, machine learning e biologia de sistemas:** análise de dados de expressão gênica, transcriptômica, redes biológicas e modelagem de sistemas complexos.
-
-**Onde entra o seu interesse (*Virtual Cells* e *causal foundation models*):**
-
-* Em vez de apresentar *Virtual Cells* apenas como um grande modelo preditivo genérico, mostre como **causalidade, dinâmica temporal/perturbação e estrutura de redes** dialogam com a investigação de sistemas celulares e *foundation models* biológicos (por exemplo: inferência de relações causais sob perturbação, representação estrutural/espectral de redes celulares ou avaliação rigorosa de causalidade vs. correlação em modelos de larga escala).
-* Deixe claro que o recorte exato do projeto pode ser refinado em conversa com ele — isso mostra maturidade científica e abertura para a orientação, em vez de chegar com um escopo rígido demais.
-
----
-
-### 2. Boas práticas no primeiro contato por e-mail
-
-* **Assunto direto e informativo:** inclua a palavra *Mestrado*, o programa (*Bioinformática USP*) e o eixo temático.
-* **Tamanho curto e escaneável:** professores recebem muitas mensagens. Em 3 a 4 parágrafos curtos, responda: quem é você, por que o trabalho dele importa para o seu objetivo, qual ideia/pergunta inicial você quer investigar e o que você está pedindo (uma conversa rápida / alinhamento sobre orientação no mestrado).
-* **Referência concreta às publicações:** cite 1 ou 2 linhas ou artigos do perfil dele (como inferência causal/redes dinâmicas ou métodos estatísticos em grafos) e explique como isso se conecta ao que você quer construir em *Virtual Cells* / *causal foundation models*.
-* **Anexos essenciais (e leves):** CV resumido ou link para CV/Lattes, GitHub/projetos relevantes e, se fizer sentido no momento do processo seletivo, um breve resumo de 1 página com ideias iniciais de pesquisa (sem tratar como projeto fechado antes da conversa).
-* **Atenção ao calendário acadêmico:** em meados de dezembro, muitas atividades universitárias entram em ritmo de férias/encerramento de semestre, então vale enviar agora de forma objetiva e manter paciência caso o retorno ocorra entre o fim do ano e o início do próximo período letivo.
-
----
-
-### 3. Modelo de e-mail (em português)
-
-> **Assunto:** Interesse em orientação de Mestrado (Bioinformática USP) — Virtual Cells e Causalidade
-> Prezado Prof. André Fujita, bom dia / boa tarde.
-> Meu nome é Leandro, sou bacharel em Ciência da Computação com atuação em engenharia de software e ciência de dados, e estou me preparando para ingressar no Programa Interunidades de Pós-Graduação em Bioinformática da USP.
-> Acompanho seu trabalho em estatística de redes, modelagem de sistemas complexos e inferência causal — especialmente a forma como métodos estatísticos rigorosos são usados para investigar estrutura de redes e relações causais em dados biológicos. Meu objetivo no mestrado é pesquisar **Virtual Cells**, explorando como **causal foundation models** podem ajudar a modelar mecanismos e respostas a perturbações em vez de apenas capturar correlações observacionais.
-> Gostaria muito de saber se você terá disponibilidade para orientar novos alunos de mestrado no próximo ciclo e, se possível, agendar uma breve conversa (presencial no IME ou online) para ouvir sua visão sobre como esse tema se conecta às suas linhas de pesquisa atuais.
-> Seguem meu [CV / Lattes] e meu [GitHub / página], além de um breve rascunho de ideias de pesquisa caso seja útil.
-> Agradeço pela atenção e pelo tempo.
-> Atenciosamente,
+> Leandro Kinoshita
