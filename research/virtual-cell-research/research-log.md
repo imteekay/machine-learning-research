@@ -496,6 +496,13 @@ Entry format:
 - **Open questions**: how large are spillover and spatial leakage on real MERFISH/Xenium? Does pretraining (not tested) make rank tokens worth it?
 - **Next**: run the harness on a public MERFISH/Xenium tumor section, then E5.2.
 
+## 2026-12-26: Tightened the multimodal diagnostic proposal
+
+- **Did**: reworked the [multimodal diagnostic proposal](./00-plan/proposals/multimodal-diagnostic-proposal.md) after outside reviews. Narrowed the research question to cfDNA views paired by construction; added a Scope section (Track 1 core E0/E1/E3/E4/E5, Track 2 partner accelerator E7, E8 as descriptive context, E2/E6 as future work); added a "Limits of scale" section; moved controlled and auxiliary datasets to an appendix; shortened the virtual-cell section. Added a note on the NHS-Galleri trial ([note](./02-paper-notes/nhs-galleri-asco-2026.md)).
+- **Learned**: NHS-Galleri missed its primary endpoint (706 vs 688 stage III–IV cases, IRR 1.03; abstract level), but it measures stage shift, not stage-specific sensitivity, so it is not proof of a detection ceiling. Two figures from the review (p = 0.6324; sensitivity 30.7%) were not found in the sources read and were left out. The compact neural model has to stay in the core because E4 (decodable vs used) needs intermediate representations.
+- **Open questions**: do FinaleDB or Foda have usable benign or inflammatory controls? Is any partner willing, and what do they already have sequenced? How many stage I–II cases and controls does each open cohort really give (feasibility gate, about month 6)?
+- **Next**: run the coverage audit and the feasibility gate; map partner assets with the advisors.
+
 ## 2026-11-25: E0.2 TF knockout targets (Perturb-seq, Dixit 2016)
 
 - **Did**: picked one driving paper per phase ([paper selection](./04-experiments/_paper-selection/paper-selection.md)). Read Dixit 2016 ([note](./02-paper-notes/perturb-seq-dixit-2016.md)), built [`perturbseq-mini/`](./04-experiments/E0.2-tf-knockout-targets/) (MIMOSCA-style ridge + expression-matched target-set test), and ran [E0.2](./04-experiments/E0.2-tf-knockout-targets/README.md) on the paper's own K562 TF screen (GEO GSM2396858) with CollecTRI targets.
