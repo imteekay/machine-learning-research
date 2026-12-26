@@ -33,6 +33,7 @@ One folder per experiment. Each holds the pre-registered write-up (`README.md`),
 | [E3.4](./E3.4-atac-to-rna-within-type/) | Does ATAC predict RNA within a cell type on an unseen site? | done (H rejected, small real signal) | `atac2rna_mini` |
 | [E4.1 / E4.2](./E4.1-context-conditioned-perturbation/) | Does ATAC context reduce OOD error for unseen knockouts and contexts, and where? | done (H rejected; E4.2 exploratory) | `ctxpert_mini` |
 | [E4.4](./E4.4-target-or-shortcut/) | Are we learning the target or the shortcut? | done (H supported, small effect) | `shortcut_mini` |
+| [D0](./D0-cfdna-planted-signal/) | Can the protocol tell a planted tumor signal from an injected batch shortcut? (synthetic cfDNA, diagnostic proposal E0) | done (H1–H3 supported, H4 not supported at N=600; synthetic) | `cfdna_planted_mini` |
 | [E5.2](./E5.2-bystander-effects/) | Do knockout lesions change unperturbed neighbours (Perturb-map)? | done (not supported; exploratory pathway hint) | `bystander_mini` |
 | [E6.4](./E6.4-multistep-rollouts/) | Is the world model stable over multi-step rollouts (JEPA vs recursive)? | done (H rejected) | `rollout_mini` |
 | [E6.5](./E6.5-active-perturbation-selection/) | Can a cross-line prior choose which perturbations to run next? | done (H supported) | `activepert_mini` |

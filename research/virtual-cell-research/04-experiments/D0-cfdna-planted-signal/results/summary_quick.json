@@ -1,0 +1,160 @@
+{
+  "H2": {
+    "supported": true,
+    "worst_monotonic_drop": 0.0,
+    "sd_log10_limit": {
+      "hgb:cnv": 0.023977134354607507,
+      "hgb:frag": 0.07856194491083722,
+      "hgb:fused": 0.05051582790012175,
+      "hgb:meth": 0.03146505330572335,
+      "lr:cnv": 0.056978188849293857,
+      "lr:frag": 0.07488395758853832,
+      "lr:fused": 0.11569973136649517,
+      "lr:meth": 0.0999611801013334
+    },
+    "shuffled_max_sens": 0.05,
+    "half_gain_limit_ratio": {
+      "frag": 1.932130573080579,
+      "meth": 2.0392976004817998,
+      "cnv": 2.126897767284994,
+      "fused": 2.0971778271611288
+    },
+    "detection_limit_mean": {
+      "hgb:cnv": 0.011019227603562918,
+      "hgb:frag": 0.010991634835233834,
+      "hgb:fused": 0.007007341295603084,
+      "hgb:meth": 0.012593333878366928,
+      "lr:cnv": 0.010761269996845877,
+      "lr:frag": 0.010292618963760287,
+      "lr:fused": 0.00807928087576366,
+      "lr:meth": 0.01597662302726165
+    }
+  },
+  "mode": "quick",
+  "H1": {
+    "supported": true,
+    "strong_gap_by_c": {
+      "0.9": 0.45133333333333325,
+      "0.99": 0.5166666666666666
+    },
+    "max_abs_gap_null_cells": 0.02400000000000002,
+    "monotone_in_c": true,
+    "model_with_largest_gap": "hgb",
+    "reversed_test_realized_spec_s2_c99": {
+      "hgb": 0.011333333333333334,
+      "lr": 0.013333333333333332,
+      "mlp": 0.012666666666666668
+    },
+    "shuffled_auc_s2_c09": 0.4918392592592593
+  },
+  "H3": {
+    "supported": true,
+    "refuted_never_beats_best_single": false,
+    "peak_tf": 0.01,
+    "gain_rho0": 0.08026666666666671,
+    "gain_rho0_ci_low": 0.07063916666666674,
+    "gain_high_rho": 0.02022666666666668,
+    "high_rho": 0.8,
+    "peak_gain_rho0_by_fusion": {
+      "concat_lr": 0.03600666666666665,
+      "mlp": -9.999999999998899e-05,
+      "stacking": 0.08026666666666671
+    }
+  },
+  "H4": {
+    "supported": false,
+    "frac_worlds_T_ablation_above_null_unconfounded": 0.2,
+    "frac_worlds_decodable_not_used_unconfounded": 1.0,
+    "frac_worlds_B_ablation_above_null_confounded": 1.0,
+    "median_effB_minus_effT_confounded": 0.4020191438785193,
+    "median_topk_overlap_B_confounded": 0.44642857142857145,
+    "chance_overlap": 0.14,
+    "median_probe_auc_unconfounded": 0.9997999977777531,
+    "median_probe_auc_confounded": 1.0,
+    "diagnostic_only_single_feature_recovery_auroc_T_unconfounded": 0.30904166666666666,
+    "exploratory_n_train_3000": {
+      "supported": false,
+      "frac_worlds_T_ablation_above_null_unconfounded": 1.0,
+      "frac_worlds_decodable_not_used_unconfounded": 0.8,
+      "frac_worlds_B_ablation_above_null_confounded": 1.0,
+      "median_effB_minus_effT_confounded": 0.3802474446767302,
+      "median_topk_overlap_B_confounded": 0.32142857142857145,
+      "chance_overlap": 0.14,
+      "median_probe_auc_unconfounded": 0.9970825352990957,
+      "median_probe_auc_confounded": 1.0,
+      "diagnostic_only_single_feature_recovery_auroc_T_unconfounded": 0.3110833333333333
+    }
+  },
+  "stage6_ci_table": [
+    {
+      "subset": "all_tf",
+      "n": 20,
+      "sens": 0.5,
+      "sens_ci_halfwidth": 0.208,
+      "spec_ci_halfwidth": 0.093
+    },
+    {
+      "subset": "all_tf",
+      "n": 50,
+      "sens": 0.536,
+      "sens_ci_halfwidth": 0.135,
+      "spec_ci_halfwidth": 0.054
+    },
+    {
+      "subset": "all_tf",
+      "n": 100,
+      "sens": 0.546,
+      "sens_ci_halfwidth": 0.094,
+      "spec_ci_halfwidth": 0.041
+    },
+    {
+      "subset": "all_tf",
+      "n": 200,
+      "sens": 0.565,
+      "sens_ci_halfwidth": 0.067,
+      "spec_ci_halfwidth": 0.03
+    },
+    {
+      "subset": "all_tf",
+      "n": 500,
+      "sens": 0.588,
+      "sens_ci_halfwidth": 0.04,
+      "spec_ci_halfwidth": 0.019
+    },
+    {
+      "subset": "low_tf_lt_1pct",
+      "n": 20,
+      "sens": 0.2,
+      "sens_ci_halfwidth": 0.17,
+      "spec_ci_halfwidth": 0.055
+    },
+    {
+      "subset": "low_tf_lt_1pct",
+      "n": 50,
+      "sens": 0.16,
+      "sens_ci_halfwidth": 0.096,
+      "spec_ci_halfwidth": 0.046
+    },
+    {
+      "subset": "low_tf_lt_1pct",
+      "n": 100,
+      "sens": 0.174,
+      "sens_ci_halfwidth": 0.073,
+      "spec_ci_halfwidth": 0.045
+    },
+    {
+      "subset": "low_tf_lt_1pct",
+      "n": 200,
+      "sens": 0.21,
+      "sens_ci_halfwidth": 0.053,
+      "spec_ci_halfwidth": 0.026
+    },
+    {
+      "subset": "low_tf_lt_1pct",
+      "n": 500,
+      "sens": 0.193,
+      "sens_ci_halfwidth": 0.034,
+      "spec_ci_halfwidth": 0.019
+    }
+  ]
+}
