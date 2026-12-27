@@ -831,6 +831,7 @@
 - [Samuel Schmidgall](https://samuelschmidgall.github.io)
 - [Eugene Yan](https://eugeneyan.com/writing)
 - [Chip Huyen](https://huyenchip.com/blog)
+- [Leonie Monigatti](https://leoniemonigatti.com)
 - [Chenru Duan](https://www.crduan.com)
 - [Jeff Guo](https://guojeff.github.io)
 - [Arian Jamal](https://jamasb.io)
