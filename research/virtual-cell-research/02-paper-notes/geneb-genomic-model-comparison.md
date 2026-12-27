@@ -44,7 +44,7 @@ Frozen embeddings, mean pooling, logistic regression (max_iter 1000; MLP probe c
 
 ## 7. Relevance to the multimodal diagnostic proposal
 
-See [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+See [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **FW2 (sequence encoder)**: main use. Pick the encoder per task category rather than by size; include a small encoder baseline; report few-shot curves; MCC macro-averaged.
 - **E3**: nothing on interpretability. **E1, E2, E4**: no cohort or cancer data, so only the protocol lessons (category-aware reporting, rank instability) transfer.

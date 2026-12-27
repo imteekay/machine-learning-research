@@ -50,8 +50,8 @@ Not applicable; theory.
 
 ## 7. Relevance to my research
 
-- Hypotheses worth testing: *models that predict Δ per perturbation with a shared decoder (modular) generalize to unseen single knockouts better than models that predict the full post-state*; compare on [E0.4](../04-experiments/E0.4-minimal-virtual-cell/README.md).
-- [E0.5](../04-experiments/E0.5-coexpression-vs-intervention/README.md) already measured P(Y|X) vs P(Y|do(X)): AUROC 0.53, consistent with the book's non-identifiability claim.
+- Hypotheses worth testing: *models that predict Δ per perturbation with a shared decoder (modular) generalize to unseen single knockouts better than models that predict the full post-state*; compare on [E0.4](../04-experiments/perturbation-and-causality/E0.4-minimal-virtual-cell/README.md).
+- [E0.5](../04-experiments/perturbation-and-causality/E0.5-coexpression-vs-intervention/README.md) already measured P(Y|X) vs P(Y|do(X)): AUROC 0.53, consistent with the book's non-identifiability claim.
 
 ## 8. Related work
 

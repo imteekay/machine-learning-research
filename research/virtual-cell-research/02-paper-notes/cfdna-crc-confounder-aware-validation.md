@@ -49,7 +49,7 @@ See above. Over 99% of controls had TF below 0.8%; TF alone gave AUC 0.67 in the
 
 ## Relevance to the multimodal diagnostic proposal
 
-Proposal: [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+Proposal: [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 - **E1**: directly informs the validation design: report random CV and batch/institution-held-out CV side by side, and run confounder-only classifiers (age, batch, institution) as negative controls (they should be ~0.50 under matched CV).
 - **E4**: the 0.92 to 0.83 gap is an empirical prior for expected cross-center degradation (single dataset, one modality).
 - **E0**: suggests mixture/spike-in designs to separate TF from confounders (my take; the paper did not do mixtures).

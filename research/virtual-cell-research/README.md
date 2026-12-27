@@ -19,7 +19,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | [`03-data/`](./03-data/) | Dataset catalogue and notes on data access and preprocessing |
 | [`04-experiments/`](./04-experiments/) | One file per experiment (`E<id>-<slug>/`). Start from [`_template.md`](./04-experiments/_template.md) |
 | [`papers/`](./papers/) | Source PDFs. Each one should have a matching note in `02-paper-notes/` |
-| [`glyph-mini/`](./04-experiments/E2.3a-glyph-mini-sae-concept-discovery/) | Minimal PoC of [Glyph](./02-paper-notes/glyph.md) (SAE concepts → association → replication → DML), with tests. Python package (uv) |
+| [`glyph-mini/`](./04-experiments/interpretability/E2.3a-glyph-mini-sae-concept-discovery/) | Minimal PoC of [Glyph](./02-paper-notes/glyph.md) (SAE concepts → association → replication → DML), with tests. Python package (uv) |
 | [`research-log.md`](./research-log.md) | Dated log of progress, findings and next steps, newest first |
 
 ## Index
@@ -61,7 +61,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | [boltz-1.md](./02-paper-notes/boltz-1.md) | *Boltz-1: democratizing biomolecular interaction modeling* (Nature Methods 2026, open access) · [code](https://github.com/jwohlwend/boltz/releases/tag/v1.0.0) | Molecular layer (0, 4/6) |
 | [nanofold.md](./02-paper-notes/nanofold.md) | *NanoFold: Designing Reproducible Protein Structure Benchmarks through Principled Sampling* (arXiv 2026, NeurIPS E&D) · [code](https://github.com/ChrisHayduk/nanoFold-Competition) · [data](https://huggingface.co/datasets/ChrisHayduk/nanofold-public) | Evaluation Science |
 | [clamp-mechanistic-probe-scfm.md](./02-paper-notes/clamp-mechanistic-probe-scfm.md) | *A Mechanistic Probe of Regulatory Structure in Single-Cell Foundation Models* (CLAMP; ICLR 2027 submission, anonymous, not peer-reviewed) · code not released | 2, 4 |
-| [cellens.md](./02-paper-notes/cellens.md) | *Human-Guided Causal Knowledge Injection for Virtual Cells* (arXiv 2026) · [E4.9](./04-experiments/E4.9-causal-graph-edit-validation/README.md) | 4 |
+| [cellens.md](./02-paper-notes/cellens.md) | *Human-Guided Causal Knowledge Injection for Virtual Cells* (arXiv 2026) · [E4.9](./04-experiments/perturbation-and-causality/E4.9-causal-graph-edit-validation/README.md) | 4 |
 | [causal-ml-single-cell-genomics.md](./02-paper-notes/causal-ml-single-cell-genomics.md) | *Causal machine learning for single-cell genomics* (arXiv 2310.14935 v1, 2023) | 4 |
 | [ai-virtual-cells-survey-ruan.md](./02-paper-notes/ai-virtual-cells-survey-ruan.md) | *A Survey of AI Virtual Cells* (Preprints.org 2026, not peer-reviewed) | 4, 6 |
 | [cina-causal-inference-with-attention.md](./02-paper-notes/cina-causal-inference-with-attention.md) | *Towards Causal Foundation Model: on Duality between Optimal Balancing and Attention* (ICML 2024) | 4 |
@@ -84,7 +84,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | [sox3-position-effect.md](./02-paper-notes/sox3-position-effect.md) | *Position effect at the SOX3 locus by an interchromosomal insertion causes hereditary spastic paraplegia* (AJHG 2026), **correction notice only**: CTCF sites, nested CRISPR deletions and inversions in iPSCs | 3 |
 | [abi2-tyr491cys-denovo.md](./02-paper-notes/abi2-tyr491cys-denovo.md) | *Recurrent de novo ABI2 p.Tyr491Cys variants define a neurodevelopmental syndrome with corpus callosum hypoplasia and white matter abnormalities* (AJHG research letter 2026) | 6 |
 | [pentanucleotide-repeat-architecture.md](./02-paper-notes/pentanucleotide-repeat-architecture.md) | *The genetic architecture of pentanucleotide repeat variation* (AJHG 2026): long-read PNTR catalog, motif diversity and haplotypes (full title truncated in the file name) | 3, 6 |
-| [glyph.md](./02-paper-notes/glyph.md) | *Glyph: An Interpretability Engine for AI-Driven Scientific Discovery from Clinical Data* (arXiv 2026) · [code](https://github.com/StanfordMIMI/Glyph) · [PoC](./04-experiments/E2.3a-glyph-mini-sae-concept-discovery/) | 2, 6 |
+| [glyph.md](./02-paper-notes/glyph.md) | *Glyph: An Interpretability Engine for AI-Driven Scientific Discovery from Clinical Data* (arXiv 2026) · [code](https://github.com/StanfordMIMI/Glyph) · [PoC](./04-experiments/interpretability/E2.3a-glyph-mini-sae-concept-discovery/) | 2, 6 |
 | [genomic-language-benchmarking-livingmodels.md](./02-paper-notes/genomic-language-benchmarking-livingmodels.md) | *Genomic Language Benchmarking* (Living Models blog, 2026-12-01): gLM benchmarks, label/task-signal checklists | Evaluation Science, 3 |
 | [causal-variants-botanic1-benchmark.md](./02-paper-notes/causal-variants-botanic1-benchmark.md) | Botanic-1 causal-variant zero-shot benchmark (report page) | Evaluation Science |
 | [dnallmmark.md](./02-paper-notes/dnallmmark.md) | DNALLM-Mark leaderboard · [code](https://github.com/zhangtaolab/dnallmmark) | Evaluation Science |
@@ -108,8 +108,8 @@ PDFs without a note yet:
 
 | Experiment | Question | Verdict |
 | --- | --- | --- |
-| [E0.4](./04-experiments/E0.4-minimal-virtual-cell/README.md) | Can a minimal virtual cell predict unseen knockouts? (code: [`vcell/`](./04-experiments/E0.4-minimal-virtual-cell/)) | H rejected |
-| [E2.3a](./04-experiments/E2.3a-glyph-mini-sae-concept-discovery/README.md) | Does a Glyph-style pipeline (SAE → association → replication → DML) recover known truth on synthetic data? (code: [`glyph-mini/`](./04-experiments/E2.3a-glyph-mini-sae-concept-discovery/)) | H1–H5 supported |
+| [E0.4](./04-experiments/perturbation-and-causality/E0.4-minimal-virtual-cell/README.md) | Can a minimal virtual cell predict unseen knockouts? (code: [`vcell/`](./04-experiments/perturbation-and-causality/E0.4-minimal-virtual-cell/)) | H rejected |
+| [E2.3a](./04-experiments/interpretability/E2.3a-glyph-mini-sae-concept-discovery/README.md) | Does a Glyph-style pipeline (SAE → association → replication → DML) recover known truth on synthetic data? (code: [`glyph-mini/`](./04-experiments/interpretability/E2.3a-glyph-mini-sae-concept-discovery/)) | H1–H5 supported |
 
 ## Suggested Reading Order
 

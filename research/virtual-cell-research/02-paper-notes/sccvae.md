@@ -51,7 +51,7 @@ Six metrics (MSE, Pearson of expression change, MMD, energy distance, fraction o
 
 ## 7. Relevance to my research
 
-- It is the "causal prior vs flexible model" comparison inside one architecture, which complements [E4.9](../04-experiments/E4.9-causal-graph-edit-validation/README.md) (graph edits) and the linear-baseline results in [deep-learning-vs-linear-baselines](deep-learning-vs-linear-baselines.md). **(my take)**
+- It is the "causal prior vs flexible model" comparison inside one architecture, which complements [E4.9](../04-experiments/perturbation-and-causality/E4.9-causal-graph-edit-validation/README.md) (graph edits) and the linear-baseline results in [deep-learning-vs-linear-baselines](deep-learning-vs-linear-baselines.md). **(my take)**
 - Hypothesis (untested): **H-a**, a linear model with the same per-perturbation fitted scale closes the SCCVAE margin on MMD-free metrics. This needs the data and the model; not run.
 - **No POC warranted** here: it needs the Replogle data (large) and the authors' code, and the abstract synthetic test planned as E4.10 targets a different question.
 

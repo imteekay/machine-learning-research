@@ -44,13 +44,13 @@ Benchmarked on integration (scIB) and imputation; competitive with Harmony and S
 ## 6. Critical analysis
 
 - Limitations (paper): batch covariates must be categorical, large models need GPUs. **(paper)**
-- Weaknesses I see: over-correction risk: if disease correlates with batch, conditioning on batch removes disease signal ([E1.1](../04-experiments/E1.1-integration-without-erasing-disease/README.md)). **(my take)**
+- Weaknesses I see: over-correction risk: if disease correlates with batch, conditioning on batch removes disease signal ([E1.1](../04-experiments/measurement-and-batch-effects/E1.1-integration-without-erasing-disease/README.md)). **(my take)**
 - What would change my mind: integration that preserves a known disease signal at the donor level across all studies.
 
 ## 7. Relevance to my research
 
 - E0.1 uses scVI with Poisson / NB / ZINB likelihoods. Exit check "derive the ELBO with an NB decoder" starts here.
-- Hypotheses worth testing: *an NB decoder improves held-out log-likelihood over Gaussian-on-log1p, and ZINB gives no gain on UMI data* ([E0.1](../04-experiments/E0.1-count-likelihoods/README.md)).
+- Hypotheses worth testing: *an NB decoder improves held-out log-likelihood over Gaussian-on-log1p, and ZINB gives no gain on UMI data* ([E0.1](../04-experiments/measurement-and-batch-effects/E0.1-count-likelihoods/README.md)).
 
 ## 8. Related work
 

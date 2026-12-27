@@ -52,7 +52,7 @@ Recommendations rest on cited benchmarks, e.g. Luecken 2022 (scIB), Germain 2020
 
 ## 7. Relevance to my research
 
-- Hypotheses worth testing: *the ranking of perturbation models under Pearson-delta changes when the control normalization changes from log1p to Pearson residuals* (cheap ablation on the [E0.4](../04-experiments/E0.4-minimal-virtual-cell/README.md) harness).
+- Hypotheses worth testing: *the ranking of perturbation models under Pearson-delta changes when the control normalization changes from log1p to Pearson residuals* (cheap ablation on the [E0.4](../04-experiments/perturbation-and-causality/E0.4-minimal-virtual-cell/README.md) harness).
 - Use: write every chosen threshold into the Phase 1 data policy.
 
 ## 8. Related work

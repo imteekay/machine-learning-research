@@ -69,4 +69,4 @@ Most FMs are non-spatial, and spatial ones are heavy and often evaluated only by
 
 ## Tested in E5.4
 
-[E5.4](../04-experiments/E5.4-masked-spot-gcn-vs-smoothing/README.md): a masked-spot GCN with this objective equals neighbour-mean smoothing on Visium (+0.003) and is 0.030 below a tuned kernel smoother; the shuffled-graph control is at 0.
+[E5.4](../04-experiments/spatial-and-tissue/E5.4-masked-spot-gcn-vs-smoothing/README.md): a masked-spot GCN with this objective equals neighbour-mean smoothing on Visium (+0.003) and is 0.030 below a tuned kernel smoother; the shuffled-graph control is at 0.

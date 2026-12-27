@@ -29,7 +29,7 @@ Essay; no data or metrics.
 ## 6. Critical analysis
 
 - Limitations (paper): 2023 opinion, no quantitative evidence.
-- Weaknesses I see: untested for single-cell; [E1.2](../04-experiments/E1.2-curation-vs-size/README.md) found curation uniformity helped only within a chemistry while diversity helped across chemistries, so "better data" needs definition. **(my take)**
+- Weaknesses I see: untested for single-cell; [E1.2](../04-experiments/measurement-and-batch-effects/E1.2-curation-vs-size/README.md) found curation uniformity helped only within a chemistry while diversity helped across chemistries, so "better data" needs definition. **(my take)**
 - What would change my mind: a controlled study varying curation quality at fixed size.
 
 ## 7. Relevance to my research

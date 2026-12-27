@@ -33,7 +33,7 @@ Not read in the source.
 
 ## 7. Relevance to my research
 
-- Phase 3/5: cycle-consistency for RNA↔ATAC alignment in [E3.2](../04-experiments/E3.2-rna-atac-alignment/README.md).
+- Phase 3/5: cycle-consistency for RNA↔ATAC alignment in [E3.2](../04-experiments/multiomics-chromatin/E3.2-rna-atac-alignment/README.md).
 - Hypotheses worth testing: *cycle-consistent alignment beats plain contrastive alignment on unpaired RNA/ATAC in held-out donors*.
 
 ## 8. Related work

@@ -31,7 +31,7 @@ Fonte: OpenAlex (A5031035695). O perfil é contaminado por homônimos (ex.: bovi
 - Não verificado: Lattes, Scholar dela, laboratório, linha atual de causalidade, vínculo ativo no programa, autoria de itens marcados. O rascunho original dizia "Professor"; corrigido para Profa. nos metadados.
 - Nome confere (Júlia Maria Pavan Soler, IME-USP).
 
-## Rascunho de e-mail (tese de diagnóstico; derivar da mensagem-base do [README](README.md))
+## Rascunho de e-mail (tese de diagnóstico; derivar da mensagem-base do [README](../README.md))
 
 > **Assunto:** Mestrado em Bioinformática (USP) — Efeitos de centro e lote em modelos de detecção precoce de câncer com poucos pacientes
 >

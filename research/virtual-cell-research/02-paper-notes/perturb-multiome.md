@@ -47,7 +47,7 @@ Heritability enrichment (stratified analyses) rather than model benchmarking.
 ## 7. Relevance to my research
 
 - The test bed for the Master's H1: does ATAC conditioning reduce held-out-TF error?
-- Hypotheses worth testing: *TF-sensitive accessible regions are predicted better by RNA+ATAC than RNA-only for held-out TFs* ([E3.1](../04-experiments/E3.1-atac-regulatory-info/README.md), [E3.3](../04-experiments/E3.3-chromatin-predicts-response/README.md)).
+- Hypotheses worth testing: *TF-sensitive accessible regions are predicted better by RNA+ATAC than RNA-only for held-out TFs* ([E3.1](../04-experiments/multiomics-chromatin/E3.1-atac-regulatory-info/README.md), [E3.3](../04-experiments/multiomics-chromatin/E3.3-chromatin-predicts-response/README.md)).
 
 ## 8. Related work
 
@@ -55,7 +55,7 @@ Heritability enrichment (stratified analyses) rather than model benchmarking.
 
 ## Tested in this repo (E3.3, E4.1)
 
-Measured baseline ATAC (per cell type × day) added to an RNA context did not lower OOD error for unseen TFs or unseen states (E4.1, H1 rejected at 16 contexts); non-lineage TFs gained a little, lineage TFs lost. See [E4.1](../04-experiments/E4.1-context-conditioned-perturbation/README.md).
+Measured baseline ATAC (per cell type × day) added to an RNA context did not lower OOD error for unseen TFs or unseen states (E4.1, H1 rejected at 16 contexts); non-lineage TFs gained a little, lineage TFs lost. See [E4.1](../04-experiments/perturbation-and-causality/E4.1-context-conditioned-perturbation/README.md).
 
 ## Resources
 

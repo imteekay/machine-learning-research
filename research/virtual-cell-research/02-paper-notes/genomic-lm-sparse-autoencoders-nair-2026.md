@@ -54,7 +54,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 
 ## 7. Relevance to the multimodal diagnostic proposal
 
-Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **E3 (interpretability)**: direct template for step (2) of the interpretability protocol: concept-annotation F1 per feature, layer sweep, SAE-versus-embedding probe comparison, and the annotation suite (GENCODE, ENCODE cCREs, JASPAR) that can be reused for cfDNA fragment features. Add what it lacks: ablation/steering and confounder tests.
 - **FW2 (sequence encoder)**: informs layer choice (intermediate; layers 12-26 held most concepts) and shows that raw embeddings are nearly as good for several concepts, so a frozen embedding plus linear head is a fair baseline.

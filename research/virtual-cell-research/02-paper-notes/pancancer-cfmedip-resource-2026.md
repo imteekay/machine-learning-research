@@ -69,7 +69,7 @@ Validation design: nested CV on the primary data (random, so inflated); paired-e
 
 ## Relevance to the multimodal diagnostic proposal
 
-Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 **Candidate-dataset verdict**: partly usable. The processed DMR/BED/source data on Zenodo are open (non-commercial licence of the article; check the Zenodo record's licence). The sample-level raw data are controlled (EGA via UHN DAC) or on-request, so an E1 benchmark on the actual samples needs a data access agreement, and any use with Brazilian partners needs a legal check. **(my take)**
 

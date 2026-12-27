@@ -68,4 +68,4 @@ Abstract-only. The tasks are zero-shot annotation, cCRE in-silico KO, and pertur
 
 ## Tested in E3.4
 
-[E3.4](../04-experiments/E3.4-atac-to-rna-within-type/README.md): the linear floor for ATAC to RNA within a cell type on unseen sites is r = 0.034 (shuffled −0.002). A peak-level or sequence-aware model must beat it.
+[E3.4](../04-experiments/multiomics-chromatin/E3.4-atac-to-rna-within-type/README.md): the linear floor for ATAC to RNA within a cell type on unseen sites is r = 0.034 (shuffled −0.002). A peak-level or sequence-aware model must beat it.

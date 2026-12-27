@@ -1,5 +1,7 @@
 # Master's research proposal: Learning cellular perturbation responses across contexts
 
+> Experiments behind this proposal, by role and domain: [proposal-causal.md](../../04-experiments/proposal-causal.md).
+
 **Research question.** Does baseline cell state help a model predict how the transcriptional response to an intervention differs in an unseen donor, beyond what it can predict from the average response to that same intervention?
 
 This proposal is an alternative to the [multiomics proposal](research-proposal.md) and builds on the roadmap's [perturbation modeling phase](../roadmap.md#phase-4-perturbation-modeling-and-causal-prediction). The main test uses primary CD4+ T cells at a fixed activation time point. The cancer experiments test which findings hold in cell lines and organoids and examine signaling, proliferation, and differentiation across cancer models.
@@ -43,7 +45,7 @@ The proposed contribution is to measure **when a representation of cellular cont
 
 ### E3 — Tahoe-100M: Unseen cell line versus unseen cancer type
 
-- **Target:** predict the response to a compound and dose seen in training in two separate tests: (a) hold out one cell line while keeping other lines of the same cancer type in training; (b) hold out all lines of one cancer type. Use a subset of [Tahoe-100M](https://huggingface.co/datasets/tahoebio/Tahoe-100M) with shared treatment conditions and matched controls. The [E4.7 pilot](../../04-experiments/E4.7-mean-shift-split-ladder/README.md) provides a pseudobulk protocol and a mean-response baseline.
+- **Target:** predict the response to a compound and dose seen in training in two separate tests: (a) hold out one cell line while keeping other lines of the same cancer type in training; (b) hold out all lines of one cancer type. Use a subset of [Tahoe-100M](https://huggingface.co/datasets/tahoebio/Tahoe-100M) with shared treatment conditions and matched controls. The [E4.7 pilot](../../04-experiments/perturbation-and-causality/E4.7-mean-shift-split-ladder/README.md) provides a pseudobulk protocol and a mean-response baseline.
 - **Hypothesis:** baseline profiles explain part of the variation in response to the same intervention, with more consistent transfer within a cancer type than across cancer types.
 - **Expected outcome:** lower error within cancer types, with a potentially smaller gain across types. An advantage that disappears when context is shuffled suggests that the model uses contextual information.
 - **Metrics and decision rule:** compare MAE against the mean response to the same compound and dose and against ridge regression. Separately assess deviations from that mean and performance on predefined pathway signatures. Report by cell line and cancer type without combining the two tests into one score. If the advantage persists with shuffled context, do not attribute it to context. This tests transfer between cell lines, not between patients.

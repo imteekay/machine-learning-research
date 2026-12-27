@@ -46,7 +46,7 @@ Not read beyond the abstract claim.
 
 ## 7. Relevance to my research
 
-- [E1.2](../04-experiments/E1.2-curation-vs-size/README.md) found diversity beat uniformity across mixed chemistry and uniformity helped within one chemistry; scBaseCount is the natural real-data test.
+- [E1.2](../04-experiments/measurement-and-batch-effects/E1.2-curation-vs-size/README.md) found diversity beat uniformity across mixed chemistry and uniformity helped within one chemistry; scBaseCount is the natural real-data test.
 - Hypotheses worth testing: *a model trained on a scBaseCount subset matches a CELLxGENE subset of equal size on unseen-donor annotation*.
 
 ## 8. Related work

@@ -372,7 +372,7 @@ Books, courses, foundational papers and code for this phase: [Study Guide -> Pha
 - [ ] [Deep learning methods for drug response prediction in cancer: Predominant and emerging trends](../../../papers/deep-learning-methods-for-drug-response-prediction-in-cancer.pdf/paper.pdf) & [ML Prediction of Cancer Cell Sensitivity to Drugs](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0061318&type=printable): bridging pharmacogenomics to treatment response
 - [ ] [TxGemma (`arXiv:2504.06196`, `arXiv:2406.06316`)](https://arxiv.org/pdf/2504.06196): therapeutic/drug-discovery specialist family built on Gemma
 - [ ] [LABDAPS/USP dataset shift & fairness papers](../../usp-masters/advisors/chiavegatto.md) (*Strategies for detecting and mitigating dataset shift in ML for health predictions*, JBI 2025; *Fairness of ML algorithms*, JAMA Network Open 2023)
-- [ ] Cross-links to [`virtual-cell-research`](../../virtual-cell-research/README.md): [Multimodal Diagnostic Proposal (cfDNA early cancer detection)](../../virtual-cell-research/00-plan/proposals/multimodal-diagnostic-proposal.md), [UNI](../../virtual-cell-research/02-paper-notes/uni-pathology-fm.md), [CONCH](../../virtual-cell-research/02-paper-notes/conch-pathology-vlm.md), [Prov-GigaPath](../../virtual-cell-research/02-paper-notes/prov-gigapath.md), [Glyph](../../virtual-cell-research/02-paper-notes/glyph.md)
+- [ ] Cross-links to [`virtual-cell-research`](../../virtual-cell-research/README.md): [Multimodal Diagnostic Proposal (cfDNA early cancer detection)](../../virtual-cell-research/00-plan/proposals/multimodal-diagnostic/proposal.md), [UNI](../../virtual-cell-research/02-paper-notes/uni-pathology-fm.md), [CONCH](../../virtual-cell-research/02-paper-notes/conch-pathology-vlm.md), [Prov-GigaPath](../../virtual-cell-research/02-paper-notes/prov-gigapath.md), [Glyph](../../virtual-cell-research/02-paper-notes/glyph.md)
 
 ### Hands-on Milestone
 
@@ -404,7 +404,7 @@ These run in parallel across every phase.
 
 ### Interpretability and Clinical Trust
 
-- "Decodable is not used" (see [Multimodal Diagnostic Proposal](../../virtual-cell-research/00-plan/proposals/multimodal-diagnostic-proposal.md)) and "fluent rationale is not grounded" (see [Gemini 4 partner audits](../02-paper-notes/capabilities-of-gemini-4-in-medicine.md)).
+- "Decodable is not used" (see [Multimodal Diagnostic Proposal](../../virtual-cell-research/00-plan/proposals/multimodal-diagnostic/proposal.md)) and "fluent rationale is not grounded" (see [Gemini 4 partner audits](../02-paper-notes/capabilities-of-gemini-4-in-medicine.md)).
 - Prefer verifiable primary-source citations, deterministic calculations, and mechanistic/biological sanity checks over post-hoc narrative explanations.
 
 ### Ethics, Privacy, Equity and Regulation

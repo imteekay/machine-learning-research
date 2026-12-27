@@ -46,7 +46,7 @@ Descriptive (E-distance vs sci-Plex and Replogle); no predictive benchmark per t
 
 ## 7. Relevance to my research
 
-- Phase 4 drug experiments ([E4.3](../04-experiments/E4.3-distributional-drug-response/README.md)).
+- Phase 4 drug experiments ([E4.3](../04-experiments/perturbation-and-causality/E4.3-distributional-drug-response/README.md)).
 - Hypotheses worth testing: *after removing cell-line mean, drug-specific variance is a small fraction, and prediction gains concentrate on a few mechanisms (e.g. BRAF inhibitors in BRAF-mutant lines)*.
 
 ## 8. Related work

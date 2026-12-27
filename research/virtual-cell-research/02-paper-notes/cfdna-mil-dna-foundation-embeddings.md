@@ -4,7 +4,7 @@
 
 Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo; **(my take)** = my own inference, not the authors' claim.
 
-- **Roadmap phase(s)**: see the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md)
+- **Roadmap phase(s)**: see the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md)
 - **Status**: skimmed, abstract-level only. I read the two ICML listing abstracts. I could NOT read the full text: OpenReview returned a browser-verification page and no arXiv/PDF was found.
 - **Read on**: 2026-12-17
 
@@ -39,7 +39,7 @@ The user-supplied URL (72092) is Listing A, whose abstract matches "extreme-scal
 
 ## Relevance to the multimodal diagnostic proposal
 
-Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **E0 (mixtures)**: contrived test sets and witness-rate dilution map directly onto the mixture design; ask for the same detection-vs-witness-rate curve.
 - **FW2 (sequence encoder)**: it is a test of a DNA FM embedding (HyenaDNA) in a supervised clinical task.

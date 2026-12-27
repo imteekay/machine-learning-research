@@ -1,5 +1,7 @@
 # Master's proposal (unified): What must a cell model encode to understand biology, and does it transfer?
 
+> Experiments behind this proposal, by role and domain: [proposal-unified.md](../../04-experiments/proposal-unified.md).
+
 ## 1. Research question
 
 **Which biological encodings (causal structure learned from perturbation data, foundation-model pretraining, or a combination) make a cell model's predictions transfer to new contexts, and how do we measure that the model understands biology rather than exploiting a shortcut?**

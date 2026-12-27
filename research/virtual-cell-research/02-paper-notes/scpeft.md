@@ -34,7 +34,7 @@ Details not read beyond the abstract. Check in the full text: label budgets, whe
 
 ## 7. Relevance to my research
 
-- Direct basis for [E2.2](../04-experiments/E2.2-finetune-vs-lora/README.md) (fine-tune vs LoRA by label budget).
+- Direct basis for [E2.2](../04-experiments/foundation-models/E2.2-finetune-vs-lora/README.md) (fine-tune vs LoRA by label budget).
 - Hypotheses worth testing: *adapters beat PCA+LR only above a label budget threshold*.
 
 ## 8. Related work

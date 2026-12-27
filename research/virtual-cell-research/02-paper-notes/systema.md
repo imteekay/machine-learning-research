@@ -53,7 +53,7 @@ Ten datasets, three technologies, five cell lines: Adamson, Norman, Replogle K56
 
 ## 7. Relevance to my research
 
-- Used in [E0.4](../04-experiments/E0.4-minimal-virtual-cell/README.md); report raw and re-referenced scores. [E4.1](../04-experiments/E4.1-context-conditioned-perturbation/README.md) already shows (my result) that on Perturb-Multiome the same-context mean reaches the split-half ceiling on top-50 Pearson (0.71 vs 0.70), so only centered scores separate models, which is Systema's argument seen from the ceiling side.
+- Used in [E0.4](../04-experiments/perturbation-and-causality/E0.4-minimal-virtual-cell/README.md); report raw and re-referenced scores. [E4.1](../04-experiments/perturbation-and-causality/E4.1-context-conditioned-perturbation/README.md) already shows (my result) that on Perturb-Multiome the same-context mean reaches the split-half ceiling on top-50 Pearson (0.71 vs 0.70), so only centered scores separate models, which is Systema's argument seen from the ceiling side.
 - Falsifiable mini-experiments (public data):
   1. On Replogle K562 essential plus Norman, compute mean cosine systematic variation per dataset and PearsonΔ of the perturbed mean. *Prediction: PearsonΔ of the mean baseline rises monotonically with systematic variation; fails if rank correlation across the datasets (at least 6) is below 0.6.*
   2. Re-reference with the perturbed centroid and compute centroid accuracy for a ridge/PCA baseline and the perturbed mean on Replogle RPE1 and K562. *Prediction: ridge on a gene embedding exceeds the mean's centroid accuracy; if it does not, the "model beats mean" claim fails at the retrieval level.*

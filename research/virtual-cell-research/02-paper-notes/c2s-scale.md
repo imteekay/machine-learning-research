@@ -46,7 +46,7 @@ Baselines: scGPT, Geneformer, scFoundation, GPT-4o, Gemini 1.5, Llama-3.1 8B, Bi
 
 ## 7. Relevance to my research
 
-- Hypotheses worth testing: *a text-delta model's gain over mean-shift on unseen drugs disappears under Systema correction* (applies to [E4.3](../04-experiments/E4.3-distributional-drug-response/README.md)).
+- Hypotheses worth testing: *a text-delta model's gain over mean-shift on unseen drugs disappears under Systema correction* (applies to [E4.3](../04-experiments/perturbation-and-causality/E4.3-distributional-drug-response/README.md)).
 
 ## 8. Related work
 

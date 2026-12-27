@@ -46,7 +46,7 @@ Bisulfite sequencing damages scarce cfDNA and is costly at genome scale. A captu
 
 ## Relevance to the multimodal diagnostic proposal
 
-Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **E0 (mixtures)**: the HCT116-into-MM.1S dilution series is a precedent for planted-signal tests; the spike-in design can be reused. **(my take)**
 - **E1 (single-modality benchmark, cohort holdout)**: this is the origin assay for the public cfMeDIP data; its patient data are controlled, so E1 depends on the EGA-deposited later datasets.

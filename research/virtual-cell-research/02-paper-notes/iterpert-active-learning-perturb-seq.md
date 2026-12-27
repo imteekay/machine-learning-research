@@ -66,4 +66,4 @@ K562 CRISPRi Perturb-seq, 2,058 essential-gene perturbations; random 205-perturb
 
 ## Tested in E6.5
 
-[E6.5](../04-experiments/E6.5-active-perturbation-selection/README.md): with a cross-cell-line prior kernel, variance selection needs 200 labels vs 550 for random (shuffled prior: 500); k-center matches it, so coverage drives the saving.
+[E6.5](../04-experiments/closed-loop-and-translation/E6.5-active-perturbation-selection/README.md): with a cross-cell-line prior kernel, variance selection needs 200 labels vs 550 for random (shuffled prior: 500); k-center matches it, so coverage drives the saving.

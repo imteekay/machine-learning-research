@@ -40,7 +40,7 @@ Metrics above; per-stage sensitivity, per-cancer-type sensitivity, and the valid
 
 ## Relevance to the multimodal diagnostic proposal
 
-Proposal: [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+Proposal: [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 - **E1**: the internal-vs-independent cohort structure is the design to copy (cohort holdout); the stage and cohort breakdown must be pulled from the full text before using as a benchmark.
 - **E2 (fusion)**: "multidimensional" features are a fusion-style baseline to beat or match; which fusion scheme was used is unknown.
 - **E4**: independent cohort and tissue-of-origin accuracy (82.4%) inform cross-center and cancer-type transfer targets.

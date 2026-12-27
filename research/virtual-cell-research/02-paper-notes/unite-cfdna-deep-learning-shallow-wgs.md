@@ -4,7 +4,7 @@
 
 Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo; **(my take)** = my own inference, not the authors' claim.
 
-- **Roadmap phase(s)**: not a virtual-cell paper; feeds the diagnostic proposal ([multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md)).
+- **Roadmap phase(s)**: not a virtual-cell paper; feeds the diagnostic proposal ([multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md)).
 - **Status**: skimmed (ABSTRACT-LEVEL ONLY: the Science Advances full text returned HTTP 403; I read the CRUK bibliographic record, a Queen Mary press release, and a Chinese-language secondary summary. Methods, architecture, data and code statements were not read)
 - **Read on**: 2026-12-17
 
@@ -43,7 +43,7 @@ Abstract-level only: bin-fragment-length matrices at 0.1x; XGB vs CNN compared a
 
 ## 7. Relevance to the multimodal diagnostic proposal
 
-See the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+See the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **E1 (single-modality benchmark/holdout)**: gives a target number (31% stage I-II at 95% specificity, 0.1x) for a fragmentomics-only model.
 - **FW2 (sequence encoder)**: CNN < XGB on stage I-II supports requiring a strong GBM baseline for any learned encoder.

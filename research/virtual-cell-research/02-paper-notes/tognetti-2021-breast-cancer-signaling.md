@@ -44,7 +44,7 @@ Use the [dataset entry](../03-data/datasets.md#tognetti-breast-cancer-signaling)
 
 ## 8. Related work
 
-[Sousa thesis](sousa-2025-hybrid-signaling-thesis.md) uses this resource for a pERK-focused case study in AU565. [E6.4](../04-experiments/E6.4-multistep-rollouts/README.md) is a repo example of separating perturbation-specific dynamics from shared trends in another assay.
+[Sousa thesis](sousa-2025-hybrid-signaling-thesis.md) uses this resource for a pERK-focused case study in AU565. [E6.4](../04-experiments/closed-loop-and-translation/E6.4-multistep-rollouts/README.md) is a repo example of separating perturbation-specific dynamics from shared trends in another assay.
 
 ## Resources
 

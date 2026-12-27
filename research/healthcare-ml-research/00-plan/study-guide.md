@@ -226,7 +226,7 @@ Roadmap: [Phase 6](./roadmap.md#phase-6-clinical-validation-deployment-safety-an
 | Track | Repo books / courses / guides | Notes & Code |
 | --- | --- | --- |
 | Causal inference | Hernán & Robins *What If*; [`books/causal-inference-with-python/`](../../../books/causal-inference-with-python/README.md); [`README.md` Causal Inference](../../../README.md#causal-inference) | [`hernan-robins-causal-inference-what-if.md`](../../virtual-cell-research/02-paper-notes/hernan-robins-causal-inference-what-if.md) |
-| Interpretability | Molnar *Interpretable ML*; [Glyph (StanfordMIMI)](../../virtual-cell-research/02-paper-notes/glyph.md) | [`E2.3a-glyph-mini-sae-concept-discovery`](../../virtual-cell-research/04-experiments/E2.3a-glyph-mini-sae-concept-discovery/README.md) |
+| Interpretability | Molnar *Interpretable ML*; [Glyph (StanfordMIMI)](../../virtual-cell-research/02-paper-notes/glyph.md) | [`E2.3a-glyph-mini-sae-concept-discovery`](../../virtual-cell-research/04-experiments/interpretability/E2.3a-glyph-mini-sae-concept-discovery/README.md) |
 | ML systems & scaling | [*Machine Learning Systems*](https://www.mlsysbook.ai), [*How to Scale Your Model*](https://jax-ml.github.io/scaling-book) | [`learning-path.md` ML Systems](../../../learning-path.md#engineering) |
 | Research craft | [`research/craft-of-research/`](../../craft-of-research/the-craft-of-ml-research.md), [`papers/how-to-read-papers-using-ai/Reading_Paper_Using_AI.pdf`](../../../papers/how-to-read-papers-using-ai/Reading_Paper_Using_AI.pdf) | [`research/README.md`](../../README.md) |
 

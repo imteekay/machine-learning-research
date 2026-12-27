@@ -68,7 +68,7 @@ Baselines: the clinical-only classifier (3%) is a sanity floor; there is no exte
 
 ## Relevance to the multimodal diagnostic proposal
 
-Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **E1**: gives the template for a single-modality benchmark on shared samples with a fixed-specificity metric, and shows that a "clinical only" floor and a CH-aware baseline belong in the table. Random CV caveat applies.
 - **E2**: evidence that methylation, SNV-WBC and SCNA detect largely the **same** cancers but have **different false positives**: fusion helps specificity more than sensitivity. Testable hypothesis for E2.

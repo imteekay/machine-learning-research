@@ -74,4 +74,4 @@ Prior evaluations cover one model, one modality or one task (perturbation, label
 
 ## Tested in E2.5
 
-[E2.5](../04-experiments/E2.5-zero-shot-batch-leakage/README.md): frozen Geneformer V1-10M has leakage per purity 0.773 vs 0.800 for PCA, no real batch robustness.
+[E2.5](../04-experiments/measurement-and-batch-effects/E2.5-zero-shot-batch-leakage/README.md): frozen Geneformer V1-10M has leakage per purity 0.773 vs 0.800 for PCA, no real batch robustness.

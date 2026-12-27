@@ -2,7 +2,7 @@
 
 Duas linhas de referência:
 
-- **Tese principal na comunicação (desde 2026-12-26):** `research/virtual-cell-research/00-plan/proposals/multimodal-diagnostic-proposal.md` (avaliação rigorosa de modelos de cfDNA para detecção precoce de câncer). O alinhamento está na seção final deste arquivo.
+- **Tese principal na comunicação (desde 2026-12-26):** `research/virtual-cell-research/00-plan/proposals/multimodal-diagnostic/proposal.md` (avaliação rigorosa de modelos de cfDNA para detecção precoce de câncer). O alinhamento está na seção final deste arquivo.
 - **Linha de longo prazo:** `research/virtual-cell-research/00-plan/proposals/research-proposal.md` (scATAC-seq + foundation models de célula única, predição OOD de knockouts). As tabelas de afinidade abaixo foram feitas para esta linha; para a tese de diagnóstico, valem as notas "Afinidade (tese de diagnóstico)" dos perfis e a tabela da última seção.
 
 **Estado: 39 perfis.** Removidos os 4 com afinidade Nenhuma (Buckeridge, Grant, Franco, Baldini). Faltam 5, do lote A: Brentani, Yamamoto, Cabral Marques, Arruda Neto e Koide.
@@ -71,7 +71,7 @@ Duas linhas de referência:
 
 ## Tese principal: diagnóstico multimodal por cfDNA (alinhamento)
 
-Referência: `research/virtual-cell-research/00-plan/proposals/multimodal-diagnostic-proposal.md`. A proposta tem um núcleo em dados abertos (E0, E1, E2, E3, E4), um contexto descritivo brasileiro (C1) e um trilho opcional com parceiro hospitalar (FW1). FW2 (encoders de sequência) e FW3 (ponte single-cell) são trabalho futuro.
+Referência: `research/virtual-cell-research/00-plan/proposals/multimodal-diagnostic/proposal.md`. A proposta tem um núcleo em dados abertos (E0, E1, E2, E3, E4), um contexto descritivo brasileiro (C1) e um trilho opcional com parceiro hospitalar (FW1). FW2 (encoders de sequência) e FW3 (ponte single-cell) são trabalho futuro.
 
 ### Mensagem-base (fonte única dos e-mails)
 

@@ -170,8 +170,8 @@ Biology and ML lessons from every experiment, grouped by domain. Each experiment
 
 ### Graph-edit selection and unseen intervention targets (E4.9)
 
-- Across 160 abstract DAGs, held-out observational likelihood selected edits with lower test effect RMSE than ranking on four independent validation intervention targets (0.0941 vs. 0.1240; paired 95% CI for the gap 0.0202–0.0399). Keep the observational baseline even when intervention data are available. ([E4.9](./E4.9-causal-graph-edit-validation/README.md), *new*)
-- Intervention ranking improved prediction over no edits (0.1240 vs. 0.1327) while worsening structural recovery (mean distance 2.31 vs. 1.99). Do not use response accuracy as a substitute for edge validation. ([E4.9](./E4.9-causal-graph-edit-validation/README.md), *new*)
+- Across 160 abstract DAGs, held-out observational likelihood selected edits with lower test effect RMSE than ranking on four independent validation intervention targets (0.0941 vs. 0.1240; paired 95% CI for the gap 0.0202–0.0399). Keep the observational baseline even when intervention data are available. ([E4.9](./perturbation-and-causality/E4.9-causal-graph-edit-validation/README.md), *new*)
+- Intervention ranking improved prediction over no edits (0.1240 vs. 0.1327) while worsening structural recovery (mean distance 2.31 vs. 1.99). Do not use response accuracy as a substitute for edge validation. ([E4.9](./perturbation-and-causality/E4.9-causal-graph-edit-validation/README.md), *new*)
 
 ## Open domains (next wave)
 

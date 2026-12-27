@@ -45,7 +45,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 
 ## 7. Relevance to my research
 
-- Related to the hypotheses on mechanistic operators vs learned models (see [explicit mechanistic operators](explicit-mechanistic-operators-virtual-cells.md), [E0.2](../04-experiments/E0.2-tf-knockout-targets)).
+- Related to the hypotheses on mechanistic operators vs learned models (see [explicit mechanistic operators](explicit-mechanistic-operators-virtual-cells.md), [E0.2](../04-experiments/perturbation-and-causality/E0.2-tf-knockout-targets)).
 - Mini-experiments (each could become an experiment in `../04-experiments/`):
   1. Run CellOracle with a K562 promoter base GRN on the Replogle 2022 K562 essential data (public); predict TF-knockdown DE genes. Falsifiable: its Pearson delta on held-out TF perturbations does not exceed the train-mean baseline plus a ridge-on-TF-expression baseline.
   2. Swap the base GRN (scATAC-derived vs promoter-only vs random-edge shuffled with matched degree). Falsifiable: shuffled-GRN performance is within noise of the real GRN, meaning the prior adds nothing for this task.

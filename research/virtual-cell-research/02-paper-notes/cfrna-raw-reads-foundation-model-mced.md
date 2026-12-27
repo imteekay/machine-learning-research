@@ -4,7 +4,7 @@
 
 Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo; **(my take)** = my own inference, not the authors' claim.
 
-- **Roadmap phase(s)**: see the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md) (no virtual-cell roadmap phase fits directly)
+- **Roadmap phase(s)**: see the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md) (no virtual-cell roadmap phase fits directly)
 - **Status**: skimmed (read via an HTML text extraction of the full text; the PDF streams were not decodable and the Tables 1-4 and figure contents were not available to me)
 - **Read on**: 2026-12-17
 
@@ -72,7 +72,7 @@ Annotation-dependent cfRNA pipelines lose reads from unannotated regions (intron
 
 ## Relevance to the multimodal diagnostic proposal
 
-Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **E1 (single-modality benchmark / cohort holdout)**: directly informs; it is the cautionary example that random CV on one GEO series is not enough. Require leave-one-cohort-out.
 - **FW2 (sequence encoder)**: informs the read-level raw-sequence option and the contrastive-overlap pretraining; test it against a counts baseline.

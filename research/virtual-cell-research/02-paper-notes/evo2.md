@@ -56,7 +56,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 
 ## 7. Relevance to the multimodal diagnostic proposal
 
-Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **FW2 (sequence encoder on cfDNA fragments)**: Evo 2 is the primary open-weight candidate but not a cheap one. Practical points for a Master's student with limited compute:
   - **License**: code Apache-2.0 (repo LICENSE read: Apache-2.0 with some bundled third-party notices); HF model card for `evo2_7b` states Apache-2.0. I did not check the licence on each of the other checkpoints individually.

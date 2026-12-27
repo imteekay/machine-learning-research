@@ -15,11 +15,33 @@ Entry format:
 
 ---
 
+## 2026-12-26: Reorganized 04-experiments by domain, with per-proposal indexes
+
+- **Did**: moved the 39 experiment folders into 8 domain folders (measurement-and-batch-effects, foundation-models, interpretability, multiomics-chromatin, perturbation-and-causality, spatial-and-tissue, closed-loop-and-translation, cfdna-diagnostics) with IDs and slugs unchanged; added a README per domain and one `proposal-*.md` index per research proposal at the root of [04-experiments](./04-experiments/README.md) (role, domain, contribution, status, and what has not been run yet). Rewrote about 416 links and fixed 16 cross-experiment data paths in scripts; fixed the links broken by the earlier proposal move (112 broken links down to 4, all unrelated placeholders or old). Removed six duplicated entries from this log.
+- **Learned**: a folder has one parent, so the per-proposal view has to be an index, not a second tree. Experiments that read another experiment's `data/` make the domain split a code concern too, not only a documentation one.
+- **Open questions**: should the three older proposals also become folders with their own experiment map? Which of the experiments with no proposal (spatial, closed loop, E0.1, E1.2) belong in a proposal?
+- **Next**: run the proposal's E1 on a real cohort or the semi-synthetic D0.
+
+## 2026-12-26: D0, synthetic cfDNA experiment (planted tumor signal, reversed batch)
+
+- **Did**: built and ran [D0](./04-experiments/cfdna-diagnostics/D0-cfdna-planted-signal/README.md), the fully synthetic version of the diagnostic proposal's E0: three simulated cfDNA views (fragment lengths, methylation, copy number), a planted tumor signal at known tumor fraction, an injected batch effect, training with label–batch confounding and a reversed test. 20 simulated worlds, thresholds pre-registered, generator constants calibrated on separate pilot seeds.
+- **Learned**: H1 (reversed-batch test), H2 (detection limits, about 1% tumor fraction, one decade wide) and H3 (fusion, stacking only; gain +0.077 AUC near 1% and shrinking to +0.016 when view errors are correlated) were supported. H4 (interpretability tools) was not supported at N = 600: group ablation flags a used shortcut but confirms the planted tumor features in only 35% of worlds (80% at N = 3000, exploratory), and single-feature attribution does worse than chance under redundancy. Realized specificity falls to 0.9% on the reversed test while sensitivity can look acceptable, and an independent test is also inflated when the training set is confounded. Tumor and constants are synthetic assumptions.
+- **Open questions**: does the reversed-test gap survive when the planted signal is injected into real healthy cfDNA (FinaleDB)? What N do the real cohorts need for the E3 ablation check?
+- **Next**: add realized specificity and a reversed or unconfounded reference to the shared protocol; restrict E3 claims to group-level ablation with random-group nulls and a power check; semi-synthetic version before E1.
+
+## 2026-12-26: Tightened the multimodal diagnostic proposal
+
+- **Did**: reworked the [multimodal diagnostic proposal](00-plan/proposals/multimodal-diagnostic/proposal.md) after outside reviews. Narrowed the research question to cfDNA views paired by construction; added a Scope section (Track 1 core E0/E1/E3/E4/E5, Track 2 partner accelerator E7, E8 as descriptive context, E2/E6 as future work); added a "Limits of scale" section; moved controlled and auxiliary datasets to an appendix; shortened the virtual-cell section. Added a note on the NHS-Galleri trial ([note](./02-paper-notes/nhs-galleri-asco-2026.md)).
+- **Learned**: NHS-Galleri missed its primary endpoint (706 vs 688 stage III–IV cases, IRR 1.03; abstract level), but it measures stage shift, not stage-specific sensitivity, so it is not proof of a detection ceiling. Two figures from the review (p = 0.6324; sensitivity 30.7%) were not found in the sources read and were left out. The compact neural model has to stay in the core because E4 (decodable vs used) needs intermediate representations.
+- **Open questions**: do FinaleDB or Foda have usable benign or inflammatory controls? Is any partner willing, and what do they already have sequenced? How many stage I–II cases and controls does each open cohort really give (feasibility gate, about month 6)?
+- **Next**: run the coverage audit and the feasibility gate; map partner assets with the advisors.
+- **Later refinement (same day)**: added a two-layer evaluation (all stages on open data, stage I–II only where stage is verified at the month-6 gate), a three-outcome rule for the partner validation, null controls for the interpretability claims (random same-size ablations, mean-ablation instead of zeroing, feature-group permutation), and renumbered the experiments to E0–E4, C1 and FW1–FW3.
+
 ## 2026-12-24: CLAMP, a mechanistic probe of regulatory structure in scFMs (ICLR 2027 submission), no POC
 
 - **Did**: OpenReview blocked automated fetches (browser check, not bypassed), so the PDF was saved manually to [`papers/`](./papers/a-mechanistic-probe-of-regulatory-structure-in-single-cell-foundation-models.pdf). Extracted its text locally and read the main text plus Appendices A, B and K (the other appendices, including J, M and N, were not read). Wrote [the paper note](./02-paper-notes/clamp-mechanistic-probe-scfm.md), added [I30](./01-foundations/insights-and-open-questions.md), a line in [`single-cell-ml-foundations.md`](./01-foundations/single-cell-ml-foundations.md), a README row and a Phase 2 roadmap reading marked done.
 - **Learned**: the paper reports (Table 1, Norman) that Identity recovers SGI 0.72 / DGI 0.78 (oracle 0.83 / 0.90), while the four scFMs reach SGI 0.15-0.35 and Top-1 0.13-0.30, below a 512-d random projection in all but 3 of 36 comparisons. A 64-d random projection scores SGI 0.20 but Top-1 0.48. Regulator-specific effective dimensionality is 2.4-4.5 at scFM outputs vs 8.4 in gene space, already reduced at the first block. All numbers are author-reported. The source is anonymous, unreviewed, with code unreleased.
-- **POC decision**: none warranted. Replicating it needs the four scFM checkpoints and about 500 H200 GPU-hours (Appendix K). A cheap simulation would be built to produce the asymmetry and could not change a research decision. Existing runs ([E0.5](./04-experiments/E0.5-coexpression-vs-intervention/README.md), [E2.3](./04-experiments/E2.3-scfm-sae-pathways-vs-regulation/README.md), [E4.7](./04-experiments/E4.7-mean-shift-split-ladder/README.md)) already cover the "simple baseline vs foundation model" question at the scale I can run.
+- **POC decision**: none warranted. Replicating it needs the four scFM checkpoints and about 500 H200 GPU-hours (Appendix K). A cheap simulation would be built to produce the asymmetry and could not change a research decision. Existing runs ([E0.5](./04-experiments/perturbation-and-causality/E0.5-coexpression-vs-intervention/README.md), [E2.3](./04-experiments/interpretability/E2.3-scfm-sae-pathways-vs-regulation/README.md), [E4.7](./04-experiments/perturbation-and-causality/E4.7-mean-shift-split-ladder/README.md)) already cover the "simple baseline vs foundation model" question at the scale I can run.
 - **Open questions**: is the lost specificity in the encoder or in the synthetic count-edited inputs? Does an intervention-contrastive objective restore it? Does Top-1 retrieval after mean subtraction separate frozen-feature regressors from PCA in my own Norman runs?
 - **Next**: when the code is released, check whether a small encoder can be probed on CPU. Otherwise add a mean-subtracted retrieval metric to the next perturbation experiment, as a cheap borrowed readout.
 
@@ -49,7 +71,7 @@ Entry format:
 
 - **Did**: wrote separate notes for the [BSB chapter](./02-paper-notes/sousa-2023-hybrid-identifiability.md) (abstract only), [Sousa's thesis](./02-paper-notes/sousa-2025-hybrid-signaling-thesis.md) (targeted full-text read), and [Tognetti et al.](./02-paper-notes/tognetti-2021-breast-cancer-signaling.md) (main text and selected STAR Methods). Indexed the [cytometry dataset](./03-data/datasets.md#tognetti-breast-cancer-signaling) and recorded [I27](./01-foundations/insights-and-open-questions.md#i27-a-correct-trajectory-does-not-identify-the-missing-dynamics).
 - **Learned**: the thesis holds out treatments within AU565 and scores population-median trajectories. Tognetti holds out IC50 outcomes by line, but uses measured signaling features for those lines. Neither identifies the neural correction as a unique biological mechanism or measures transfer of unobserved signaling trajectories to a new line.
-- **POC decision**: deferred. A generic synthetic fit would overlap with the thesis and would not resolve the dataset-dependent transfer question. [E4.9](./04-experiments/E4.9-causal-graph-edit-validation/README.md) already illustrates that predictive and structural outcomes can diverge; it does not test the UDE. No dataset or author code was run.
+- **POC decision**: deferred. A generic synthetic fit would overlap with the thesis and would not resolve the dataset-dependent transfer question. [E4.9](./04-experiments/perturbation-and-causality/E4.9-causal-graph-edit-validation/README.md) already illustrates that predictive and structural outcomes can diverge; it does not test the UDE. No dataset or author code was run.
 - **Open questions**: which markers, treated/control conditions and independent replicates overlap across lines? Which baseline profiles or initial conditions can a model legitimately receive for a held-out line?
 - **Next**: audit the public cytometry manifest for a shared time-course panel. If there is enough coverage, preregister a comparison of the hybrid, ODE-only, capacity-matched neural-only and mean-trajectory baselines, with equal inference inputs and a split by cell line.
 
@@ -224,14 +246,14 @@ Entry format:
 
 ## 2026-12-09: CELLens intake and E4.9 graph-edit selection
 
-- **Did**: read the [CELLens preprint](./02-paper-notes/cellens.md), added [I23](./01-foundations/insights-and-open-questions.md#i23-model-counterfactuals-propose-graph-edits-independent-outcomes-test-them), and pre-registered and ran [E4.9](./04-experiments/E4.9-causal-graph-edit-validation/README.md) on 160 abstract linear Gaussian DAGs after an eight-graph smoke run.
+- **Did**: read the [CELLens preprint](./02-paper-notes/cellens.md), added [I23](./01-foundations/insights-and-open-questions.md#i23-model-counterfactuals-propose-graph-edits-independent-outcomes-test-them), and pre-registered and ran [E4.9](./04-experiments/perturbation-and-causality/E4.9-causal-graph-edit-validation/README.md) on 160 abstract linear Gaussian DAGs after an eight-graph smoke run.
 - **Learned**: CELLens shows how edits change a simulator, not whether the change matches an independently measured intervention. In E4.9, intervention-based ranking beat no edits but lost to observational ranking on unseen target effects (0.1240 vs. 0.0941 RMSE); predictive and structural outcomes diverged.
 - **Open questions**: Does greater validation target coverage or more samples per target change the ordering? Can allowing zero edits improve either selector?
 - **Next**: Keep observational selection as a baseline and independent intervention targets for final evaluation. Do not treat this abstract POC as CELLens or rice validation.
 
 ## 2026-12-06: E4.8 Zo-1-style retrieval transport on four lines
 
-- **Did**: pre-registered and ran [E4.8](./04-experiments/E4.8-zo1-retrieval-transport/README.md): leave-one-line-out transport over K562, RPE1, HepG2, Jurkat (1,743 shared knockdowns, 2,000 genes; HepG2/Jurkat streamed from GEO, ~400k cells), donor average vs closed-form diagonal + rank-128 operator vs shuffled controls, and prediction norm as a reliability score.
+- **Did**: pre-registered and ran [E4.8](./04-experiments/perturbation-and-causality/E4.8-zo1-retrieval-transport/README.md): leave-one-line-out transport over K562, RPE1, HepG2, Jurkat (1,743 shared knockdowns, 2,000 genes; HepG2/Jurkat streamed from GEO, ~400k cells), donor average vs closed-form diagonal + rank-128 operator vs shuffled controls, and prediction norm as a reliability score.
 - **Learned**: H1-H3 supported. Donor average centered Pearson 0.37-0.47, operator 0.50-0.69, shuffled ≈ 0-0.10; norm ranks accuracy at Spearman ~0.6 but is largely an effect-size proxy. Raw Pearson Δ would have hidden this. Transport task only, no model comparison.
 - **Open questions**: does a STRING kernel beat E4.4's response-embedding prior for unseen perturbations? Does Eq. 11 control rescaling hold in log1p-delta space for zero-shot lines?
 - **Next**: STRING unseen-perturbation arm; effect-size-matched reliability check.
@@ -293,7 +315,7 @@ Entry format:
 
 ## 2026-12-02: E5.5 VirTues-M2 marker-panel robustness
 
-- **Did**: ran [E5.5](./04-experiments/E5.5-vm2-marker-panel-robustness/README.md) on the 3 example crops shipped with the repo (disk had ~3 GB free, so no spora cohort): frozen VirTues-M2 tokens vs mean-intensity ridge for held-out-marker completion under 75/50/25% panels. Cleared the uv cache (3 GB, regenerable) to make room.
+- **Did**: ran [E5.5](./04-experiments/spatial-and-tissue/E5.5-vm2-marker-panel-robustness/README.md) on the 3 example crops shipped with the repo (disk had ~3 GB free, so no spora cohort): frozen VirTues-M2 tokens vs mean-intensity ridge for held-out-marker completion under 75/50/25% panels. Cleared the uv cache (3 GB, regenerable) to make room.
 - **Learned**: robustness holds in the 2 CyCIF crops (D at f=0.25 = +0.18 and +0.24, CIs above 0) but not in the 13-marker CODEX crop; the baseline is slightly better on the full panel. Only 13 of crop 3's 56 markers have shipped ESM-2 embeddings.
 - **Open questions**: does it hold across many tissues with patient-level splits, and against a matched-capacity baseline?
 - **Next**: repeat on a spora cohort once there is disk space.
@@ -321,28 +343,28 @@ Entry format:
 
 ## 2026-12-01: CellGemma notes and three new experiments
 
-- **Did**: read the [CellGemma](./02-paper-notes/cellgemma.md) blog, model card and report (main text, prompt/training/ablation methods; supplement tables skimmed); added foundation blocks ([single-cell](./01-foundations/single-cell-ml-foundations.md), [perturbation](./01-foundations/perturbation-and-causality.md), [metrics](./01-foundations/evaluation-metrics-for-biology-models.md)), dataset rows, roadmap readings/concepts, and experiments [E2.6](./04-experiments/E2.6-gene-tokens-and-rank-truncation/README.md), [E4.7](./04-experiments/E4.7-mean-shift-split-ladder/README.md), [E6.7](./04-experiments/E6.7-virtual-screen-hit-enrichment/README.md) (all planned, not run).
+- **Did**: read the [CellGemma](./02-paper-notes/cellgemma.md) blog, model card and report (main text, prompt/training/ablation methods; supplement tables skimmed); added foundation blocks ([single-cell](./01-foundations/single-cell-ml-foundations.md), [perturbation](./01-foundations/perturbation-and-causality.md), [metrics](./01-foundations/evaluation-metrics-for-biology-models.md)), dataset rows, roadmap readings/concepts, and experiments [E2.6](./04-experiments/foundation-models/E2.6-gene-tokens-and-rank-truncation/README.md), [E4.7](./04-experiments/perturbation-and-causality/E4.7-mean-shift-split-ladder/README.md), [E6.7](./04-experiments/closed-loop-and-translation/E6.7-virtual-screen-hit-enrichment/README.md) (all planned, not run).
 - **Learned**: the win over mean-shift comes from conditioning on the mean and generating the residual (an MLP with the same priors gets 0.352 vs 0.426 Pearson-delta); perturbation breadth beats depth when scaling; the wet-lab hit rate (3 of 5) has no random-compound control; the reported gaps carry no CIs.
 - **Open questions**: does a ridge model with the same priors close the gap; Gemma 4 tokenizer fragmentation of gene symbols; per-dataset cell counts and the supplement's per-setting tables are unread.
 - **Next**: run E4.7 and E6.7 on a Tahoe-100M subset (untested domain, large real data).
 
 ## 2026-12-01: E2.6 gene tokens and rank truncation (run)
 
-- **Did**: ran [E2.6](./04-experiments/E2.6-gene-tokens-and-rank-truncation/README.md) on 80,850 Census lung cells (15 coarse classes, donor-level split).
+- **Did**: ran [E2.6](./04-experiments/foundation-models/E2.6-gene-tokens-and-rank-truncation/README.md) on 80,850 Census lung cells (15 coarse classes, donor-level split).
 - **Learned**: top-300 rank sentences match HVG+PCA (0.880), top-1000 slightly exceed it (0.890), top-100 lose 0.066; set membership carries most of it (set only 0.874); the Gemma 4 tokenizer splits 99.2% of gene symbols (mean 3.9 tokens).
 - **Open questions**: does an LLM extract this signal; does sentence length leak depth; a held-out-dataset split.
 - **Next**: E4.7 on Tahoe-100M.
 
 ## 2026-12-01: E4.7 mean-shift ladder on Tahoe-100M (run)
 
-- **Did**: streamed 424 of 3,388 Tahoe shards (5 uM + DMSO), built 16,591 drug x line pseudobulk rows, ran [E4.7](./04-experiments/E4.7-mean-shift-split-ladder/README.md) (4 rungs x 3 splits, ridge on residual vs mean-shift prior).
+- **Did**: streamed 424 of 3,388 Tahoe shards (5 uM + DMSO), built 16,591 drug x line pseudobulk rows, ran [E4.7](./04-experiments/perturbation-and-causality/E4.7-mean-shift-split-ladder/README.md) (4 rungs x 3 splits, ridge on residual vs mean-shift prior).
 - **Learned**: H rejected. Prior Pearson-delta 0.832 / 0.435 / 0.406 / 0.832 (pair / drug / MoA / cell line); ridge adds +0.015 / -0.015 / 0.000 / +0.005. Difficulty is whether the drug is seen. My H also misstated the paper: its Tahoe gaps are not monotone.
 - **Open questions**: do an MLP or CellGemma beat ridge-on-residual on DEG metrics; a replicate noise ceiling.
 - **Next**: E6.7 reuses these rows.
 
 ## 2026-12-01: E6.7 virtual-screen hit enrichment (run)
 
-- **Did**: ran [E6.7](./04-experiments/E6.7-virtual-screen-hit-enrichment/README.md) on the E4.7 Tahoe rows: top-20 screens per cell line for an MHC-I program, drug split and MoA split, with random, ridge, Tanimoto-neighbour and oracle arms.
+- **Did**: ran [E6.7](./04-experiments/closed-loop-and-translation/E6.7-virtual-screen-hit-enrichment/README.md) on the E4.7 Tahoe rows: top-20 screens per cell line for an MHC-I program, drug split and MoA split, with random, ridge, Tanimoto-neighbour and oracle arms.
 - **Learned**: H rejected. Ridge enrichment 0.95x / 0.86x (random 1x); Tanimoto 1.33x / 1.52x; oracle 3.2x / 3.0x. A model with +0.015 Pearson over mean-shift has no screening value; Pearson does not forecast hit enrichment.
 - **Open questions**: does an MLP, GEARS-style model or CellGemma beat the Tanimoto baseline; DEG-based hit definition; the missing TAP/PSMB genes.
 - **Next**: add a non-linear predictor to E4.7/E6.7 on the same rows; run zero-shot CellGemma on the held-out drugs if a GPU is available.
@@ -356,35 +378,35 @@ Entry format:
 
 ## 2026-11-30: E3.4 ATAC to RNA within a cell type
 
-- **Did**: [E3.4](./04-experiments/E3.4-atac-to-rna-within-type/README.md) on BMMC Multiome, leave-one-site-out, within-type residual scoring.
+- **Did**: [E3.4](./04-experiments/multiomics-chromatin/E3.4-atac-to-rna-within-type/README.md) on BMMC Multiome, leave-one-site-out, within-type residual scoring.
 - **Learned**: ATAC adds a real but small amount (r = 0.034) beyond cell type; total correlation 0.226 vs 0.219.
 - **Open questions**: noise ceiling; do peak-level or sequence models do better?
 - **Next**: first wave of new experiments (E4.6, E2.5, E5.4, E6.5, E3.4) is complete; pick the next wave from the unreferenced notes (scimilarity, nichecompass, tahoe-100m).
 
 ## 2026-11-30: E6.5 active perturbation selection
 
-- **Did**: [E6.5](./04-experiments/E6.5-active-perturbation-selection/README.md), ITERPERT-style selection with a cross-line prior on K562/RPE1.
+- **Did**: [E6.5](./04-experiments/closed-loop-and-translation/E6.5-active-perturbation-selection/README.md), ITERPERT-style selection with a cross-line prior on K562/RPE1.
 - **Learned**: 200 labels instead of 550 for the same accuracy; the shuffled-prior control removes it; k-center does as well as variance.
 - **Open questions**: does coverage still help on a function-held-out test set?
 - **Next**: E3.4 ATAC-to-RNA prediction (EpiAgent/ChromBERT-style) on OpenProblems multiome.
 
 ## 2026-11-30: E5.4 masked-spot GCN vs smoothing
 
-- **Did**: [E5.4](./04-experiments/E5.4-masked-spot-gcn-vs-smoothing/README.md) on a 10x Visium mouse brain section.
+- **Did**: [E5.4](./04-experiments/spatial-and-tissue/E5.4-masked-spot-gcn-vs-smoothing/README.md) on a 10x Visium mouse brain section.
 - **Learned**: the SAGE-FM-style GCN is a smoother: equal to neighbour mean, 0.03 below tuned kernel smoothing, 0 with a shuffled graph; block holdouts are much harder.
 - **Open questions**: does a larger pretrained spatial FM beat smoothing across sections?
 - **Next**: E6.5 active learning for perturbation selection (ITERPERT-style).
 
 ## 2026-11-30: E2.5 zero-shot batch leakage
 
-- **Did**: [E2.5](./04-experiments/E2.5-zero-shot-batch-leakage/README.md), frozen Geneformer vs PCA on kNN purity and within-type assay leakage.
+- **Did**: [E2.5](./04-experiments/measurement-and-batch-effects/E2.5-zero-shot-batch-leakage/README.md), frozen Geneformer vs PCA on kNN purity and within-type assay leakage.
 - **Learned**: no batch robustness from rank encoding (0.773 vs 0.800 leakage per purity); more depth sensitivity.
 - **Open questions**: does a batch-corrected PCA reference or a bigger scFM change this?
 - **Next**: E5.4 spatial niche baseline.
 
 ## 2026-11-30: Literature expansion and E4.6 (delta gap on Norman)
 
-- **Did**: added 9 paper notes (benchmarks, spatial FMs, ITERPERT) and ran E4.6 on Norman 2019 doubles ([E4.6](./04-experiments/E4.6-delta-gap-norman/README.md)).
+- **Did**: added 9 paper notes (benchmarks, spatial FMs, ITERPERT) and ran E4.6 on Norman 2019 doubles ([E4.6](./04-experiments/perturbation-and-causality/E4.6-delta-gap-norman/README.md)).
 - **Learned**: global Pearson is uninformative (control 0.99); additive is near the ceiling on top-DE delta (0.975) and simple learned combiners do not beat it.
 - **Open questions**: does GEARS or CPA recover synergistic pairs? Does the finding hold with single-cell-level metrics?
 - **Next**: E2.5 zero-shot scFM embeddings vs PCA.
@@ -398,77 +420,77 @@ Entry format:
 
 ## 2026-11-26: E6.3 active-learning loop on the K562 essential screen (loop-mini)
 
-- **Did**: downloaded the Replogle K562 essential screen (1.55 GB; Zenodo throttles each connection, so I fetched it in 8 parallel ranges) and built a 1,661-knockdown pool with two pre-defined program scores and features from untreated cells (co-expression, ESM2 protein embedding). Built [`loop_mini`](./04-experiments/E6.3-active-learning-loop/CODE.md) (bootstrap ensemble, 7 acquisition arms, calibration) and ran [E6.3](./04-experiments/E6.3-active-learning-loop/): 2 programs, 30 seeds, 15 rounds of 48.
+- **Did**: downloaded the Replogle K562 essential screen (1.55 GB; Zenodo throttles each connection, so I fetched it in 8 parallel ranges) and built a 1,661-knockdown pool with two pre-defined program scores and features from untreated cells (co-expression, ESM2 protein embedding). Built [`loop_mini`](./04-experiments/closed-loop-and-translation/E6.3-active-learning-loop/CODE.md) (bootstrap ensemble, 7 acquisition arms, calibration) and ran [E6.3](./04-experiments/closed-loop-and-translation/E6.3-active-learning-loop/): 2 programs, 30 seeds, 15 rounds of 48.
 - **Learned**: H supported. UCB finds half of the erythroid hits after 523 experiments vs 696 for random (25% fewer), and replicates on the proliferation program; the shuffled-feature control sits at random. UCB does not beat greedy, and the ensemble's uncertainty is badly overconfident (errors 3.5× its spread), so the gain is exploitation of the mean. Hits are functional families: replication genes for erythroid induction (29 of 45), translation and integrator for proliferation suppression.
 - **Open questions**: does a calibrated (conformal) uncertainty make UCB beat greedy? Does the saving hold with noisy rounds and a genome-wide pool?
 - **Next**: this completes the 7 planned experiments (E0.1 to E6.3).
 
 ## 2026-11-26: E5.3 cross-tissue niche transfer (novae-mini), on mouse brain MERFISH
 
-- **Did**: tried to get human multi-tissue Xenium data and could not (no valid 10x paths found; the Vizgen bucket returned access-denied and I did not go around it; CELLxGENE has only mouse brain MERFISH). Switched to the whole-mouse-brain MERFISH atlas: tissue = major brain region (10), niche = CCF region, 1.9M cells in 66 coronal sections plus a sagittal set from another animal. Built [`novae_mini`](./04-experiments/E5.3-cross-tissue-niches/CODE.md): a GraphSAGE niche encoder with a SwAV-style objective, leave-one-tissue-out, a transfer matrix and an unseen-animal test.
+- **Did**: tried to get human multi-tissue Xenium data and could not (no valid 10x paths found; the Vizgen bucket returned access-denied and I did not go around it; CELLxGENE has only mouse brain MERFISH). Switched to the whole-mouse-brain MERFISH atlas: tissue = major brain region (10), niche = CCF region, 1.9M cells in 66 coronal sections plus a sagittal set from another animal. Built [`novae_mini`](./04-experiments/spatial-and-tissue/E5.3-cross-tissue-niches/CODE.md): a GraphSAGE niche encoder with a SwAV-style objective, leave-one-tissue-out, a transfer matrix and an unseen-animal test.
 - **Learned**: H rejected: the multi-tissue model beats a one-section model in 1/10 tissues. It beats expression alone and controls everywhere and transfers to another animal and plane, but never beats hand-crafted neighbour smoothing (0.274 vs 0.331 NMI). The transfer matrix is flat by training tissue and varies 5× by test tissue (cerebellum is hard). The gene basis and the objective are not the cause; why one section beats the whole tissue is open.
 - **Open questions**: does a gene-embedding input or a deeper encoder beat smoothing? Does the result hold on human tumour tissue?
 - **Next**: E6.3 active-learning discovery loop.
 
 ## 2026-11-26: E4.3 distributional drug response (flowpert-mini) + E0.3 simulation
 
-- **Did**: built [`flowpert_mini`](./04-experiments/E4.3-distributional-drug-response/CODE.md): a two-pass stream of the 3 GB sci-Plex 3 matrix, a shared condition encoder, mean-shift predictors, a CPA-lite VAE with an adversary and conditional flow matching (OT or random coupling). Ran [E4.3](./04-experiments/E4.3-distributional-drug-response/) on 443,705 cells and 2,259 conditions: unseen-dose and unseen-drug splits, 3 seeds each. Ran the E0.3 energy-distance simulation.
+- **Did**: built [`flowpert_mini`](./04-experiments/perturbation-and-causality/E4.3-distributional-drug-response/CODE.md): a two-pass stream of the 3 GB sci-Plex 3 matrix, a shared condition encoder, mean-shift predictors, a CPA-lite VAE with an adversary and conditional flow matching (OT or random coupling). Ran [E4.3](./04-experiments/perturbation-and-causality/E4.3-distributional-drug-response/) on 443,705 cells and 2,259 conditions: unseen-dose and unseen-drug splits, 3 seeds each. Ran the E0.3 energy-distance simulation.
 - **Learned**: H rejected. Flow does not beat a mean-shift MLP on E-distance (worse for unseen doses, narrowly better for unseen drugs, no gain on heterogeneous conditions). Only 10.6% of active conditions are heterogeneous beyond a mean shift, mostly HDAC and Aurora kinase inhibitors at high dose. The remaining error is mean-shift error for unseen drugs. Energy distance sees bimodality only in low dimension. A responder fraction cannot tell bimodal from shifted.
 - **Open questions**: do chemistry-based drug embeddings fix the unseen-drug mean? Does a gene-space flow with a count decoder see more heterogeneity?
 - **Next**: E5.3 cross-tissue niches.
 
 ## 2026-11-26: E3.2 RNA↔ATAC alignment (scclip-mini)
 
-- **Did**: built [`scclip_mini`](./04-experiments/E3.2-rna-atac-alignment/CODE.md): TF-IDF/LSI and PCA features, a contrastive dual encoder, gene-activity matching and (fused) Gromov–Wasserstein. Ran [E3.2](./04-experiments/E3.2-rna-atac-alignment/) on the NeurIPS 2021 BMMC multiome (69k cells): leave one site out, unseen-donor pools of 2,000 cells, 4 sites × 3 seeds.
+- **Did**: built [`scclip_mini`](./04-experiments/multiomics-chromatin/E3.2-rna-atac-alignment/CODE.md): TF-IDF/LSI and PCA features, a contrastive dual encoder, gene-activity matching and (fused) Gromov–Wasserstein. Ran [E3.2](./04-experiments/multiomics-chromatin/E3.2-rna-atac-alignment/) on the NeurIPS 2021 BMMC multiome (69k cells): leave one site out, unseen-donor pools of 2,000 cells, 4 sites × 3 seeds.
 - **Learned**: H supported in 4/4 sites. FOSCTTM 0.036 (contrastive) vs 0.118 (gene activity); controls at 0.50; GW fails. The matcher resolves state within a cell type but exact top-1 is only 6.6%. Easiest for progenitors and activated T, hardest for CD16+ monocytes and naive B. Plain RNA-kNN imputes ATAC better than the contrastive embedding (R² 0.587 vs 0.554). Caught a top-k tie bug that gave hard GW plans a free perfect top-10, and donors overlapping across sites.
 - **Open questions**: do stronger baselines (GLUE, MultiVI) close the gap? Does imputed ATAC help perturbation prediction (E4.1)?
 - **Next**: E4.3 distributional drug response.
 
 ## 2026-11-26: E2.4 cross-species transfer (uce-mini)
 
-- **Did**: built [`uce_mini`](./04-experiments/E2.4-cross-species-transfer/CODE.md): ESM2-8M protein tokens for 16k mouse and 20k human genes, a mini UCE set transformer, and a mouse-train / human-test protocol with 9 arms. Ran [E2.4](./04-experiments/E2.4-cross-species-transfer/) on 75k mouse + 75k human cells (35 shared labels, 10 tissues, 3 seeds, 40 min on the Apple GPU).
+- **Did**: built [`uce_mini`](./04-experiments/foundation-models/E2.4-cross-species-transfer/CODE.md): ESM2-8M protein tokens for 16k mouse and 20k human genes, a mini UCE set transformer, and a mouse-train / human-test protocol with 9 arms. Ran [E2.4](./04-experiments/foundation-models/E2.4-cross-species-transfer/) on 75k mouse + 75k human cells (35 shared labels, 10 tissues, 3 seeds, 40 min on the Apple GPU).
 - **Learned**: H rejected. Human macro-F1: ortholog PCA 0.277, mini UCE 0.097, untrained 0.060, random tokens 0.02, chance 0.003. Protein tokens do add signal and transfer cell identity with no ortholog genes (0.056 vs 0.006). Parenchymal cells transfer, immune cells do not. Within-species F1 (0.85) overstates cross-species skill 3×.
 - **Open questions**: does ESM2-650M close the gap? How much of the immune failure is label granularity?
 - **Next**: E3.2 RNA↔ATAC alignment.
 
 ## 2026-11-26: E1.3 donor re-identification audit (privacy-mini)
 
-- **Did**: built [`privacy_mini`](./04-experiments/E1.3-donor-reidentification/CODE.md) and ran [E1.3](./04-experiments/E1.3-donor-reidentification/) on OneK1K (981 donors, 117,720 cells, from Census). Aggregate metrics only.
+- **Did**: built [`privacy_mini`](./04-experiments/measurement-and-batch-effects/E1.3-donor-reidentification/CODE.md) and ran [E1.3](./04-experiments/measurement-and-batch-effects/E1.3-donor-reidentification/) on OneK1K (981 donors, 117,720 cells, from Census). Aggregate metrics only.
 - **Learned**: donors are linkable far above chance (0.50 vs 0.002). Removing the pre-registered sensitive genes cuts that by only 6%. Removing 1000 donor-specific genes cuts it 27% and costs 0.13 macro-F1. Part of the signal is technical.
 - **Open questions**: how much remains when the two halves come from different samples?
 - **Next**: E2.4 cross-species transfer.
 
 ## 2026-11-26: E0.1 count likelihoods (scvi-mini)
 
-- **Did**: built [`scvi_mini`](./04-experiments/E0.1-count-likelihoods/CODE.md): a VAE with Poisson, NB, ZINB and discretised-Gaussian decoders, scored in count space. Ran [E0.1](./04-experiments/E0.1-count-likelihoods/) on 10x PBMC v3 (11k cells) and v2 (8.4k cells): 3 seeds, 6 models.
+- **Did**: built [`scvi_mini`](./04-experiments/measurement-and-batch-effects/E0.1-count-likelihoods/CODE.md): a VAE with Poisson, NB, ZINB and discretised-Gaussian decoders, scored in count space. Ran [E0.1](./04-experiments/measurement-and-batch-effects/E0.1-count-likelihoods/) on 10x PBMC v3 (11k cells) and v2 (8.4k cells): 3 seeds, 6 models.
 - **Learned**: NB wins in 6/6 runs (by +0.010 on v3 and +0.003 on v2 over Poisson). ZINB adds less than 0.13% of the LL, and its gain changes sign between chemistries. As a count PMF, the Gaussian on log data is the worst model. Overdispersion is mostly cell state: θ is 0.09 marginally and ≈ 1 given the latent. Caught θ stuck at its init in the first run and fixed it with a 10× learning rate on dispersion.
 - **Open questions**: does θ differ between cell types? Does zero-inflation matter for non-UMI (Smart-seq2) data?
 - **Next**: E1.3 donor re-identification.
 
 ## 2026-11-26: Second experiment wave planned (one untested domain per phase)
 
-- **Did**: reviewed all 9 experiments against the roadmap. Pre-registered 7 new experiments, one per phase, each in a domain not tested before and on real data 10–100× larger: [E0.1](./04-experiments/E0.1-count-likelihoods/), [E1.3](./04-experiments/E1.3-donor-reidentification/), [E2.4](./04-experiments/E2.4-cross-species-transfer/), [E3.2](./04-experiments/E3.2-rna-atac-alignment/), [E4.3](./04-experiments/E4.3-distributional-drug-response/), [E5.3](./04-experiments/E5.3-cross-tissue-niches/), [E6.3](./04-experiments/E6.3-active-learning-loop/). Started the [learnings ledger](./04-experiments/LEARNINGS.md).
+- **Did**: reviewed all 9 experiments against the roadmap. Pre-registered 7 new experiments, one per phase, each in a domain not tested before and on real data 10–100× larger: [E0.1](./04-experiments/measurement-and-batch-effects/E0.1-count-likelihoods/), [E1.3](./04-experiments/measurement-and-batch-effects/E1.3-donor-reidentification/), [E2.4](./04-experiments/foundation-models/E2.4-cross-species-transfer/), [E3.2](./04-experiments/multiomics-chromatin/E3.2-rna-atac-alignment/), [E4.3](./04-experiments/perturbation-and-causality/E4.3-distributional-drug-response/), [E5.3](./04-experiments/spatial-and-tissue/E5.3-cross-tissue-niches/), [E6.3](./04-experiments/closed-loop-and-translation/E6.3-active-learning-loop/). Started the [learnings ledger](./04-experiments/LEARNINGS.md).
 - **Learned**: no experiment so far has used more than ~30k real cells. Phases 5 and 6 have only synthetic results.
 - **Open questions**: what compute (GPU) is available for sci-Plex3 (E4.3) and Replogle (E6.3)?
 - **Next**: build E0.1 (`scvi_mini`), then run the rest in phase order.
 
 ## 2026-11-25: OmiCLIP paper + omiclip-mini PoC (E6.2)
 
-- **Did**: wrote the [OmiCLIP / Loki note](./02-paper-notes/omiclip-loki.md) (chosen by the Phase 6 citation ranking and preferred over UNI). Built [`omiclip-mini/`](./04-experiments/E6.2-histology-to-expression/): synthetic H&E tiles and spot counts from shared cells, a CNN + gene-sentence CLIP, and kNN PredEx. Ran [E6.2](./04-experiments/E6.2-histology-to-expression/README.md) with patient-grouped CV over 3 worlds.
+- **Did**: wrote the [OmiCLIP / Loki note](./02-paper-notes/omiclip-loki.md) (chosen by the Phase 6 citation ranking and preferred over UNI). Built [`omiclip-mini/`](./04-experiments/closed-loop-and-translation/E6.2-histology-to-expression/): synthetic H&E tiles and spot counts from shared cells, a CNN + gene-sentence CLIP, and kNN PredEx. Ran [E6.2](./04-experiments/closed-loop-and-translation/E6.2-histology-to-expression/README.md) with patient-grouped CV over 3 worlds.
 - **Learned**: partially supported. The immune ranking survives (ρ 0.70–0.81) while median gene r is about 0.47. The IFN program fails (1/3 worlds) because its patient gain is invisible in H&E. kNN retrieval ranks worse than a linear probe or hand-crafted ridge. A constant baseline is anti-correlated under grouped CV.
 - **Open questions**: how much of real PD-L1/IFN variance is morphology-visible? Does stain augmentation matter on real slides?
 - **Next**: a HEST-1k multi-patient subset with a pathology-FM linear probe and a segmentation-based composition ceiling.
 
 ## 2026-11-25: E4.5 scGen latent arithmetic on an unseen cell type
 
-- **Did**: read scGen ([note](./02-paper-notes/scgen.md)). Built [`scgen-mini/`](./04-experiments/E4.5-scgen-unseen-cell-type/) (VAE + baselines + Systema-style residuals, 5 tests) and ran [E4.5](./04-experiments/E4.5-scgen-unseen-cell-type/README.md) on Kang 2018 PBMC IFN-β (GEO), holding out CD4 T, B and CD14 Mono, 3 seeds.
+- **Did**: read scGen ([note](./02-paper-notes/scgen.md)). Built [`scgen-mini/`](./04-experiments/perturbation-and-causality/E4.5-scgen-unseen-cell-type/) (VAE + baselines + Systema-style residuals, 5 tests) and ran [E4.5](./04-experiments/perturbation-and-causality/E4.5-scgen-unseen-cell-type/README.md) on Kang 2018 PBMC IFN-β (GEO), holding out CD4 T, B and CD14 Mono, 3 seeds.
 - **Learned**: H1–H3 supported. The VAE beats the gene-space shift (R² top-100: 0.96/0.97/0.64 vs 0.87/0.92/0.33) and keeps a residual correlation of ~0.8 after removing the shared response; negative controls sit at no-change level. The shared ISG program explains 70–84% of each type's Δ, but amplitude differs 2.4× (monocytes respond hardest), so a plain subtract-the-generic residual also rewards amplitude: project it out instead. The VAE decoder smooths cells and loses on energy distance for lymphocytes.
 - **Open questions**: is the monocyte skill just borrowed from FCGR3A Mono/DCs in training? Would it survive holding out a whole lineage or a donor?
 - **Next**: lineage-level and donor-level holdouts; reuse the harness for E4.1's unseen-context arm.
 
 ## 2026-11-25: E3.1 ATAC regulatory info + get-mini (GET PoC)
 
-- **Did**: read GET ([note](./02-paper-notes/get-general-expression-transformer.md)). Built [`get-mini/`](./04-experiments/E3.1-atac-regulatory-info/): 10x Multiome PBMC 3k loader, EDA, metacells, ridge baselines, TinyGET with region tokens. Ran [E3.1](./04-experiments/E3.1-atac-regulatory-info/README.md) with 3 seeds plus a synthetic positive control.
+- **Did**: read GET ([note](./02-paper-notes/get-general-expression-transformer.md)). Built [`get-mini/`](./04-experiments/multiomics-chromatin/E3.1-atac-regulatory-info/): 10x Multiome PBMC 3k loader, EDA, metacells, ridge baselines, TinyGET with region tokens. Ran [E3.1](./04-experiments/multiomics-chromatin/E3.1-atac-regulatory-info/README.md) with 3 seeds plus a synthetic positive control.
 - **Learned**: H rejected on PBMC. The ATAC gain correlates with tau (ρ = 0.14), but shuffled peaks give the same gain and correlation, so the signal is a cell-type proxy. The gene-identity-free TinyGET does use gene-specific regions (r 0.21 vs 0.07 shuffled) and attends to promoter-proximal peaks. More peaks hurt the ridge (p ≈ n).
 - **Open questions**: do motif/TF-activity features recover a gene-specific gain? Does ATAC help where RNA can't see the state (stimulation, unseen cell types)?
 - **Next**: E3.1b: chromVAR-style motif features, a held-out cell type, strand-aware TSS and GTEx tau.
@@ -477,86 +499,35 @@ Entry format:
 
 ## 2026-11-25: scGPT note + scgpt-mini PoC (E2.1 mini)
 
-- **Did**: wrote the [scGPT note](./02-paper-notes/scgpt.md). Built [`scgpt-mini/`](./04-experiments/E2.1-mini-scgpt-vs-pca/): gene + value-bin tokens, GEP + GEPC pretraining, and frozen `<cls>` probes, with 7 tests. Ran [E2.1 mini](./04-experiments/E2.1-mini-scgpt-vs-pca/README.md): pretrained on pbmc3k, probed on pbmc3k held-out cells and on pbmc68k (transfer).
+- **Did**: wrote the [scGPT note](./02-paper-notes/scgpt.md). Built [`scgpt-mini/`](./04-experiments/foundation-models/E2.1-mini-scgpt-vs-pca/): gene + value-bin tokens, GEP + GEPC pretraining, and frozen `<cls>` probes, with 7 tests. Ran [E2.1 mini](./04-experiments/foundation-models/E2.1-mini-scgpt-vs-pca/README.md): pretrained on pbmc3k, probed on pbmc3k held-out cells and on pbmc68k (transfer).
 - **Learned**: H rejected. On transfer with a linear probe, PCA scores 0.69 macro-F1 vs 0.24 for scGPT-mini, and it wins beyond the CI in 3/3 seeds. The trained model is barely better than random-init, even though its pretraining loss beat the mean floor. 70% of nonzero UMIs are 1, so per-cell bins collapse into one tied block, and scGPT's `np.digitize` puts that block in the top bin.
 - **Open questions**: does `<cls>` encode depth or the number of nonzero genes instead of cell type? Does GEPC matter?
 - **Next**: an E2.1b diagnostic regression and a GEP-only ablation, then the full E2.1 with real checkpoints and donor splits.
 
 ## 2026-11-25: E1.1 integration without erasing disease (scPoli-mini)
 
-- **Did**: read scPoli ([note](./02-paper-notes/scpoli.md)). Built [`scpoli-mini/`](./04-experiments/E1.1-integration-without-erasing-disease/) (cVAE with learned condition embeddings + prototype loss, 10 tests). Ran [E1.1](./04-experiments/E1.1-integration-without-erasing-disease/README.md) on synthetic multi-study data (3 seeds) and Kang 2018 IFN-β PBMCs.
+- **Did**: read scPoli ([note](./02-paper-notes/scpoli.md)). Built [`scpoli-mini/`](./04-experiments/measurement-and-batch-effects/E1.1-integration-without-erasing-disease/) (cVAE with learned condition embeddings + prototype loss, 10 tests). Ran [E1.1](./04-experiments/measurement-and-batch-effects/E1.1-integration-without-erasing-disease/README.md) on synthetic multi-study data (3 seeds) and Kang 2018 IFN-β PBMCs.
 - **Learned**: H supported on synthetic (batch R² 0.49 → 0.003, held-out disease AUROC kept at 0.999). Kang is inconclusive: donors were multiplexed, so there is almost no batch to remove. Conditioning on donor when disease is donor-level erases it (AUROC 0.75). Under-trained VAEs silently drop the ISG program.
 - **Open questions**: do scPoli sample embeddings separate disease with many donors? How does query mapping change this?
 - **Next**: E1.1b on a CELLxGENE lupus/COVID multi-study PBMC set with a held-out query study.
 
 ## 2026-11-25: E5.1 niche context (nicheformer-mini)
 
-- **Did**: read Nicheformer ([note](./02-paper-notes/nicheformer.md)). Built [`nicheformer-mini/`](./04-experiments/E5.1-niche-context/): a synthetic tumor section with known niches and spillover, ridge/neighbor-aggregation models and a rank-token mini transformer. Ran [E5.1](./04-experiments/E5.1-niche-context/README.md) with spatial block CV on 3 seeds. All 4 pre-registered criteria pass: IFN R² gain +0.12 at the border vs +0.05 far away; shuffled neighbors and housekeeping genes gain nothing.
+- **Did**: read Nicheformer ([note](./02-paper-notes/nicheformer.md)). Built [`nicheformer-mini/`](./04-experiments/spatial-and-tissue/E5.1-niche-context/): a synthetic tumor section with known niches and spillover, ridge/neighbor-aggregation models and a rank-token mini transformer. Ran [E5.1](./04-experiments/spatial-and-tissue/E5.1-niche-context/README.md) with spatial block CV on 3 seeds. All 4 pre-registered criteria pass: IFN R² gain +0.12 at the border vs +0.05 far away; shuffled neighbors and housekeeping genes gain nothing.
 - **Learned**: cell type alone predicts neighborhood composition with R² 0.36, so it is the baseline to beat. The mini transformer (0.48) matched but did not beat ridge (0.49). Neighbor features that don't encode depth miss the hypoxic core.
 - **Open questions**: how large are spillover and spatial leakage on real MERFISH/Xenium? Does pretraining (not tested) make rank tokens worth it?
 - **Next**: run the harness on a public MERFISH/Xenium tumor section, then E5.2.
-
-## 2026-11-25: OmiCLIP paper + omiclip-mini PoC (E6.2)
-
-- **Did**: wrote the [OmiCLIP / Loki note](./02-paper-notes/omiclip-loki.md) (chosen by the Phase 6 citation ranking and preferred over UNI). Built [`omiclip-mini/`](./04-experiments/E6.2-histology-to-expression/): synthetic H&E tiles and spot counts from shared cells, a CNN + gene-sentence CLIP, and kNN PredEx. Ran [E6.2](./04-experiments/E6.2-histology-to-expression/README.md) with patient-grouped CV over 3 worlds.
-- **Learned**: partially supported. The immune ranking survives (ρ 0.70–0.81) while median gene r is about 0.47. The IFN program fails (1/3 worlds) because its patient gain is invisible in H&E. kNN retrieval ranks worse than a linear probe or hand-crafted ridge. A constant baseline is anti-correlated under grouped CV.
-- **Open questions**: how much of real PD-L1/IFN variance is morphology-visible? Does stain augmentation matter on real slides?
-- **Next**: a HEST-1k multi-patient subset with a pathology-FM linear probe and a segmentation-based composition ceiling.
-
-## 2026-11-25: E4.5 scGen latent arithmetic on an unseen cell type
-
-- **Did**: read scGen ([note](./02-paper-notes/scgen.md)). Built [`scgen-mini/`](./04-experiments/E4.5-scgen-unseen-cell-type/) (VAE + baselines + Systema-style residuals, 5 tests) and ran [E4.5](./04-experiments/E4.5-scgen-unseen-cell-type/README.md) on Kang 2018 PBMC IFN-β (GEO), holding out CD4 T, B and CD14 Mono, 3 seeds.
-- **Learned**: H1–H3 supported. The VAE beats the gene-space shift (R² top-100: 0.96/0.97/0.64 vs 0.87/0.92/0.33) and keeps a residual correlation of ~0.8 after removing the shared response; negative controls sit at no-change level. The shared ISG program explains 70–84% of each type's Δ, but amplitude differs 2.4× (monocytes respond hardest), so a plain subtract-the-generic residual also rewards amplitude: project it out instead. The VAE decoder smooths cells and loses on energy distance for lymphocytes.
-- **Open questions**: is the monocyte skill just borrowed from FCGR3A Mono/DCs in training? Would it survive holding out a whole lineage or a donor?
-- **Next**: lineage-level and donor-level holdouts; reuse the harness for E4.1's unseen-context arm.
-
-## 2026-11-25: E3.1 ATAC regulatory info + get-mini (GET PoC)
-
-- **Did**: read GET ([note](./02-paper-notes/get-general-expression-transformer.md)). Built [`get-mini/`](./04-experiments/E3.1-atac-regulatory-info/): 10x Multiome PBMC 3k loader, EDA, metacells, ridge baselines, TinyGET with region tokens. Ran [E3.1](./04-experiments/E3.1-atac-regulatory-info/README.md) with 3 seeds plus a synthetic positive control.
-- **Learned**: H rejected on PBMC. The ATAC gain correlates with tau (ρ = 0.14), but shuffled peaks give the same gain and correlation, so the signal is a cell-type proxy. The gene-identity-free TinyGET does use gene-specific regions (r 0.21 vs 0.07 shuffled) and attends to promoter-proximal peaks. More peaks hurt the ridge (p ≈ n).
-- **Open questions**: do motif/TF-activity features recover a gene-specific gain? Does ATAC help where RNA can't see the state (stimulation, unseen cell types)?
-- **Next**: E3.1b: chromVAR-style motif features, a held-out cell type, strand-aware TSS and GTEx tau.
-
----
-
-## 2026-11-25: scGPT note + scgpt-mini PoC (E2.1 mini)
-
-- **Did**: wrote the [scGPT note](./02-paper-notes/scgpt.md). Built [`scgpt-mini/`](./04-experiments/E2.1-mini-scgpt-vs-pca/): gene + value-bin tokens, GEP + GEPC pretraining, and frozen `<cls>` probes, with 7 tests. Ran [E2.1 mini](./04-experiments/E2.1-mini-scgpt-vs-pca/README.md): pretrained on pbmc3k, probed on pbmc3k held-out cells and on pbmc68k (transfer).
-- **Learned**: H rejected. On transfer with a linear probe, PCA scores 0.69 macro-F1 vs 0.24 for scGPT-mini, and it wins beyond the CI in 3/3 seeds. The trained model is barely better than random-init, even though its pretraining loss beat the mean floor. 70% of nonzero UMIs are 1, so per-cell bins collapse into one tied block, and scGPT's `np.digitize` puts that block in the top bin.
-- **Open questions**: does `<cls>` encode depth or the number of nonzero genes instead of cell type? Does GEPC matter?
-- **Next**: an E2.1b diagnostic regression and a GEP-only ablation, then the full E2.1 with real checkpoints and donor splits.
-
-## 2026-11-25: E1.1 integration without erasing disease (scPoli-mini)
-
-- **Did**: read scPoli ([note](./02-paper-notes/scpoli.md)). Built [`scpoli-mini/`](./04-experiments/E1.1-integration-without-erasing-disease/) (cVAE with learned condition embeddings + prototype loss, 10 tests). Ran [E1.1](./04-experiments/E1.1-integration-without-erasing-disease/README.md) on synthetic multi-study data (3 seeds) and Kang 2018 IFN-β PBMCs.
-- **Learned**: H supported on synthetic (batch R² 0.49 → 0.003, held-out disease AUROC kept at 0.999). Kang is inconclusive: donors were multiplexed, so there is almost no batch to remove. Conditioning on donor when disease is donor-level erases it (AUROC 0.75). Under-trained VAEs silently drop the ISG program.
-- **Open questions**: do scPoli sample embeddings separate disease with many donors? How does query mapping change this?
-- **Next**: E1.1b on a CELLxGENE lupus/COVID multi-study PBMC set with a held-out query study.
-
-## 2026-11-25: E5.1 niche context (nicheformer-mini)
-
-- **Did**: read Nicheformer ([note](./02-paper-notes/nicheformer.md)). Built [`nicheformer-mini/`](./04-experiments/E5.1-niche-context/): a synthetic tumor section with known niches and spillover, ridge/neighbor-aggregation models and a rank-token mini transformer. Ran [E5.1](./04-experiments/E5.1-niche-context/README.md) with spatial block CV on 3 seeds. All 4 pre-registered criteria pass: IFN R² gain +0.12 at the border vs +0.05 far away; shuffled neighbors and housekeeping genes gain nothing.
-- **Learned**: cell type alone predicts neighborhood composition with R² 0.36, so it is the baseline to beat. The mini transformer (0.48) matched but did not beat ridge (0.49). Neighbor features that don't encode depth miss the hypoxic core.
-- **Open questions**: how large are spillover and spatial leakage on real MERFISH/Xenium? Does pretraining (not tested) make rank tokens worth it?
-- **Next**: run the harness on a public MERFISH/Xenium tumor section, then E5.2.
-
-## 2026-12-26: Tightened the multimodal diagnostic proposal
-
-- **Did**: reworked the [multimodal diagnostic proposal](./00-plan/proposals/multimodal-diagnostic-proposal.md) after outside reviews. Narrowed the research question to cfDNA views paired by construction; added a Scope section (Track 1 core E0/E1/E3/E4/E5, Track 2 partner accelerator E7, E8 as descriptive context, E2/E6 as future work); added a "Limits of scale" section; moved controlled and auxiliary datasets to an appendix; shortened the virtual-cell section. Added a note on the NHS-Galleri trial ([note](./02-paper-notes/nhs-galleri-asco-2026.md)).
-- **Learned**: NHS-Galleri missed its primary endpoint (706 vs 688 stage III–IV cases, IRR 1.03; abstract level), but it measures stage shift, not stage-specific sensitivity, so it is not proof of a detection ceiling. Two figures from the review (p = 0.6324; sensitivity 30.7%) were not found in the sources read and were left out. The compact neural model has to stay in the core because E4 (decodable vs used) needs intermediate representations.
-- **Open questions**: do FinaleDB or Foda have usable benign or inflammatory controls? Is any partner willing, and what do they already have sequenced? How many stage I–II cases and controls does each open cohort really give (feasibility gate, about month 6)?
-- **Next**: run the coverage audit and the feasibility gate; map partner assets with the advisors.
 
 ## 2026-11-25: E0.2 TF knockout targets (Perturb-seq, Dixit 2016)
 
-- **Did**: picked one driving paper per phase ([paper selection](./04-experiments/_paper-selection/paper-selection.md)). Read Dixit 2016 ([note](./02-paper-notes/perturb-seq-dixit-2016.md)), built [`perturbseq-mini/`](./04-experiments/E0.2-tf-knockout-targets/) (MIMOSCA-style ridge + expression-matched target-set test), and ran [E0.2](./04-experiments/E0.2-tf-knockout-targets/README.md) on the paper's own K562 TF screen (GEO GSM2396858) with CollecTRI targets.
+- **Did**: picked one driving paper per phase ([paper selection](./04-experiments/_paper-selection/paper-selection.md)). Read Dixit 2016 ([note](./02-paper-notes/perturb-seq-dixit-2016.md)), built [`perturbseq-mini/`](./04-experiments/perturbation-and-causality/E0.2-tf-knockout-targets/) (MIMOSCA-style ridge + expression-matched target-set test), and ran [E0.2](./04-experiments/perturbation-and-causality/E0.2-tf-knockout-targets/README.md) on the paper's own K562 TF screen (GEO GSM2396858) with CollecTRI targets.
 - **Learned**: H rejected: 0/10 TFs enrich their targets; negative controls clean; synthetic positive control works. Only YY1 moves the transcriptome above the shuffled noise floor. Cas9 KO does not lower the TF's own mRNA, so knockdown QC needs CRISPRi or protein data. The public guide dictionary has no MOI > 1 cells.
 - **Open questions**: how much signal does MIMOSCA's EM escaper step recover? Is the null due to the prior (multi-cell-type CollecTRI) or the knockouts?
 - **Next**: E0.2b, add the EM step; then rerun on Replogle 2022 CRISPRi.
 
 ## 2026-11-22: Glyph paper deep dive + glyph-mini PoC
 
-- **Did**: read Glyph ([note](./02-paper-notes/glyph.md), [PDF](./papers/glyph-interpretability-engine-for-ai-driven-scientific-discovery.pdf), [code](https://github.com/StanfordMIMI/Glyph)). Built [`glyph-mini/`](./04-experiments/E2.3a-glyph-mini-sae-concept-discovery/), a minimal PoC with 18 tests, and ran [E2.3a](./04-experiments/E2.3a-glyph-mini-sae-concept-discovery/README.md) on synthetic data with known truth. H1–H5 pass on seeds 0–4.
+- **Did**: read Glyph ([note](./02-paper-notes/glyph.md), [PDF](./papers/glyph-interpretability-engine-for-ai-driven-scientific-discovery.pdf), [code](https://github.com/StanfordMIMI/Glyph)). Built [`glyph-mini/`](./04-experiments/interpretability/E2.3a-glyph-mini-sae-concept-discovery/), a minimal PoC with 18 tests, and ran [E2.3a](./04-experiments/interpretability/E2.3a-glyph-mini-sae-concept-discovery/README.md) on synthetic data with known truth. H1–H5 pass on seeds 0–4.
 - **Learned**: Matryoshka SAEs give up a little full-dictionary R² for much better small-prefix R². Odds ratios are non-collapsible, so adjustment can raise them. Rare features cause separation and spurious p ≈ 0 (hence the ≥ 25-activation rule). Polysemantic features appear even in perfectly sparse toy data.
 - **Open questions**: do SAE concepts beat PCA/ICA components on *replication* (the paper doesn't test this)? Is the |r| ≥ 0.35 confounder rule reasonable for single-cell batch/cell-cycle confounders?
 - **Next**: E2.3b, the same pipeline on scFM embeddings of a Perturb-seq dataset, with PCA/ICA baselines and donor-level replication.

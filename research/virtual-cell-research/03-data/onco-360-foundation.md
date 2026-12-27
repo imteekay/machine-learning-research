@@ -87,7 +87,7 @@ These come from reading the dictionaries; each is a testable assertion, not a co
 
 ### Privacy note
 
-All sources are de-identified and the curation drops CNS/IDs, but RCBP keeps `Data de Nascimento`, municipality, and diagnosis date together, and SIM keeps birth date, death date and municipality. That is a quasi-identifier combination, and rare cancers in small municipalities are the high-risk cells. Treat the individual-level tables as sensitive under LGPD: work locally, aggregate or coarsen (age bands, year, health region) before any export, and suppress small cells in any shared output. The same discipline as [E1.3 donor re-identification](../04-experiments/E1.3-donor-reidentification/) applies here: *test* re-identifiability rather than assume it.
+All sources are de-identified and the curation drops CNS/IDs, but RCBP keeps `Data de Nascimento`, municipality, and diagnosis date together, and SIM keeps birth date, death date and municipality. That is a quasi-identifier combination, and rare cancers in small municipalities are the high-risk cells. Treat the individual-level tables as sensitive under LGPD: work locally, aggregate or coarsen (age bands, year, health region) before any export, and suppress small cells in any shared output. The same discipline as [E1.3 donor re-identification](../04-experiments/measurement-and-batch-effects/E1.3-donor-reidentification/) applies here: *test* re-identifiability rather than assume it.
 
 ---
 

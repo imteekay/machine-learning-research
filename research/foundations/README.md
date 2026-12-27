@@ -1,6 +1,6 @@
 # Foundations: biology, statistics and ML for the multimodal cfDNA thesis
 
-This folder is a **separate foundations track**. It builds the knowledge the [multimodal diagnostic proposal](../virtual-cell-research/00-plan/proposals/multimodal-diagnostic-proposal.md) assumes, and it is the prerequisite layer under the [virtual-cell practice guide](../virtual-cell-research/00-plan/practice-guide.md). The research thread then *reuses* it.
+This folder is a **separate foundations track**. It builds the knowledge the [multimodal diagnostic proposal](../virtual-cell-research/00-plan/proposals/multimodal-diagnostic/proposal.md) assumes, and it is the prerequisite layer under the [virtual-cell practice guide](../virtual-cell-research/00-plan/practice-guide.md). The research thread then *reuses* it.
 
 | File | What it is |
 | --- | --- |

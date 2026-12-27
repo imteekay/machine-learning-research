@@ -4,7 +4,7 @@
 
 Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo; **(my take)** = my own inference, not the authors' claim.
 
-- **Roadmap phase(s)**: not a virtual-cell paper; feeds the diagnostic proposal ([multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md)).
+- **Roadmap phase(s)**: not a virtual-cell paper; feeds the diagnostic proposal ([multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md)).
 - **Status**: skimmed (bioRxiv full text read for the first ~184k characters via a summarizer; supplementary tables S1-S2 and repo not accessed; PMC page blocked by reCAPTCHA; the Weill Cornell VIVO link only redirects to a profile page with no publication data)
 - **Read on**: 2026-12-17
 
@@ -53,7 +53,7 @@ Low-tumor-fraction detection and batch/cohort generalization of cfDNA classifier
 
 ## 7. Relevance to the multimodal diagnostic proposal
 
-See the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+See the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **E0 (mixtures)**: strongest precedent here; in silico admixtures down to 1e-6 and an in vitro dilution to 1e-5, with exclusion of source pairs to avoid leakage. Copy that design.
 - **FW3 (single-cell/biological priors)**: "knowledge-informed" feature selection (Progenetix regions, DMRs) is a prior-injection baseline that a learned prior must beat.

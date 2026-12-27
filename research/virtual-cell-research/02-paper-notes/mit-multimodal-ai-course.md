@@ -50,7 +50,7 @@ Not applicable.
 
 ## 7. Relevance to my research
 
-- Hypotheses worth testing: *RNA↔ATAC contrastive alignment retrieves the true paired cell above a within-batch shuffled null, and the margin shrinks on held-out donors*; see [E3.2](../04-experiments/E3.2-rna-atac-alignment/README.md).
+- Hypotheses worth testing: *RNA↔ATAC contrastive alignment retrieves the true paired cell above a within-batch shuffled null, and the margin shrinks on held-out donors*; see [E3.2](../04-experiments/multiomics-chromatin/E3.2-rna-atac-alignment/README.md).
 
 ## 8. Related work
 

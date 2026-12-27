@@ -65,7 +65,7 @@ Validation design: random assignment of participants to training/validation in b
 
 ## Relevance to the multimodal diagnostic proposal
 
-Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **E1**: provides the **target numbers** (sensitivity at 98-99.5% specificity, by stage) to report against; but the data are not public, so E1 cannot reuse them. Our report format should copy the sensitivity-at-fixed-specificity by stage table.
 - **E4**: the site-omission post hoc analysis is the nearest thing to a centre-holdout here and it is weak; a strict centre holdout is a gap my work can fill.

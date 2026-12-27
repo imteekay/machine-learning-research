@@ -46,7 +46,7 @@ Blood proteome signatures were only studied one cancer at a time. This study pro
 
 ## 7. Relevance to the multimodal diagnostic proposal
 
-See [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+See [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **E1 (single-modality benchmark / cohort holdout)**: the plasma-protein baseline (glmnet on NPX) and an obvious target for a cohort-holdout split (U-CAN vs another centre). Public normalized data (BioStudies S-BSST935) make this runnable without a data access application for the cancer side.
 - **E2 (fusion)**: a protein modality to fuse with sequence-derived features; gain over protein-only must beat this strong linear baseline.

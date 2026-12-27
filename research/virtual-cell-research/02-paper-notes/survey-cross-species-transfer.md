@@ -36,7 +36,7 @@ Abstract-level only; see the research summary.
 
 ## 8. Related work
 
-[UCE](./uce.md), [TranscriptFormer](./transcriptformer.md), [E2.4](../04-experiments/E2.4-cross-species-transfer/README.md).
+[UCE](./uce.md), [TranscriptFormer](./transcriptformer.md), [E2.4](../04-experiments/foundation-models/E2.4-cross-species-transfer/README.md).
 
 ## Resources
 

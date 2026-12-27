@@ -41,7 +41,7 @@
 
 ## 7. Relevance to my research
 
-**(my take)** Keep model-generated explanations for proposing edits and independent outcomes for scoring them. The work motivates [I23](../01-foundations/insights-and-open-questions.md#i23-model-counterfactuals-propose-graph-edits-independent-outcomes-test-them) and [E4.9](../04-experiments/E4.9-causal-graph-edit-validation/README.md), a narrower test of edge selection on abstract simulated graphs, not a replication of CELLens.
+**(my take)** Keep model-generated explanations for proposing edits and independent outcomes for scoring them. The work motivates [I23](../01-foundations/insights-and-open-questions.md#i23-model-counterfactuals-propose-graph-edits-independent-outcomes-test-them) and [E4.9](../04-experiments/perturbation-and-causality/E4.9-causal-graph-edit-validation/README.md), a narrower test of edge selection on abstract simulated graphs, not a replication of CELLens.
 
 ## 8. Related work
 

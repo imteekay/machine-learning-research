@@ -46,7 +46,7 @@ Use as a pretraining corpus for scMulan; no model benchmark read.
 
 ## 7. Relevance to my research
 
-- Use for unpaired alignment pretraining; evaluate on true paired multiome ([E3.2](../04-experiments/E3.2-rna-atac-alignment/README.md)).
+- Use for unpaired alignment pretraining; evaluate on true paired multiome ([E3.2](../04-experiments/multiomics-chromatin/E3.2-rna-atac-alignment/README.md)).
 - Hypotheses worth testing: *alignment trained on unpaired hECA RNA and ATAC recovers pairing in held-out paired multiome above a donor-shuffled null*.
 
 ## 8. Related work

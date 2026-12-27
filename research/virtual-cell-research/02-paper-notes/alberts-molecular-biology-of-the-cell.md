@@ -56,7 +56,7 @@ Not applicable. As a check, the Phase 0 exit items ("explain what an ATAC peak i
 ## 7. Relevance to my research
 
 - Supports the Master's H1 reasoning: chromatin (ch. 4, 7) is the "context" that constrains which TF knockouts can matter.
-- Hypotheses worth testing: *knockouts of pioneer factors move more ATAC peaks than knockouts of non-pioneer TFs of equal expression* (needs Perturb-multiome, see Phase 3, [E3.1](../04-experiments/E3.1-atac-regulatory-info/README.md)).
+- Hypotheses worth testing: *knockouts of pioneer factors move more ATAC peaks than knockouts of non-pioneer TFs of equal expression* (needs Perturb-multiome, see Phase 3, [E3.1](../04-experiments/multiomics-chromatin/E3.1-atac-regulatory-info/README.md)).
 
 ## 8. Related work
 

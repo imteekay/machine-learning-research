@@ -47,7 +47,7 @@ Not applicable.
 ## 7. Relevance to my research
 
 - Supports the E1.1 design: check disease AUROC on a held-out study after integration, not only scIB scores.
-- Hypotheses worth testing: *correction strength (e.g. number of covariates removed) trades off batch variance against disease AUROC along a monotone curve*; extend [E1.1](../04-experiments/E1.1-integration-without-erasing-disease/README.md).
+- Hypotheses worth testing: *correction strength (e.g. number of covariates removed) trades off batch variance against disease AUROC along a monotone curve*; extend [E1.1](../04-experiments/measurement-and-batch-effects/E1.1-integration-without-erasing-disease/README.md).
 
 ## 8. Related work
 

@@ -42,7 +42,7 @@ Not read.
 
 - Limitations: not read.
 - Weaknesses I see: attack success depends on cells per donor and reference genotype availability; practical risk varies. **(my take)**
-- What would change my mind: a defense that cuts linking accuracy while preserving cell-type utility (tested in [E1.3](../04-experiments/E1.3-donor-reidentification/README.md)).
+- What would change my mind: a defense that cuts linking accuracy while preserving cell-type utility (tested in [E1.3](../04-experiments/measurement-and-batch-effects/E1.3-donor-reidentification/README.md)).
 
 ## 7. Relevance to my research
 

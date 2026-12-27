@@ -4,7 +4,7 @@
 
 Conventions: **(paper)** = stated in the post; **(code)** = read from the repo; **(my take)** = my own inference.
 
-- **Roadmap phase(s)**: see the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md)
+- **Roadmap phase(s)**: see the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md)
 - **Status**: skimmed (main post, /blog/omnii-genome, /blog/omnii-diagnostics, /tech via a text extraction tool; figures not seen)
 - **Read on**: 2026-12-17
 
@@ -46,7 +46,7 @@ Not disclosed. /tech says only "shared representation space", "multi-scale archi
 
 ## Relevance to the multimodal diagnostic proposal
 
-Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **FW2 and FW3**: the claim that sequence + multiomic pretraining helps cfDNA is a hypothesis to test with open models (e.g., Borzoi-type or HyenaDNA features), not something to rely on.
 - **E1/E4**: the Diagnostics claims have no cohort holdout; do not use as a benchmark target.

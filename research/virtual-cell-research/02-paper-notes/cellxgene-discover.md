@@ -47,7 +47,7 @@ Performance of tools (4.3M-cell dataset explored in under a minute) and marker r
 ## 7. Relevance to my research
 
 - Phase 1 milestone uses a Census slice. Record the Census version tag in every config.
-- Hypotheses worth testing: *the 33% marker recall is dominated by a few tissues; annotation F1 for unseen donors varies with the contributor's labeling style* (extends [E1.2](../04-experiments/E1.2-curation-vs-size/README.md)).
+- Hypotheses worth testing: *the 33% marker recall is dominated by a few tissues; annotation F1 for unseen donors varies with the contributor's labeling style* (extends [E1.2](../04-experiments/measurement-and-batch-effects/E1.2-curation-vs-size/README.md)).
 
 ## 8. Related work
 

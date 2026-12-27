@@ -43,7 +43,7 @@ Drop variables with over 10% missing; kNN imputation; extremely randomized trees
 
 ## 7. Relevance to the multimodal diagnostic proposal
 
-See [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+See [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **E1**: mandates a clinical-variable baseline and a non-cancer (not only healthy) control arm in the single-modality benchmark.
 - **E2**: the paper explicitly did not test layer combinations, so fusion value remains open; the fusion experiment must beat clinical-only, not just single omics.

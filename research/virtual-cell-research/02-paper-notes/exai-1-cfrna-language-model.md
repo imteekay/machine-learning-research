@@ -4,7 +4,7 @@
 
 Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo; **(my take)** = my own inference, not the authors' claim.
 
-- **Roadmap phase(s)**: see the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md)
+- **Roadmap phase(s)**: see the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md)
 - **Status**: skimmed (full text read through an HTML extraction; the last ~5k characters were only reference/sharing boilerplate; figures not seen)
 - **Read on**: 2026-12-17
 
@@ -62,7 +62,7 @@ Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo;
 
 ## Relevance to the multimodal diagnostic proposal
 
-Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **E1**: shows a small abundance model with CI-reported metrics, and the cohort/biofluid shift (0.74 to 0.56) that holdout tests must expose.
 - **E4**: the plasma to serum transfer is a concrete transfer test; the proposal should hold out supplier/site.

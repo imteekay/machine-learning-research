@@ -34,7 +34,7 @@ Not read in detail; benchmark tasks not enumerated in the excerpts.
 
 ## 7. Relevance to my research
 
-- Cheap perturbation embedding baseline for [E0.4](../04-experiments/E0.4-minimal-virtual-cell/README.md): text embedding vs co-expression embedding vs shuffled.
+- Cheap perturbation embedding baseline for [E0.4](../04-experiments/perturbation-and-causality/E0.4-minimal-virtual-cell/README.md): text embedding vs co-expression embedding vs shuffled.
 - Hypotheses worth testing: *text embeddings generalize to unseen knockouts worse for poorly annotated genes*.
 
 ## 8. Related work

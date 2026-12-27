@@ -1,5 +1,7 @@
 # Multiomics Virtual Cell
 
+> Experiments behind this proposal, by role and domain: [proposal-multiomics.md](../../04-experiments/proposal-multiomics.md).
+
 If we understand cells—how they behave and interact in their native environments—we can identify when they are malfunctioning or mislocalized, allowing us to build better therapies that maximize clinical efficacy while minimizing off-target side effects.
 
 The goal is to create reliable simulations for single-cell and between-cells interactions: predict cellular responses with high accuracy, significantly reducing the cost and time of medical research.

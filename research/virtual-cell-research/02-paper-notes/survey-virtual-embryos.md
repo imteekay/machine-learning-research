@@ -36,7 +36,7 @@ Abstract-level only; see the research summary.
 
 ## 8. Related work
 
-[Virtual yeast](./survey-virtual-yeast.md), [E6.4 rollouts](../04-experiments/E6.4-multistep-rollouts/README.md).
+[Virtual yeast](./survey-virtual-yeast.md), [E6.4 rollouts](../04-experiments/closed-loop-and-translation/E6.4-multistep-rollouts/README.md).
 
 ## Resources
 

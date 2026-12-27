@@ -4,7 +4,7 @@
 
 Conventions: **(paper)** = stated in the abstract; **(press)** = stated in news or sponsor coverage, not checked against the full paper; **(my take)** = my own inference.
 
-- **Roadmap phase(s)**: not a virtual-cell paper; sets expectations for the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+- **Roadmap phase(s)**: not a virtual-cell paper; sets expectations for the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 - **Status**: skimmed (search-result excerpts of the abstract and coverage; full text and supplement not read)
 - **Read on**: 2026-12-26
 
@@ -35,4 +35,4 @@ Conventions: **(paper)** = stated in the abstract; **(press)** = stated in news 
 - Context for the early-stage expectation in the diagnostic proposal: detection of more cancers did not translate into fewer late-stage diagnoses within follow-up.
 - No experiment depends on it; it motivates reporting sensitivity by stage and positive predictive value at a stated prevalence.
 
-Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+Proposal: [multimodal-diagnostic-proposal.md](../00-plan/proposals/multimodal-diagnostic/proposal.md).

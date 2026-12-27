@@ -51,7 +51,7 @@ A global causal model for a tissue context (one per tissue or disease state); th
 
 ## 7. Relevance to my research
 
-- It is the spatial counterpart to the abstract-SCM tests in [E4.9](../04-experiments/E4.9-causal-graph-edit-validation/README.md) and [cellens](cellens.md): a model counterfactual that needs independent outcomes to be believed. The Perturb-map knockout lesions are one such outcome and are already covered by [E5.2](../04-experiments/README.md). **(my take)**
+- It is the spatial counterpart to the abstract-SCM tests in [E4.9](../04-experiments/perturbation-and-causality/E4.9-causal-graph-edit-validation/README.md) and [cellens](cellens.md): a model counterfactual that needs independent outcomes to be believed. The Perturb-map knockout lesions are one such outcome and are already covered by [E5.2](../04-experiments/README.md). **(my take)**
 - Hypothesis worth testing **(my take, untested)**: **H-a**, the Tgfbr2 and Jak2 predictions are matched by a baseline that predicts the observed KP-vs-neighbour expression change (no causal model). Null: Celcomen is better. Needs Perturb-map data and the model, not run.
 
 ## 8. Related work

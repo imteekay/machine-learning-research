@@ -50,7 +50,7 @@ Not applicable.
 
 ## 7. Relevance to my research
 
-- Hypotheses worth testing: *prediction error on unseen perturbations grows with the distance of the perturbation to the nearest training perturbation (a positivity proxy)*; testable on the [E0.4](../04-experiments/E0.4-minimal-virtual-cell/README.md) harness.
+- Hypotheses worth testing: *prediction error on unseen perturbations grows with the distance of the perturbation to the nearest training perturbation (a positivity proxy)*; testable on the [E0.4](../04-experiments/perturbation-and-causality/E0.4-minimal-virtual-cell/README.md) harness.
 - Phase 6: write each in-silico trial as a target-trial protocol before running it.
 
 ## 8. Related work

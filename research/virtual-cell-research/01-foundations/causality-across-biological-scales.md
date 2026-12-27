@@ -79,7 +79,7 @@ Sources: post 2; [perturbation-and-causality.md](./perturbation-and-causality.md
 
 **Why it matters for the virtual cell.** These predict where a model should look good in-distribution and fail out of distribution: new contexts, new tissues, long horizons. They are testable (section 8).
 
-Sources: related existing evidence in the repo: context conditioning in [E4.1](../04-experiments/E4.1-context-conditioned-perturbation/README.md), bystander effects in [E5.2](../04-experiments/E5.2-bystander-effects/README.md), multi-step rollouts in [E6.4](../04-experiments/E6.4-multistep-rollouts/README.md).
+Sources: related existing evidence in the repo: context conditioning in [E4.1](../04-experiments/perturbation-and-causality/E4.1-context-conditioned-perturbation/README.md), bystander effects in [E5.2](../04-experiments/spatial-and-tissue/E5.2-bystander-effects/README.md), multi-step rollouts in [E6.4](../04-experiments/closed-loop-and-translation/E6.4-multistep-rollouts/README.md).
 
 ---
 
@@ -90,7 +90,7 @@ Sources: related existing evidence in the repo: context conditioning in [E4.1](.
 - **State at more than one level.** Cell state plus a tissue/niche context vector (see [multimodal-and-spatial.md](./multimodal-and-spatial.md)), and where available a molecular layer (protein, ATAC; see [multi-omics-integration.md](./multi-omics-integration.md)).
 - **Cross-scale evaluation.** Score predictions at more than one level (gene-level response, cell-state shift, tissue-level composition), because a model can be right at one and wrong at another.
 - **Dynamics.** Prefer time-resolved data and rollouts where possible; snapshot-only training cannot distinguish a loop from a one-way chain.
-- **Caution on LLMs as "models of all biology."** The post-1 claim is a prediction, not a result. The related repo evidence ([E4.4](../04-experiments/E4.4-target-or-shortcut/README.md), mean baselines beating models) suggests the bar is empirical, not conceptual.
+- **Caution on LLMs as "models of all biology."** The post-1 claim is a prediction, not a result. The related repo evidence ([E4.4](../04-experiments/perturbation-and-causality/E4.4-target-or-shortcut/README.md), mean baselines beating models) suggests the bar is empirical, not conceptual.
 
 **Why it matters for the virtual cell.** It converts a philosophical claim into design requirements that can be tested and rejected.
 
@@ -117,6 +117,6 @@ These are proposals, not yet in [roadmap.md](../00-plan/roadmap.md) and with no 
 | E6.8 | Dynamics and loops (3, 4) | on time-resolved data (e.g. a differentiation or reprogramming time course), a model with the state at t-1 and t plus a regulator-feedback term predicts t+1 better than a one-way (regulator → target) model | equal error once matched on parameters; no feedback term helps |
 | E4.8 | Context-dependent effects (5) | for the same knockouts measured in two or more cell lines in a large Perturb-seq resource, the effect correlation between lines is lower than within-line replicate correlation by more than noise, and a context-conditioned model beats the pooled mean on the disagreeing subset | cross-line correlation matches replicate correlation (no context dependence), or conditioning does not help |
 | E2.7 | Compensation (5) | genes with strong homeostatic feedback (annotated negative autoregulators) show smaller cell-level responses to their own knockdown than matched non-feedback genes at equal knockdown efficiency | equal response sizes after matching knockdown efficiency |
-| E0.6 | Cross-scale scoring (6) | model rankings on gene-level metrics differ from rankings on a cell-state or pathway-level metric for at least some baseline/model pairs, using existing results from [E4.3](../04-experiments/E4.3-distributional-drug-response/README.md) and [E4.4](../04-experiments/E4.4-target-or-shortcut/README.md) | identical rankings across scales (cheap check, no new training) |
+| E0.6 | Cross-scale scoring (6) | model rankings on gene-level metrics differ from rankings on a cell-state or pathway-level metric for at least some baseline/model pairs, using existing results from [E4.3](../04-experiments/perturbation-and-causality/E4.3-distributional-drug-response/README.md) and [E4.4](../04-experiments/perturbation-and-causality/E4.4-target-or-shortcut/README.md) | identical rankings across scales (cheap check, no new training) |
 
 Pick order: E0.6 is a cheap reanalysis; E5.5 and E6.8 cover the least-tested domains; E4.8 and E2.7 reuse data already in [03-data/datasets.md](../03-data/datasets.md) where possible (check availability before committing).

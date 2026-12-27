@@ -34,7 +34,7 @@ As above.
 
 ## 7. Relevance to my research
 
-- Baseline/related work for [E5.1](../04-experiments/E5.1-niche-context/README.md) and E5.2.
+- Baseline/related work for [E5.1](../04-experiments/spatial-and-tissue/E5.1-niche-context/README.md) and E5.2.
 - Hypotheses worth testing: *the niche-gain term is larger at tissue borders than in homogeneous interiors* (the PhD hypothesis).
 
 ## 8. Related work

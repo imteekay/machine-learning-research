@@ -4,7 +4,7 @@
 
 Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo; **(my take)** = my own inference, not the authors' claim.
 
-- **Roadmap phase(s)**: not a virtual-cell paper; feeds the diagnostic proposal ([multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md)).
+- **Roadmap phase(s)**: not a virtual-cell paper; feeds the diagnostic proposal ([multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md)).
 - **Status**: read (full text via a summarizer; supplementary Table 1 not accessed; repo README read, not run)
 - **Read on**: 2026-12-17
 
@@ -49,7 +49,7 @@ End-to-end cancer detection from raw reads without feature engineering (size pro
 
 ## 7. Relevance to the multimodal diagnostic proposal
 
-See the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+See the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **FW2 (sequence encoder)**: direct precedent and baseline; also the cautionary tale: any read-level encoder must be tested with cohort holdout and read-count scaling (10k-20k reads plateau).
 - **E1**: its random 50/50 split vs held-out cohort is exactly the contrast E1 should quantify using the same public data (EGAS00001003409, PRJNA574555, PRJNA360288).

@@ -4,7 +4,7 @@
 
 Conventions: **(paper)** = stated in the paper; **(code)** = read from the repo; **(my take)** = my own inference, not the authors' claim.
 
-- **Roadmap phase(s)**: not a virtual-cell paper; feeds the diagnostic proposal ([multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md)).
+- **Roadmap phase(s)**: not a virtual-cell paper; feeds the diagnostic proposal ([multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md)).
 - **Status**: read (full text read through the Methods and data statement; the final ~25k characters of the PMC page, including any prospective K-DETEK details and funding/competing-interest text, were not read; repo not opened)
 - **Read on**: 2026-12-17
 
@@ -53,7 +53,7 @@ Multi-cancer early detection and localization from a single low-cost plasma assa
 
 ## 7. Relevance to the multimodal diagnostic proposal
 
-See the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+See the [multimodal diagnostic proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **E1 (single-modality benchmark / cohort holdout)**: gives the per-feature AUC table to reproduce (EM 0.90 down to SHORT 0.71) and shows what a random-split "validation" looks like, which E1 should replace with center holdout.
 - **E2 (fusion)**: best published example in this set of late fusion (stacking) beating early fusion (concatenation) by 0.05 AUC; a direct baseline for learned fusion.

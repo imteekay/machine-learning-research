@@ -45,7 +45,7 @@ Patients with vague symptoms (fatigue, weight loss, unexplained pain) go through
 
 ## 7. Relevance to the multimodal diagnostic proposal
 
-See [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic-proposal.md).
+See [multimodal-diagnostic-proposal](../00-plan/proposals/multimodal-diagnostic/proposal.md).
 
 - **E1**: a template for cohort holdout (train centre A, test centre B) with pre-analytic differences, and for choosing a symptomatic-control design instead of healthy controls.
 - **E4**: informs transfer across centres (AUC held at 0.82 across hospitals), but not across cancer types (no per-type results).
