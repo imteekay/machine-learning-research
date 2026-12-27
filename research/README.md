@@ -110,6 +110,7 @@
 
 - [Towards Performance Insights and Optimizations in TypeScript](./my-proposal)
 - [Healthcare Machine Learning Research](./healthcare-ml-research)
+- [Medicine Research: healthcare, biotech and medicine](./medicine-research)
 - [RecSys & Search Ranking Research](./recsys-search-ranking-research)
 - [Machine Learning Research](https://github.com/imteekay/machine-learning-research)
 
