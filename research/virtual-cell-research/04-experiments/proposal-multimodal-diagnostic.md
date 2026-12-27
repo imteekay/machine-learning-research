@@ -2,11 +2,10 @@
 
 Proposal: [proposal.md](../00-plan/proposals/multimodal-diagnostic/proposal.md). **Question.** Does combining paired cfDNA views beat the best single view in a new cohort, and what does the fusion model encode and use?
 
-Roles: **core** (tests the proposal's own question), **supporting** (evidence or method the proposal relies on), **prerequisite** (harness or baseline). One experiment can appear in several proposals; its single home is its domain folder.
+Roles: **core** (tests the proposal's own question), **supporting** (evidence or method the proposal relies on), **prerequisite** (harness or baseline). Synthetic-only work (S0, the planted-signal protocol check) lives in [05-synthetic-sandbox](../05-synthetic-sandbox/S0-cfdna-planted-signal/) and is not listed as evidence here. One experiment can appear in several proposals; its single home is its domain folder.
 
 | Role | Experiment | Domain | What it contributes | Status |
 |---|---|---|---|---|
-| core | [D0](./cfdna-diagnostics/D0-cfdna-planted-signal/) | cfdna-diagnostics | Validates the shared protocol (reversed batch, thresholds on training negatives, realized specificity), detection limits, fusion conditions, and the E3 ablation recipe on a planted signal. Proposal E0. | done (H1–H3 supported, H4 not supported at N=600; synthetic) |
 | supporting | [E2.5](./measurement-and-batch-effects/E2.5-zero-shot-batch-leakage/) | measurement-and-batch-effects | Template for testing whether technical batch survives in an embedding. | done (H rejected) |
 | supporting | [E1.1](./measurement-and-batch-effects/E1.1-integration-without-erasing-disease/) | measurement-and-batch-effects | Shows integration can erase a real disease signal: the signal-versus-batch trade-off behind the shortcut controls. | done (minimal) |
 | supporting | [E4.4](./perturbation-and-causality/E4.4-target-or-shortcut/) | perturbation-and-causality | Target-or-shortcut evaluation design (shuffled and centered controls). | done (H supported, small effect) |
@@ -23,4 +22,4 @@ Roles: **core** (tests the proposal's own question), **supporting** (evidence or
 - Proposal E2: fusion on real paired views (not started).
 - Proposal E3: interpretability on a real fusion model, with the N check D0 asks for (not started).
 - Proposal E4: leave-one-cancer-type-out transfer (not started).
-- Semi-synthetic version of D0: inject the planted signal into real healthy cfDNA (not started).
+- Semi-synthetic version of S0 (formerly D0): inject the planted signal into real healthy cfDNA (not started).

@@ -15,6 +15,13 @@ Entry format:
 
 ---
 
+## 2026-12-27: Synthetic sandbox for the multimodal-diagnostic data types
+
+- **Did**: created [05-synthetic-sandbox](./05-synthetic-sandbox/) (all content labeled SYNTHETIC, not evidence) and moved D0 there as S0. Built [S1](./05-synthetic-sandbox/S1-data-types-gallery/) (generators and figures for fragment lengths, end motifs, bin coverage/CNV, methylation counts vs beta, cfRNA, protein) and [S2](./05-synthetic-sandbox/S2-cohort-confounding-tour/) (mock profiles of Zeng, FinaleDB, SPOT-MAS, Tao, Olink; PCA and shortcut ceiling).
+- **Learned**: (mock, pattern only) when controls come from other studies, study+age+depth alone predicts the label almost as well as the features; stage I-II tumor fractions are nearly invisible in each view.
+- **Open questions**: which normalization per view to use on real tables; whether real center effects are as strong as assumed.
+- **Next**: check real Zeng/SPOT-MAS table schemas against the S1/S2 mocks.
+
 ## 2026-12-27: Incorporated the public AIxBio beginner roadmap
 
 - **Did**: read the full Notion page (456 blocks, via its public page API, since the normal fetch returns an empty shell). Wrote [aixbio-roadmap-mapping](./01-foundations/aixbio-roadmap-mapping.md), six paper notes (five metadata-only because Nature returned 503 and bioRxiv 429; Crossref supplied the citation data), an optional from-scratch ladder in Phase 0, an optional GPT-2 reimplementation before E2.1, a Phase 6 "generate and design" reading group, two drills (P0-5, P0-6) and two craft-doc patterns.
@@ -33,7 +40,7 @@ Entry format:
 
 ## 2026-12-26: D0, synthetic cfDNA experiment (planted tumor signal, reversed batch)
 
-- **Did**: built and ran [D0](./04-experiments/cfdna-diagnostics/D0-cfdna-planted-signal/README.md), the fully synthetic version of the diagnostic proposal's E0: three simulated cfDNA views (fragment lengths, methylation, copy number), a planted tumor signal at known tumor fraction, an injected batch effect, training with label–batch confounding and a reversed test. 20 simulated worlds, thresholds pre-registered, generator constants calibrated on separate pilot seeds.
+- **Did**: built and ran [D0](./05-synthetic-sandbox/S0-cfdna-planted-signal/README.md), the fully synthetic version of the diagnostic proposal's E0: three simulated cfDNA views (fragment lengths, methylation, copy number), a planted tumor signal at known tumor fraction, an injected batch effect, training with label–batch confounding and a reversed test. 20 simulated worlds, thresholds pre-registered, generator constants calibrated on separate pilot seeds.
 - **Learned**: H1 (reversed-batch test), H2 (detection limits, about 1% tumor fraction, one decade wide) and H3 (fusion, stacking only; gain +0.077 AUC near 1% and shrinking to +0.016 when view errors are correlated) were supported. H4 (interpretability tools) was not supported at N = 600: group ablation flags a used shortcut but confirms the planted tumor features in only 35% of worlds (80% at N = 3000, exploratory), and single-feature attribution does worse than chance under redundancy. Realized specificity falls to 0.9% on the reversed test while sensitivity can look acceptable, and an independent test is also inflated when the training set is confounded. Tumor and constants are synthetic assumptions.
 - **Open questions**: does the reversed-test gap survive when the planted signal is injected into real healthy cfDNA (FinaleDB)? What N do the real cohorts need for the E3 ablation check?
 - **Next**: add realized specificity and a reversed or unconfounded reference to the shared protocol; restrict E3 claims to group-level ablation with random-group nulls and a power check; semi-synthetic version before E1.

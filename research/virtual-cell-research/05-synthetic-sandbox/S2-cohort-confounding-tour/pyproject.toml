@@ -1,0 +1,13 @@
+[project]
+name = "cohort-tour"
+version = "0.1.0"
+description = "S2: SYNTHETIC tour of dataset profiles and how center/batch/depth dominate PCA (learning only)."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = ["data-gallery", "numpy>=2.0", "pandas>=2.2", "matplotlib>=3.9", "scikit-learn>=1.5", "tabulate"]
+
+[tool.uv.sources]
+data-gallery = { path = "../S1-data-types-gallery", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8.0"]

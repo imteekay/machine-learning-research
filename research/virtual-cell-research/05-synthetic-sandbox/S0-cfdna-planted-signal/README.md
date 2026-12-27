@@ -1,6 +1,9 @@
 # D0: Can the protocol tell a planted tumor signal from an injected batch shortcut? (synthetic cfDNA)
 
-- **Roadmap phase**: diagnostic proposal, Track 1, experiment E0 ([proposal](../../../00-plan/proposals/multimodal-diagnostic/proposal.md), [walkthrough](../../../00-plan/proposals/multimodal-diagnostic/core-experiments.md)). Named `D0` here because `E0.x` IDs belong to the virtual-cell roadmap.
+> **SYNTHETIC / MOCK. For learning only.** Everything below is generated data with assumed constants. It validates a measuring instrument; it is not evidence about cancer biology. Formerly `D0` (moved here from `04-experiments/cfdna-diagnostics/`).
+
+
+- **Roadmap phase**: diagnostic proposal, Track 1, experiment E0 ([proposal](../../00-plan/proposals/multimodal-diagnostic/proposal.md), [walkthrough](../../00-plan/proposals/multimodal-diagnostic/core-experiments.md)). Named `D0` here because `E0.x` IDs belong to the virtual-cell roadmap.
 - **Status**: done (fully synthetic; no external data)
 - **Started / finished**: 2026-12-26 / 2026-12-26
 

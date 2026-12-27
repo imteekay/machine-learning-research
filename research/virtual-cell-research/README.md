@@ -18,6 +18,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | [`02-paper-notes/`](./02-paper-notes/) | One note per paper. Start from [`_template.md`](./02-paper-notes/_template.md) |
 | [`03-data/`](./03-data/) | Dataset catalogue and notes on data access and preprocessing |
 | [`04-experiments/`](./04-experiments/) | One file per experiment (`E<id>-<slug>/`). Start from [`_template.md`](./04-experiments/_template.md) |
+| [`05-synthetic-sandbox/`](./05-synthetic-sandbox/) | **Synthetic / mock** data for learning what data types look like. Not evidence; kept apart from `04-experiments/` |
 | [`papers/`](./papers/) | Source PDFs. Each one should have a matching note in `02-paper-notes/` |
 | [`glyph-mini/`](./04-experiments/interpretability/E2.3a-glyph-mini-sae-concept-discovery/) | Minimal PoC of [Glyph](./02-paper-notes/glyph.md) (SAE concepts → association → replication → DML), with tests. Python package (uv) |
 | [`research-log.md`](./research-log.md) | Dated log of progress, findings and next steps, newest first |

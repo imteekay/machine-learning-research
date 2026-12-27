@@ -1,6 +1,6 @@
 # 04-experiments
 
-Experiments are grouped by **domain** (what they study). Each experiment folder keeps its roadmap ID (`E<phase>.<n>`, or `D0` for the diagnostic line) and holds the pre-registered write-up (`README.md`), code notes (`CODE.md`) and the runnable package (`src/`, `scripts/`, `tests/`, `results/`, `pyproject.toml`). To see the evidence behind a given research proposal, start from the `proposal-*.md` files in this folder.
+Experiments are grouped by **domain** (what they study). Each experiment folder keeps its roadmap ID (`E<phase>.<n>`) and holds the pre-registered write-up (`README.md`), code notes (`CODE.md`) and the runnable package (`src/`, `scripts/`, `tests/`, `results/`, `pyproject.toml`). To see the evidence behind a given research proposal, start from the `proposal-*.md` files in this folder.
 
 ## Domains
 
@@ -13,13 +13,12 @@ Experiments are grouped by **domain** (what they study). Each experiment folder 
 | [Perturbation and causality](./perturbation-and-causality/) | E0.2, E0.4, E0.5, E4.1, E4.3, E4.4, E4.5, E4.6, E4.7, E4.8, E4.9 | Can models predict responses to unseen knockouts, drugs and contexts better than a mean-shift baseline, and are they learning the target or a shortcut? |
 | [Spatial and tissue](./spatial-and-tissue/) | E5.1, E5.2, E5.3, E5.4, E5.5 | Does tissue context (niches, neighbours, marker panels) add information beyond the cell, and does it generalize to unseen tissue? |
 | [Closed loop and translation](./closed-loop-and-translation/) | E6.1, E6.2, E6.3, E6.4, E6.5, E6.7 | Can virtual-cell outputs guide experiments (active learning, screens) and add clinical value at the patient level? |
-| [cfDNA diagnostics](./cfdna-diagnostics/) | D0 | Do the evaluation protocol and interpretability tools recover a planted signal and expose a batch shortcut in blood-based cancer detection? |
 
 ## Proposals
 
 | Proposal | Experiments |
 |---|---|
-| [Multimodal blood-based models for early cancer detection](./proposal-multimodal-diagnostic.md) | D0, E2.5, E1.1, E4.4, E4.6, E4.7, E2.3, E2.3a, E1.3, E6.1 |
+| [Multimodal blood-based models for early cancer detection](./proposal-multimodal-diagnostic.md) | E2.5, E1.1, E4.4, E4.6, E4.7, E2.3, E2.3a, E1.3, E6.1 |
 | [Learning cellular perturbation responses across contexts](./proposal-causal.md) | E4.7, E4.4, E4.6, E4.8, E4.3, E4.5, E4.1, E4.9, E0.4, E0.5, E0.2, E1.3 |
 | [What must a cell model encode to understand biology, and does it transfer?](./proposal-unified.md) | E0.4, E4.7, E4.1, E4.6, E4.4, E2.1, E2.2, E2.4, E2.6, E2.3, E2.3a, E4.9, E1.1, E1.3 |
 | [Multiomics virtual cell](./proposal-multiomics.md) | E3.1, E3.2, E3.3, E3.4, E4.1, E2.1, E2.2, E1.1 |
@@ -28,7 +27,6 @@ Experiments are grouped by **domain** (what they study). Each experiment folder 
 
 | Domain | multimodal-diagnostic | causal | unified | multiomics |
 |---|---|---|---|---|
-| [cfdna-diagnostics](./cfdna-diagnostics/) | 1 |  |  |  |
 | [closed-loop-and-translation](./closed-loop-and-translation/) | 1 |  |  |  |
 | [foundation-models](./foundation-models/) |  |  | 4 | 2 |
 | [interpretability](./interpretability/) | 2 |  | 2 |  |
@@ -40,6 +38,7 @@ Not yet linked to a proposal: [E5.1](./spatial-and-tissue/E5.1-niche-context/), 
 
 ## Also here
 
+- [`../05-synthetic-sandbox/`](../05-synthetic-sandbox/): **synthetic / mock** work for building intuition about data (including S0, formerly D0). Kept out of this tree on purpose: nothing there is evidence.
 - [`LEARNINGS.md`](./LEARNINGS.md): cross-experiment findings, grouped by topic.
 - [`_template.md`](./_template.md): template for a new experiment write-up.
 - [`_paper-selection/`](./_paper-selection/): paper ranking used to choose experiments.
