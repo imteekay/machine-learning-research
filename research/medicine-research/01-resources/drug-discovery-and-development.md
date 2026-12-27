@@ -133,6 +133,8 @@ Web sources added (those linked above, plus these), all accessed 2026-12-27:
 | [FDA draft guidance on AI for regulatory decisions, 2025-01](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological) | primary, regulator | Risk-based credibility framework; the page opened still shows draft |
 | [FDA-EMA good AI practice principles](https://www.ema.europa.eu/en/documents/other/guiding-principles-good-ai-practice-drug-development_en.pdf) | primary, **PDF not readable** | Ten principles, January 2026 (from search results) |
 
+See also [medical breakthroughs 2024-2026](./medical-breakthroughs.md): the 2026 round-up says almost every drug in it was developed before the recent AI advances (context for P3 and P6).
+
 **Still missing:** primary sources on programs that failed or were dropped (Recursion REC-994, BenevolentAI BEN-2293, Exscientia DSP-1181 appeared only in search summaries; verify before use), deal values versus milestones actually paid, and cost per approval.
 
 ## Claims worth testing

@@ -26,6 +26,7 @@ The value offered is **researched curation** and **original thinking** that help
 | [drug-discovery-and-development.md](./01-resources/drug-discovery-and-development.md) | Drug pipeline, clinical evidence | P3, P6 |
 | [biology-foundations-and-virtual-cell.md](./01-resources/biology-foundations-and-virtual-cell.md) | Learning path, virtual cell | P1, P2 |
 | [business-regulation-and-failures.md](./01-resources/business-regulation-and-failures.md) | Regulation, payment, business models, failures | P8, P9, P6 |
+| [medical-breakthroughs.md](./01-resources/medical-breakthroughs.md) | Annual breakthroughs 2024-2026, approvals, null results | P3, P6, P7, P8 |
 
 ## Related research hubs
 

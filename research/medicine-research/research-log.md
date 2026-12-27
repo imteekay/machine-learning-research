@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 2026-12-27: medical breakthroughs round-ups added
+
+- Added [medical-breakthroughs.md](./01-resources/medical-breakthroughs.md) from Saloni Dattani's 2024, 2025 and 2026 posts.
+- For P3/P6: the 2026 post says almost every drug in it predates the recent AI advances.
+- A 2025 highlight (meningococcal B vaccine against gonorrhoea) failed its randomized trial.
+- Checked against abstracts or FDA: daraxonrasib, intismeran, bulevirtide, VERVE-102, olezarsen, teclistamab + daratumumab, the gonorrhoea and pelacarsen trials. Other numbers were not checked.
+
 ## 2026-12-27: hub created
 
 **Done**
