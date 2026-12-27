@@ -31,11 +31,13 @@ Obs.: um paper de 2025 em Nature Immunology (durabilidade de anticorpos) aparece
 >
 > Prezado Prof. Helder Nakaya,
 >
-> Meu nome é Leandro [sobrenome]. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e participo do processo seletivo do Programa Interunidades em Bioinformática da USP (1º semestre de 2027). Escrevo para saber se o senhor tem interesse e disponibilidade para orientar novos alunos de mestrado neste ciclo.
+> Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e trabalho como data scientist no QuintoAndar. Fui aprovado no processo seletivo do Programa Interunidades em Bioinformática da USP (ingresso em 2027) e estou à procura de orientador. Pretendo conciliar o trabalho com o mestrado e a pesquisa.
+>
+> Escrevo para saber se o senhor tem interesse e disponibilidade para orientar novos alunos de mestrado neste ciclo.
 >
 > Meu interesse é em modelos de célula virtual que prevejam respostas a perturbações. Admiro a abordagem de biologia de sistemas do seu grupo, como o trabalho sobre predição da imunogenicidade da vacina de febre amarela (Nature Immunology, 2008), e vi no seu perfil da FAPESP projetos com transcriptômica de célula única e espacial. A pergunta que gostaria de explorar é se modelos de previsão de perturbações em células imunes generalizam para doadores e coortes novos, e quando um modelo simples já basta.
 >
 > Começaria com dados públicos, mas teria muito interesse em saber se o grupo tem dados ou questões nessa direção. Poderíamos conversar por 20 minutos? Seguem meu [CV/Lattes] e [GitHub].
 >
 > Atenciosamente,
-> Leandro [sobrenome]
+> Leandro Kinoshita

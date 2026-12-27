@@ -75,15 +75,15 @@ Baseado só nos títulos das ~60 entradas do período no Scholar (com duplicatas
 
 ## Rascunho de e-mail (tese de diagnóstico; derivar da mensagem-base do [README](README.md))
 
-> **Assunto:** Mestrado em Bioinformática (USP) — Sinal biológico vs. confundidores em modelos multimodais de detecção precoce de câncer
+> **Assunto:** Mestrado em Bioinformática (USP): oncologia de precisão e rigor estatístico
 >
 > Prezado Prof. André Fujita,
 >
-> Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e estou me preparando para ingressar no Programa Interunidades em Bioinformática da USP (2027). Escrevo para saber se o senhor terá disponibilidade para orientar novos alunos de mestrado neste ciclo.
+> Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e trabalho como data scientist no QuintoAndar. Fui aprovado no processo seletivo do Programa Interunidades em Bioinformática da USP (ingresso em 2027) e estou à procura de orientador. Pretendo conciliar o trabalho com o mestrado e a pesquisa.
 >
-> Acompanho seu trabalho em rigor estatístico e inferência causal em sistemas biológicos. Meu interesse é investigar, em detecção precoce de câncer a partir de DNA livre no sangue (cfDNA), **se modelos multimodais aprendem biologia tumoral ou se apoiam em atalhos de lote, centro e idade**, e se fusão neural e encoders congelados agregam algo além de baselines clássicos e da fração tumoral no regime de poucos pacientes. O projeto tem duas frentes: (1) simulações com sinal tumoral plantado e efeito de lote invertido no teste, para calibrar limites de detecção e auditorias; e (2) testes de intervenção nas representações internas (além de decodificação) em coortes públicas retidas.
+> Escrevo para saber se o senhor terá disponibilidade para orientar novos alunos de mestrado neste ciclo.
 >
-> O núcleo roda em dados públicos; um parceiro hospitalar seria opcional. Notei que suas publicações recentes concentram-se em estatística de grafos e séries temporais, e gostaria de ouvir se esse recorte em rigor estatístico e causalidade aplicada a dados biomédicos faz sentido para o seu grupo hoje, e se o senhor conhece colaboradores com dados de cfDNA.
+> Acompanho seu trabalho em estatística e inferência causal em sistemas biológicos. Meu interesse é em oncologia de precisão, especialmente em distinguir quando um modelo aprende biologia e quando se apoia em atalhos dos dados. Um exemplo que venho estudando é a detecção precoce de câncer a partir de DNA livre no sangue (cfDNA). Notei que suas publicações recentes se concentram em estatística de grafos e séries temporais, e gostaria de ouvir se esse tema faz sentido para o seu grupo hoje. Ainda não quero fechar o projeto: gostaria de planejar o mestrado em conjunto com o orientador, considerando as linhas e os dados do grupo.
 >
 > Teria 20 minutos para uma conversa, presencial no IME ou online? Seguem meu [CV/Lattes] e [GitHub].
 >
@@ -96,7 +96,9 @@ Baseado só nos títulos das ~60 entradas do período no Scholar (com duplicatas
 >
 > Prezado Prof. André Fujita,
 >
-> Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e participo do processo seletivo do Programa Interunidades em Bioinformática da USP (1º semestre de 2027). Escrevo para saber se o senhor tem interesse e disponibilidade para orientar novos alunos de mestrado neste ciclo.
+> Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e trabalho como data scientist no QuintoAndar. Fui aprovado no processo seletivo do Programa Interunidades em Bioinformática da USP (ingresso em 2027) e estou à procura de orientador. Pretendo conciliar o trabalho com o mestrado e a pesquisa.
+>
+> Escrevo para saber se o senhor tem interesse e disponibilidade para orientar novos alunos de mestrado neste ciclo.
 >
 > Meu interesse é em modelos de célula virtual que prevejam o efeito de perturbações. Li seu trabalho de inferência de redes regulatórias com VAR esparso (BMC Systems Biology, 2007) e seus testes estatísticos para comparar redes (por exemplo, BioNetStat, 2019). A pergunta que gostaria de explorar é: em simulações com GRN conhecida, modelos amortizados de inferência causal e modelos fundacionais recuperam a estrutura regulatória sob mudança de distribuição melhor do que métodos como VAR/Granger? A ideia é comparar com baselines estatísticos fortes, e um resultado nulo também seria informativo.
 >

@@ -33,15 +33,15 @@ Fonte: OpenAlex (A5031035695). O perfil é contaminado por homônimos (ex.: bovi
 
 ## Rascunho de e-mail (tese de diagnóstico; derivar da mensagem-base do [README](../README.md))
 
-> **Assunto:** Mestrado em Bioinformática (USP) — Efeitos de centro e lote em modelos de detecção precoce de câncer com poucos pacientes
+> **Assunto:** Mestrado em Bioinformática (USP): coorientação em oncologia de precisão
 >
 > Prezada Profa. Júlia Soler,
 >
-> Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e estou me preparando para ingressar no Programa Interunidades em Bioinformática da USP (2027). Escrevo para saber se a senhora teria disponibilidade para uma conversa sobre possível coorientação ou colaboração metodológica neste ciclo.
+> Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e trabalho como data scientist no QuintoAndar. Fui aprovado no processo seletivo do Programa Interunidades em Bioinformática da USP (ingresso em 2027) e estou à procura de orientador. Pretendo conciliar o trabalho com o mestrado e a pesquisa.
 >
-> Conheço seu trabalho em genética estatística e modelos mistos em coortes brasileiras. Estou estruturando um projeto de mestrado sobre **avaliação rigorosa de modelos multimodais para detecção precoce de câncer a partir de DNA livre no sangue (cfDNA)**. Um desafio estatístico central é que há poucos pacientes e poucos centros independentes, e efeitos de lote e centro confundem o sinal tumoral. Gostaria de discutir como tratar centro e lote como efeitos aleatórios e decompor a variância entre coortes, para saber o que um resultado fora do centro de treino realmente diz.
+> Escrevo para saber se a senhora teria disponibilidade para uma conversa sobre possível coorientação ou colaboração metodológica neste ciclo.
 >
-> O núcleo do projeto roda em dados públicos; a pergunta sobre o que o grupo ou colaboradores conhecidos já têm com cfDNA fica para a conversa.
+> Conheço seu trabalho em genética estatística e modelos mistos em coortes brasileiras. Meu interesse é em oncologia de precisão, por exemplo a detecção precoce de câncer a partir de DNA livre no sangue (cfDNA), em que há poucos pacientes e centros e a modelagem estatística da variação entre eles pesa muito. Ainda não quero fechar o projeto: gostaria de planejar o mestrado em conjunto com o orientador, considerando as linhas e os dados do grupo.
 >
 > Teria 20 minutos, presencial no IME ou online? Seguem meu [CV/Lattes] e [GitHub].
 >
@@ -54,7 +54,9 @@ Fonte: OpenAlex (A5031035695). O perfil é contaminado por homônimos (ex.: bovi
 >
 > Prezada Profa. Júlia Soler,
 >
-> Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e participo do processo seletivo do Programa Interunidades em Bioinformática da USP (1º semestre de 2027). Escrevo para saber se a senhora tem disponibilidade para orientar, ou para discutir uma possível coorientação, neste ciclo.
+> Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e trabalho como data scientist no QuintoAndar. Fui aprovado no processo seletivo do Programa Interunidades em Bioinformática da USP (ingresso em 2027) e estou à procura de orientador. Pretendo conciliar o trabalho com o mestrado e a pesquisa.
+>
+> Escrevo para saber se a senhora tem disponibilidade para orientar, ou para discutir uma possível coorientação, neste ciclo.
 >
 > Meu tema é a previsão de como células respondem a perturbações genéticas e químicas em contextos novos, como doadores não vistos. O problema central é estatístico: há poucos doadores independentes, e milhares de células não substituem réplicas. Quero decompor a resposta em efeito conservado, interação contexto×intervenção e ruído de forma inferencial, por exemplo com modelos mistos e doador como efeito aleatório. Conheço seu trabalho de herdabilidade na coorte Baependi (BMC Medical Genetics, 2008) e o estudo comparativo de algoritmos para aprender redes causais genótipo-fenótipo, com Ribeiro e Fujita, e vejo ali uma base metodológica próxima.
 >

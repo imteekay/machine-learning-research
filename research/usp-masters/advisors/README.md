@@ -75,13 +75,20 @@ Referência: `research/virtual-cell-research/00-plan/proposals/multimodal-diagno
 
 ### Mensagem-base (fonte única dos e-mails)
 
-Todo e-mail de contato deve derivar destes pontos, sem acrescentar promessas:
+Todo e-mail de contato deve derivar destes pontos, sem acrescentar promessas.
 
-1. **Pergunta:** modelos multimodais sobre visões do cfDNA (metilação, fragmentação, end motifs, nucleossomos, CNV) detectam câncer precoce melhor que a melhor visão única, variáveis clínicas e a fração tumoral, **em coortes retidas**, e o que eles usam é biologia tumoral ou atalho (lote, centro, idade)?
-2. **Enquadramento:** a tese não constrói um novo modelo fundacional; testa criticamente o paradigma (fusão neural, encoders congelados) em regime de baixo N contra baselines clássicos. Resultado nulo é contribuição.
-3. **Dados:** o núcleo roda em dados públicos. Um parceiro hospitalar é um acelerador opcional (validação externa, controles benignos do mesmo protocolo), nunca no caminho crítico.
-4. **Pergunta-padrão a cada pessoa:** encaixe no programa e na linha; vaga em 2027; possibilidade de coorientação; e **o grupo ou um parceiro conhecido tem amostras de plasma ou dados de cfDNA já sequenciados ou digitalizados, e a quais dados poderiam realisticamente ajudar a ter acesso?**
-5. **Não prometer:** coorte garantida, vaga, expertise própria em cfDNA, ganho clínico. Não afirmar que a pessoa trabalha com cfDNA ou foundation models (nenhum perfil confirma).
+**No e-mail:**
+
+1. **Quem escreve:** aprovado no processo seletivo e à procura de orientador; data scientist no QuintoAndar, com intenção de conciliar o trabalho com o mestrado e a pesquisa.
+2. **Tom:** tema amplo (oncologia de precisão), com cfDNA como exemplo, e o plano do mestrado definido em conjunto com o orientador. Sem listar experimentos, baselines ou métricas.
+3. **Não prometer:** coorte garantida, vaga, expertise própria em cfDNA, ganho clínico. Não afirmar que a pessoa trabalha com cfDNA ou foundation models (nenhum perfil confirma).
+
+**Para a conversa (não para o e-mail):**
+
+4. **Pergunta:** modelos multimodais sobre visões do cfDNA (metilação, fragmentação, end motifs, nucleossomos, CNV) detectam câncer precoce melhor que a melhor visão única, variáveis clínicas e a fração tumoral, **em coortes retidas**, e o que eles usam é biologia tumoral ou atalho (lote, centro, idade)?
+5. **Enquadramento:** a tese não constrói um novo modelo fundacional; testa criticamente o paradigma (fusão neural, encoders congelados) em regime de baixo N contra baselines clássicos. Resultado nulo é contribuição.
+6. **Dados:** o núcleo roda em dados públicos. Um parceiro hospitalar é um acelerador opcional (validação externa, controles benignos do mesmo protocolo), nunca no caminho crítico.
+7. **Pergunta-padrão a cada pessoa:** encaixe no programa e na linha; vaga em 2027; possibilidade de coorientação; e **o grupo ou um parceiro conhecido tem amostras de plasma ou dados de cfDNA já sequenciados ou digitalizados, e a quais dados poderiam realisticamente ajudar a ter acesso?**
 
 ### Afinidade para a tese de diagnóstico (minha leitura de fontes públicas; interesse e disponibilidade reais não verificados)
 
@@ -109,7 +116,7 @@ Todo e-mail de contato deve derivar destes pontos, sem acrescentar promessas:
 
 ### Sequenciamento sugerido (a confirmar)
 
-1. Abrir pelo ângulo de **avaliação e interpretabilidade**, que todos conseguem discutir, e dizer que a parte molecular depende de dados públicos e de um parceiro opcional.
+1. Abrir pelo tema amplo (**oncologia de precisão**, com cfDNA como exemplo) e deixar avaliação, interpretabilidade e dados para a conversa.
 2. Escrever primeiro para **Chiavegatto** (avaliação entre coortes) e **Fujita** (E0 e E3); **Hashimoto** pelo gancho do INCT-OPTIT; **Soler** depois, como colaboradora metodológica, quando o orientador principal estiver definido. Essa ordem reflete só a leitura de páginas públicas.
 3. Procurar coorientação biológica e ponte hospitalar (Reis, Galante, Tojal da Silva) **depois** de ter um orientador principal, perguntando sobre dados já sequenciados em vez de coleta nova.
-4. Fazer a todos as perguntas do item 4 da mensagem-base.
+4. Fazer a todos as perguntas do item 7 da mensagem-base.

@@ -117,17 +117,17 @@ Perfil: 161 entradas, 1.721 citações (597 desde 2021), h-index 21 (14 desde 20
 
 ## Rascunho de e-mail
 
-> **Assunto:** Mestrado em Bioinformática (USP) — IA interpretável para detecção precoce de câncer (cfDNA) e oncologia de precisão
+> **Assunto:** Mestrado em Bioinformática (USP): IA para oncologia de precisão
 >
 > Prezado Prof. Ronaldo Hashimoto,
 >
-> Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e estou me preparando para ingressar no Programa Interunidades em Bioinformática da USP (2027). Escrevo para saber se o senhor terá disponibilidade para orientar novos alunos de mestrado neste ciclo.
+> Meu nome é Leandro Kinoshita. Sou bacharel em Ciência da Computação, com experiência em engenharia de software e ciência de dados, e trabalho como data scientist no QuintoAndar. Fui aprovado no processo seletivo do Programa Interunidades em Bioinformática da USP (ingresso em 2027) e estou à procura de orientador. Pretendo conciliar o trabalho com o mestrado e a pesquisa.
 >
-> Acompanho seu trabalho na interseção entre IA, biologia de sistemas e oncologia, especialmente o Módulo 5 do INCT-OPTIT (IA para diagnóstico e predição) e os trabalhos com modelos híbridos e identificabilidade em vias de sinalização. Meu interesse é testar, em detecção precoce de câncer a partir de DNA livre no sangue (cfDNA), se modelos multimodais agregam algo além de baselines clássicos e da fração tumoral em coortes retidas, e se o que eles usam é biologia tumoral ou atalhos de centro, lote e idade. O projeto começa por simulações com verdade conhecida e usa dados públicos, com avaliação entre coortes e interpretabilidade com intervenção, em vez de apenas decodificação.
+> Escrevo para saber se o senhor terá disponibilidade para orientar novos alunos de mestrado neste ciclo.
 >
-> Um parceiro hospitalar seria um acelerador opcional, não uma premissa. Gostaria de saber se um projeto desse tipo caberia na agenda do seu grupo e, se houver sinergia, se a rede do INCT-OPTIT poderia indicar um parceiro clínico ou um revisor biológico.
+> Acompanho seu trabalho na interseção entre IA, biologia de sistemas e oncologia, especialmente o Módulo 5 do INCT-OPTIT. Meu interesse é em IA interpretável para oncologia de precisão. Uma possibilidade é a detecção precoce de câncer a partir de DNA livre no sangue (cfDNA), mas quero entender como um projeto assim poderia se encaixar na agenda do grupo. Ainda não quero fechar o projeto: gostaria de planejar o mestrado em conjunto com o orientador, considerando as linhas e os dados do grupo.
 >
-> Teria 20 minutos para uma conversa, presencial no IME ou online? Seguem meu [CV/Lattes] e [GitHub].
+> Teria 20 minutos para uma conversa? Seguem meu [CV], [LinkedIn] e [GitHub].
 >
 > Muito obrigado pela atenção,
 > Leandro Kinoshita
