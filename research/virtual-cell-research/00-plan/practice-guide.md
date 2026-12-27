@@ -98,6 +98,8 @@ Examples: no simple baseline such as PCA plus logistic regression; cells from th
 | P0-2 | Derive the ELBO of a VAE with an NB decoder | Each term named, matches the paper |
 | P0-3 | Write energy distance in NumPy | Matches `pertpy` on a toy pair of populations |
 | P0-4 | Write a permutation test with matched random gene sets | Calibrated on null data (about 5% false positives at 0.05) |
+| P0-5 | (Optional) Write a two-layer MLP with backprop in NumPy, then the PyTorch twin. Predict the loss after 100 steps first | Gradients match `torch.autograd` to about 1e-6; loss curves agree |
+| P0-6 | Gap-finding drill: for one subfield, list 5 papers, then write what they agree on, one result that does not fit, and the evidence-backed argument you would make | The question you derive passes the "So what?" test in the [craft doc](../../craft-of-research/the-craft-of-ml-research.md) |
 
 **Card seeds and a tweak.** Types are from the [card checklist](../../craft-of-research/templates/card-checklist.md).
 

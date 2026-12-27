@@ -45,6 +45,7 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 | [single-cell-ml-foundations.md](./01-foundations/single-cell-ml-foundations.md) | What the single-cell foundation-model literature teaches (recipe, baselines, pitfalls) | 2 |
 | [perturbation-and-causality.md](./01-foundations/perturbation-and-causality.md) | Perturbation data, priors, OT/flow/diffusion/sets, causal framing, metrics | 4, 6 |
 | [causality-across-biological-scales.md](./01-foundations/causality-across-biological-scales.md) | Multi-level causation: upward/downward causality, feedback and emergence, implications for virtual-cell design (from two opinion posts, not data) | 4, 5, 6 |
+| [aixbio-roadmap-mapping.md](./01-foundations/aixbio-roadmap-mapping.md) | What a public beginner AIxBio roadmap adds to this research, what it lacks, and what was incorporated | 0, 2, 6 |
 | [virtual-cell-challenge-2026.md](./01-foundations/virtual-cell-challenge-2026.md) | Top-3 winners of the Virtual Cell Challenge 2026: architecture, data learnings, biological insights | 4 |
 | [spatial-proteomics-and-multimodal-tissue-models.md](./01-foundations/spatial-proteomics-and-multimodal-tissue-models.md) | Multiplex imaging, DINO/iBOT pretraining, marker-panel tokens, early fusion, frozen-encoder evaluation (C-index, ABMIL) | 5 |
 | [multimodal-and-spatial.md](./01-foundations/multimodal-and-spatial.md) | Multimodal, spatial and histology modelling | 3, 5, 6 |
@@ -55,6 +56,12 @@ The numbered folders follow the research loop: **plan → learn → read papers 
 
 | Note | Paper | Roadmap phase |
 | --- | --- | --- |
+| [ai-bytes-nature-methods.md](./02-paper-notes/ai-bytes-nature-methods.md) | *Making AI approachable, one byte at a time* (Nature Methods 2026; metadata only, not read) | 0 |
+| [biological-foundation-models-ma-zou.md](./02-paper-notes/biological-foundation-models-ma-zou.md) | *Biological foundation models* (Ma & Zou, Nature Methods 2026; metadata only, not read) | 0, 2 |
+| [de-novo-protein-design-review-2026.md](./02-paper-notes/de-novo-protein-design-review-2026.md) | *The past, present and future of de novo protein design* (Nature 2026; metadata only, not read) | 6 |
+| [dna-to-expression-deep-learning-review.md](./02-paper-notes/dna-to-expression-deep-learning-review.md) | *Predicting gene expression from DNA sequence using deep learning models* (Nat Rev Genet 2025; metadata only, not read) | 2, 3, 6 |
+| [self-driving-labs-review.md](./02-paper-notes/self-driving-labs-review.md) | *The past, present and future of self-driving laboratories* (Nat Rev Chem 2026; metadata only, not read) | 6 |
+| [stanford-rna-3d-folding-kaggle.md](./02-paper-notes/stanford-rna-3d-folding-kaggle.md) | *Template-based RNA structure prediction advanced through a blind code competition* (bioRxiv 2025; abstract only) | 6, Evaluation Science |
 | [sousa-2023-hybrid-identifiability.md](./02-paper-notes/sousa-2023-hybrid-identifiability.md) | *Exploring Identifiability in Hybrid Models of Cell Signaling Pathways* (BSB 2023; abstract only) | 4 |
 | [sousa-2025-hybrid-signaling-thesis.md](./02-paper-notes/sousa-2025-hybrid-signaling-thesis.md) | *Exploring Hybrid Modeling of Cell Signaling Pathways* (USP thesis, 2025) | 4 |
 | [tognetti-2021-breast-cancer-signaling.md](./02-paper-notes/tognetti-2021-breast-cancer-signaling.md) | *Deciphering the signaling network of breast cancer improves drug sensitivity prediction* (Cell Systems 2021) | 4 |

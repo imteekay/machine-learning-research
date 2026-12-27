@@ -64,6 +64,10 @@ Biology and medicine:
 - [ ] **Weinberg, *The Biology of Cancer***: hallmarks, tumor heterogeneity, the microenvironment, drug resistance. This is the clinical setting for Phases 5–6
 - [ ] **Rang & Dale's *Pharmacology*** (receptor theory, dose–response and drug resistance chapters): to connect "perturbation" with how drugs actually act
 
+Machine learning from scratch (optional, from the [AIxBio roadmap](../01-foundations/aixbio-roadmap-mapping.md)):
+
+- [ ] **3Blue1Brown, *Neural Networks* (chapters 1 to 3)** plus a NumPy-only MLP on MNIST, then the same model in PyTorch (for example with Raschka's *PyTorch in One Hour*). This is the Phase 0 from-scratch ladder: it makes backprop and batching concrete before any scFM
+
 Statistics and causality:
 
 - [ ] **Wasserman, *All of Statistics***: estimation, testing, bootstrap and multiple testing in one compact book. It covers the statistics behind every model comparison
@@ -168,6 +172,7 @@ Roadmap: [Phase 2](./roadmap.md#phase-2-single-cell-foundation-models).
 ### Books and Courses
 
 - [ ] **Prince, *Understanding Deep Learning***: the transformer, self-supervised learning and scaling chapters
+- [ ] **Raschka, *Build a Large Language Model (From Scratch)***: reimplement a GPT-2-scale model in PyTorch (optional prerequisite for E2.1; suggested by the [AIxBio roadmap](../01-foundations/aixbio-roadmap-mapping.md)). Do it before the Karpathy lectures if you prefer a book to videos
 - [ ] **Karpathy, Zero to Hero**: the GPT and tokenizer lectures. Tokenization of cells is the least-studied and most consequential design choice in scFMs
 
 ### Foundational Papers
@@ -383,6 +388,7 @@ Roadmap: [Phase 6](./roadmap.md#phase-6-world-models-closed-loop-and-clinical-tr
 - [ ] **Steyerberg, *Clinical Prediction Models*** (2nd ed.): development, validation, calibration and updating of clinical models. The standard every Phase 6 claim will be judged by
 - [ ] **Kleinbaum & Klein, *Survival Analysis: A Self-Learning Text***: Cox models, censoring, C-index
 - [ ] **Hernán & Robins, *What If*, Part III**: target trial emulation for observational patient cohorts
+- [ ] [Self-driving laboratories review](../02-paper-notes/self-driving-labs-review.md) and [de novo protein design review](../02-paper-notes/de-novo-protein-design-review-2026.md): what real generate-and-test loops need, to read next to Settles
 - [ ] **Settles, [*Active Learning Literature Survey*](https://burrsettles.com/pub/settles.activelearning.pdf)**: query strategies and their failure modes (E6.3)
 - [ ] **Murphy, *Probabilistic ML: Advanced Topics***: Bayesian optimization and experimental design chapters
 

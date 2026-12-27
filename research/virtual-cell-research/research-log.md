@@ -15,6 +15,15 @@ Entry format:
 
 ---
 
+## 2026-12-27: Incorporated the public AIxBio beginner roadmap
+
+- **Did**: read the full Notion page (456 blocks, via its public page API, since the normal fetch returns an empty shell). Wrote [aixbio-roadmap-mapping](./01-foundations/aixbio-roadmap-mapping.md), six paper notes (five metadata-only because Nature returned 503 and bioRxiv 429; Crossref supplied the citation data), an optional from-scratch ladder in Phase 0, an optional GPT-2 reimplementation before E2.1, a Phase 6 "generate and design" reading group, two drills (P0-5, P0-6) and two craft-doc patterns.
+- **Learned**: the page is a beginner map and the repo is much deeper. Its useful additions are the references, the prediction-to-generation framing, from-scratch builds and the open-collaboration pattern. A blind RNA-structure competition was won by a non-deep-learning template pipeline (abstract), echoing the linear-baseline results.
+- **Open questions**: the five metadata-only notes need a real read. Would a nearest-neighbor perturbation baseline match learned models on Virtual Cell Challenge splits (hypothesis in the RNA note)?
+- **Next**: re-read the six references when publisher pages are reachable. No new experiments were added (scope decision). Rust-vs-Python and the author's funding plan were deliberately not adopted.
+
+---
+
 ## 2026-12-26: Reorganized 04-experiments by domain, with per-proposal indexes
 
 - **Did**: moved the 39 experiment folders into 8 domain folders (measurement-and-batch-effects, foundation-models, interpretability, multiomics-chromatin, perturbation-and-causality, spatial-and-tissue, closed-loop-and-translation, cfdna-diagnostics) with IDs and slugs unchanged; added a README per domain and one `proposal-*.md` index per research proposal at the root of [04-experiments](./04-experiments/README.md) (role, domain, contribution, status, and what has not been run yet). Rewrote about 416 links and fixed 16 cross-experiment data paths in scripts; fixed the links broken by the earlier proposal move (112 broken links down to 4, all unrelated placeholders or old). Removed six duplicated entries from this log.
