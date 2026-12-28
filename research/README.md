@@ -112,6 +112,7 @@
 - [Healthcare Machine Learning Research](./healthcare-ml-research)
 - [Medicine Research: healthcare, biotech and medicine](./medicine-research)
 - [RecSys & Search Ranking Research](./recsys-search-ranking-research)
+- [ML Engineering Notes: serving, MLOps, monitoring, performance (resource-based)](./ml-engineering-notes)
 - [Machine Learning Research](https://github.com/imteekay/machine-learning-research)
 
 ## Labs
