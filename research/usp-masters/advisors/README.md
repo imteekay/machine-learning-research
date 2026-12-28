@@ -81,6 +81,7 @@ Todo e-mail de contato deve derivar destes pontos, sem acrescentar promessas.
 
 1. **Quem escreve:** aprovado no processo seletivo e à procura de orientador; data scientist no QuintoAndar, com intenção de conciliar o trabalho com o mestrado e a pesquisa.
 2. **Tom:** tema amplo (oncologia de precisão), com cfDNA como exemplo, e o plano do mestrado definido em conjunto com o orientador. Sem listar experimentos, baselines ou métricas.
+2a. **Objetivo maior e alinhamento (2 a 3 frases):** o objetivo de longo prazo é construir modelos de célula virtual interpretáveis; o interesse aplicado é a oncologia de precisão, onde o desfecho clínico dá um teste externo (o modelo funciona em pacientes que não viu, ou não); o mestrado é uma primeira etapa nessa direção, e não o objetivo final. Adaptar à ponte de cada pessoa.
 3. **Não prometer:** coorte garantida, vaga, expertise própria em cfDNA, ganho clínico. Não afirmar que a pessoa trabalha com cfDNA ou foundation models (nenhum perfil confirma).
 
 **Para a conversa (não para o e-mail):**

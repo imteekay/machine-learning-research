@@ -46,7 +46,7 @@ Seleção por citações e relevância recente (OpenAlex). Resumos inferidos dos
 >
 > Escrevo para saber se o senhor teria interesse e disponibilidade para orientar ou coorientar um projeto de mestrado neste ciclo.
 >
-> Acompanho o trabalho do LABDAPS em *machine learning* aplicado à saúde, em particular a revisão sistemática de 2025 sobre *dataset shift*. Meu interesse é em oncologia de precisão, especialmente em como saber se um modelo continua funcionando em populações que não viu. Uma possibilidade é a detecção precoce de câncer a partir de DNA livre no sangue (cfDNA). Sei que o foco do laboratório é dados clínicos e epidemiológicos, então a parte molecular poderia pedir um coorientador. Ainda não quero fechar o projeto: gostaria de planejar o mestrado em conjunto com o orientador, considerando as linhas e os dados do grupo.
+> Acompanho o trabalho do LABDAPS em *machine learning* aplicado à saúde, em particular a revisão sistemática de 2025 sobre *dataset shift*. Meu objetivo de longo prazo é construir modelos de célula virtual interpretáveis. Vejo a oncologia de precisão como o melhor lugar para começar, porque o desfecho clínico dá um teste externo, e o mestrado seria uma primeira etapa nessa direção, especialmente para saber se um modelo continua funcionando em populações que não viu. Uma possibilidade é a detecção precoce de câncer a partir de DNA livre no sangue (cfDNA). Sei que o foco do laboratório é dados clínicos e epidemiológicos, então a parte molecular poderia pedir um coorientador. Ainda não quero fechar o projeto: gostaria de planejar o mestrado em conjunto com o orientador, considerando as linhas e os dados do grupo.
 >
 > Teria 20 minutos para uma conversa, online ou na FSP? Seguem meu [CV/Lattes] e [GitHub].
 >

@@ -117,7 +117,7 @@ Perfil: 161 entradas, 1.721 citações (597 desde 2021), h-index 21 (14 desde 20
 
 ## Rascunho de e-mail
 
-> **Assunto:** Mestrado em Bioinformática (USP): IA para oncologia de precisão
+> **Assunto:** Mestrado em Bioinformática (USP): célula virtual e oncologia de precisão
 >
 > Prezado Prof. Ronaldo Hashimoto,
 >
@@ -125,7 +125,7 @@ Perfil: 161 entradas, 1.721 citações (597 desde 2021), h-index 21 (14 desde 20
 >
 > Escrevo para saber se o senhor terá disponibilidade para orientar novos alunos de mestrado neste ciclo.
 >
-> Acompanho seu trabalho na interseção entre IA, biologia de sistemas e oncologia, especialmente o Módulo 5 do INCT-OPTIT. Meu interesse é em IA interpretável para oncologia de precisão. Uma possibilidade é a detecção precoce de câncer a partir de DNA livre no sangue (cfDNA), mas quero entender como um projeto assim poderia se encaixar na agenda do grupo. Ainda não quero fechar o projeto: gostaria de planejar o mestrado em conjunto com o orientador, considerando as linhas e os dados do grupo.
+> Acompanho seu trabalho na interseção entre IA, biologia de sistemas e oncologia, especialmente o Módulo 5 do INCT-OPTIT. Meu objetivo de longo prazo é construir modelos de célula virtual interpretáveis, que representem a biologia de forma verificável. Vejo a oncologia de precisão como o melhor lugar para começar, porque o desfecho clínico dá um teste externo: o modelo funciona em pacientes que não viu, ou não. O mestrado seria uma primeira etapa nessa direção. Uma possibilidade é a detecção precoce de câncer a partir de DNA livre no sangue (cfDNA), mas quero entender como isso se encaixa na agenda do grupo, em particular nos modelos híbridos e interpretáveis que o senhor orienta. Ainda não quero fechar o projeto: gostaria de planejar o mestrado em conjunto com o orientador, considerando as linhas e os dados do grupo.
 >
 > Teria 20 minutos para uma conversa? Seguem meu [CV], [LinkedIn] e [GitHub].
 >

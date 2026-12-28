@@ -1,12 +1,15 @@
 # André Fujita
+
 - Instituição / Departamento: IME-USP (departamento de Ciência da Computação/Estatística: não verificado; OpenAlex lista também Kyushu University como afiliação)
 - Laboratório: Group of Systems Biology and Systems Neuroscience, IME-USP (https://users.ime.usp.br/~fujita/index.html)
 - Links: Lattes (página de CV do lab, não aberta): https://www.ime.usp.br/~fujita/cv.html | Scholar: https://scholar.google.com/citations?user=R2gGcVYAAAAJ (acessado via fetch automatizado: 201 entradas, 3.588 citações, h-index 33; ver análise abaixo) | OpenAlex: https://openalex.org/A5067767544 | ORCID: https://orcid.org/0000-0002-7756-7051
 
 ## Linha de pesquisa
+
 Conectividade em sistemas biológicos via dependência estatística e causalidade de Granger, para modelar redes regulatórias gênicas e redes cerebrais funcionais e sua alteração em doenças; e estatística em grafos (teoria e métodos para comparar grafos, densidade espectral, seleção de modelos). Aplicações em dados genômicos/transcriptômicos/proteômicos e fMRI/EEG (fonte: página do laboratório).
 
 ## Papers principais
+
 Fonte: OpenAlex (A5067767544), ordenado por citações; títulos conferidos. Um artigo de 2024 de finanças/coorte aparece como recente mas é periférico.
 
 | Ano | Título | Periódico | Resumo/tópicos | Link |
@@ -21,6 +24,7 @@ Fonte: OpenAlex (A5067767544), ordenado por citações; títulos conferidos. Um 
 | 2023 | Spectral density-based clustering algorithms for complex networks | Frontiers in Neuroscience | Clusterização espectral de redes | https://doi.org/10.3389/fnins.2023.926321 |
 
 ## Análise do Google Scholar (201 entradas)
+
 Fonte: perfil do Scholar via fetch automatizado. Baseada só em títulos, autores e periódicos; abstracts não lidos. Acentos se perderam na captura e a contagem (201) vem da paginação, não de conferência linha a linha. Há duplicatas (preprint + periódico).
 
 **Resultado principal:** nenhuma das 201 entradas menciona célula única, scRNA/scATAC-seq, foundation models ou Perturb-seq. A relação com a minha linha é metodológica (inferência causal de GRN e estatística para comparar redes), não de dados.
@@ -40,9 +44,11 @@ Fonte: perfil do Scholar via fetch automatizado. Baseada só em títulos, autore
 | Deep learning/causal (fora da biologia) | Causality-inspired models for financial time series forecasting (2024); Macro-aware time series forecasting via hierarchical mixed-frequency attention (2026) | Atenção e causalidade, mas em finanças |
 
 ### Foco dos últimos 5 anos (2021 a 2026), por ML e biologia
+
 Baseado só nos títulos das ~60 entradas do período no Scholar (com duplicatas); classificação e contagens aproximadas, minhas. Em trabalhos colaborativos nem sempre se sabe o papel dele.
 
 **Mais ativo (volume e continuidade até 2026):**
+
 1. Estatística de grafos: densidade espectral, hipergrafos, grafos dirigidos, pacote StatGraph (coautores recorrentes: Guzman, Stadler).
 2. ML em séries temporais financeiras (2024 a 2026, com Oliveira e Cucuringu): modelos inspirados em causalidade, atenção hierárquica, robustez de vieses indutivos.
 3. Neurociência, fisiologia e coortes de saúde: conectividade cerebral, variabilidade da frequência cardíaca, choque séptico, coorte Germina.
@@ -55,6 +61,7 @@ Baseado só nos títulos das ~60 entradas do período no Scholar (com duplicatas
 | **Biologia** | Transcriptoma de envelhecimento em tecidos humanos; câncer (pulmão, melanoma); cérebro e autismo; fisiologia do choque séptico; desenvolvimento infantil e microbioma (Germina) |
 
 **Como usa os dois:** a ponte é quase sempre rede como objeto estatístico, não deep learning.
+
 - Expressão e redes: *A combination of differential expression and network connectivity analyses identifies... RNA splicing and processing genes altered with age* (Aging, 2025; bioRxiv 2023).
 - Conectividade cerebral: *Granger causality among graphs...* (Entropy, 2021) e clusterização espectral de redes cerebrais (Front Neurosci, 2023).
 - Câncer: clusterização com covariáveis para estratificação (2023) e modelos de sobrevida.
@@ -64,16 +71,19 @@ Baseado só nos títulos das ~60 entradas do período no Scholar (com duplicatas
 **Direção recente:** o trabalho em GRN biológica concentra-se em 2007-2014, com BioNetStat (2019) e comparação de redes (2020, 2023) depois disso. De 2023 a 2026 predominam teoria espectral de grafos e hipergrafos, previsão financeira e coortes de saúde (Germina). Isso sugere que o interesse atual dele não está em GRN de célula única, ponto a esclarecer numa conversa.
 
 ## Relação com meu mestrado (virtual cell)
+
 **Afinidade: Média** — fortíssimo em causalidade (Granger), inferência de GRNs e estatística para comparar redes, tudo computacional; porém dados são microarray/bulk/fMRI, sem single-cell, ATAC, deep learning biológico ou Perturb-seq (confirmado pelos títulos das 201 entradas do Scholar, não por abstracts). Ponte possível (ideia minha, não publicada por ele): avaliar se previsões de knockout de modelos fundacionais (com/sem contexto de ATAC) recuperam a estrutura causal da GRN, usando os testes de comparação de redes dele (BioNetStat, teste semi-paramétrico) e densidade espectral como métrica de similaridade.
 
 ## Afinidade (tese de diagnóstico)
+
 **Média a alta para E0 e E3.** A pergunta "o modelo usa o tumor ou o confundidor?" é de identificação e intervenção; E0 (sinal plantado com lote invertido) é uma simulação com verdade conhecida, e os testes para comparar redes servem para comparar composições de *features*. Não há cfDNA nem *foundation models* nos perfis dele; o trabalho recente é em estatística de grafos e séries financeiras. Leitura de fontes públicas; interesse e disponibilidade não verificados.
 
 ## Fontes e lacunas
+
 - Verificado: laboratório e linhas (página do lab); publicações (Google Scholar, 201 entradas, só títulos; OpenAlex para a tabela anterior).
 - Não verificado: Lattes, departamento exato, vínculo ativo no programa, abstracts, trabalhos recentes em single-cell. Nome confere com IME-USP.
 
-## Rascunho de e-mail (tese de diagnóstico; derivar da mensagem-base do [README](README.md))
+## Rascunho de e-mail
 
 > **Assunto:** Mestrado em Bioinformática (USP): oncologia de precisão e rigor estatístico
 >
@@ -83,7 +93,7 @@ Baseado só nos títulos das ~60 entradas do período no Scholar (com duplicatas
 >
 > Escrevo para saber se o senhor terá disponibilidade para orientar novos alunos de mestrado neste ciclo.
 >
-> Acompanho seu trabalho em estatística e inferência causal em sistemas biológicos. Meu interesse é em oncologia de precisão, especialmente em distinguir quando um modelo aprende biologia e quando se apoia em atalhos dos dados. Um exemplo que venho estudando é a detecção precoce de câncer a partir de DNA livre no sangue (cfDNA). Notei que suas publicações recentes se concentram em estatística de grafos e séries temporais, e gostaria de ouvir se esse tema faz sentido para o seu grupo hoje. Ainda não quero fechar o projeto: gostaria de planejar o mestrado em conjunto com o orientador, considerando as linhas e os dados do grupo.
+> Acompanho seu trabalho em estatística e inferência causal em sistemas biológicos. Meu objetivo de longo prazo é construir modelos de célula virtual interpretáveis. Vejo a oncologia de precisão como o melhor lugar para começar, porque o desfecho clínico dá um teste externo, e o mestrado seria uma primeira etapa nessa direção, especialmente para distinguir quando um modelo aprende biologia e quando se apoia em atalhos dos dados. Um exemplo que venho estudando é a detecção precoce de câncer a partir de DNA livre no sangue (cfDNA). Notei que suas publicações recentes se concentram em estatística de grafos e séries temporais, e gostaria de ouvir se esse tema faz sentido para o seu grupo hoje. Ainda não quero fechar o projeto: gostaria de planejar o mestrado em conjunto com o orientador, considerando as linhas e os dados do grupo.
 >
 > Teria 20 minutos para uma conversa, presencial no IME ou online? Seguem meu [CV/Lattes] e [GitHub].
 >
