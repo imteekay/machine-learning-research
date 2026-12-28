@@ -15,6 +15,13 @@ Entry format:
 
 ---
 
+## 2026-12-28: Disease Foundation (arXiv 2612.41372), notes only
+
+- **Did**: read the full PDF (text extracted with a throwaway `uv` env) and the repo README/commit page; wrote [disease-foundation](./02-paper-notes/disease-foundation.md), a short [B7 entry](./01-foundations/multimodal-and-spatial.md), a roadmap Phase 5 reading, a README row and a "not usable here" dataset entry.
+- **Learned**: (paper, author-reported) report-derived presence/location/extent constraints on a dense segmentation output beat contrastive pretraining for abdominal-CT disease detection, including in the one matched-data comparison (Table 3). Only that table controls training data; Table 1 does not. Off-domain for this repo.
+- **Open questions**: can text phenotypes act as spatial constraints for a tissue-level virtual cell? No dataset in hand to test it.
+- **Next**: no POC (off-domain, credentialed 0.6 TB data, GPU/Linux only, license, no decision it could change). Nothing was downloaded beyond the paper PDF; the repo code was not inspected or run.
+
 ## 2026-12-27: Synthetic sandbox for the multimodal-diagnostic data types
 
 - **Did**: created [05-synthetic-sandbox](./05-synthetic-sandbox/) (all content labeled SYNTHETIC, not evidence) and moved D0 there as S0. Built [S1](./05-synthetic-sandbox/S1-data-types-gallery/) (generators and figures for fragment lengths, end motifs, bin coverage/CNV, methylation counts vs beta, cfRNA, protein) and [S2](./05-synthetic-sandbox/S2-cohort-confounding-tour/) (mock profiles of Zeng, FinaleDB, SPOT-MAS, Tao, Olink; PCA and shortcut ceiling).

@@ -185,6 +185,14 @@ These are the "scale" baselines a context-focused hypothesis must beat or explai
 
 **Why it matters for the virtual cell.** A tissue model cannot demand one fixed panel. Grounding channels in biology (sequence-derived marker embeddings) is the same idea as grounding perturbations in biology.
 
+## B7. Text as spatial constraints (organ-scale example, abdominal CT)
+
+**Intuition.** Free-text annotations (here radiology reports) say *what* is present, *where* (organ) and *how big*. [Disease Foundation](../02-paper-notes/disease-foundation.md) converts these into losses on a dense segmentation output (presence-and-location, extent, attributes) instead of contrastively matching whole images to whole reports, and pools per-voxel probabilities with a learned ranked pooling rather than max-pool.
+
+**Evidence level.** Author-reported, one preprint, not peer-reviewed, organ-scale CT, no cells. Provisional. Its ablation puts the pooling layer and the segmentation objective ahead of other factors (max-pool -18, classification -24 AUC points), and only one comparison (Table 3) matches training data.
+
+**Why it matters for the virtual cell (my take).** If a tissue model ever uses text phenotypes as weak labels, constraints on a dense output may carry more spatial signal than global alignment. Untested here; the data would have to be spatial omics with text annotations, which this repo does not have. No experiment was run (see the paper note's no-POC decision).
+
 ---
 
 # Part C: Histology bridges and benchmarking

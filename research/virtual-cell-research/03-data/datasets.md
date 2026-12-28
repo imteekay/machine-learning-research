@@ -583,3 +583,9 @@ A public train/validation release of the NanoFold benchmark ([paper note](../02-
 - **Provenance**: OpenProteinSet (CC BY 4.0) and RCSB PDB (CC0). MSA rows homologous to validation/hidden targets are filtered at 30% identity, 80% coverage.
 - **Pitfalls**: the hidden set is sealed, so no official score can be reproduced locally; train/validation are already similarity-grouped, so a random-vs-grouped comparison needs re-splitting from the train rows. Not yet downloaded or used here.
 - **Access**: `load_dataset("ChrisHayduk/nanofold-public")` (card). https://huggingface.co/datasets/ChrisHayduk/nanofold-public
+
+## Abdominal CT with reports (Merlin / CancerVerse / AbdomenAtlas): not usable here
+
+- **What**: paired 3D CT + radiology report datasets used by [Disease Foundation](../02-paper-notes/disease-foundation.md) (TestVerse = 4,316 CancerVerse CTs; Merlin official test set = 4,990 CTs per the repo README).
+- **Fit**: not single-cell or omics; no role in the Master's or PhD hypotheses.
+- **Access**: Merlin CTs need a request to Stanford AIMI; organ masks (MerlinPlus) and model weights are on Hugging Face under `AbdomenAtlas`. The Disease Foundation repo is CC BY-NC-ND 4.0 (README); data terms are non-commercial research. Evaluation needs Linux + NVIDIA GPU and about 0.6 TB. Not downloaded.
